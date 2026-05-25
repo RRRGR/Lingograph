@@ -1,0 +1,66 @@
+{
+  "language": "korean",
+  "level": "a1",
+  "units": [
+    {
+      "id": "korean-a1-unit-1",
+      "language": "korean",
+      "level": "a1",
+      "title_ja": "自己紹介",
+      "lessons": [
+        {
+          "id": "korean-a1-lesson-1",
+          "language": "korean",
+          "level": "a1",
+          "unit_id": "korean-a1-unit-1",
+          "title_ja": "名前を言う",
+          "goal_ja": "自分の名前を韓国語で書ける",
+          "lesson_sections": [
+            {
+              "id": "intro",
+              "title_ja": "저는 ...입니다",
+              "body_ja": "저는の後に名前を置き、입니다で丁寧に言います。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "저는 민수입니다.",
+                  "translation_ja": "私はミンスです。"
+                }
+              ]
+            }
+          ],
+          "target_grammar": ["저는 + 名前 + 입니다"],
+          "target_vocab": [
+            {
+              "id": "ko-jeo",
+              "language": "korean",
+              "term": "저",
+              "reading": "jeo",
+              "meaning_ja": "私",
+              "example": "저는 민수입니다.",
+              "example_translation_ja": "私はミンスです。",
+              "level": "a1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a1-ex-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a1",
+              "prompt_ja": "「私はミンスです。」を韓国語で書いてください。",
+              "expected_answers": ["저는 민수입니다."],
+              "acceptable_answers": ["저는 민수입니다"],
+              "grading": {
+                "checks": ["主題助詞", "丁寧表現"],
+                "allow_minor_typos": true
+              },
+              "target_vocab": ["저", "입니다"],
+              "target_grammar": ["저는 + 名前 + 입니다"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

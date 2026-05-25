@@ -1,0 +1,66 @@
+{
+  "language": "swedish",
+  "level": "a2",
+  "units": [
+    {
+      "id": "swedish-a2-unit-1",
+      "language": "swedish",
+      "level": "a2",
+      "title_ja": "予定を話す",
+      "lessons": [
+        {
+          "id": "swedish-a2-lesson-1",
+          "language": "swedish",
+          "level": "a2",
+          "unit_id": "swedish-a2-unit-1",
+          "title_ja": "明日の予定",
+          "goal_ja": "明日の予定をスウェーデン語で書ける",
+          "lesson_sections": [
+            {
+              "id": "intro",
+              "title_ja": "i morgon",
+              "body_ja": "i morgonは「明日」を表します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Jag arbetar i morgon.",
+                  "translation_ja": "私は明日働きます。"
+                }
+              ]
+            }
+          ],
+          "target_grammar": ["主語 + 動詞 + 時の語"],
+          "target_vocab": [
+            {
+              "id": "sv-imorgon",
+              "language": "swedish",
+              "term": "i morgon",
+              "reading": null,
+              "meaning_ja": "明日",
+              "example": "Jag arbetar i morgon.",
+              "example_translation_ja": "私は明日働きます。",
+              "level": "a2"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a2-ex-1",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「私は明日働きます。」をスウェーデン語で書いてください。",
+              "expected_answers": ["Jag arbetar i morgon."],
+              "acceptable_answers": ["I morgon arbetar jag."],
+              "grading": {
+                "checks": ["主語", "動詞", "時の語"],
+                "allow_minor_typos": true
+              },
+              "target_vocab": ["i morgon", "arbetar"],
+              "target_grammar": ["主語 + 動詞 + 時の語"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

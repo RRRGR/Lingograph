@@ -1,0 +1,473 @@
+import SwiftUI
+import AVFoundation
+
+public struct LessonsView: View {
+    @EnvironmentObject private var store: AppStore
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    @State private var selectedLanguage: Language = .german
+    @State private var selectedLevel: CEFRLevel = .a0
+    @State private var selectedLesson: Lesson?
+    @State private var detailPath: [String] = []
+    @State private var compactPath: [LessonNavigationRoute] = []
+
+    private var selectedCourse: Course? {
+        store.courses.first { $0.language == selectedLanguage }
+    }
+
+    private var visibleUnits: [Unit] {
+        selectedCourse?.units.filter { $0.level == selectedLevel } ?? []
+    }
+
+    private var availableLevels: [CEFRLevel] {
+        let levels = selectedCourse?.levels ?? []
+        return levels.isEmpty ? [.a0, .a1, .a2] : levels
+    }
+
+    private var visibleLessons: [Lesson] {
+        visibleUnits.flatMap(\.lessons)
+    }
+
+    public init() {}
+
+    public var body: some View {
+        if horizontalSizeClass == .compact {
+            compactBody
+        } else {
+            splitBody
+        }
+    }
+
+    private var splitBody: some View {
+        NavigationSplitView {
+            lessonPickerAndList { lesson in
+                Button {
+                    selectedLesson = lesson
+                    detailPath.removeAll()
+                } label: {
+                    LessonRowView(lesson: lesson)
+                }
+                .buttonStyle(.plain)
+            }
+            .navigationTitle("Lessons")
+            .onAppear { syncSelectedLevel() }
+            .onChange(of: selectedLanguage) { _, _ in
+                syncSelectedLevel()
+                resetSelection()
+            }
+            .onChange(of: selectedLevel) { _, _ in resetSelection() }
+        } detail: {
+            NavigationStack(path: $detailPath) {
+                if let selectedLesson {
+                    LessonDetailView(
+                        lesson: selectedLesson,
+                        nextLessonTitle: nextLesson(after: selectedLesson)?.titleJa,
+                        goToNextLesson: {
+                            goToNextLesson(after: selectedLesson)
+                        },
+                        exerciseRow: { exercise in
+                            AnyView(
+                                Button(exercise.promptJa) {
+                                    detailPath = [exercise.id]
+                                }
+                            )
+                        }
+                    )
+                        .id(selectedLesson.id)
+                        .navigationDestination(for: String.self) { exerciseID in
+                            if let exercise = selectedLesson.exercises.first(where: { $0.id == exerciseID }) {
+                                let nextExercise = nextExercise(after: exercise, in: selectedLesson)
+                                ExerciseView(
+                                    lesson: selectedLesson,
+                                    exercise: exercise,
+                                    nextExerciseTitle: nextExercise?.promptJa,
+                                    goToNextExercise: nextExercise.map { next in
+                                        { detailPath = [next.id] }
+                                    },
+                                    nextLessonTitle: nextLesson(after: selectedLesson)?.titleJa,
+                                    goToNextLesson: {
+                                        goToNextLesson(after: selectedLesson)
+                                    }
+                                )
+                            } else {
+                                ContentUnavailableView("問題が見つかりません", systemImage: "questionmark.folder")
+                            }
+                        }
+                } else {
+                    ContentUnavailableView("レッスンを選択", systemImage: "book", description: Text("言語とレベルを選び、レッスンを開いてください。"))
+                }
+            }
+        }
+    }
+
+    private var compactBody: some View {
+        NavigationStack(path: $compactPath) {
+            lessonPickerAndList { lesson in
+                NavigationLink(value: LessonNavigationRoute.lesson(lesson.id)) {
+                    LessonRowView(lesson: lesson)
+                }
+            }
+            .navigationTitle("Lessons")
+            .onAppear { syncSelectedLevel() }
+            .onChange(of: selectedLanguage) { _, _ in
+                syncSelectedLevel()
+                resetSelection()
+            }
+            .onChange(of: selectedLevel) { _, _ in resetSelection() }
+            .navigationDestination(for: LessonNavigationRoute.self) { route in
+                switch route {
+                case .lesson(let lessonID):
+                    if let lesson = lesson(withID: lessonID) {
+                        compactLessonDetail(for: lesson)
+                    } else {
+                        ContentUnavailableView("レッスンが見つかりません", systemImage: "book.closed")
+                    }
+                case .exercise(let lessonID, let exerciseID):
+                    if let lesson = lesson(withID: lessonID),
+                       let exercise = lesson.exercises.first(where: { $0.id == exerciseID }) {
+                        compactExerciseView(lesson: lesson, exercise: exercise)
+                    } else {
+                        ContentUnavailableView("問題が見つかりません", systemImage: "questionmark.folder")
+                    }
+                }
+            }
+        }
+    }
+
+    private func lessonPickerAndList<LessonRow: View>(
+        @ViewBuilder lessonRow: @escaping (Lesson) -> LessonRow
+    ) -> some View {
+        VStack(spacing: 0) {
+            VStack(spacing: 12) {
+                Picker("言語", selection: $selectedLanguage) {
+                    ForEach(store.courses.map(\.language)) { language in
+                        Text(language.displayNameJa).tag(language)
+                    }
+                }
+                .pickerStyle(.segmented)
+
+                Picker("レベル", selection: $selectedLevel) {
+                    ForEach(availableLevels) { level in
+                        Text(level.displayName).tag(level)
+                    }
+                }
+                .pickerStyle(.segmented)
+            }
+            .padding()
+
+            List {
+                ForEach(visibleUnits) { unit in
+                    Section {
+                        ForEach(unit.lessons) { lesson in
+                            lessonRow(lesson)
+                        }
+                    } header: {
+                        Text(unit.titleJa)
+                    }
+                }
+            }
+        }
+    }
+
+    private func compactLessonDetail(for lesson: Lesson) -> some View {
+        LessonDetailView(
+            lesson: lesson,
+            nextLessonTitle: nextLesson(after: lesson)?.titleJa,
+            goToNextLesson: nextLesson(after: lesson).map { next in
+                { compactPath = [.lesson(next.id)] }
+            },
+            exerciseRow: { exercise in
+                AnyView(
+                    NavigationLink(value: LessonNavigationRoute.exercise(lessonID: lesson.id, exerciseID: exercise.id)) {
+                        Text(exercise.promptJa)
+                    }
+                )
+            }
+        )
+        .id(lesson.id)
+    }
+
+    private func compactExerciseView(lesson: Lesson, exercise: Exercise) -> some View {
+        let nextExercise = nextExercise(after: exercise, in: lesson)
+        return ExerciseView(
+            lesson: lesson,
+            exercise: exercise,
+            nextExerciseTitle: nextExercise?.promptJa,
+            goToNextExercise: nextExercise.map { next in
+                {
+                    compactPath = [
+                        .lesson(lesson.id),
+                        .exercise(lessonID: lesson.id, exerciseID: next.id)
+                    ]
+                }
+            },
+            nextLessonTitle: nextLesson(after: lesson)?.titleJa,
+            goToNextLesson: nextLesson(after: lesson).map { next in
+                { compactPath = [.lesson(next.id)] }
+            }
+        )
+        .id(exercise.id)
+    }
+
+    private func resetSelection() {
+        selectedLesson = nil
+        detailPath.removeAll()
+        compactPath.removeAll()
+    }
+
+    private func syncSelectedLevel() {
+        guard !availableLevels.contains(selectedLevel),
+              let firstLevel = availableLevels.first else {
+            return
+        }
+        selectedLevel = firstLevel
+    }
+
+    private func nextLesson(after lesson: Lesson) -> Lesson? {
+        guard let index = visibleLessons.firstIndex(where: { $0.id == lesson.id }) else {
+            return nil
+        }
+        return visibleLessons.dropFirst(index + 1).first
+    }
+
+    private func goToNextLesson(after lesson: Lesson) {
+        guard let nextLesson = nextLesson(after: lesson) else { return }
+        selectedLesson = nextLesson
+        detailPath.removeAll()
+    }
+
+    private func lesson(withID lessonID: String) -> Lesson? {
+        visibleLessons.first { $0.id == lessonID }
+    }
+
+    private func nextExercise(after exercise: Exercise, in lesson: Lesson) -> Exercise? {
+        guard let index = lesson.exercises.firstIndex(where: { $0.id == exercise.id }) else {
+            return nil
+        }
+        return lesson.exercises.dropFirst(index + 1).first
+    }
+}
+
+private enum LessonNavigationRoute: Hashable {
+    case lesson(String)
+    case exercise(lessonID: String, exerciseID: String)
+}
+
+private struct LessonRowView: View {
+    var lesson: Lesson
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(lesson.titleJa)
+                .font(.headline)
+                .foregroundStyle(.primary)
+            Text(lesson.goalJa)
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .lineLimit(2)
+            if !lesson.targetGrammar.isEmpty {
+                Text(lesson.targetGrammar.joined(separator: " / "))
+                    .font(.caption)
+                    .foregroundStyle(.tertiary)
+                    .lineLimit(1)
+            }
+        }
+        .padding(.vertical, 4)
+    }
+}
+
+public struct LessonDetailView: View {
+    public var lesson: Lesson
+    public var nextLessonTitle: String?
+    public var goToNextLesson: (() -> Void)?
+    public var exerciseRow: ((Exercise) -> AnyView)?
+
+    public init(
+        lesson: Lesson,
+        nextLessonTitle: String? = nil,
+        goToNextLesson: (() -> Void)? = nil,
+        exerciseRow: ((Exercise) -> AnyView)? = nil
+    ) {
+        self.lesson = lesson
+        self.nextLessonTitle = nextLessonTitle
+        self.goToNextLesson = goToNextLesson
+        self.exerciseRow = exerciseRow
+    }
+
+    public var body: some View {
+        List {
+            Section {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text(lesson.titleJa)
+                        .font(.title2.bold())
+                    Text(lesson.goalJa)
+                        .foregroundStyle(.secondary)
+                }
+            }
+
+            ForEach(lesson.lessonSections) { section in
+                Section(section.titleJa) {
+                    Text(section.bodyJa)
+                        .lineSpacing(4)
+                    ForEach(section.examples) { example in
+                        VStack(alignment: .leading, spacing: 4) {
+                            HStack(alignment: .firstTextBaseline) {
+                                Text(example.text)
+                                    .font(.headline)
+                                Spacer()
+                                SpeechButton(text: example.text, language: lesson.language)
+                            }
+                            if let reading = example.reading, !reading.isEmpty {
+                                Text(reading)
+                                    .font(.subheadline.monospaced())
+                                    .foregroundStyle(.blue)
+                            }
+                            Text(example.translationJa)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+            }
+
+            if !lesson.targetVocab.isEmpty {
+                Section("語彙") {
+                    ForEach(lesson.targetVocab) { vocabulary in
+                        VStack(alignment: .leading, spacing: 5) {
+                            HStack(alignment: .firstTextBaseline) {
+                                Text(vocabulary.term)
+                                    .font(.headline)
+                                if let reading = vocabulary.reading, !reading.isEmpty {
+                                    Text(reading)
+                                        .font(.subheadline.monospaced())
+                                        .foregroundStyle(.blue)
+                                }
+                            }
+                            Text(vocabulary.meaningJa)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                            VStack(alignment: .leading, spacing: 2) {
+                                HStack(alignment: .firstTextBaseline) {
+                                    Text(vocabulary.example)
+                                    Spacer()
+                                    SpeechButton(text: vocabulary.example, language: lesson.language)
+                                }
+                                if let exampleReading = vocabulary.exampleReading, !exampleReading.isEmpty {
+                                    Text(exampleReading)
+                                        .font(.caption.monospaced())
+                                        .foregroundStyle(.blue)
+                                }
+                                Text(vocabulary.exampleTranslationJa)
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                            }
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+            }
+
+            if !lesson.targetGrammar.isEmpty {
+                Section("文法項目") {
+                    ForEach(lesson.targetGrammar, id: \.self) { grammar in
+                        Text(grammar)
+                    }
+                }
+            }
+
+            Section("Exercises") {
+                ForEach(lesson.exercises) { exercise in
+                    if let exerciseRow {
+                        exerciseRow(exercise)
+                    } else {
+                        NavigationLink(exercise.promptJa, value: exercise.id)
+                    }
+                }
+            }
+
+            if let nextLessonTitle, let goToNextLesson {
+                Section {
+                    Button {
+                        goToNextLesson()
+                    } label: {
+                        Label("次のLesson: \(nextLessonTitle)", systemImage: "arrow.right.circle")
+                    }
+                }
+            }
+        }
+        .navigationTitle(lesson.titleJa)
+    }
+}
+
+private struct SpeechButton: View {
+    var text: String
+    var language: Language
+    @StateObject private var speaker = ExampleSpeechSynthesizer()
+
+    var body: some View {
+        Button {
+            speaker.speak(text, language: language)
+        } label: {
+            Image(systemName: speaker.isSpeaking ? "speaker.wave.2.fill" : "speaker.wave.2")
+                .imageScale(.medium)
+        }
+        .buttonStyle(.borderless)
+        .accessibilityLabel("例文を読み上げ")
+        .disabled(text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+    }
+}
+
+@MainActor
+private final class ExampleSpeechSynthesizer: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
+    @Published var isSpeaking = false
+
+    private let synthesizer = AVSpeechSynthesizer()
+
+    override init() {
+        super.init()
+        synthesizer.delegate = self
+    }
+
+    func speak(_ text: String, language: Language) {
+        let trimmedText = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmedText.isEmpty else { return }
+
+        if synthesizer.isSpeaking {
+            synthesizer.stopSpeaking(at: .immediate)
+        }
+
+        let utterance = AVSpeechUtterance(string: trimmedText)
+        utterance.voice = AVSpeechSynthesisVoice(language: language.speechVoiceIdentifier)
+        utterance.rate = language == .cantonese ? 0.42 : 0.46
+        utterance.pitchMultiplier = 1.0
+        synthesizer.speak(utterance)
+    }
+
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didStart utterance: AVSpeechUtterance) {
+        Task { @MainActor in isSpeaking = true }
+    }
+
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
+        Task { @MainActor in isSpeaking = false }
+    }
+
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
+        Task { @MainActor in isSpeaking = false }
+    }
+}
+
+private extension Language {
+    var speechVoiceIdentifier: String {
+        switch self {
+        case .cantonese:
+            "zh-HK"
+        case .german:
+            "de-DE"
+        case .korean:
+            "ko-KR"
+        case .swedish:
+            "sv-SE"
+        case .english:
+            "en-US"
+        }
+    }
+}

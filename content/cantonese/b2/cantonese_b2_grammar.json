@@ -1,0 +1,5070 @@
+{
+  "language": "cantonese",
+  "level": "b2",
+  "units": [
+    {
+      "id": "cantonese-b2-unit-1",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "複文・論理接続・談話",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-001",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "B2で扱う「文法」：構文・談話・語用論・レジスター",
+          "goal_ja": "「B2で扱う「文法」：構文・談話・語用論・レジスター」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「B2で扱う「文法」：構文・談話・語用論・レジスター」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: B2で扱う「文法」：構文・談話・語用論・レジスター",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "B2で扱う「文法」：構文・談話・語用論・レジスター"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-001-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は携帯で写真を撮ります。」を広東語で書いてください。",
+              "expected_answers": [
+                "我用手機影相。"
+              ],
+              "acceptable_answers": [
+                "我用手機影相",
+                "我用手機影相"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "B2で扱う「文法」：構文・談話・語用論・レジスター"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-002",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "複文の総合：原因、条件、譲歩、目的、結果、対比",
+          "goal_ja": "「複文の総合：原因、条件、譲歩、目的、結果、対比」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「複文の総合：原因、条件、譲歩、目的、結果、対比」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因為落雨，所以我唔去。",
+                  "translation_ja": "雨が降っているので、私は行きません。",
+                  "reading": "jan1 wai6 lok6 jyu5, so2 ji5 ngo5 m4 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 複文の総合：原因、条件、譲歩、目的、結果、対比",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因為落雨，所以我唔去。",
+                  "translation_ja": "雨が降っているので、私は行きません。",
+                  "reading": "jan1 wai6 lok6 jyu5, so2 ji5 ngo5 m4 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "複文の総合：原因、条件、譲歩、目的、結果、対比"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-002-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「雨が降っているので、私は行きません。」を広東語で書いてください。",
+              "expected_answers": [
+                "因為落雨，所以我唔去。"
+              ],
+              "acceptable_answers": [
+                "因為落雨，所以我唔去",
+                "因為落雨，所以我唔去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複文の総合：原因、条件、譲歩、目的、結果、対比"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-003",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "論理接続1：因為、由於、所以、因此、於是",
+          "goal_ja": "「論理接続1：因為、由於、所以、因此、於是」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「論理接続1：因為、由於、所以、因此、於是」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因為落雨，所以我唔去。",
+                  "translation_ja": "雨が降っているので、私は行きません。",
+                  "reading": "jan1 wai6 lok6 jyu5, so2 ji5 ngo5 m4 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 論理接続1：因為、由於、所以、因此、於是",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因為落雨，所以我唔去。",
+                  "translation_ja": "雨が降っているので、私は行きません。",
+                  "reading": "jan1 wai6 lok6 jyu5, so2 ji5 ngo5 m4 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "論理接続1：因為、由於、所以、因此、於是"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-003-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「雨が降っているので、私は行きません。」を広東語で書いてください。",
+              "expected_answers": [
+                "因為落雨，所以我唔去。"
+              ],
+              "acceptable_answers": [
+                "因為落雨，所以我唔去",
+                "因為落雨，所以我唔去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論理接続1：因為、由於、所以、因此、於是"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-004",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "論理接続2：雖然、但係、不過、然而、反而",
+          "goal_ja": "「論理接続2：雖然、但係、不過、然而、反而」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「論理接続2：雖然、但係、不過、然而、反而」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我去過香港。",
+                  "translation_ja": "私は香港へ行ったことがあります。",
+                  "reading": "ngo5 heoi3 gwo3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 論理接続2：雖然、但係、不過、然而、反而",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我去過香港。",
+                  "translation_ja": "私は香港へ行ったことがあります。",
+                  "reading": "ngo5 heoi3 gwo3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "論理接続2：雖然、但係、不過、然而、反而"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-004-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は香港へ行ったことがあります。」を広東語で書いてください。",
+              "expected_answers": [
+                "我去過香港。"
+              ],
+              "acceptable_answers": [
+                "我去過香港",
+                "我去過香港"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論理接続2：雖然、但係、不過、然而、反而"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-005",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "論理接続3：如果、假如、除非、否則、只要",
+          "goal_ja": "「論理接続3：如果、假如、除非、否則、只要」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「論理接続3：如果、假如、除非、否則、只要」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你要早啲嚟。",
+                  "translation_ja": "あなたは少し早く来る必要があります。",
+                  "reading": "nei5 jiu3 zou2 di1 lai4."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 論理接続3：如果、假如、除非、否則、只要",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你要早啲嚟。",
+                  "translation_ja": "あなたは少し早く来る必要があります。",
+                  "reading": "nei5 jiu3 zou2 di1 lai4."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "論理接続3：如果、假如、除非、否則、只要"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-005-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたは少し早く来る必要があります。」を広東語で書いてください。",
+              "expected_answers": [
+                "你要早啲嚟。"
+              ],
+              "acceptable_answers": [
+                "你要早啲嚟",
+                "你要早啲嚟"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論理接続3：如果、假如、除非、否則、只要"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-006",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "論理接続4：即使、就算、無論、不論",
+          "goal_ja": "「論理接続4：即使、就算、無論、不論」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「論理接続4：即使、就算、無論、不論」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因此，我哋要再諗。",
+                  "translation_ja": "したがって、私たちはもう一度考える必要があります。",
+                  "reading": "jan1 ci2, ngo5 dei6 jiu3 zoi3 nam2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 論理接続4：即使、就算、無論、不論",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "因此，我哋要再諗。",
+                  "translation_ja": "したがって、私たちはもう一度考える必要があります。",
+                  "reading": "jan1 ci2, ngo5 dei6 jiu3 zoi3 nam2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "論理接続4：即使、就算、無論、不論"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-006-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「したがって、私たちはもう一度考える必要があります。」を広東語で書いてください。",
+              "expected_answers": [
+                "因此，我哋要再諗。"
+              ],
+              "acceptable_answers": [
+                "因此，我哋要再諗",
+                "因此，我哋要再諗"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論理接続4：即使、就算、無論、不論"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-007",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "談話構成：まず、次に、最後に、總之、換言之",
+          "goal_ja": "「談話構成：まず、次に、最後に、總之、換言之」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「談話構成：まず、次に、最後に、總之、換言之」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "總之，我哋聽日再講。",
+                  "translation_ja": "要するに、明日また話しましょう。",
+                  "reading": "zung2 zi1, ngo5 dei6 ting1 jat6 zoi3 gong2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 談話構成：まず、次に、最後に、總之、換言之",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "總之，我哋聽日再講。",
+                  "translation_ja": "要するに、明日また話しましょう。",
+                  "reading": "zung2 zi1, ngo5 dei6 ting1 jat6 zoi3 gong2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "談話構成：まず、次に、最後に、總之、換言之"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-007-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「要するに、明日また話しましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "總之，我哋聽日再講。"
+              ],
+              "acceptable_answers": [
+                "總之，我哋聽日再講",
+                "總之，我哋聽日再講"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "談話構成：まず、次に、最後に、總之、換言之"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-008",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "段落レベルの結束性：指示、省略、言い換え",
+          "goal_ja": "「段落レベルの結束性：指示、省略、言い換え」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「段落レベルの結束性：指示、省略、言い換え」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "總之，我哋聽日再講。",
+                  "translation_ja": "要するに、明日また話しましょう。",
+                  "reading": "zung2 zi1, ngo5 dei6 ting1 jat6 zoi3 gong2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 段落レベルの結束性：指示、省略、言い換え",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "總之，我哋聽日再講。",
+                  "translation_ja": "要するに、明日また話しましょう。",
+                  "reading": "zung2 zi1, ngo5 dei6 ting1 jat6 zoi3 gong2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "段落レベルの結束性：指示、省略、言い換え"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-008-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「要するに、明日また話しましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "總之，我哋聽日再講。"
+              ],
+              "acceptable_answers": [
+                "總之，我哋聽日再講",
+                "總之，我哋聽日再講"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "段落レベルの結束性：指示、省略、言い換え"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-009",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢",
+          "goal_ja": "「主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-009-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "主題の連鎖：前文の内容を受ける咁、噉、呢樣嘢"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-010",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "省略構文：主語省略、目的語省略、動詞句省略",
+          "goal_ja": "「省略構文：主語省略、目的語省略、動詞句省略」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「省略構文：主語省略、目的語省略、動詞句省略」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我為咗學廣東話去香港。",
+                  "translation_ja": "私は広東語を学ぶために香港へ行きます。",
+                  "reading": "ngo5 wai6 zo2 hok6 gwong2 dung1 waa2 heoi3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 省略構文：主語省略、目的語省略、動詞句省略",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我為咗學廣東話去香港。",
+                  "translation_ja": "私は広東語を学ぶために香港へ行きます。",
+                  "reading": "ngo5 wai6 zo2 hok6 gwong2 dung1 waa2 heoi3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "省略構文：主語省略、目的語省略、動詞句省略"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-010-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学ぶために香港へ行きます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我為咗學廣東話去香港。"
+              ],
+              "acceptable_answers": [
+                "我為咗學廣東話去香港",
+                "我為咗學廣東話去香港"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "省略構文：主語省略、目的語省略、動詞句省略"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-011",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-1",
+          "title_ja": "口語的倒置・前置：目的語前置、場所前置、評価語前置",
+          "goal_ja": "「口語的倒置・前置：目的語前置、場所前置、評価語前置」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「口語的倒置・前置：目的語前置、場所前置、評価語前置」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我為咗學廣東話去香港。",
+                  "translation_ja": "私は広東語を学ぶために香港へ行きます。",
+                  "reading": "ngo5 wai6 zo2 hok6 gwong2 dung1 waa2 heoi3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 口語的倒置・前置：目的語前置、場所前置、評価語前置",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我為咗學廣東話去香港。",
+                  "translation_ja": "私は広東語を学ぶために香港へ行きます。",
+                  "reading": "ngo5 wai6 zo2 hok6 gwong2 dung1 waa2 heoi3 hoeng1 gong2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "口語的倒置・前置：目的語前置、場所前置、評価語前置"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-011-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学ぶために香港へ行きます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我為咗學廣東話去香港。"
+              ],
+              "acceptable_answers": [
+                "我為咗學廣東話去香港",
+                "我為咗學廣東話去香港"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "口語的倒置・前置：目的語前置、場所前置、評価語前置"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-b2-unit-2",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "省略・推量・態度",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-012",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "コロケーション化した構文：有冇搞錯、唔知點解、話晒",
+          "goal_ja": "「コロケーション化した構文：有冇搞錯、唔知點解、話晒」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「コロケーション化した構文：有冇搞錯、唔知點解、話晒」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食唔食飯？",
+                  "translation_ja": "あなたはご飯を食べますか。",
+                  "reading": "nei5 sik6 m4 sik6 faan6?"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: コロケーション化した構文：有冇搞錯、唔知點解、話晒",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食唔食飯？",
+                  "translation_ja": "あなたはご飯を食べますか。",
+                  "reading": "nei5 sik6 m4 sik6 faan6?"
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "コロケーション化した構文：有冇搞錯、唔知點解、話晒"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-012-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたはご飯を食べますか。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食唔食飯？"
+              ],
+              "acceptable_answers": [
+                "你食唔食飯",
+                "你食唔食飯?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "コロケーション化した構文：有冇搞錯、唔知點解、話晒"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-013",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "反語疑問：點會、邊有、唔通",
+          "goal_ja": "「反語疑問：點會、邊有、唔通」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「反語疑問：點會、邊有、唔通」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢會嚟。",
+                  "translation_ja": "彼/彼女は来ます。",
+                  "reading": "keoi5 wui5 lai4."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 反語疑問：點會、邊有、唔通",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢會嚟。",
+                  "translation_ja": "彼/彼女は来ます。",
+                  "reading": "keoi5 wui5 lai4."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "反語疑問：點會、邊有、唔通"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-013-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は来ます。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢會嚟。"
+              ],
+              "acceptable_answers": [
+                "佢會嚟",
+                "佢會嚟"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "反語疑問：點會、邊有、唔通"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-014",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "推量：應該、可能、或者、似乎、睇嚟",
+          "goal_ja": "「推量：應該、可能、或者、似乎、睇嚟」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「推量：應該、可能、或者、似乎、睇嚟」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我食飯。",
+                  "translation_ja": "私はご飯を食べます。",
+                  "reading": "ngo5 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 推量：應該、可能、或者、似乎、睇嚟",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我食飯。",
+                  "translation_ja": "私はご飯を食べます。",
+                  "reading": "ngo5 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "推量：應該、可能、或者、似乎、睇嚟"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-014-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はご飯を食べます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我食飯。"
+              ],
+              "acceptable_answers": [
+                "我食飯",
+                "我食飯"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "推量：應該、可能、或者、似乎、睇嚟"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-015",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "確信・断定：一定、肯定、擺明、明明",
+          "goal_ja": "「確信・断定：一定、肯定、擺明、明明」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「確信・断定：一定、肯定、擺明、明明」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢一定識。",
+                  "translation_ja": "彼/彼女はきっと知っています。",
+                  "reading": "keoi5 jat1 ding6 sik1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 確信・断定：一定、肯定、擺明、明明",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢一定識。",
+                  "translation_ja": "彼/彼女はきっと知っています。",
+                  "reading": "keoi5 jat1 ding6 sik1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "確信・断定：一定、肯定、擺明、明明"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-015-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女はきっと知っています。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢一定識。"
+              ],
+              "acceptable_answers": [
+                "佢一定識",
+                "佢一定識"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "確信・断定：一定、肯定、擺明、明明"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-016",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "婉曲・弱め：可能、好似、有啲、唔多、未必",
+          "goal_ja": "「婉曲・弱め：可能、好似、有啲、唔多、未必」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「婉曲・弱め：可能、好似、有啲、唔多、未必」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我未食飯。",
+                  "translation_ja": "私はまだご飯を食べていません。",
+                  "reading": "ngo5 mei6 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 婉曲・弱め：可能、好似、有啲、唔多、未必",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我未食飯。",
+                  "translation_ja": "私はまだご飯を食べていません。",
+                  "reading": "ngo5 mei6 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "婉曲・弱め：可能、好似、有啲、唔多、未必"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-016-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はまだご飯を食べていません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我未食飯。"
+              ],
+              "acceptable_answers": [
+                "我未食飯",
+                "我未食飯"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "婉曲・弱め：可能、好似、有啲、唔多、未必"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-017",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "評価・態度：可惜、難怪、怪唔得、抵、值得",
+          "goal_ja": "「評価・態度：可惜、難怪、怪唔得、抵、值得」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「評価・態度：可惜、難怪、怪唔得、抵、值得」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本書值得睇。",
+                  "translation_ja": "この本は読む価値があります。",
+                  "reading": "ni1 bun2 syu1 zik6 dak1 tai2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 評価・態度：可惜、難怪、怪唔得、抵、值得",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本書值得睇。",
+                  "translation_ja": "この本は読む価値があります。",
+                  "reading": "ni1 bun2 syu1 zik6 dak1 tai2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "評価・態度：可惜、難怪、怪唔得、抵、值得"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-017-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「この本は読む価値があります。」を広東語で書いてください。",
+              "expected_answers": [
+                "呢本書值得睇。"
+              ],
+              "acceptable_answers": [
+                "呢本書值得睇",
+                "呢本書值得睇"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "評価・態度：可惜、難怪、怪唔得、抵、值得"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-018",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "文末助詞体系1：情報共有の呀、啦、喇、囉",
+          "goal_ja": "「文末助詞体系1：情報共有の呀、啦、喇、囉」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞体系1：情報共有の呀、啦、喇、囉」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞体系1：情報共有の呀、啦、喇、囉",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞体系1：情報共有の呀、啦、喇、囉"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-018-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞体系1：情報共有の呀、啦、喇、囉"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-019",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "文末助詞体系2：意外・反論の喎、噃、咩",
+          "goal_ja": "「文末助詞体系2：意外・反論の喎、噃、咩」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞体系2：意外・反論の喎、噃、咩」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你幾時去香港？",
+                  "translation_ja": "あなたはいつ香港へ行きますか。",
+                  "reading": "nei5 gei2 si4 heoi3 hoeng1 gong2?"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞体系2：意外・反論の喎、噃、咩",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你幾時去香港？",
+                  "translation_ja": "あなたはいつ香港へ行きますか。",
+                  "reading": "nei5 gei2 si4 heoi3 hoeng1 gong2?"
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞体系2：意外・反論の喎、噃、咩"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-019-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたはいつ香港へ行きますか。」を広東語で書いてください。",
+              "expected_answers": [
+                "你幾時去香港？"
+              ],
+              "acceptable_answers": [
+                "你幾時去香港",
+                "你幾時去香港?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞体系2：意外・反論の喎、噃、咩"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-020",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "文末助詞体系3：断定・説明の嘅、㗎、嘛",
+          "goal_ja": "「文末助詞体系3：断定・説明の嘅、㗎、嘛」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞体系3：断定・説明の嘅、㗎、嘛」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本係我嘅書。",
+                  "translation_ja": "これは私の本です。",
+                  "reading": "ni1 bun2 hai6 ngo5 ge3 syu1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞体系3：断定・説明の嘅、㗎、嘛",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本係我嘅書。",
+                  "translation_ja": "これは私の本です。",
+                  "reading": "ni1 bun2 hai6 ngo5 ge3 syu1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞体系3：断定・説明の嘅、㗎、嘛"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-020-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「これは私の本です。」を広東語で書いてください。",
+              "expected_answers": [
+                "呢本係我嘅書。"
+              ],
+              "acceptable_answers": [
+                "呢本係我嘅書",
+                "呢本係我嘅書"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞体系3：断定・説明の嘅、㗎、嘛"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-021",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "文末助詞体系4：限定・軽視の啫、咋",
+          "goal_ja": "「文末助詞体系4：限定・軽視の啫、咋」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞体系4：限定・軽視の啫、咋」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞体系4：限定・軽視の啫、咋",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞体系4：限定・軽視の啫、咋"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-021-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞体系4：限定・軽視の啫、咋"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-022",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-2",
+          "title_ja": "文末助詞体系5：追加・強調の添、添呀",
+          "goal_ja": "「文末助詞体系5：追加・強調の添、添呀」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞体系5：追加・強調の添、添呀」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞体系5：追加・強調の添、添呀",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞体系5：追加・強調の添、添呀"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-022-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞体系5：追加・強調の添、添呀"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-b2-unit-3",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "文末助詞・会話管理",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-023",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎",
+          "goal_ja": "「文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-023-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文末助詞の連結：㗎喇、㗎嘛、咋嘛、喇喎"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-024",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "間投詞：喂、嘩、唉、吓、哦、嗯",
+          "goal_ja": "「間投詞：喂、嘩、唉、吓、哦、嗯」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「間投詞：喂、嘩、唉、吓、哦、嗯」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 間投詞：喂、嘩、唉、吓、哦、嗯",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "間投詞：喂、嘩、唉、吓、哦、嗯"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-024-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "間投詞：喂、嘩、唉、吓、哦、嗯"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-025",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "相づち：係、係呀、冇錯、咁又係、都係嘅",
+          "goal_ja": "「相づち：係、係呀、冇錯、咁又係、都係嘅」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「相づち：係、係呀、冇錯、咁又係、都係嘅」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 相づち：係、係呀、冇錯、咁又係、都係嘅",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "相づち：係、係呀、冇錯、咁又係、都係嘅"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-025-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はお金がありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我冇錢。"
+              ],
+              "acceptable_answers": [
+                "我冇錢",
+                "我冇錢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "相づち：係、係呀、冇錯、咁又係、都係嘅"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-026",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "会話管理：順番取り、割り込み、確認、修復",
+          "goal_ja": "「会話管理：順番取り、割り込み、確認、修復」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「会話管理：順番取り、割り込み、確認、修復」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 会話管理：順番取り、割り込み、確認、修復",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "会話管理：順番取り、割り込み、確認、修復"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-026-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "会話管理：順番取り、割り込み、確認、修復"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-027",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "依頼の語用論：直接依頼、婉曲依頼、負担軽減",
+          "goal_ja": "「依頼の語用論：直接依頼、婉曲依頼、負担軽減」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「依頼の語用論：直接依頼、婉曲依頼、負担軽減」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "唔該幫我。",
+                  "translation_ja": "手伝ってください。",
+                  "reading": "m4 goi1 bong1 ngo5."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 依頼の語用論：直接依頼、婉曲依頼、負担軽減",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "唔該幫我。",
+                  "translation_ja": "手伝ってください。",
+                  "reading": "m4 goi1 bong1 ngo5."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "依頼の語用論：直接依頼、婉曲依頼、負担軽減"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-027-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「手伝ってください。」を広東語で書いてください。",
+              "expected_answers": [
+                "唔該幫我。"
+              ],
+              "acceptable_answers": [
+                "唔該幫我",
+                "唔該幫我"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "依頼の語用論：直接依頼、婉曲依頼、負担軽減"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-028",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "断り方：唔好意思、不如遲啲、未必得",
+          "goal_ja": "「断り方：唔好意思、不如遲啲、未必得」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「断り方：唔好意思、不如遲啲、未必得」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我未食飯。",
+                  "translation_ja": "私はまだご飯を食べていません。",
+                  "reading": "ngo5 mei6 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 断り方：唔好意思、不如遲啲、未必得",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我未食飯。",
+                  "translation_ja": "私はまだご飯を食べていません。",
+                  "reading": "ngo5 mei6 sik6 faan6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "断り方：唔好意思、不如遲啲、未必得"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-028-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はまだご飯を食べていません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我未食飯。"
+              ],
+              "acceptable_answers": [
+                "我未食飯",
+                "我未食飯"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "断り方：唔好意思、不如遲啲、未必得"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-029",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "意見表明：我覺得、我認為、喺我嚟講",
+          "goal_ja": "「意見表明：我覺得、我認為、喺我嚟講」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「意見表明：我覺得、我認為、喺我嚟講」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢喺屋企。",
+                  "translation_ja": "彼/彼女は家にいます。",
+                  "reading": "keoi5 hai2 uk1 kei2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 意見表明：我覺得、我認為、喺我嚟講",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢喺屋企。",
+                  "translation_ja": "彼/彼女は家にいます。",
+                  "reading": "keoi5 hai2 uk1 kei2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "意見表明：我覺得、我認為、喺我嚟講"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-029-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は家にいます。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢喺屋企。"
+              ],
+              "acceptable_answers": [
+                "佢喺屋企",
+                "佢喺屋企"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "意見表明：我覺得、我認為、喺我嚟講"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-030",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "反論：但係、問題係、唔係咁講、我反而覺得",
+          "goal_ja": "「反論：但係、問題係、唔係咁講、我反而覺得」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「反論：但係、問題係、唔係咁講、我反而覺得」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢唔係老師。",
+                  "translation_ja": "彼/彼女は先生ではありません。",
+                  "reading": "keoi5 m4 hai6 lou5 si1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 反論：但係、問題係、唔係咁講、我反而覺得",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢唔係老師。",
+                  "translation_ja": "彼/彼女は先生ではありません。",
+                  "reading": "keoi5 m4 hai6 lou5 si1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "反論：但係、問題係、唔係咁講、我反而覺得"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-030-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は先生ではありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢唔係老師。"
+              ],
+              "acceptable_answers": [
+                "佢唔係老師",
+                "佢唔係老師"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "反論：但係、問題係、唔係咁講、我反而覺得"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-031",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "説得：不如、其實、你諗吓、問題係",
+          "goal_ja": "「説得：不如、其實、你諗吓、問題係」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「説得：不如、其實、你諗吓、問題係」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "不如我哋聽日去。",
+                  "translation_ja": "明日行きましょう。",
+                  "reading": "bat1 jyu4 ngo5 dei6 ting1 jat6 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 説得：不如、其實、你諗吓、問題係",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "不如我哋聽日去。",
+                  "translation_ja": "明日行きましょう。",
+                  "reading": "bat1 jyu4 ngo5 dei6 ting1 jat6 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "説得：不如、其實、你諗吓、問題係"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-031-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「明日行きましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "不如我哋聽日去。"
+              ],
+              "acceptable_answers": [
+                "不如我哋聽日去",
+                "不如我哋聽日去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "説得：不如、其實、你諗吓、問題係"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-032",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "職場・フォーマル会話：麻煩你、請問、方便嘅話",
+          "goal_ja": "「職場・フォーマル会話：麻煩你、請問、方便嘅話」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「職場・フォーマル会話：麻煩你、請問、方便嘅話」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本係我嘅書。",
+                  "translation_ja": "これは私の本です。",
+                  "reading": "ni1 bun2 hai6 ngo5 ge3 syu1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 職場・フォーマル会話：麻煩你、請問、方便嘅話",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢本係我嘅書。",
+                  "translation_ja": "これは私の本です。",
+                  "reading": "ni1 bun2 hai6 ngo5 ge3 syu1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "職場・フォーマル会話：麻煩你、請問、方便嘅話"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-032-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「これは私の本です。」を広東語で書いてください。",
+              "expected_answers": [
+                "呢本係我嘅書。"
+              ],
+              "acceptable_answers": [
+                "呢本係我嘅書",
+                "呢本係我嘅書"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "職場・フォーマル会話：麻煩你、請問、方便嘅話"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-033",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-3",
+          "title_ja": "くだけた会話：鬼、勁、超、好、真係",
+          "goal_ja": "「くだけた会話：鬼、勁、超、好、真係」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「くだけた会話：鬼、勁、超、好、真係」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢個真係好正。",
+                  "translation_ja": "これは本当にすごく良いです。",
+                  "reading": "ni1 go3 zan1 hai6 hou2 zeng3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: くだけた会話：鬼、勁、超、好、真係",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢個真係好正。",
+                  "translation_ja": "これは本当にすごく良いです。",
+                  "reading": "ni1 go3 zan1 hai6 hou2 zeng3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "くだけた会話：鬼、勁、超、好、真係"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-033-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「これは本当にすごく良いです。」を広東語で書いてください。",
+              "expected_answers": [
+                "呢個真係好正。"
+              ],
+              "acceptable_answers": [
+                "呢個真係好正",
+                "呢個真係好正"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "くだけた会話：鬼、勁、超、好、真係"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-b2-unit-4",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "語用論・レジスター・コードミキシング",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-034",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "若者語・ネット語の文法的位置づけ",
+          "goal_ja": "「若者語・ネット語の文法的位置づけ」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「若者語・ネット語の文法的位置づけ」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 若者語・ネット語の文法的位置づけ",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "若者語・ネット語の文法的位置づけ"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-034-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "若者語・ネット語の文法的位置づけ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-035",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "英語コードミキシング1：名詞の挿入",
+          "goal_ja": "「英語コードミキシング1：名詞の挿入」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「英語コードミキシング1：名詞の挿入」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我聽日有個meeting。",
+                  "translation_ja": "私は明日ミーティングがあります。",
+                  "reading": "ngo5 ting1 jat6 jau5 go3 meeting."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 英語コードミキシング1：名詞の挿入",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我聽日有個meeting。",
+                  "translation_ja": "私は明日ミーティングがあります。",
+                  "reading": "ngo5 ting1 jat6 jau5 go3 meeting."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "英語コードミキシング1：名詞の挿入"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-035-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は明日ミーティングがあります。」を広東語で書いてください。",
+              "expected_answers": [
+                "我聽日有個meeting。"
+              ],
+              "acceptable_answers": [
+                "我聽日有個meeting",
+                "我聽日有個meeting"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "英語コードミキシング1：名詞の挿入"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-036",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "英語コードミキシング2：動詞化・形容詞化",
+          "goal_ja": "「英語コードミキシング2：動詞化・形容詞化」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「英語コードミキシング2：動詞化・形容詞化」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢杯茶好熱。",
+                  "translation_ja": "このお茶は熱いです。",
+                  "reading": "ni1 bui1 caa4 hou2 jit6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 英語コードミキシング2：動詞化・形容詞化",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "呢杯茶好熱。",
+                  "translation_ja": "このお茶は熱いです。",
+                  "reading": "ni1 bui1 caa4 hou2 jit6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "英語コードミキシング2：動詞化・形容詞化"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-036-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「このお茶は熱いです。」を広東語で書いてください。",
+              "expected_answers": [
+                "呢杯茶好熱。"
+              ],
+              "acceptable_answers": [
+                "呢杯茶好熱",
+                "呢杯茶好熱"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "英語コードミキシング2：動詞化・形容詞化"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-037",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "借用語と香港語彙：巴士、的士、𨋢、folder、meeting",
+          "goal_ja": "「借用語と香港語彙：巴士、的士、𨋢、folder、meeting」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「借用語と香港語彙：巴士、的士、𨋢、folder、meeting」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 借用語と香港語彙：巴士、的士、𨋢、folder、meeting",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "借用語と香港語彙：巴士、的士、𨋢、folder、meeting"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-037-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は携帯で写真を撮ります。」を広東語で書いてください。",
+              "expected_answers": [
+                "我用手機影相。"
+              ],
+              "acceptable_answers": [
+                "我用手機影相",
+                "我用手機影相"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "借用語と香港語彙：巴士、的士、𨋢、folder、meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-038",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "書面語との切り替え1：話し言葉から標準書面中国語へ",
+          "goal_ja": "「書面語との切り替え1：話し言葉から標準書面中国語へ」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「書面語との切り替え1：話し言葉から標準書面中国語へ」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 書面語との切り替え1：話し言葉から標準書面中国語へ",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "書面語との切り替え1：話し言葉から標準書面中国語へ"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-038-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "書面語との切り替え1：話し言葉から標準書面中国語へ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-039",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "書面語との切り替え2：ニュース・公告・メール",
+          "goal_ja": "「書面語との切り替え2：ニュース・公告・メール」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「書面語との切り替え2：ニュース・公告・メール」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 書面語との切り替え2：ニュース・公告・メール",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "書面語との切り替え2：ニュース・公告・メール"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-039-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "書面語との切り替え2：ニュース・公告・メール"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-040",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "書面語との切り替え3：SNS・字幕・広告",
+          "goal_ja": "「書面語との切り替え3：SNS・字幕・広告」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「書面語との切り替え3：SNS・字幕・広告」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 書面語との切り替え3：SNS・字幕・広告",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "書面語との切り替え3：SNS・字幕・広告"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-040-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "書面語との切り替え3：SNS・字幕・広告"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-041",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "映画・ドラマの会話文法",
+          "goal_ja": "「映画・ドラマの会話文法」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「映画・ドラマの会話文法」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 映画・ドラマの会話文法",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "映画・ドラマの会話文法"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-041-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "映画・ドラマの会話文法"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-042",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "歌詞・広告の省略と語順",
+          "goal_ja": "「歌詞・広告の省略と語順」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「歌詞・広告の省略と語順」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你去唔去？我去。",
+                  "translation_ja": "行きますか。私は行きます。",
+                  "reading": "nei5 heoi3 m4 heoi3? ngo5 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 歌詞・広告の省略と語順",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你去唔去？我去。",
+                  "translation_ja": "行きますか。私は行きます。",
+                  "reading": "nei5 heoi3 m4 heoi3? ngo5 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "歌詞・広告の省略と語順"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-042-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「行きますか。私は行きます。」を広東語で書いてください。",
+              "expected_answers": [
+                "你去唔去？我去。"
+              ],
+              "acceptable_answers": [
+                "你去唔去？我去",
+                "你去唔去?我去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "歌詞・広告の省略と語順"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-043",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "ニュース音声のややフォーマルな広東語",
+          "goal_ja": "「ニュース音声のややフォーマルな広東語」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「ニュース音声のややフォーマルな広東語」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "麻煩你聽日覆我。",
+                  "translation_ja": "お手数ですが明日返信してください。",
+                  "reading": "maa4 faan4 nei5 ting1 jat6 fuk1 ngo5."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: ニュース音声のややフォーマルな広東語",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "麻煩你聽日覆我。",
+                  "translation_ja": "お手数ですが明日返信してください。",
+                  "reading": "maa4 faan4 nei5 ting1 jat6 fuk1 ngo5."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "ニュース音声のややフォーマルな広東語"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-043-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「お手数ですが明日返信してください。」を広東語で書いてください。",
+              "expected_answers": [
+                "麻煩你聽日覆我。"
+              ],
+              "acceptable_answers": [
+                "麻煩你聽日覆我",
+                "麻煩你聽日覆我"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ニュース音声のややフォーマルな広東語"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-044",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-4",
+          "title_ja": "感情表現：嬲、開心、擔心、驚、冇奈",
+          "goal_ja": "「感情表現：嬲、開心、擔心、驚、冇奈」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「感情表現：嬲、開心、擔心、驚、冇奈」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 感情表現：嬲、開心、擔心、驚、冇奈",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "感情表現：嬲、開心、擔心、驚、冇奈"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-044-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はお金がありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我冇錢。"
+              ],
+              "acceptable_answers": [
+                "我冇錢",
+                "我冇錢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "感情表現：嬲、開心、擔心、驚、冇奈"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-b2-unit-5",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "メディア・慣用構文・語気",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-045",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "慣用構文1：唔怪得、怪唔之得、話晒",
+          "goal_ja": "「慣用構文1：唔怪得、怪唔之得、話晒」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「慣用構文1：唔怪得、怪唔之得、話晒」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 慣用構文1：唔怪得、怪唔之得、話晒",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我用手機影相。",
+                  "translation_ja": "私は携帯で写真を撮ります。",
+                  "reading": "ngo5 jung6 sau2 gei1 jing2 soeng2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "慣用構文1：唔怪得、怪唔之得、話晒"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-045-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は携帯で写真を撮ります。」を広東語で書いてください。",
+              "expected_answers": [
+                "我用手機影相。"
+              ],
+              "acceptable_answers": [
+                "我用手機影相",
+                "我用手機影相"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "慣用構文1：唔怪得、怪唔之得、話晒"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-046",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "慣用構文2：冇理由、唔通、點知",
+          "goal_ja": "「慣用構文2：冇理由、唔通、點知」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「慣用構文2：冇理由、唔通、點知」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 慣用構文2：冇理由、唔通、點知",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "慣用構文2：冇理由、唔通、點知"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-046-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はお金がありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我冇錢。"
+              ],
+              "acceptable_answers": [
+                "我冇錢",
+                "我冇錢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "慣用構文2：冇理由、唔通、點知"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-047",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "慣用構文3：一係…一係…、唔係…就…",
+          "goal_ja": "「慣用構文3：一係…一係…、唔係…就…」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「慣用構文3：一係…一係…、唔係…就…」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢唔係老師。",
+                  "translation_ja": "彼/彼女は先生ではありません。",
+                  "reading": "keoi5 m4 hai6 lou5 si1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 慣用構文3：一係…一係…、唔係…就…",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢唔係老師。",
+                  "translation_ja": "彼/彼女は先生ではありません。",
+                  "reading": "keoi5 m4 hai6 lou5 si1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "慣用構文3：一係…一係…、唔係…就…"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-047-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は先生ではありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢唔係老師。"
+              ],
+              "acceptable_answers": [
+                "佢唔係老師",
+                "佢唔係老師"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "慣用構文3：一係…一係…、唔係…就…"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-048",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "慣用構文4：有咩所謂、關咩事、做乜嘢",
+          "goal_ja": "「慣用構文4：有咩所謂、關咩事、做乜嘢」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「慣用構文4：有咩所謂、關咩事、做乜嘢」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你幾時去香港？",
+                  "translation_ja": "あなたはいつ香港へ行きますか。",
+                  "reading": "nei5 gei2 si4 heoi3 hoeng1 gong2?"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 慣用構文4：有咩所謂、關咩事、做乜嘢",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你幾時去香港？",
+                  "translation_ja": "あなたはいつ香港へ行きますか。",
+                  "reading": "nei5 gei2 si4 heoi3 hoeng1 gong2?"
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "慣用構文4：有咩所謂、關咩事、做乜嘢"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-048-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたはいつ香港へ行きますか。」を広東語で書いてください。",
+              "expected_answers": [
+                "你幾時去香港？"
+              ],
+              "acceptable_answers": [
+                "你幾時去香港",
+                "你幾時去香港?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "慣用構文4：有咩所謂、關咩事、做乜嘢"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-049",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "語気の強弱：真係、其實、都、又、先、就",
+          "goal_ja": "「語気の強弱：真係、其實、都、又、先、就」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「語気の強弱：真係、其實、都、又、先、就」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 語気の強弱：真係、其實、都、又、先、就",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "語気の強弱：真係、其實、都、又、先、就"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-049-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "語気の強弱：真係、其實、都、又、先、就"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-050",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "都 dou1 の多機能性",
+          "goal_ja": "「都 dou1 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「都 dou1 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我都想去。",
+                  "translation_ja": "私も行きたいです。",
+                  "reading": "ngo5 dou1 soeng2 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 都 dou1 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我都想去。",
+                  "translation_ja": "私も行きたいです。",
+                  "reading": "ngo5 dou1 soeng2 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "都 dou1 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-050-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私も行きたいです。」を広東語で書いてください。",
+              "expected_answers": [
+                "我都想去。"
+              ],
+              "acceptable_answers": [
+                "我都想去",
+                "我都想去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "都 dou1 の多機能性"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-051",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "又 jau6 の多機能性",
+          "goal_ja": "「又 jau6 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「又 jau6 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢又遲到。",
+                  "translation_ja": "彼/彼女はまた遅刻しました。",
+                  "reading": "keoi5 jau6 ci4 dou3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 又 jau6 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢又遲到。",
+                  "translation_ja": "彼/彼女はまた遅刻しました。",
+                  "reading": "keoi5 jau6 ci4 dou3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "又 jau6 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-051-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女はまた遅刻しました。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢又遲到。"
+              ],
+              "acceptable_answers": [
+                "佢又遲到",
+                "佢又遲到"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "又 jau6 の多機能性"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-052",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "就 zau6 の多機能性",
+          "goal_ja": "「就 zau6 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「就 zau6 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我而家就去。",
+                  "translation_ja": "私は今すぐ行きます。",
+                  "reading": "ngo5 ji4 gaa1 zau6 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 就 zau6 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我而家就去。",
+                  "translation_ja": "私は今すぐ行きます。",
+                  "reading": "ngo5 ji4 gaa1 zau6 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "就 zau6 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-052-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は今すぐ行きます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我而家就去。"
+              ],
+              "acceptable_answers": [
+                "我而家就去",
+                "我而家就去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "就 zau6 の多機能性"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-053",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "先 sin1 / 至 zi3 の対比",
+          "goal_ja": "「先 sin1 / 至 zi3 の対比」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「先 sin1 / 至 zi3 の対比」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我聽日先去。",
+                  "translation_ja": "私は明日になってから行きます。",
+                  "reading": "ngo5 ting1 jat6 sin1 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 先 sin1 / 至 zi3 の対比",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我聽日先去。",
+                  "translation_ja": "私は明日になってから行きます。",
+                  "reading": "ngo5 ting1 jat6 sin1 heoi3."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "先 sin1 / 至 zi3 の対比"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-053-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は明日になってから行きます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我聽日先去。"
+              ],
+              "acceptable_answers": [
+                "我聽日先去",
+                "我聽日先去"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "先 sin1 / 至 zi3 の対比"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-054",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "返 faan1 の多機能性",
+          "goal_ja": "「返 faan1 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「返 faan1 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 返 faan1 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "返 faan1 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-054-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は物を全部買いました。」を広東語で書いてください。",
+              "expected_answers": [
+                "我買晒啲嘢。"
+              ],
+              "acceptable_answers": [
+                "我買晒啲嘢",
+                "我買晒啲嘢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "返 faan1 の多機能性"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-055",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-5",
+          "title_ja": "晒 saai3 の多機能性",
+          "goal_ja": "「晒 saai3 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「晒 saai3 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 晒 saai3 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "晒 saai3 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-055-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は物を全部買いました。」を広東語で書いてください。",
+              "expected_answers": [
+                "我買晒啲嘢。"
+              ],
+              "acceptable_answers": [
+                "我買晒啲嘢",
+                "我買晒啲嘢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "晒 saai3 の多機能性"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantonese-b2-unit-6",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "多機能語・高度表現・誤用",
+      "lessons": [
+        {
+          "id": "cantonese-b2-lesson-056",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "埋 maai4 の多機能性",
+          "goal_ja": "「埋 maai4 の多機能性」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「埋 maai4 の多機能性」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 埋 maai4 の多機能性",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我買晒啲嘢。",
+                  "translation_ja": "私は物を全部買いました。",
+                  "reading": "ngo5 maai5 saai3 di1 je5."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "埋 maai4 の多機能性"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-056-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は物を全部買いました。」を広東語で書いてください。",
+              "expected_answers": [
+                "我買晒啲嘢。"
+              ],
+              "acceptable_answers": [
+                "我買晒啲嘢",
+                "我買晒啲嘢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "埋 maai4 の多機能性"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-057",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味",
+          "goal_ja": "「開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "門開住。",
+                  "translation_ja": "ドアは開いたままです。",
+                  "reading": "mun4 hoi1 zyu6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "門開住。",
+                  "translation_ja": "ドアは開いたままです。",
+                  "reading": "mun4 hoi1 zyu6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-057-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ドアは開いたままです。」を広東語で書いてください。",
+              "expected_answers": [
+                "門開住。"
+              ],
+              "acceptable_answers": [
+                "門開住",
+                "門開住"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "開 hoi1、住 zyu6、落 lok6、起 hei2 のアスペクト的意味"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-058",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "様態・比喩：好似、似、似到、同…一樣",
+          "goal_ja": "「様態・比喩：好似、似、似到、同…一樣」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「様態・比喩：好似、似、似到、同…一樣」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢好似好忙。",
+                  "translation_ja": "彼/彼女は忙しそうです。",
+                  "reading": "keoi5 hou2 ci5 hou2 mong4."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 様態・比喩：好似、似、似到、同…一樣",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢好似好忙。",
+                  "translation_ja": "彼/彼女は忙しそうです。",
+                  "reading": "keoi5 hou2 ci5 hou2 mong4."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "様態・比喩：好似、似、似到、同…一樣"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-058-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は忙しそうです。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢好似好忙。"
+              ],
+              "acceptable_answers": [
+                "佢好似好忙",
+                "佢好似好忙"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "様態・比喩：好似、似、似到、同…一樣"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-059",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "仮定・反事実：如果…就會…、早知…就…",
+          "goal_ja": "「仮定・反事実：如果…就會…、早知…就…」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「仮定・反事実：如果…就會…、早知…就…」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢會嚟。",
+                  "translation_ja": "彼/彼女は来ます。",
+                  "reading": "keoi5 wui5 lai4."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 仮定・反事実：如果…就會…、早知…就…",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢會嚟。",
+                  "translation_ja": "彼/彼女は来ます。",
+                  "reading": "keoi5 wui5 lai4."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "仮定・反事実：如果…就會…、早知…就…"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-059-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は来ます。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢會嚟。"
+              ],
+              "acceptable_answers": [
+                "佢會嚟",
+                "佢會嚟"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "仮定・反事実：如果…就會…、早知…就…"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-060",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "後悔・非実現：差啲、差啲就、差唔多",
+          "goal_ja": "「後悔・非実現：差啲、差啲就、差唔多」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「後悔・非実現：差啲、差啲就、差唔多」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我想飲少少水。",
+                  "translation_ja": "私は少し水を飲みたいです。",
+                  "reading": "ngo5 soeng2 jam2 siu2 siu2 seoi2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 後悔・非実現：差啲、差啲就、差唔多",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我想飲少少水。",
+                  "translation_ja": "私は少し水を飲みたいです。",
+                  "reading": "ngo5 soeng2 jam2 siu2 siu2 seoi2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "後悔・非実現：差啲、差啲就、差唔多"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-060-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は少し水を飲みたいです。」を広東語で書いてください。",
+              "expected_answers": [
+                "我想飲少少水。"
+              ],
+              "acceptable_answers": [
+                "我想飲少少水",
+                "我想飲少少水"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "後悔・非実現：差啲、差啲就、差唔多"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-061",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "可能性・限界：未必、唔一定、冇可能、未至於",
+          "goal_ja": "「可能性・限界：未必、唔一定、冇可能、未至於」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「可能性・限界：未必、唔一定、冇可能、未至於」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 可能性・限界：未必、唔一定、冇可能、未至於",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我冇錢。",
+                  "translation_ja": "私はお金がありません。",
+                  "reading": "ngo5 mou5 cin2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "可能性・限界：未必、唔一定、冇可能、未至於"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-061-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はお金がありません。」を広東語で書いてください。",
+              "expected_answers": [
+                "我冇錢。"
+              ],
+              "acceptable_answers": [
+                "我冇錢",
+                "我冇錢"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "可能性・限界：未必、唔一定、冇可能、未至於"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-062",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "地域差・世代差・レジスター差",
+          "goal_ja": "「地域差・世代差・レジスター差」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「地域差・世代差・レジスター差」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: 地域差・世代差・レジスター差",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我學廣東話。",
+                  "translation_ja": "私は広東語を学びます。",
+                  "reading": "ngo5 hok6 gwong2 dung1 waa2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "地域差・世代差・レジスター差"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-062-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私は広東語を学びます。」を広東語で書いてください。",
+              "expected_answers": [
+                "我學廣東話。"
+              ],
+              "acceptable_answers": [
+                "我學廣東話",
+                "我學廣東話"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "地域差・世代差・レジスター差"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-063",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "よくある誤用1：係、有、喺の混同",
+          "goal_ja": "「よくある誤用1：係、有、喺の混同」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「よくある誤用1：係、有、喺の混同」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢喺屋企。",
+                  "translation_ja": "彼/彼女は家にいます。",
+                  "reading": "keoi5 hai2 uk1 kei2."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: よくある誤用1：係、有、喺の混同",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "佢喺屋企。",
+                  "translation_ja": "彼/彼女は家にいます。",
+                  "reading": "keoi5 hai2 uk1 kei2."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "よくある誤用1：係、有、喺の混同"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-063-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「彼/彼女は家にいます。」を広東語で書いてください。",
+              "expected_answers": [
+                "佢喺屋企。"
+              ],
+              "acceptable_answers": [
+                "佢喺屋企",
+                "佢喺屋企"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "よくある誤用1：係、有、喺の混同"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-064",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "よくある誤用2：咗、過、緊、住の混同",
+          "goal_ja": "「よくある誤用2：咗、過、緊、住の混同」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「よくある誤用2：咗、過、緊、住の混同」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我食咗飯。",
+                  "translation_ja": "私はご飯を食べました。",
+                  "reading": "ngo5 sik6 zo2 faan6."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: よくある誤用2：咗、過、緊、住の混同",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "我食咗飯。",
+                  "translation_ja": "私はご飯を食べました。",
+                  "reading": "ngo5 sik6 zo2 faan6."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "よくある誤用2：咗、過、緊、住の混同"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-064-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私はご飯を食べました。」を広東語で書いてください。",
+              "expected_answers": [
+                "我食咗飯。"
+              ],
+              "acceptable_answers": [
+                "我食咗飯",
+                "我食咗飯"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "よくある誤用2：咗、過、緊、住の混同"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-065",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "よくある誤用3：文末助詞の過不足",
+          "goal_ja": "「よくある誤用3：文末助詞の過不足」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「よくある誤用3：文末助詞の過不足」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: よくある誤用3：文末助詞の過不足",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你食飯啦。",
+                  "translation_ja": "ご飯を食べましょう。",
+                  "reading": "nei5 sik6 faan6 laa1."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "よくある誤用3：文末助詞の過不足"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-065-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「ご飯を食べましょう。」を広東語で書いてください。",
+              "expected_answers": [
+                "你食飯啦。"
+              ],
+              "acceptable_answers": [
+                "你食飯啦",
+                "你食飯啦"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "よくある誤用3：文末助詞の過不足"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cantonese-b2-lesson-066",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-unit-6",
+          "title_ja": "B2総合：議論、発表、ニュース要約、映画レビュー、職場会話",
+          "goal_ja": "「B2総合：議論、発表、ニュース要約、映画レビュー、職場会話」を理解し、基本例文で使える",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "この課では「B2総合：議論、発表、ニュース要約、映画レビュー、職場会話」を扱います。日本語母語話者が広東語を学ぶときは、語順・助詞・アスペクト・文末助詞の働きを、意味だけでなく会話での使い方と結びつけて理解します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你要早啲嚟。",
+                  "translation_ja": "あなたは少し早く来る必要があります。",
+                  "reading": "nei5 jiu3 zou2 di1 lai4."
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "形は例文を基準に確認します。漢字表記、Jyutping、直訳、日本語訳を並べ、語順と機能語の位置を意識します。対象文法: B2総合：議論、発表、ニュース要約、映画レビュー、職場会話",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "你要早啲嚟。",
+                  "translation_ja": "あなたは少し早く来る必要があります。",
+                  "reading": "nei5 jiu3 zou2 di1 lai4."
+                }
+              ]
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "間違えやすい点",
+              "body_ja": "日本語の助詞や時制表現をそのまま置き換えないようにします。広東語では、動詞の活用ではなく語順、機能語、アスペクト標識、文末助詞で意味を表すことが多いです。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "B2総合：議論、発表、ニュース要約、映画レビュー、職場会話"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-lesson-066-ex-001",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたは少し早く来る必要があります。」を広東語で書いてください。",
+              "expected_answers": [
+                "你要早啲嚟。"
+              ],
+              "acceptable_answers": [
+                "你要早啲嚟",
+                "你要早啲嚟"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "広東語字",
+                  "Jyutpingは解説欄で確認"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "B2総合：議論、発表、ニュース要約、映画レビュー、職場会話"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

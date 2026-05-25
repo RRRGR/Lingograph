@@ -1,0 +1,66 @@
+{
+  "language": "korean",
+  "level": "a0",
+  "units": [
+    {
+      "id": "korean-a0-unit-1",
+      "language": "korean",
+      "level": "a0",
+      "title_ja": "最初のあいさつ",
+      "lessons": [
+        {
+          "id": "korean-a0-lesson-1",
+          "language": "korean",
+          "level": "a0",
+          "unit_id": "korean-a0-unit-1",
+          "title_ja": "안녕하세요",
+          "goal_ja": "韓国語で短いあいさつを書ける",
+          "lesson_sections": [
+            {
+              "id": "intro",
+              "title_ja": "안녕하세요",
+              "body_ja": "안녕하세요は丁寧な基本のあいさつです。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "안녕하세요.",
+                  "translation_ja": "こんにちは。"
+                }
+              ]
+            }
+          ],
+          "target_grammar": ["丁寧なあいさつ"],
+          "target_vocab": [
+            {
+              "id": "ko-annyeonghaseyo",
+              "language": "korean",
+              "term": "안녕하세요",
+              "reading": "annyeonghaseyo",
+              "meaning_ja": "こんにちは",
+              "example": "안녕하세요.",
+              "example_translation_ja": "こんにちは。",
+              "level": "a0"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a0-ex-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。」を韓国語で書いてください。",
+              "expected_answers": ["안녕하세요."],
+              "acceptable_answers": ["안녕하세요"],
+              "grading": {
+                "checks": ["語句", "句読点"],
+                "allow_minor_typos": true
+              },
+              "target_vocab": ["안녕하세요"],
+              "target_grammar": ["丁寧なあいさつ"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

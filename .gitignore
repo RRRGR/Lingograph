@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode user state and local build products
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Archives, provisioning, and signing material
+*.xcarchive
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.pem
+*.key
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# App runtime data
+user-data.json

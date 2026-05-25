@@ -1,0 +1,167 @@
+import XCTest
+@testable import Lingograph
+
+final class ContentLoaderTests: XCTestCase {
+    func testLoadsAllLanguageAndLevelSampleContent() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+
+        XCTAssertEqual(courses.count, 4)
+        for language in Language.courseLanguages {
+            let course = try XCTUnwrap(courses.first { $0.language == language })
+            XCTAssertFalse(course.units.isEmpty)
+            XCTAssertTrue(Set(course.units.map(\.level)).isSuperset(of: Set([.a0, .a1, .a2])))
+        }
+        XCTAssertNil(courses.first { $0.language == .english })
+    }
+
+    func testContentIDsAreConsistentAndLessonsContainExercises() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let lessons = courses.flatMap(\.units).flatMap(\.lessons)
+
+        XCTAssertFalse(lessons.isEmpty)
+
+        for course in courses {
+            for unit in course.units {
+                XCTAssertEqual(unit.language, course.language)
+                for lesson in unit.lessons {
+                    XCTAssertEqual(lesson.unitID, unit.id)
+                    XCTAssertEqual(lesson.language, unit.language)
+                    XCTAssertEqual(lesson.level, unit.level)
+                    XCTAssertFalse(lesson.exercises.isEmpty)
+                }
+            }
+        }
+    }
+
+    func testExercisesHaveExpectedAnswersAndDoNotDependOnHints() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let exercises = courses.flatMap(\.units).flatMap(\.lessons).flatMap(\.exercises)
+
+        XCTAssertFalse(exercises.isEmpty)
+        for exercise in exercises {
+            XCTAssertEqual(exercise.type, .handwritingAnswer)
+            XCTAssertFalse(exercise.expectedAnswers.isEmpty)
+        }
+
+        let jsonURLs = try allContentJSONURLs()
+        for jsonURL in jsonURLs {
+            let raw = try String(contentsOf: jsonURL)
+            XCTAssertFalse(raw.contains("\"hints\""), "\(jsonURL.path) should not define hints")
+        }
+    }
+
+    func testLoadsGrammarSyllabusUnits() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+
+        for language in Language.courseLanguages {
+            let course = try XCTUnwrap(courses.first { $0.language == language })
+            let grammarLessons = course.units
+                .filter { $0.id.contains("grammar") }
+                .flatMap(\.lessons)
+
+            XCTAssertTrue(grammarLessons.allSatisfy { !$0.targetGrammar.isEmpty })
+        }
+    }
+
+    func testLoadsCantoneseReadings() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let cantonese = try XCTUnwrap(courses.first { $0.language == .cantonese })
+        let a0Lessons = cantonese.units
+            .filter { $0.level == .a0 }
+            .flatMap(\.lessons)
+
+        XCTAssertFalse(a0Lessons.isEmpty)
+        XCTAssertTrue(a0Lessons.contains { lesson in
+            lesson.lessonSections
+                .flatMap(\.examples)
+                .contains { !($0.reading ?? "").isEmpty }
+        })
+    }
+
+    func testLoadsB1AndB2WhenJSONExists() throws {
+        let rootURL = FileManager.default.temporaryDirectory
+            .appendingPathComponent("lingograph-content-\(UUID().uuidString)")
+        let germanB1 = rootURL.appendingPathComponent("german").appendingPathComponent("b1")
+        let germanB2 = rootURL.appendingPathComponent("german").appendingPathComponent("b2")
+        try FileManager.default.createDirectory(at: germanB1, withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: germanB2, withIntermediateDirectories: true)
+
+        try sampleManifest(language: "german", level: "b1", unitNumber: 1)
+            .write(to: germanB1.appendingPathComponent("unit_01.json"), atomically: true, encoding: .utf8)
+        try sampleManifest(language: "german", level: "b2", unitNumber: 2)
+            .write(to: germanB2.appendingPathComponent("unit_01.json"), atomically: true, encoding: .utf8)
+
+        let courses = try ContentLoader().loadContent(rootURL: rootURL)
+        let german = try XCTUnwrap(courses.first { $0.language == .german })
+
+        XCTAssertTrue(german.levels.contains(.b1))
+        XCTAssertTrue(german.levels.contains(.b2))
+        XCTAssertEqual(german.units.map(\.level), [.b1, .b2])
+    }
+}
+
+func contentRootURL(file: StaticString = #filePath) -> URL {
+    var url = URL(fileURLWithPath: "\(file)")
+    while url.lastPathComponent != "Tests" {
+        url.deleteLastPathComponent()
+    }
+    url.deleteLastPathComponent()
+    return url.appendingPathComponent("content")
+}
+
+private func allContentJSONURLs() throws -> [URL] {
+    let enumerator = FileManager.default.enumerator(
+        at: contentRootURL(),
+        includingPropertiesForKeys: nil
+    )
+    return enumerator?
+        .compactMap { $0 as? URL }
+        .filter { $0.pathExtension == "json" } ?? []
+}
+
+private func sampleManifest(language: String, level: String, unitNumber: Int) -> String {
+    """
+    {
+      "language": "\(language)",
+      "level": "\(level)",
+      "units": [
+        {
+          "id": "\(language)-\(level)-unit-\(unitNumber)",
+          "language": "\(language)",
+          "level": "\(level)",
+          "title_ja": "Unit \(unitNumber)",
+          "lessons": [
+            {
+              "id": "\(language)-\(level)-lesson-\(unitNumber)",
+              "language": "\(language)",
+              "level": "\(level)",
+              "unit_id": "\(language)-\(level)-unit-\(unitNumber)",
+              "title_ja": "Lesson \(unitNumber)",
+              "goal_ja": "Bレベル教材を読む",
+              "lesson_sections": [],
+              "target_grammar": ["文法"],
+              "target_vocab": [],
+              "exercises": [
+                {
+                  "id": "\(language)-\(level)-ex-\(unitNumber)",
+                  "type": "handwriting_answer",
+                  "language": "\(language)",
+                  "level": "\(level)",
+                  "prompt_ja": "答えてください。",
+                  "expected_answers": ["Antwort"],
+                  "acceptable_answers": [],
+                  "grading": {
+                    "checks": ["意味"],
+                    "allow_minor_typos": true
+                  },
+                  "target_vocab": [],
+                  "target_grammar": ["文法"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+    """
+}

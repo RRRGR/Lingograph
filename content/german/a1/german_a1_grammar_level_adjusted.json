@@ -1,0 +1,5546 @@
+{
+  "language": "german",
+  "level": "a1",
+  "units": [
+    {
+      "id": "german-a1-unit-01",
+      "language": "german",
+      "level": "a1",
+      "title_ja": "A1：音と文の骨格",
+      "lessons": [
+        {
+          "id": "german-a1-lesson-001",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-01",
+          "title_ja": "発音・綴り・正書法",
+          "goal_ja": "発音・綴り・正書法の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "A1では、単語だけでなく短い文の中で発音・綴りを確認します。ä, ö, ü, ß, sch, st, sp などは、見た目から発音を予測する手がかりになります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich heiße Anna.",
+                  "translation_ja": "私はアンナといいます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Die Straße ist lang.",
+                  "translation_ja": "その通りは長いです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "名詞は大文字で始まります。Straße には ß、Tür には ü が入っています。長い文よりも、短い文で文字と音の対応を確実にします。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Die Tür ist offen.",
+                  "translation_ja": "そのドアは開いています。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Das Heft ist neu.",
+                  "translation_ja": "そのノートは新しいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "自己紹介や教室で使う語を例にします。Ich heiße Anna. のような短い文を正確に写すことが、後の文法練習の土台になります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich wohne in Wien.",
+                  "translation_ja": "私はウィーンに住んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Wir lernen Deutsch.",
+                  "translation_ja": "私たちはドイツ語を学びます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Die Straße ist lang. では Straße が名詞なので大文字です。ß は特別な文字ですが、文の構造は Die Straße / ist / lang という簡単な形です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Der Zug kommt.",
+                  "translation_ja": "その電車が来ます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Die Schule ist hier.",
+                  "translation_ja": "学校はここです。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "アルファベット",
+            "母音・長母音・短母音",
+            "Umlaut: ä, ö, ü",
+            "ß と ss",
+            "ch, sch, sp, st, z, v, w, r",
+            "語アクセント",
+            "文イントネーション",
+            "名詞の大文字書き",
+            "基本的な句読点",
+            "コンマの基本"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-001-vocab-01",
+              "language": "german",
+              "term": "heißen",
+              "reading": null,
+              "meaning_ja": "〜という名前である",
+              "example": "Ich heiße Anna.",
+              "example_translation_ja": "私はアンナといいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-001-vocab-02",
+              "language": "german",
+              "term": "Straße",
+              "reading": null,
+              "meaning_ja": "通り",
+              "example": "Die Straße ist lang.",
+              "example_translation_ja": "その通りは長いです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-001-vocab-03",
+              "language": "german",
+              "term": "Tür",
+              "reading": null,
+              "meaning_ja": "ドア",
+              "example": "Die Tür ist offen.",
+              "example_translation_ja": "そのドアは開いています。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-001-vocab-04",
+              "language": "german",
+              "term": "wohnen",
+              "reading": null,
+              "meaning_ja": "住む",
+              "example": "Das Heft ist neu.",
+              "example_translation_ja": "そのノートは新しいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-001-vocab-05",
+              "language": "german",
+              "term": "Deutsch",
+              "reading": null,
+              "meaning_ja": "ドイツ語",
+              "example": "Wir lernen Deutsch.",
+              "example_translation_ja": "私たちはドイツ語を学びます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はアンナといいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich heiße Anna."
+              ],
+              "acceptable_answers": [
+                "Ich heiße Anna"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その通りは長いです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Straße ist lang."
+              ],
+              "acceptable_answers": [
+                "Die Straße ist lang"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「そのドアは開いています。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Tür ist offen."
+              ],
+              "acceptable_answers": [
+                "Die Tür ist offen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「そのノートは新しいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das Heft ist neu."
+              ],
+              "acceptable_answers": [
+                "Das Heft ist neu"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はウィーンに住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich wohne in Wien."
+              ],
+              "acceptable_answers": [
+                "Ich wohne in Wien"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはドイツ語を学びます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir lernen Deutsch."
+              ],
+              "acceptable_answers": [
+                "Wir lernen Deutsch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その電車が来ます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Zug kommt."
+              ],
+              "acceptable_answers": [
+                "Der Zug kommt"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-001-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「学校はここです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Schule ist hier."
+              ],
+              "acceptable_answers": [
+                "Die Schule ist hier"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heißen",
+                "Straße",
+                "Tür",
+                "wohnen",
+                "Deutsch"
+              ],
+              "target_grammar": [
+                "アルファベット",
+                "母音・長母音・短母音",
+                "Umlaut: ä, ö, ü",
+                "ß と ss",
+                "ch, sch, sp, st, z, v, w, r",
+                "語アクセント"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-002",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-01",
+          "title_ja": "動詞の現在形",
+          "goal_ja": "動詞の現在形の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "現在形は、今の状態・習慣・予定を表す基本の時制です。まずは主語に合わせて動詞の語尾を変えることを学びます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich lerne Deutsch.",
+                  "translation_ja": "私はドイツ語を学びます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Du wohnst in Berlin.",
+                  "translation_ja": "君はベルリンに住んでいます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "規則動詞は語幹に -e, -st, -t, -en, -t, -en を付けます。lernen なら ich lerne, du lernst, er lernt, wir lernen です。不規則動詞は少しずつ別に覚えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Er kommt aus Japan.",
+                  "translation_ja": "彼は日本出身です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Sie arbeitet heute.",
+                  "translation_ja": "彼女は今日働きます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "Ich lerne Deutsch. は「私はドイツ語を学びます」です。主語が du なら Du lernst Deutsch. のように動詞の形が変わります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir trinken Wasser.",
+                  "translation_ja": "私たちは水を飲みます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ihr macht Kaffee.",
+                  "translation_ja": "君たちはコーヒーを作ります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Ich lerne Deutsch. では Ich が主語、lerne が現在形の動詞、Deutsch が対象です。動詞は文の2番目にあります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Sie lesen ein Buch.",
+                  "translation_ja": "あなたは本を読みます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Das Kind spielt.",
+                  "translation_ja": "その子どもは遊びます。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "動詞の不定形",
+            "語幹と語尾",
+            "規則動詞",
+            "不規則動詞",
+            "sein",
+            "haben",
+            "werden",
+            "語幹母音変化: fahren, schlafen, sprechen, sehen, lesen",
+            "人称代名詞と動詞の一致",
+            "du / ihr / Sie の使い分け"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-002-vocab-01",
+              "language": "german",
+              "term": "lernen",
+              "reading": null,
+              "meaning_ja": "学ぶ",
+              "example": "Ich lerne Deutsch.",
+              "example_translation_ja": "私はドイツ語を学びます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-002-vocab-02",
+              "language": "german",
+              "term": "wohnen",
+              "reading": null,
+              "meaning_ja": "住む",
+              "example": "Du wohnst in Berlin.",
+              "example_translation_ja": "君はベルリンに住んでいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-002-vocab-03",
+              "language": "german",
+              "term": "kommen",
+              "reading": null,
+              "meaning_ja": "来る・出身である",
+              "example": "Er kommt aus Japan.",
+              "example_translation_ja": "彼は日本出身です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-002-vocab-04",
+              "language": "german",
+              "term": "arbeiten",
+              "reading": null,
+              "meaning_ja": "働く",
+              "example": "Sie arbeitet heute.",
+              "example_translation_ja": "彼女は今日働きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-002-vocab-05",
+              "language": "german",
+              "term": "trinken",
+              "reading": null,
+              "meaning_ja": "飲む",
+              "example": "Wir trinken Wasser.",
+              "example_translation_ja": "私たちは水を飲みます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はドイツ語を学びます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich lerne Deutsch."
+              ],
+              "acceptable_answers": [
+                "Ich lerne Deutsch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君はベルリンに住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Du wohnst in Berlin."
+              ],
+              "acceptable_answers": [
+                "Du wohnst in Berlin"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼は日本出身です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Er kommt aus Japan."
+              ],
+              "acceptable_answers": [
+                "Er kommt aus Japan"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼女は今日働きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sie arbeitet heute."
+              ],
+              "acceptable_answers": [
+                "Sie arbeitet heute"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちは水を飲みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir trinken Wasser."
+              ],
+              "acceptable_answers": [
+                "Wir trinken Wasser"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君たちはコーヒーを作ります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ihr macht Kaffee."
+              ],
+              "acceptable_answers": [
+                "Ihr macht Kaffee"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「あなたは本を読みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sie lesen ein Buch."
+              ],
+              "acceptable_answers": [
+                "Sie lesen ein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-002-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その子どもは遊びます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das Kind spielt."
+              ],
+              "acceptable_answers": [
+                "Das Kind spielt"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "lernen",
+                "wohnen",
+                "kommen",
+                "arbeiten",
+                "trinken"
+              ],
+              "target_grammar": [
+                "動詞の不定形",
+                "語幹と語尾",
+                "規則動詞",
+                "不規則動詞",
+                "sein",
+                "haben"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-003",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-01",
+          "title_ja": "平叙文と語順",
+          "goal_ja": "平叙文と語順の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "ドイツ語の平叙文では、活用した動詞が2番目に来ます。主語が1番目でなくても、このルールは変わりません。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich schreibe Deutsch.",
+                  "translation_ja": "私はドイツ語を書きます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Heute schreibe ich Deutsch.",
+                  "translation_ja": "今日、私はドイツ語を書きます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "Ich lerne Deutsch. では動詞 lerne が2番目です。Heute lerne ich Deutsch. でも、Heute が1番目、lerne が2番目です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Tom wohnt in Bonn.",
+                  "translation_ja": "トムはボンに住んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "In Bonn wohnt Tom.",
+                  "translation_ja": "ボンにトムが住んでいます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "時間や場所を強調したいときは、Heute や In Bonn を文頭に置けます。その場合、主語は動詞の後ろに来ます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir trinken Tee.",
+                  "translation_ja": "私たちはお茶を飲みます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Am Abend trinken wir Tee.",
+                  "translation_ja": "夕方、私たちはお茶を飲みます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "In Bonn wohnt Tom. は In Bonn / wohnt / Tom に分かれます。文頭のまとまりが長くても、動詞 wohnt は2番目の要素です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Lena liest ein Buch.",
+                  "translation_ja": "レナは本を読みます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Jetzt liest Lena ein Buch.",
+                  "translation_ja": "今、レナは本を読んでいます。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "ドイツ語のV2語順",
+            "主語＋動詞",
+            "副詞句を文頭に置く語順",
+            "動詞の位置",
+            "文成分の考え方",
+            "Ja/Neinで答える疑問文",
+            "W疑問文",
+            "否定疑問文の基礎"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-003-vocab-01",
+              "language": "german",
+              "term": "heute",
+              "reading": null,
+              "meaning_ja": "今日",
+              "example": "Heute schreibe ich Deutsch.",
+              "example_translation_ja": "今日、私はドイツ語を書きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-003-vocab-02",
+              "language": "german",
+              "term": "morgen",
+              "reading": null,
+              "meaning_ja": "明日",
+              "example": "Heute schreibe ich Deutsch.",
+              "example_translation_ja": "今日、私はドイツ語を書きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-003-vocab-03",
+              "language": "german",
+              "term": "wohnen",
+              "reading": null,
+              "meaning_ja": "住む",
+              "example": "Tom wohnt in Bonn.",
+              "example_translation_ja": "トムはボンに住んでいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-003-vocab-04",
+              "language": "german",
+              "term": "trinken",
+              "reading": null,
+              "meaning_ja": "飲む",
+              "example": "Wir trinken Tee.",
+              "example_translation_ja": "私たちはお茶を飲みます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-003-vocab-05",
+              "language": "german",
+              "term": "lesen",
+              "reading": null,
+              "meaning_ja": "読む",
+              "example": "Wir trinken Tee.",
+              "example_translation_ja": "私たちはお茶を飲みます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はドイツ語を書きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich schreibe Deutsch."
+              ],
+              "acceptable_answers": [
+                "Ich schreibe Deutsch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「今日、私はドイツ語を書きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Heute schreibe ich Deutsch."
+              ],
+              "acceptable_answers": [
+                "Heute schreibe ich Deutsch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「トムはボンに住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Tom wohnt in Bonn."
+              ],
+              "acceptable_answers": [
+                "Tom wohnt in Bonn"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「ボンにトムが住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "In Bonn wohnt Tom."
+              ],
+              "acceptable_answers": [
+                "In Bonn wohnt Tom"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはお茶を飲みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir trinken Tee."
+              ],
+              "acceptable_answers": [
+                "Wir trinken Tee"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「夕方、私たちはお茶を飲みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Am Abend trinken wir Tee."
+              ],
+              "acceptable_answers": [
+                "Am Abend trinken wir Tee"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「レナは本を読みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Lena liest ein Buch."
+              ],
+              "acceptable_answers": [
+                "Lena liest ein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-003-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「今、レナは本を読んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Jetzt liest Lena ein Buch."
+              ],
+              "acceptable_answers": [
+                "Jetzt liest Lena ein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "heute",
+                "morgen",
+                "wohnen",
+                "trinken",
+                "lesen"
+              ],
+              "target_grammar": [
+                "ドイツ語のV2語順",
+                "主語＋動詞",
+                "副詞句を文頭に置く語順",
+                "動詞の位置",
+                "文成分の考え方",
+                "Ja/Neinで答える疑問文"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-a1-unit-02",
+      "language": "german",
+      "level": "a1",
+      "title_ja": "A1：名詞句・格・前置詞の基礎",
+      "lessons": [
+        {
+          "id": "german-a1-lesson-004",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-02",
+          "title_ja": "名詞の性・数・冠詞",
+          "goal_ja": "名詞の性・数・冠詞の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "名詞は der, die, das のいずれかの性を持ちます。A1では、名詞を冠詞とセットで覚え、単数と複数の違いを意識します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Der Tisch ist alt.",
+                  "translation_ja": "その机は古いです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Die Lampe ist neu.",
+                  "translation_ja": "そのランプは新しいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "der Tisch, die Lampe, das Buch のように覚えます。複数では多くの場合 die を使います。単語ごとに複数形が違うので、die Bücher のように一緒に覚えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Das Buch ist klein.",
+                  "translation_ja": "その本は小さいです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Die Bücher sind neu.",
+                  "translation_ja": "その本たちは新しいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "Der Tisch ist alt. のように、冠詞＋名詞を主語にできます。新しい語彙は Buch だけでなく das Buch として覚えるのが大切です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ein Stuhl steht hier.",
+                  "translation_ja": "椅子がここにあります。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Eine Tasche liegt da.",
+                  "translation_ja": "かばんがそこにあります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Die Bücher sind neu. では die Bücher が複数主語なので、動詞は sind になります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ein Heft ist blau.",
+                  "translation_ja": "ノートが青いです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Zwei Stifte sind rot.",
+                  "translation_ja": "2本のペンは赤いです。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "男性名詞",
+            "女性名詞",
+            "中性名詞",
+            "複数形",
+            "定冠詞 der, die, das",
+            "不定冠詞 ein, eine",
+            "無冠詞",
+            "名詞の性を予測する手がかり",
+            "複数形パターン: -e, -er, -n, -en, -s, 無変化",
+            "Umlautを伴う複数形"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-004-vocab-01",
+              "language": "german",
+              "term": "Tisch",
+              "reading": null,
+              "meaning_ja": "机",
+              "example": "Der Tisch ist alt.",
+              "example_translation_ja": "その机は古いです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-004-vocab-02",
+              "language": "german",
+              "term": "Lampe",
+              "reading": null,
+              "meaning_ja": "ランプ",
+              "example": "Die Lampe ist neu.",
+              "example_translation_ja": "そのランプは新しいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-004-vocab-03",
+              "language": "german",
+              "term": "Buch",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "Das Buch ist klein.",
+              "example_translation_ja": "その本は小さいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-004-vocab-04",
+              "language": "german",
+              "term": "Bücher",
+              "reading": null,
+              "meaning_ja": "本たち",
+              "example": "Die Bücher sind neu.",
+              "example_translation_ja": "その本たちは新しいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-004-vocab-05",
+              "language": "german",
+              "term": "Stift",
+              "reading": null,
+              "meaning_ja": "ペン",
+              "example": "Zwei Stifte sind rot.",
+              "example_translation_ja": "2本のペンは赤いです。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その机は古いです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Tisch ist alt."
+              ],
+              "acceptable_answers": [
+                "Der Tisch ist alt"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「そのランプは新しいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Lampe ist neu."
+              ],
+              "acceptable_answers": [
+                "Die Lampe ist neu"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その本は小さいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das Buch ist klein."
+              ],
+              "acceptable_answers": [
+                "Das Buch ist klein"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その本たちは新しいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Bücher sind neu."
+              ],
+              "acceptable_answers": [
+                "Die Bücher sind neu"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「椅子がここにあります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ein Stuhl steht hier."
+              ],
+              "acceptable_answers": [
+                "Ein Stuhl steht hier"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「かばんがそこにあります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Eine Tasche liegt da."
+              ],
+              "acceptable_answers": [
+                "Eine Tasche liegt da"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「ノートが青いです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ein Heft ist blau."
+              ],
+              "acceptable_answers": [
+                "Ein Heft ist blau"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-004-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「2本のペンは赤いです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Zwei Stifte sind rot."
+              ],
+              "acceptable_answers": [
+                "Zwei Stifte sind rot"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Tisch",
+                "Lampe",
+                "Buch",
+                "Bücher",
+                "Stift"
+              ],
+              "target_grammar": [
+                "男性名詞",
+                "女性名詞",
+                "中性名詞",
+                "複数形",
+                "定冠詞 der, die, das",
+                "不定冠詞 ein, eine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-005",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-02",
+          "title_ja": "格の基礎：主格と4格",
+          "goal_ja": "格の基礎：主格と4格の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "格とは、名詞句が文の中でどんな役割をするかを示す仕組みです。主格は「誰が・何が」、4格は多くの場合「誰を・何を」を表します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Der Mann kauft den Stift.",
+                  "translation_ja": "その男性はそのペンを買います。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Die Frau liest die Zeitung.",
+                  "translation_ja": "その女性はその新聞を読みます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "男性単数では der が4格で den に、ein が einen に変わります。女性 die、中性 das、複数 die は主格と4格で同じ形です。まずは der Mann → den Mann, ein Hund → einen Hund を覚えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Das Kind sieht einen Hund.",
+                  "translation_ja": "その子どもは犬を見ます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ich brauche ein Buch.",
+                  "translation_ja": "私は本が必要です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "動詞を見ると、4格が必要か分かりやすくなります。kaufen, sehen, brauchen, lesen, finden などは「何を」を取ります。Der Mann kauft den Stift. では買う人が主格、買われる物が4格です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir trinken den Tee.",
+                  "translation_ja": "私たちはそのお茶を飲みます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Anna hat eine Tasche.",
+                  "translation_ja": "アンナはかばんを持っています。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Das Kind sieht einen Hund. では Das Kind が「見る人」で主格、einen Hund が「見られるもの」で4格です。Hund は男性名詞なので ein ではなく einen になります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Tom findet den Schlüssel.",
+                  "translation_ja": "トムはその鍵を見つけます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Der Lehrer fragt den Schüler.",
+                  "translation_ja": "その先生はその生徒に質問します。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "主格 Nominativ",
+            "4格 Akkusativ",
+            "主語",
+            "直接目的語",
+            "der → den",
+            "einen, keinen, meinen",
+            "haben + 4格",
+            "brauchen + 4格",
+            "es gibt + 4格"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-005-vocab-01",
+              "language": "german",
+              "term": "kaufen",
+              "reading": null,
+              "meaning_ja": "買う",
+              "example": "Der Mann kauft den Stift.",
+              "example_translation_ja": "その男性はそのペンを買います。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-005-vocab-02",
+              "language": "german",
+              "term": "lesen",
+              "reading": null,
+              "meaning_ja": "読む",
+              "example": "Die Frau liest die Zeitung.",
+              "example_translation_ja": "その女性はその新聞を読みます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-005-vocab-03",
+              "language": "german",
+              "term": "sehen",
+              "reading": null,
+              "meaning_ja": "見る",
+              "example": "Das Kind sieht einen Hund.",
+              "example_translation_ja": "その子どもは犬を見ます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-005-vocab-04",
+              "language": "german",
+              "term": "brauchen",
+              "reading": null,
+              "meaning_ja": "必要とする",
+              "example": "Ich brauche ein Buch.",
+              "example_translation_ja": "私は本が必要です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-005-vocab-05",
+              "language": "german",
+              "term": "finden",
+              "reading": null,
+              "meaning_ja": "見つける",
+              "example": "Wir trinken den Tee.",
+              "example_translation_ja": "私たちはそのお茶を飲みます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その男性はそのペンを買います。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Mann kauft den Stift."
+              ],
+              "acceptable_answers": [
+                "Der Mann kauft den Stift"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その女性はその新聞を読みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Die Frau liest die Zeitung."
+              ],
+              "acceptable_answers": [
+                "Die Frau liest die Zeitung"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その子どもは犬を見ます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das Kind sieht einen Hund."
+              ],
+              "acceptable_answers": [
+                "Das Kind sieht einen Hund"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は本が必要です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich brauche ein Buch."
+              ],
+              "acceptable_answers": [
+                "Ich brauche ein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはそのお茶を飲みます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir trinken den Tee."
+              ],
+              "acceptable_answers": [
+                "Wir trinken den Tee"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「アンナはかばんを持っています。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Anna hat eine Tasche."
+              ],
+              "acceptable_answers": [
+                "Anna hat eine Tasche"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「トムはその鍵を見つけます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Tom findet den Schlüssel."
+              ],
+              "acceptable_answers": [
+                "Tom findet den Schlüssel"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-005-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その先生はその生徒に質問します。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Lehrer fragt den Schüler."
+              ],
+              "acceptable_answers": [
+                "Der Lehrer fragt den Schüler"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kaufen",
+                "lesen",
+                "sehen",
+                "brauchen",
+                "finden"
+              ],
+              "target_grammar": [
+                "主格 Nominativ",
+                "4格 Akkusativ",
+                "主語",
+                "直接目的語",
+                "der → den",
+                "einen, keinen, meinen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-006",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-02",
+          "title_ja": "所有冠詞と否定冠詞",
+          "goal_ja": "所有冠詞と否定冠詞の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "所有冠詞は「私の・君の・彼の」などを表します。否定冠詞 kein は「1つも〜ない」という意味で、名詞の前に置きます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Das ist mein Buch.",
+                  "translation_ja": "これは私の本です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Das ist deine Tasche.",
+                  "translation_ja": "これは君のかばんです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "mein, dein, sein, ihr, unser などは ein と似た変化をします。kein も同じ型です。A1ではまず mein Buch, meine Tasche, keinen Stift のようなよく使う形を覚えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Sein Stift ist blau.",
+                  "translation_ja": "彼のペンは青いです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ihre Lampe ist neu.",
+                  "translation_ja": "彼女のランプは新しいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "Das ist mein Buch. は「これは私の本です」。Ich habe keinen Stift. は「私はペンを持っていません」です。名詞を否定するときは nicht ではなく kein を使うのが基本です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich habe keinen Stift.",
+                  "translation_ja": "私はペンを持っていません。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Wir haben keine Zeit.",
+                  "translation_ja": "私たちは時間がありません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Wir haben keine Zeit. では Zeit という名詞を否定しているので keine を使います。文全体を否定するのではなく、「時間がない」という名詞否定です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Mein Bruder wohnt hier.",
+                  "translation_ja": "私の兄弟はここに住んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Unsere Schule ist klein.",
+                  "translation_ja": "私たちの学校は小さいです。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "mein, dein, sein, ihr, unser, euer, Ihr",
+            "kein",
+            "所有冠詞の格変化",
+            "否定冠詞の格変化",
+            "nicht と kein の基本差",
+            "否定文の基本"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-006-vocab-01",
+              "language": "german",
+              "term": "mein",
+              "reading": null,
+              "meaning_ja": "私の",
+              "example": "Das ist mein Buch.",
+              "example_translation_ja": "これは私の本です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-006-vocab-02",
+              "language": "german",
+              "term": "dein",
+              "reading": null,
+              "meaning_ja": "君の",
+              "example": "Das ist deine Tasche.",
+              "example_translation_ja": "これは君のかばんです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-006-vocab-03",
+              "language": "german",
+              "term": "sein",
+              "reading": null,
+              "meaning_ja": "彼の",
+              "example": "Sein Stift ist blau.",
+              "example_translation_ja": "彼のペンは青いです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-006-vocab-04",
+              "language": "german",
+              "term": "kein",
+              "reading": null,
+              "meaning_ja": "1つも〜ない",
+              "example": "Ich habe keinen Stift.",
+              "example_translation_ja": "私はペンを持っていません。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-006-vocab-05",
+              "language": "german",
+              "term": "Zeit",
+              "reading": null,
+              "meaning_ja": "時間",
+              "example": "Wir haben keine Zeit.",
+              "example_translation_ja": "私たちは時間がありません。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「これは私の本です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das ist mein Buch."
+              ],
+              "acceptable_answers": [
+                "Das ist mein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「これは君のかばんです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das ist deine Tasche."
+              ],
+              "acceptable_answers": [
+                "Das ist deine Tasche"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼のペンは青いです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sein Stift ist blau."
+              ],
+              "acceptable_answers": [
+                "Sein Stift ist blau"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼女のランプは新しいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ihre Lampe ist neu."
+              ],
+              "acceptable_answers": [
+                "Ihre Lampe ist neu"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はペンを持っていません。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich habe keinen Stift."
+              ],
+              "acceptable_answers": [
+                "Ich habe keinen Stift"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちは時間がありません。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir haben keine Zeit."
+              ],
+              "acceptable_answers": [
+                "Wir haben keine Zeit"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私の兄弟はここに住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Mein Bruder wohnt hier."
+              ],
+              "acceptable_answers": [
+                "Mein Bruder wohnt hier"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-006-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちの学校は小さいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Unsere Schule ist klein."
+              ],
+              "acceptable_answers": [
+                "Unsere Schule ist klein"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "mein",
+                "dein",
+                "sein",
+                "kein",
+                "Zeit"
+              ],
+              "target_grammar": [
+                "mein, dein, sein, ihr, unser, euer, Ihr",
+                "kein",
+                "所有冠詞の格変化",
+                "否定冠詞の格変化",
+                "nicht と kein の基本差",
+                "否定文の基本"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-007",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-02",
+          "title_ja": "基本前置詞",
+          "goal_ja": "基本前置詞の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "前置詞は、場所・方向・時間・手段などを表す小さな語です。ドイツ語では、前置詞の後ろの名詞が決まった格になることがあります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich wohne in Berlin.",
+                  "translation_ja": "私はベルリンに住んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ich komme aus Japan.",
+                  "translation_ja": "私は日本出身です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "in Berlin は「ベルリンに」、aus Japan は「日本から」、nach Wien は「ウィーンへ」、um acht Uhr は「8時に」です。zu は方向、mit は手段や一緒にいる相手を表すことが多いです。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir fahren nach Wien.",
+                  "translation_ja": "私たちはウィーンへ行きます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ich gehe zur Schule.",
+                  "translation_ja": "私は学校へ行きます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "Ich komme aus Japan. のように、前置詞＋名詞を文の後ろに足して情報を加えます。Ich schreibe mit dem Stift. では mit dem Stift が「そのペンで」を表します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Das Buch liegt auf dem Tisch.",
+                  "translation_ja": "その本は机の上にあります。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Anna ist bei Tom.",
+                  "translation_ja": "アンナはトムのところにいます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Das Buch liegt auf dem Tisch. では auf dem Tisch が場所です。auf は「〜の上に」、dem Tisch は「その机に」という形です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich schreibe mit dem Stift.",
+                  "translation_ja": "私はそのペンで書きます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Der Kurs beginnt um acht Uhr.",
+                  "translation_ja": "授業は8時に始まります。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "in, an, auf, unter, über の空間的意味",
+            "nach, zu, aus, von, bei",
+            "mit, ohne, für",
+            "時間表現: am Montag, im Mai, um drei Uhr",
+            "場所表現: in Berlin, aus Japan, nach Deutschland",
+            "前置詞が格を支配するという考え方"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-007-vocab-01",
+              "language": "german",
+              "term": "in",
+              "reading": null,
+              "meaning_ja": "〜に・〜で",
+              "example": "Ich wohne in Berlin.",
+              "example_translation_ja": "私はベルリンに住んでいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-007-vocab-02",
+              "language": "german",
+              "term": "aus",
+              "reading": null,
+              "meaning_ja": "〜から",
+              "example": "Ich komme aus Japan.",
+              "example_translation_ja": "私は日本出身です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-007-vocab-03",
+              "language": "german",
+              "term": "nach",
+              "reading": null,
+              "meaning_ja": "〜へ",
+              "example": "Wir fahren nach Wien.",
+              "example_translation_ja": "私たちはウィーンへ行きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-007-vocab-04",
+              "language": "german",
+              "term": "zu",
+              "reading": null,
+              "meaning_ja": "〜へ",
+              "example": "Ich gehe zur Schule.",
+              "example_translation_ja": "私は学校へ行きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-007-vocab-05",
+              "language": "german",
+              "term": "mit",
+              "reading": null,
+              "meaning_ja": "〜で・〜と一緒に",
+              "example": "Ich schreibe mit dem Stift.",
+              "example_translation_ja": "私はそのペンで書きます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はベルリンに住んでいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich wohne in Berlin."
+              ],
+              "acceptable_answers": [
+                "Ich wohne in Berlin"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は日本出身です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich komme aus Japan."
+              ],
+              "acceptable_answers": [
+                "Ich komme aus Japan"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはウィーンへ行きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir fahren nach Wien."
+              ],
+              "acceptable_answers": [
+                "Wir fahren nach Wien"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は学校へ行きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich gehe zur Schule."
+              ],
+              "acceptable_answers": [
+                "Ich gehe zur Schule"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その本は机の上にあります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das Buch liegt auf dem Tisch."
+              ],
+              "acceptable_answers": [
+                "Das Buch liegt auf dem Tisch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「アンナはトムのところにいます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Anna ist bei Tom."
+              ],
+              "acceptable_answers": [
+                "Anna ist bei Tom"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はそのペンで書きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich schreibe mit dem Stift."
+              ],
+              "acceptable_answers": [
+                "Ich schreibe mit dem Stift"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-007-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「授業は8時に始まります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Kurs beginnt um acht Uhr."
+              ],
+              "acceptable_answers": [
+                "Der Kurs beginnt um acht Uhr"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "in",
+                "aus",
+                "nach",
+                "zu",
+                "mit"
+              ],
+              "target_grammar": [
+                "in, an, auf, unter, über の空間的意味",
+                "nach, zu, aus, von, bei",
+                "mit, ohne, für",
+                "時間表現: am Montag, im Mai, um drei Uhr",
+                "場所表現: in Berlin, aus Japan, nach Deutschland",
+                "前置詞が格を支配するという考え方"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-a1-unit-03",
+      "language": "german",
+      "level": "a1",
+      "title_ja": "A1：動詞句と基本表現",
+      "lessons": [
+        {
+          "id": "german-a1-lesson-008",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-03",
+          "title_ja": "分離動詞・非分離動詞",
+          "goal_ja": "分離動詞・非分離動詞の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "分離動詞は、前つづりが文末に離れる動詞です。aufstehen は「起きる」、einkaufen は「買い物する」、ankommen は「到着する」のように、前つづりが意味の方向を加えることがあります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich stehe um sieben Uhr auf.",
+                  "translation_ja": "私は7時に起きます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Tom kauft Brot ein.",
+                  "translation_ja": "トムはパンを買い物します。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "現在形の主文では、動詞本体が2番目に来て、前つづりは文末に置きます。Ich stehe um sieben Uhr auf. の stehe が動詞本体、auf が分離した前つづりです。非分離動詞 verstehen, besuchen では前つづりは離れません。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Der Zug kommt um acht Uhr an.",
+                  "translation_ja": "その電車は8時に到着します。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Lena ruft Anna an.",
+                  "translation_ja": "レナはアンナに電話します。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "auf は「上へ・開く・始まる」方向、an は「接触・開始・到着」、ein は「中へ・買い物」、aus は「外へ・消す」、mit は「一緒に」、zurück は「戻る」という意味を加えることが多いです。ただし意味は動詞ごとに覚えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich mache die Tür auf.",
+                  "translation_ja": "私はドアを開けます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Wir sehen den Film an.",
+                  "translation_ja": "私たちはその映画を見ます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Lena ruft Anna an. では ruft が2番目、an が文末です。anrufen で「電話する」という1つの動詞ですが、主文では an が最後に離れます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich verstehe den Satz.",
+                  "translation_ja": "私はその文を理解します。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Sie besucht ihre Mutter.",
+                  "translation_ja": "彼女は母を訪ねます。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+            "分離動詞の現在形",
+            "文末の前つづり",
+            "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+            "分離・非分離で意味が変わる動詞",
+            "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-008-vocab-01",
+              "language": "german",
+              "term": "aufstehen",
+              "reading": null,
+              "meaning_ja": "起きる",
+              "example": "Ich stehe um sieben Uhr auf.",
+              "example_translation_ja": "私は7時に起きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-008-vocab-02",
+              "language": "german",
+              "term": "einkaufen",
+              "reading": null,
+              "meaning_ja": "買い物する",
+              "example": "Tom kauft Brot ein.",
+              "example_translation_ja": "トムはパンを買い物します。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-008-vocab-03",
+              "language": "german",
+              "term": "ankommen",
+              "reading": null,
+              "meaning_ja": "到着する",
+              "example": "Der Zug kommt um acht Uhr an.",
+              "example_translation_ja": "その電車は8時に到着します。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-008-vocab-04",
+              "language": "german",
+              "term": "anrufen",
+              "reading": null,
+              "meaning_ja": "電話する",
+              "example": "Lena ruft Anna an.",
+              "example_translation_ja": "レナはアンナに電話します。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-008-vocab-05",
+              "language": "german",
+              "term": "verstehen",
+              "reading": null,
+              "meaning_ja": "理解する",
+              "example": "Ich mache die Tür auf.",
+              "example_translation_ja": "私はドアを開けます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は7時に起きます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich stehe um sieben Uhr auf."
+              ],
+              "acceptable_answers": [
+                "Ich stehe um sieben Uhr auf"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「トムはパンを買い物します。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Tom kauft Brot ein."
+              ],
+              "acceptable_answers": [
+                "Tom kauft Brot ein"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その電車は8時に到着します。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Zug kommt um acht Uhr an."
+              ],
+              "acceptable_answers": [
+                "Der Zug kommt um acht Uhr an"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「レナはアンナに電話します。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Lena ruft Anna an."
+              ],
+              "acceptable_answers": [
+                "Lena ruft Anna an"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はドアを開けます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich mache die Tür auf."
+              ],
+              "acceptable_answers": [
+                "Ich mache die Tür auf"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはその映画を見ます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir sehen den Film an."
+              ],
+              "acceptable_answers": [
+                "Wir sehen den Film an"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私はその文を理解します。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich verstehe den Satz."
+              ],
+              "acceptable_answers": [
+                "Ich verstehe den Satz"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-008-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼女は母を訪ねます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sie besucht ihre Mutter."
+              ],
+              "acceptable_answers": [
+                "Sie besucht ihre Mutter"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "aufstehen",
+                "einkaufen",
+                "ankommen",
+                "anrufen",
+                "verstehen"
+              ],
+              "target_grammar": [
+                "分離前つづり: auf-, an-, aus-, ein-, mit-, vor-, zurück-",
+                "分離動詞の現在形",
+                "文末の前つづり",
+                "非分離前つづり: be-, ge-, er-, ver-, zer-, ent-, emp-, miss-",
+                "分離・非分離で意味が変わる動詞",
+                "anfangen, aufstehen, einkaufen, besuchen, verstehen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-009",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-03",
+          "title_ja": "話法の助動詞 入門",
+          "goal_ja": "話法の助動詞 入門の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "話法の助動詞は、能力・義務・許可・希望などを表します。助動詞を使うと、もう1つの動詞は不定詞のまま文末に置きます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich kann schwimmen.",
+                  "translation_ja": "私は泳げます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Du musst lernen.",
+                  "translation_ja": "君は勉強しなければなりません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "Ich kann schwimmen. では kann が2番目、schwimmen が文末です。müssen, dürfen, wollen, sollen, möchten も同じ語順を取ります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir dürfen hier sitzen.",
+                  "translation_ja": "私たちはここに座ってもよいです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Sie möchte Tee trinken.",
+                  "translation_ja": "彼女はお茶を飲みたいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "können は「できる」、müssen は「しなければならない」、dürfen は「してよい」、möchten は「したい」です。nicht dürfen は「してはいけない」になります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Tom will heute kochen.",
+                  "translation_ja": "トムは今日料理したいです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ihr sollt pünktlich kommen.",
+                  "translation_ja": "君たちは時間通りに来るべきです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Du musst lernen. では musst が助動詞で、lernen が内容を表す不定詞です。日本語では「勉強しなければならない」と訳します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich mag Musik.",
+                  "translation_ja": "私は音楽が好きです。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Kannst du kommen?",
+                  "translation_ja": "君は来られますか。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "können",
+            "müssen",
+            "dürfen",
+            "sollen",
+            "wollen",
+            "mögen",
+            "möchten",
+            "助動詞＋不定詞",
+            "助動詞文の語順",
+            "許可・義務・能力・希望",
+            "müssen と nicht müssen",
+            "dürfen と nicht dürfen"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-009-vocab-01",
+              "language": "german",
+              "term": "können",
+              "reading": null,
+              "meaning_ja": "できる",
+              "example": "Ich kann schwimmen.",
+              "example_translation_ja": "私は泳げます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-009-vocab-02",
+              "language": "german",
+              "term": "müssen",
+              "reading": null,
+              "meaning_ja": "しなければならない",
+              "example": "Du musst lernen.",
+              "example_translation_ja": "君は勉強しなければなりません。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-009-vocab-03",
+              "language": "german",
+              "term": "dürfen",
+              "reading": null,
+              "meaning_ja": "してよい",
+              "example": "Wir dürfen hier sitzen.",
+              "example_translation_ja": "私たちはここに座ってもよいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-009-vocab-04",
+              "language": "german",
+              "term": "möchten",
+              "reading": null,
+              "meaning_ja": "〜したい",
+              "example": "Sie möchte Tee trinken.",
+              "example_translation_ja": "彼女はお茶を飲みたいです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-009-vocab-05",
+              "language": "german",
+              "term": "wollen",
+              "reading": null,
+              "meaning_ja": "〜するつもりである",
+              "example": "Tom will heute kochen.",
+              "example_translation_ja": "トムは今日料理したいです。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は泳げます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich kann schwimmen."
+              ],
+              "acceptable_answers": [
+                "Ich kann schwimmen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君は勉強しなければなりません。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Du musst lernen."
+              ],
+              "acceptable_answers": [
+                "Du musst lernen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちはここに座ってもよいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir dürfen hier sitzen."
+              ],
+              "acceptable_answers": [
+                "Wir dürfen hier sitzen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「彼女はお茶を飲みたいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sie möchte Tee trinken."
+              ],
+              "acceptable_answers": [
+                "Sie möchte Tee trinken"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「トムは今日料理したいです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Tom will heute kochen."
+              ],
+              "acceptable_answers": [
+                "Tom will heute kochen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君たちは時間通りに来るべきです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ihr sollt pünktlich kommen."
+              ],
+              "acceptable_answers": [
+                "Ihr sollt pünktlich kommen"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は音楽が好きです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich mag Musik."
+              ],
+              "acceptable_answers": [
+                "Ich mag Musik"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-009-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君は来られますか。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Kannst du kommen?"
+              ],
+              "acceptable_answers": [
+                "Kannst du kommen?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "können",
+                "müssen",
+                "dürfen",
+                "möchten",
+                "wollen"
+              ],
+              "target_grammar": [
+                "können",
+                "müssen",
+                "dürfen",
+                "sollen",
+                "wollen",
+                "mögen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-010",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-03",
+          "title_ja": "命令文",
+          "goal_ja": "命令文の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "命令文は、相手に何かをしてほしいときに使います。相手が du, ihr, Sie のどれかで形が変わります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Komm bitte!",
+                  "translation_ja": "来てください。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Lies den Text!",
+                  "translation_ja": "その文章を読んで。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "du に対しては Komm! のように短く言えます。ihr には Kommt!、丁寧な Sie には Kommen Sie bitte! の形を使います。bitte を入れると柔らかくなります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Mach die Tür auf!",
+                  "translation_ja": "ドアを開けて。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Trink Wasser!",
+                  "translation_ja": "水を飲んで。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "教室では Lesen Sie bitte den Text! のような丁寧な命令がよく使われます。友人には Komm bitte! のように言えます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Kommt bitte!",
+                  "translation_ja": "来てください。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Lesen Sie bitte den Text!",
+                  "translation_ja": "その文章を読んでください。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Mach die Tür auf! は分離動詞 aufmachen の命令です。動詞本体 Mach が前に出て、分離する auf は文末に残ります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Sei ruhig!",
+                  "translation_ja": "静かにして。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Warten Sie bitte!",
+                  "translation_ja": "待ってください。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "duへの命令",
+            "ihrへの命令",
+            "Sieへの命令",
+            "wirへの勧誘表現",
+            "bitte の位置",
+            "mal を使った柔らかい命令",
+            "分離動詞の命令形",
+            "sein の命令形: Sei! Seid! Seien Sie!"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-010-vocab-01",
+              "language": "german",
+              "term": "kommen",
+              "reading": null,
+              "meaning_ja": "来る",
+              "example": "Komm bitte!",
+              "example_translation_ja": "来てください。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-010-vocab-02",
+              "language": "german",
+              "term": "lesen",
+              "reading": null,
+              "meaning_ja": "読む",
+              "example": "Lesen Sie bitte den Text!",
+              "example_translation_ja": "その文章を読んでください。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-010-vocab-03",
+              "language": "german",
+              "term": "machen",
+              "reading": null,
+              "meaning_ja": "する",
+              "example": "Mach die Tür auf!",
+              "example_translation_ja": "ドアを開けて。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-010-vocab-04",
+              "language": "german",
+              "term": "trinken",
+              "reading": null,
+              "meaning_ja": "飲む",
+              "example": "Trink Wasser!",
+              "example_translation_ja": "水を飲んで。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-010-vocab-05",
+              "language": "german",
+              "term": "warten",
+              "reading": null,
+              "meaning_ja": "待つ",
+              "example": "Warten Sie bitte!",
+              "example_translation_ja": "待ってください。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「来てください。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Komm bitte!"
+              ],
+              "acceptable_answers": [
+                "Komm bitte!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その文章を読んで。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Lies den Text!"
+              ],
+              "acceptable_answers": [
+                "Lies den Text!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「ドアを開けて。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Mach die Tür auf!"
+              ],
+              "acceptable_answers": [
+                "Mach die Tür auf!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「水を飲んで。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Trink Wasser!"
+              ],
+              "acceptable_answers": [
+                "Trink Wasser!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「来てください。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Kommt bitte!"
+              ],
+              "acceptable_answers": [
+                "Kommt bitte!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「その文章を読んでください。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Lesen Sie bitte den Text!"
+              ],
+              "acceptable_answers": [
+                "Lesen Sie bitte den Text!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「静かにして。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Sei ruhig!"
+              ],
+              "acceptable_answers": [
+                "Sei ruhig!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-010-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「待ってください。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Warten Sie bitte!"
+              ],
+              "acceptable_answers": [
+                "Warten Sie bitte!"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "kommen",
+                "lesen",
+                "machen",
+                "trinken",
+                "warten"
+              ],
+              "target_grammar": [
+                "duへの命令",
+                "ihrへの命令",
+                "Sieへの命令",
+                "wirへの勧誘表現",
+                "bitte の位置",
+                "mal を使った柔らかい命令"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-011",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-03",
+          "title_ja": "基本代名詞",
+          "goal_ja": "基本代名詞の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "代名詞は、名詞の代わりに使う短い語です。ich, du, er などは主語になり、mich, dich, ihn などは目的語になります。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich sehe dich.",
+                  "translation_ja": "私は君を見ます。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Du siehst mich.",
+                  "translation_ja": "君は私を見ます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "ich は4格で mich、du は dich、er は ihn になります。wer は「誰が」、was は「何が・何を」を尋ねます。man は「人は・一般に」という意味で使います。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Wir kennen ihn.",
+                  "translation_ja": "私たちは彼を知っています。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Tom kennt sie.",
+                  "translation_ja": "トムは彼女を知っています。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "Ich sehe dich. では dich が「君を」です。Tom kennt sie. では sie が「彼女を」です。同じ人や物を何度も名詞で言わず、代名詞で受けられます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Das ist dein Buch.",
+                  "translation_ja": "これは君の本です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Wer kommt heute?",
+                  "translation_ja": "誰が今日来ますか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Wer kommt heute? では Wer が主語で「誰が来ますか」です。Was machst du? では Was が「何を」、du が主語です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Was machst du?",
+                  "translation_ja": "君は何をしますか。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Man lernt jeden Tag.",
+                  "translation_ja": "人は毎日学びます。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "人称代名詞",
+            "主格代名詞",
+            "4格代名詞",
+            "3格代名詞の導入",
+            "es の基本用法",
+            "man の導入",
+            "指示代名詞 das",
+            "疑問代名詞 wer, was, wen"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-011-vocab-01",
+              "language": "german",
+              "term": "ich",
+              "reading": null,
+              "meaning_ja": "私",
+              "example": "Ich sehe dich.",
+              "example_translation_ja": "私は君を見ます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-011-vocab-02",
+              "language": "german",
+              "term": "mich",
+              "reading": null,
+              "meaning_ja": "私を",
+              "example": "Du siehst mich.",
+              "example_translation_ja": "君は私を見ます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-011-vocab-03",
+              "language": "german",
+              "term": "dich",
+              "reading": null,
+              "meaning_ja": "君を",
+              "example": "Ich sehe dich.",
+              "example_translation_ja": "私は君を見ます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-011-vocab-04",
+              "language": "german",
+              "term": "wer",
+              "reading": null,
+              "meaning_ja": "誰が",
+              "example": "Wer kommt heute?",
+              "example_translation_ja": "誰が今日来ますか。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-011-vocab-05",
+              "language": "german",
+              "term": "was",
+              "reading": null,
+              "meaning_ja": "何を",
+              "example": "Was machst du?",
+              "example_translation_ja": "君は何をしますか。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は君を見ます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich sehe dich."
+              ],
+              "acceptable_answers": [
+                "Ich sehe dich"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君は私を見ます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Du siehst mich."
+              ],
+              "acceptable_answers": [
+                "Du siehst mich"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私たちは彼を知っています。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wir kennen ihn."
+              ],
+              "acceptable_answers": [
+                "Wir kennen ihn"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「トムは彼女を知っています。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Tom kennt sie."
+              ],
+              "acceptable_answers": [
+                "Tom kennt sie"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「これは君の本です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das ist dein Buch."
+              ],
+              "acceptable_answers": [
+                "Das ist dein Buch"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「誰が今日来ますか。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Wer kommt heute?"
+              ],
+              "acceptable_answers": [
+                "Wer kommt heute?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「君は何をしますか。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Was machst du?"
+              ],
+              "acceptable_answers": [
+                "Was machst du?"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-011-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「人は毎日学びます。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Man lernt jeden Tag."
+              ],
+              "acceptable_answers": [
+                "Man lernt jeden Tag"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "ich",
+                "mich",
+                "dich",
+                "wer",
+                "was"
+              ],
+              "target_grammar": [
+                "人称代名詞",
+                "主格代名詞",
+                "4格代名詞",
+                "3格代名詞の導入",
+                "es の基本用法",
+                "man の導入"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a1-lesson-012",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-unit-03",
+          "title_ja": "数・時刻・日付",
+          "goal_ja": "数・時刻・日付の基本形を理解し、未習の複雑な構文を使わずに短い文を書ける。",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "文法の考え方",
+              "body_ja": "数字・時刻・日付は、日常生活で早く必要になる表現です。A1では、時刻、曜日、日付、値段、年齢を短い文で言えることを目標にします。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Es ist neun Uhr.",
+                  "translation_ja": "9時です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Der Kurs beginnt um zehn Uhr.",
+                  "translation_ja": "授業は10時に始まります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "形の作り方",
+              "body_ja": "時刻は Es ist acht Uhr.、開始時刻は Der Kurs beginnt um neun Uhr. と言えます。日付では der erste Mai のように序数を使います。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Heute ist Dienstag.",
+                  "translation_ja": "今日は火曜日です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Morgen ist der erste Mai.",
+                  "translation_ja": "明日は5月1日です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "usage",
+              "title_ja": "文での使い方",
+              "body_ja": "授業、買い物、自己紹介で使います。Ich bin zwanzig Jahre alt. は年齢、Das kostet zehn Euro. は値段です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Ich habe drei Bücher.",
+                  "translation_ja": "私は本を3冊持っています。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Das kostet zehn Euro.",
+                  "translation_ja": "それは10ユーロです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "walkthrough",
+              "title_ja": "例文の読み方",
+              "body_ja": "Morgen ist der erste Mai. では Morgen が文頭、ist が2番目、der erste Mai が日付です。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Meine Nummer ist eins zwei drei.",
+                  "translation_ja": "私の番号は1・2・3です。",
+                  "reading": null
+                },
+                {
+                  "id": "ex2",
+                  "text": "Ich bin zwanzig Jahre alt.",
+                  "translation_ja": "私は20歳です。",
+                  "reading": null
+                }
+              ]
+            }
+          ],
+          "target_grammar": [
+            "基数",
+            "序数",
+            "年号",
+            "時刻",
+            "曜日",
+            "月",
+            "日付",
+            "年齢",
+            "値段",
+            "電話番号",
+            "分数・小数の導入"
+          ],
+          "target_vocab": [
+            {
+              "id": "de-german-a1-lesson-012-vocab-01",
+              "language": "german",
+              "term": "Uhr",
+              "reading": null,
+              "meaning_ja": "時",
+              "example": "Es ist neun Uhr.",
+              "example_translation_ja": "9時です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-012-vocab-02",
+              "language": "german",
+              "term": "Montag",
+              "reading": null,
+              "meaning_ja": "月曜日",
+              "example": "Der Kurs beginnt um zehn Uhr.",
+              "example_translation_ja": "授業は10時に始まります。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-012-vocab-03",
+              "language": "german",
+              "term": "Mai",
+              "reading": null,
+              "meaning_ja": "5月",
+              "example": "Morgen ist der erste Mai.",
+              "example_translation_ja": "明日は5月1日です。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-012-vocab-04",
+              "language": "german",
+              "term": "Euro",
+              "reading": null,
+              "meaning_ja": "ユーロ",
+              "example": "Das kostet zehn Euro.",
+              "example_translation_ja": "それは10ユーロです。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "de-german-a1-lesson-012-vocab-05",
+              "language": "german",
+              "term": "Jahr",
+              "reading": null,
+              "meaning_ja": "年",
+              "example": "Ich bin zwanzig Jahre alt.",
+              "example_translation_ja": "私は20歳です。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-01",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「9時です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Es ist neun Uhr."
+              ],
+              "acceptable_answers": [
+                "Es ist neun Uhr"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-02",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「授業は10時に始まります。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Der Kurs beginnt um zehn Uhr."
+              ],
+              "acceptable_answers": [
+                "Der Kurs beginnt um zehn Uhr"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-03",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「今日は火曜日です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Heute ist Dienstag."
+              ],
+              "acceptable_answers": [
+                "Heute ist Dienstag"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-04",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「明日は5月1日です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Morgen ist der erste Mai."
+              ],
+              "acceptable_answers": [
+                "Morgen ist der erste Mai"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-05",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は本を3冊持っています。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich habe drei Bücher."
+              ],
+              "acceptable_answers": [
+                "Ich habe drei Bücher"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-06",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「それは10ユーロです。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Das kostet zehn Euro."
+              ],
+              "acceptable_answers": [
+                "Das kostet zehn Euro"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-07",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私の番号は1・2・3です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Meine Nummer ist eins zwei drei."
+              ],
+              "acceptable_answers": [
+                "Meine Nummer ist eins zwei drei"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            },
+            {
+              "id": "german-a1-lesson-012-level-adjusted-ex-08",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "「私は20歳です。」をドイツ語で書いてください。",
+              "expected_answers": [
+                "Ich bin zwanzig Jahre alt."
+              ],
+              "acceptable_answers": [
+                "Ich bin zwanzig Jahre alt"
+              ],
+              "grading": {
+                "checks": [
+                  "意味",
+                  "語順",
+                  "対象文法",
+                  "大文字・小文字",
+                  "句読点"
+                ],
+                "allow_minor_typos": true
+              },
+              "target_vocab": [
+                "Uhr",
+                "Montag",
+                "Mai",
+                "Euro",
+                "Jahr"
+              ],
+              "target_grammar": [
+                "基数",
+                "序数",
+                "年号",
+                "時刻",
+                "曜日",
+                "月"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

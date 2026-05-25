@@ -1,0 +1,66 @@
+{
+  "language": "korean",
+  "level": "a2",
+  "units": [
+    {
+      "id": "korean-a2-unit-1",
+      "language": "korean",
+      "level": "a2",
+      "title_ja": "予定を話す",
+      "lessons": [
+        {
+          "id": "korean-a2-lesson-1",
+          "language": "korean",
+          "level": "a2",
+          "unit_id": "korean-a2-unit-1",
+          "title_ja": "明日の予定",
+          "goal_ja": "明日の予定を韓国語で書ける",
+          "lesson_sections": [
+            {
+              "id": "intro",
+              "title_ja": "내일",
+              "body_ja": "내일は「明日」を表します。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "저는 내일 일해요.",
+                  "translation_ja": "私は明日働きます。"
+                }
+              ]
+            }
+          ],
+          "target_grammar": ["時の語 + 해요体"],
+          "target_vocab": [
+            {
+              "id": "ko-naeil",
+              "language": "korean",
+              "term": "내일",
+              "reading": "naeil",
+              "meaning_ja": "明日",
+              "example": "저는 내일 일해요.",
+              "example_translation_ja": "私は明日働きます。",
+              "level": "a2"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a2-ex-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "「私は明日働きます。」を韓国語で書いてください。",
+              "expected_answers": ["저는 내일 일해요."],
+              "acceptable_answers": ["내일 저는 일해요."],
+              "grading": {
+                "checks": ["時の語", "해요体"],
+                "allow_minor_typos": true
+              },
+              "target_vocab": ["내일", "일해요"],
+              "target_grammar": ["時の語 + 해요体"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

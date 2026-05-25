@@ -1,0 +1,66 @@
+{
+  "language": "swedish",
+  "level": "a1",
+  "units": [
+    {
+      "id": "swedish-a1-unit-1",
+      "language": "swedish",
+      "level": "a1",
+      "title_ja": "自己紹介",
+      "lessons": [
+        {
+          "id": "swedish-a1-lesson-1",
+          "language": "swedish",
+          "level": "a1",
+          "unit_id": "swedish-a1-unit-1",
+          "title_ja": "名前を言う",
+          "goal_ja": "自分の名前をスウェーデン語で書ける",
+          "lesson_sections": [
+            {
+              "id": "intro",
+              "title_ja": "Jag heter...",
+              "body_ja": "Jag heterの後に名前を置きます。",
+              "examples": [
+                {
+                  "id": "ex1",
+                  "text": "Jag heter Sara.",
+                  "translation_ja": "私はサラといいます。"
+                }
+              ]
+            }
+          ],
+          "target_grammar": ["Jag heter + 名前"],
+          "target_vocab": [
+            {
+              "id": "sv-jag",
+              "language": "swedish",
+              "term": "jag",
+              "reading": null,
+              "meaning_ja": "私",
+              "example": "Jag heter Sara.",
+              "example_translation_ja": "私はサラといいます。",
+              "level": "a1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a1-ex-1",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "「私はサラといいます。」をスウェーデン語で書いてください。",
+              "expected_answers": ["Jag heter Sara."],
+              "acceptable_answers": ["Jag heter Sara"],
+              "grading": {
+                "checks": ["主語", "名前表現"],
+                "allow_minor_typos": true
+              },
+              "target_vocab": ["jag", "heter"],
+              "target_grammar": ["Jag heter + 名前"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
