@@ -5,6 +5,10 @@
 .build/
 .swiftpm/
 
+# Python
+__pycache__/
+*.pyc
+
 # Xcode user state and local build products
 DerivedData/
 *.xcuserstate
@@ -23,6 +27,7 @@ xcuserdata/
 # Local environment and secrets
 .env
 .env.*
+!.env.example
 *.local
 
 # App runtime data
