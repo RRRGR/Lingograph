@@ -4,13 +4,16 @@ import Security
 public protocol APIKeyStore: Sendable {
     func loadGeminiAPIKey() -> String
     func loadGeminiAPIKeys() -> [String]
+    func loadSyncAuthToken() -> String
     func saveGeminiAPIKey(_ key: String) throws
     func saveGeminiAPIKeys(_ keys: [String]) throws
+    func saveSyncAuthToken(_ token: String) throws
 }
 
 public struct KeychainAPIKeyStore: APIKeyStore {
     private let service = "Lingograph"
-    private let account = "GeminiAPIKey"
+    private let geminiAccount = "GeminiAPIKey"
+    private let syncAccount = "SyncAuthToken"
 
     public init() {}
 
@@ -19,6 +22,38 @@ public struct KeychainAPIKeyStore: APIKeyStore {
     }
 
     public func loadGeminiAPIKeys() -> [String] {
+        guard let stored = loadString(account: geminiAccount) else {
+            return []
+        }
+
+        if let data = stored.data(using: .utf8),
+           let keys = try? JSONDecoder().decode([String].self, from: data) {
+            return Self.normalizedKeys(keys)
+        }
+
+        return Self.normalizedKeys(stored.components(separatedBy: .newlines))
+    }
+
+    public func loadSyncAuthToken() -> String {
+        loadString(account: syncAccount) ?? ""
+    }
+
+    public func saveGeminiAPIKey(_ key: String) throws {
+        try saveGeminiAPIKeys([key])
+    }
+
+    public func saveGeminiAPIKeys(_ keys: [String]) throws {
+        let normalizedKeys = Self.normalizedKeys(keys)
+        let data = try JSONEncoder().encode(normalizedKeys)
+        try save(data: data, account: geminiAccount)
+    }
+
+    public func saveSyncAuthToken(_ token: String) throws {
+        let trimmed = token.trimmingCharacters(in: .whitespacesAndNewlines)
+        try save(data: Data(trimmed.utf8), account: syncAccount)
+    }
+
+    private func loadString(account: String) -> String? {
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,
@@ -32,24 +67,13 @@ public struct KeychainAPIKeyStore: APIKeyStore {
         guard status == errSecSuccess,
               let data = result as? Data,
               let stored = String(data: data, encoding: .utf8) else {
-            return []
+            return nil
         }
 
-        if let data = stored.data(using: .utf8),
-           let keys = try? JSONDecoder().decode([String].self, from: data) {
-            return Self.normalizedKeys(keys)
-        }
-
-        return Self.normalizedKeys(stored.components(separatedBy: .newlines))
+        return stored
     }
 
-    public func saveGeminiAPIKey(_ key: String) throws {
-        try saveGeminiAPIKeys([key])
-    }
-
-    public func saveGeminiAPIKeys(_ keys: [String]) throws {
-        let normalizedKeys = Self.normalizedKeys(keys)
-        let data = try JSONEncoder().encode(normalizedKeys)
+    private func save(data: Data, account: String) throws {
         let query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
             kSecAttrService as String: service,

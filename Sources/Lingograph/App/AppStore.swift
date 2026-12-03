@@ -1,8 +1,19 @@
 import Foundation
 
+private enum SyncSettingsPersistenceError: LocalizedError {
+    case verificationFailed
+
+    var errorDescription: String? {
+        "保存後の同期設定を確認できませんでした。"
+    }
+}
+
 @MainActor
 public final class AppStore: ObservableObject {
     @Published public var courses: [Course]
+    @Published public var decks: [Deck] {
+        didSet { persistUserData() }
+    }
     @Published public var cards: [Card] {
         didSet { persistUserData() }
     }
@@ -15,27 +26,50 @@ public final class AppStore: ObservableObject {
     @Published public var progressByLessonID: [String: LessonProgress] {
         didSet { persistUserData() }
     }
+    @Published public var studyOptions: StudyOptions {
+        didSet {
+            if !isUpdatingStudyOptionsTimestamp, studyOptions.updatedAt == oldValue.updatedAt {
+                isUpdatingStudyOptionsTimestamp = true
+                studyOptions.updatedAt = Date()
+                isUpdatingStudyOptionsTimestamp = false
+            }
+            persistUserData()
+        }
+    }
+    @Published public var syncMetadata: SyncMetadata {
+        didSet { persistUserData() }
+    }
     @Published public var geminiAPIKey: String
     @Published public var geminiAPIKeysText: String
+    @Published public var syncServerURLText: String
+    @Published public var syncAuthTokenText: String
     @Published public var settingsMessage: String?
+    @Published public var syncStatusMessage: String?
+    @Published public var isSyncing = false
 
     private let mockGradingClient: AIGradingClient?
     private let mockChatClient: ChatLookupClient?
     private let apiKeyStore: APIKeyStore
     private let userDataStore: UserDataStore
     private var isInitializing = true
+    private var isUpdatingStudyOptionsTimestamp = false
 
     public let srsService: SRSService
     public let cardFactory: CardFactory
+    public let cardLibraryService: CardLibraryService
+    public let remoteSyncService: RemoteSyncService
     public let progressService: LessonProgressService
     public let ocrGradingService: OCRGradingService
 
     public init(
         courses: [Course] = [],
+        decks: [Deck] = [],
         cards: [Card] = [],
         reviewLogs: [ReviewLog] = [],
         attempts: [Attempt] = [],
         progressByLessonID: [String: LessonProgress] = [:],
+        studyOptions: StudyOptions = StudyOptions(),
+        syncMetadata: SyncMetadata = SyncMetadata(),
         geminiAPIKey: String = "",
         geminiAPIKeys: [String]? = nil,
         gradingClient: AIGradingClient? = nil,
@@ -44,15 +78,22 @@ public final class AppStore: ObservableObject {
         userDataStore: UserDataStore = JSONUserDataStore(),
         srsService: SRSService = SRSService(),
         cardFactory: CardFactory = CardFactory(),
+        cardLibraryService: CardLibraryService = CardLibraryService(),
+        remoteSyncService: RemoteSyncService = RemoteSyncService(),
         progressService: LessonProgressService = LessonProgressService(),
         ocrGradingService: OCRGradingService = OCRGradingService()
     ) {
         self.courses = courses
+        self.decks = decks.isEmpty ? [Deck(name: "Default")] : decks
         self.cards = cards
         self.reviewLogs = reviewLogs
         self.attempts = attempts
         self.progressByLessonID = progressByLessonID
+        self.studyOptions = studyOptions
+        self.syncMetadata = syncMetadata
         self.geminiAPIKey = geminiAPIKey
+        self.syncServerURLText = syncMetadata.serverBaseURLString
+        self.syncAuthTokenText = apiKeyStore.loadSyncAuthToken()
         self.geminiAPIKeysText = (geminiAPIKeys ?? [geminiAPIKey])
             .map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }
             .filter { !$0.isEmpty }
@@ -63,13 +104,27 @@ public final class AppStore: ObservableObject {
         self.userDataStore = userDataStore
         self.srsService = srsService
         self.cardFactory = cardFactory
+        self.cardLibraryService = cardLibraryService
+        self.remoteSyncService = remoteSyncService
         self.progressService = progressService
         self.ocrGradingService = ocrGradingService
         self.isInitializing = false
     }
 
     public var dueCards: [Card] {
-        srsService.dueCards(from: cards)
+        srsService.dueCards(from: cards, reviewLogs: reviewLogs, options: studyOptions, decks: decks)
+    }
+
+    public var defaultDeckID: UUID? {
+        decks.first?.id
+    }
+
+    public var allTags: [String] {
+        cardLibraryService.allTags(in: cards)
+    }
+
+    public var reviewStats: ReviewStats {
+        cardLibraryService.stats(cards: cards, logs: reviewLogs)
     }
 
     public var hasGeminiAPIKey: Bool {
@@ -93,10 +148,13 @@ public final class AppStore: ObservableObject {
 
         return AppStore(
             courses: courses,
+            decks: loadedUserData.decks,
             cards: loadedUserData.cards,
             reviewLogs: loadedUserData.reviewLogs,
             attempts: loadedUserData.attempts,
             progressByLessonID: loadedUserData.progressByLessonID,
+            studyOptions: loadedUserData.studyOptions,
+            syncMetadata: loadedUserData.syncMetadata,
             geminiAPIKey: apiKeyStore.loadGeminiAPIKey(),
             geminiAPIKeys: apiKeyStore.loadGeminiAPIKeys(),
             apiKeyStore: apiKeyStore,
@@ -111,6 +169,31 @@ public final class AppStore: ObservableObject {
             settingsMessage = "\(geminiAPIKeys.count)件のキーを保存しました"
         } catch {
             settingsMessage = "保存に失敗しました: \(error.localizedDescription)"
+        }
+    }
+
+    @discardableResult
+    public func saveSyncSettings() -> Bool {
+        do {
+            let trimmedURL = syncServerURLText.trimmingCharacters(in: .whitespacesAndNewlines)
+            let trimmedToken = syncAuthTokenText.trimmingCharacters(in: .whitespacesAndNewlines)
+            try apiKeyStore.saveSyncAuthToken(trimmedToken)
+            syncMetadata.serverBaseURLString = trimmedURL
+            syncServerURLText = trimmedURL
+            syncAuthTokenText = trimmedToken
+
+            try userDataStore.save(currentPersistedUserData())
+            let persistedData = try userDataStore.load()
+            guard persistedData.syncMetadata.serverBaseURLString == trimmedURL,
+                  persistedData.syncMetadata.isEnabled == syncMetadata.isEnabled,
+                  apiKeyStore.loadSyncAuthToken() == trimmedToken else {
+                throw SyncSettingsPersistenceError.verificationFailed
+            }
+            syncStatusMessage = "同期設定を保存しました"
+            return true
+        } catch {
+            syncStatusMessage = "同期設定の保存に失敗しました: \(error.localizedDescription)"
+            return false
         }
     }
 
@@ -183,12 +266,14 @@ public final class AppStore: ObservableObject {
     public func lookupChat(
         _ text: String,
         preferredLanguage: Language?,
+        targetLanguage: Language? = nil,
         explanationLanguage: ChatExplanationLanguage = .japanese
     ) async throws -> ChatLookupResult {
         if let mockChatClient {
             return try await mockChatClient.lookup(
                 text,
                 preferredLanguage: preferredLanguage,
+                targetLanguage: targetLanguage,
                 explanationLanguage: explanationLanguage
             )
         }
@@ -204,6 +289,7 @@ public final class AppStore: ObservableObject {
                 return try await GeminiAIClient(apiKey: key).lookup(
                     text,
                     preferredLanguage: preferredLanguage,
+                    targetLanguage: targetLanguage,
                     explanationLanguage: explanationLanguage
                 )
             } catch {
@@ -215,16 +301,103 @@ public final class AppStore: ObservableObject {
     }
 
     @discardableResult
-    public func createCards(from drafts: [CardDraft], source: CardSource) -> [Card] {
-        let newCards = cardFactory.makeCards(from: drafts, source: source)
-        cards.append(contentsOf: newCards)
-        return newCards
+    public func createCards(
+        from drafts: [CardDraft],
+        source: CardSource,
+        deckID: UUID? = nil,
+        tags: [String] = []
+    ) -> [Card] {
+        let newCards = cardFactory.makeCards(
+            from: drafts,
+            source: source,
+            deckID: deckID ?? defaultDeckID,
+            tags: tags
+        )
+        return appendUniqueCards(newCards)
+    }
+
+    @discardableResult
+    public func createManualCards(
+        language: Language,
+        front: String,
+        back: String,
+        deckID: UUID? = nil,
+        tags: [String] = [],
+        kind: CardKind = .basic,
+        media: [MediaAttachment] = []
+    ) -> [Card] {
+        let newCards = cardFactory.makeManualCards(
+            language: language,
+            front: front,
+            back: back,
+            deckID: deckID ?? defaultDeckID,
+            tags: tags,
+            kind: kind,
+            media: media
+        )
+        return appendUniqueCards(newCards)
+    }
+
+    @discardableResult
+    public func appendUniqueCards(_ newCards: [Card]) -> [Card] {
+        let unique = newCards.filter { cardFactory.duplicateCards(for: $0, in: cards).isEmpty }
+        cards.append(contentsOf: unique)
+        return unique
+    }
+
+    public func updateCard(_ card: Card) {
+        guard let index = cards.firstIndex(where: { $0.id == card.id }) else { return }
+        var updated = card
+        updated.updatedAt = Date()
+        cards[index] = updated
+    }
+
+    public func createDeck(named name: String, parentID: UUID? = nil) {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty, !decks.contains(where: { $0.name == trimmed }) else { return }
+        decks.append(Deck(name: trimmed, parentID: parentID))
+    }
+
+    public func unknownVocabularyDeckName(for language: Language) -> String {
+        "\(language.displayNameJa) 未知単語"
+    }
+
+    @discardableResult
+    public func unknownVocabularyDeckID(for language: Language) -> UUID {
+        let name = unknownVocabularyDeckName(for: language)
+        if let existing = decks.first(where: { $0.name == name }) {
+            return existing.id
+        }
+        let deck = Deck(name: name)
+        decks.append(deck)
+        return deck.id
+    }
+
+    public func updateDeck(_ deck: Deck) {
+        guard let index = decks.firstIndex(where: { $0.id == deck.id }) else { return }
+        var updated = deck
+        updated.updatedAt = Date()
+        decks[index] = updated
+    }
+
+    public func deckName(for id: UUID?) -> String {
+        guard let id else { return "Default" }
+        return decks.first(where: { $0.id == id })?.name ?? "Default"
+    }
+
+    public func filteredCards(query: CardSearchQuery) -> [Card] {
+        cardLibraryService.filter(cards, query: query)
     }
 
     public func deleteCards(withIDs ids: Set<UUID>) {
         guard !ids.isEmpty else { return }
+        let now = Date()
+        let tombstones = cards
+            .filter { ids.contains($0.id) }
+            .map { SyncTombstone(entityKind: .card, entityID: $0.id.uuidString, deletedAt: now) }
         cards.removeAll { ids.contains($0.id) }
         reviewLogs.removeAll { ids.contains($0.cardID) }
+        appendSyncTombstones(tombstones)
     }
 
     public func deleteCard(_ card: Card) {
@@ -233,25 +406,102 @@ public final class AppStore: ObservableObject {
 
     public func review(card: Card, rating: ReviewRating) {
         guard let index = cards.firstIndex(where: { $0.id == card.id }) else { return }
-        let outcome = srsService.review(card: cards[index], rating: rating)
-        cards[index] = outcome.card
+        let outcome = srsService.review(card: cards[index], rating: rating, options: studyOptions)
+        var updatedCard = outcome.card
+        updatedCard.updatedAt = Date()
+        cards[index] = updatedCard
         reviewLogs.append(outcome.log)
+    }
+
+    public func synchronizeNow() async {
+        guard !isSyncing else { return }
+        isSyncing = true
+        syncStatusMessage = "同期中..."
+        defer { isSyncing = false }
+        do {
+            let localData = currentPersistedUserData()
+            let syncedData = try await remoteSyncService.synchronize(
+                localData,
+                serverBaseURLString: syncMetadata.serverBaseURLString,
+                authToken: apiKeyStore.loadSyncAuthToken()
+            )
+            applySyncedUserData(syncedData)
+            syncStatusMessage = "同期しました"
+        } catch {
+            syncMetadata.lastErrorMessage = error.localizedDescription
+            syncStatusMessage = "同期に失敗しました: \(error.localizedDescription)"
+        }
+    }
+
+    public func synchronizeIfEnabled() async {
+        guard syncMetadata.isEnabled else { return }
+        await synchronizeNow()
+    }
+
+    public func exportCardsJSON() throws -> String {
+        try cardLibraryService.exportCardsJSON(cards)
+    }
+
+    public func importCardsJSON(_ text: String) throws -> Int {
+        appendUniqueCards(try cardLibraryService.importCardsJSON(text)).count
+    }
+
+    public func exportCardsCSV() -> String {
+        cardLibraryService.exportCardsCSV(cards, decks: decks)
+    }
+
+    public func importCardsCSV(_ text: String) -> Int {
+        let imported = cardLibraryService.importCardsCSV(text, defaultDeckID: defaultDeckID)
+        return appendUniqueCards(imported).count
     }
 
     private func persistUserData() {
         guard !isInitializing else { return }
         do {
-            try userDataStore.save(
-                PersistedUserData(
-                    cards: cards,
-                    reviewLogs: reviewLogs,
-                    attempts: attempts,
-                    progressByLessonID: progressByLessonID
-                )
-            )
+            try userDataStore.save(currentPersistedUserData())
         } catch {
             settingsMessage = "学習データの保存に失敗しました: \(error.localizedDescription)"
         }
+    }
+
+    private func currentPersistedUserData() -> PersistedUserData {
+        PersistedUserData(
+            decks: decks,
+            cards: cards,
+            reviewLogs: reviewLogs,
+            attempts: attempts,
+            progressByLessonID: progressByLessonID,
+            studyOptions: studyOptions,
+            syncMetadata: syncMetadata,
+            syncTombstones: (try? userDataStore.load())?.syncTombstones ?? []
+        )
+    }
+
+    private func appendSyncTombstones(_ tombstones: [SyncTombstone]) {
+        guard !tombstones.isEmpty else { return }
+        let existing = (try? userDataStore.load())?.syncTombstones ?? []
+        let merged = Dictionary(grouping: existing + tombstones, by: \.id)
+            .compactMap { $0.value.max { $0.deletedAt < $1.deletedAt } }
+        do {
+            var data = currentPersistedUserData()
+            data.syncTombstones = merged
+            try userDataStore.save(data)
+        } catch {
+            settingsMessage = "削除同期情報の保存に失敗しました: \(error.localizedDescription)"
+        }
+    }
+
+    private func applySyncedUserData(_ data: PersistedUserData) {
+        isInitializing = true
+        decks = data.decks.isEmpty ? decks : data.decks
+        cards = data.cards
+        reviewLogs = data.reviewLogs
+        attempts = data.attempts
+        progressByLessonID = data.progressByLessonID
+        studyOptions = data.studyOptions
+        syncMetadata = data.syncMetadata
+        isInitializing = false
+        persistUserData()
     }
 
     private static func loadBundledCourses(bundle: Bundle) -> [Course] {

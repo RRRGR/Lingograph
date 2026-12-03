@@ -1,21 +1,56 @@
 import Foundation
 
 public struct PersistedUserData: Codable, Equatable, Sendable {
+    public var decks: [Deck]
     public var cards: [Card]
     public var reviewLogs: [ReviewLog]
     public var attempts: [Attempt]
     public var progressByLessonID: [String: LessonProgress]
+    public var studyOptions: StudyOptions
+    public var syncMetadata: SyncMetadata
+    public var syncTombstones: [SyncTombstone]
 
     public init(
+        decks: [Deck] = [],
         cards: [Card] = [],
         reviewLogs: [ReviewLog] = [],
         attempts: [Attempt] = [],
-        progressByLessonID: [String: LessonProgress] = [:]
+        progressByLessonID: [String: LessonProgress] = [:],
+        studyOptions: StudyOptions = StudyOptions(),
+        syncMetadata: SyncMetadata = SyncMetadata(),
+        syncTombstones: [SyncTombstone] = []
     ) {
+        self.decks = decks
         self.cards = cards
         self.reviewLogs = reviewLogs
         self.attempts = attempts
         self.progressByLessonID = progressByLessonID
+        self.studyOptions = studyOptions
+        self.syncMetadata = syncMetadata
+        self.syncTombstones = syncTombstones
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case decks
+        case cards
+        case reviewLogs
+        case attempts
+        case progressByLessonID = "progressByLessonId"
+        case studyOptions
+        case syncMetadata
+        case syncTombstones
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.decks = try container.decodeIfPresent([Deck].self, forKey: .decks) ?? []
+        self.cards = try container.decodeIfPresent([Card].self, forKey: .cards) ?? []
+        self.reviewLogs = try container.decodeIfPresent([ReviewLog].self, forKey: .reviewLogs) ?? []
+        self.attempts = try container.decodeIfPresent([Attempt].self, forKey: .attempts) ?? []
+        self.progressByLessonID = try container.decodeIfPresent([String: LessonProgress].self, forKey: .progressByLessonID) ?? [:]
+        self.studyOptions = try container.decodeIfPresent(StudyOptions.self, forKey: .studyOptions) ?? StudyOptions()
+        self.syncMetadata = try container.decodeIfPresent(SyncMetadata.self, forKey: .syncMetadata) ?? SyncMetadata()
+        self.syncTombstones = try container.decodeIfPresent([SyncTombstone].self, forKey: .syncTombstones) ?? []
     }
 }
 

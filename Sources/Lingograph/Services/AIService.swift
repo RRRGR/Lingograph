@@ -9,7 +9,12 @@ public protocol AIGradingClient: Sendable {
 }
 
 public protocol ChatLookupClient: Sendable {
-    func lookup(_ text: String, preferredLanguage: Language?, explanationLanguage: ChatExplanationLanguage) async throws -> ChatLookupResult
+    func lookup(
+        _ text: String,
+        preferredLanguage: Language?,
+        targetLanguage: Language?,
+        explanationLanguage: ChatExplanationLanguage
+    ) async throws -> ChatLookupResult
 }
 
 public enum GeminiClientError: Error, Equatable {
@@ -35,6 +40,13 @@ extension GeminiClientError: LocalizedError {
 }
 
 public struct GeminiAIClient: AIGradingClient, ChatLookupClient {
+    static let chatModelIDs = [
+        "gemini-3.5-flash",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite"
+    ]
+
     private let apiKey: String?
     private let urlSession: URLSessionProtocol
     private let decoder: JSONDecoder
@@ -91,30 +103,74 @@ public struct GeminiAIClient: AIGradingClient, ChatLookupClient {
     public func lookup(
         _ text: String,
         preferredLanguage: Language?,
+        targetLanguage: Language? = nil,
         explanationLanguage: ChatExplanationLanguage = .japanese
     ) async throws -> ChatLookupResult {
-        let prompt = """
+        let prompt = Self.chatPrompt(
+            text: text,
+            inputLanguage: preferredLanguage,
+            targetLanguage: targetLanguage,
+            explanationLanguage: explanationLanguage
+        )
+        var lastError: Error?
+        for modelID in Self.chatModelIDs {
+            do {
+                try Task.checkCancellation()
+                let data = try await requestGemini(
+                    prompt: prompt,
+                    imageData: nil,
+                    responseSchema: Self.chatResponseSchema(targetLanguage: targetLanguage),
+                    modelID: modelID
+                )
+                do {
+                    return try decoder.decode(ChatLookupResult.self, from: data)
+                } catch {
+                    throw GeminiClientError.decodingFailed(error.localizedDescription)
+                }
+            } catch is CancellationError {
+                throw CancellationError()
+            } catch {
+                lastError = error
+            }
+        }
+
+        throw lastError ?? GeminiClientError.invalidResponse("利用可能なChatモデルがありません。")
+    }
+
+    static func chatPrompt(
+        text: String,
+        inputLanguage: Language?,
+        targetLanguage: Language?,
+        explanationLanguage: ChatExplanationLanguage
+    ) -> String {
+        """
         Explain this word or sentence for a language learner.
         Return only JSON with keys:
         input, explanation_language, meaning, translation, example, example_translation, nuance, detected_language, card_candidates.
-        Preferred language: \(preferredLanguage?.rawValue ?? "auto")
-        Explanation language: \(explanationLanguage.promptDescription(preferredLanguage: preferredLanguage))
-        Write meaning, translation, example_translation, nuance, and card candidate backs in the explanation language.
+        Input language: \(inputLanguage?.rawValue ?? "auto")
+        Target translation language: \(targetLanguage?.rawValue ?? "auto")
+        Explanation language: \(explanationLanguage.promptDescription(preferredLanguage: inputLanguage))
+        Write meaning, example_translation, and nuance in the explanation language.
         Set explanation_language exactly to "\(explanationLanguage.rawValue)".
+        If a target translation language is specified, write translation and example in exactly that target language. For every card candidate, put the original input expression on the front and the translated target-language expression on the back, then set the card language to the target language.
+        If the target translation language is cantonese, use Traditional Chinese and include accurate Jyutping with tone numbers for every Cantonese expression in translation, example, meaning, nuance, and every card candidate back. Format card backs as the Cantonese expression followed by its Jyutping on a new line. Do not put the Cantonese answer on the card front unless the original input itself is Cantonese. Use Jyutping, never Mandarin Pinyin.
+        Keep detected_language as the actual input language, not the target translation language.
+        If the input language is japanese, treat the input as "I want to say this in another language".
+        For Japanese input with an automatic target, set detected_language to "japanese", explain natural ways to say it in the learner target languages (cantonese, german, korean, swedish), and create card_candidates for the useful target-language expressions rather than Japanese cards.
+        For non-Japanese input with an automatic target, explain the input itself and create card_candidates in the detected input language.
         Input: \(text)
         """
-        let data = try await requestGemini(prompt: prompt, imageData: nil, responseSchema: Self.chatResponseSchema)
-        do {
-            return try decoder.decode(ChatLookupResult.self, from: data)
-        } catch {
-            throw GeminiClientError.decodingFailed(error.localizedDescription)
-        }
     }
 
-    private func requestGemini(prompt: String, imageData: Data?, responseSchema: [String: Any]) async throws -> Data {
+    private func requestGemini(
+        prompt: String,
+        imageData: Data?,
+        responseSchema: [String: Any],
+        modelID: String = "gemini-2.5-flash"
+    ) async throws -> Data {
         guard let apiKey, !apiKey.isEmpty else { throw GeminiClientError.missingAPIKey }
         guard let escapedKey = apiKey.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
-              let url = URL(string: "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=\(escapedKey)") else {
+              let url = URL(string: "https://generativelanguage.googleapis.com/v1beta/models/\(modelID):generateContent?key=\(escapedKey)") else {
             throw GeminiClientError.invalidURL
         }
 
@@ -228,15 +284,21 @@ public struct GeminiAIClient: AIGradingClient, ChatLookupClient {
         ]
     }
 
-    private static var chatResponseSchema: [String: Any] {
-        [
+    private static func chatResponseSchema(targetLanguage: Language?) -> [String: Any] {
+        let requiresJyutping = targetLanguage == .cantonese
+        let translationDescription = requiresJyutping
+            ? "Traditional Chinese Cantonese translation with accurate Jyutping tone numbers."
+            : "Translation in the requested target language."
+        let cardLanguageValues = targetLanguage.map { [$0.rawValue] } ?? Language.allCases.map(\.rawValue)
+
+        return [
             "type": "object",
             "properties": [
                 "input": ["type": "string"],
                 "explanation_language": ["type": "string", "enum": ChatExplanationLanguage.allCases.map(\.rawValue)],
                 "meaning": ["type": "string"],
-                "translation": ["type": "string"],
-                "example": ["type": "string"],
+                "translation": ["type": "string", "description": translationDescription],
+                "example": ["type": "string", "description": translationDescription],
                 "example_translation": ["type": "string"],
                 "nuance": ["type": "string"],
                 "detected_language": ["type": "string", "enum": Language.allCases.map(\.rawValue)],
@@ -245,9 +307,21 @@ public struct GeminiAIClient: AIGradingClient, ChatLookupClient {
                     "items": [
                         "type": "object",
                         "properties": [
-                            "front": ["type": "string"],
-                            "back": ["type": "string"],
-                            "language": ["type": "string", "enum": Language.allCases.map(\.rawValue)]
+                            "front": [
+                                "type": "string",
+                                "description": targetLanguage == nil
+                                    ? "Question or prompt side of the study card."
+                                    : "The original input expression, used as the question side of the translation card."
+                            ],
+                            "back": [
+                                "type": "string",
+                                "description": requiresJyutping
+                                    ? "Traditional Chinese Cantonese translation followed by accurate Jyutping with tone numbers on a new line."
+                                    : targetLanguage == nil
+                                        ? "Answer or explanation side of the study card."
+                                        : "Translated expression in the requested target language."
+                            ],
+                            "language": ["type": "string", "enum": cardLanguageValues]
                         ],
                         "required": ["front", "back", "language"]
                     ]
@@ -296,6 +370,7 @@ public struct MockAIClient: AIGradingClient, ChatLookupClient {
     public func lookup(
         _ text: String,
         preferredLanguage: Language?,
+        targetLanguage: Language? = nil,
         explanationLanguage: ChatExplanationLanguage = .japanese
     ) async throws -> ChatLookupResult {
         chatResult

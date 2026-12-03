@@ -118,6 +118,8 @@ public struct OCRGradingService: Sendable {
             ["sv-SE", "en-US"]
         case .english:
             ["en-US"]
+        case .japanese:
+            ["ja-JP", "en-US"]
         }
     }
 

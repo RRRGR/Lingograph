@@ -115,6 +115,55 @@ final class AIParsingTests: XCTestCase {
         XCTAssertEqual(result.nuance, "気軽です。")
     }
 
+    func testChatPromptSeparatesInputTargetAndExplanationLanguages() {
+        let prompt = GeminiAIClient.chatPrompt(
+            text: "今日は時間ありますか？",
+            inputLanguage: .japanese,
+            targetLanguage: .english,
+            explanationLanguage: .japanese
+        )
+
+        XCTAssertTrue(prompt.contains("Input language: japanese"))
+        XCTAssertTrue(prompt.contains("Target translation language: english"))
+        XCTAssertTrue(prompt.contains("Explanation language: Japanese"))
+        XCTAssertTrue(prompt.contains("put the original input expression on the front"))
+        XCTAssertTrue(prompt.contains("translated target-language expression on the back"))
+        XCTAssertTrue(prompt.contains("Input: 今日は時間ありますか？"))
+    }
+
+    func testCantoneseTargetPromptRequiresJyutpingInExplanationAndCards() {
+        let prompt = GeminiAIClient.chatPrompt(
+            text: "今日は時間ありますか？",
+            inputLanguage: .japanese,
+            targetLanguage: .cantonese,
+            explanationLanguage: .japanese
+        )
+
+        XCTAssertTrue(prompt.contains("Target translation language: cantonese"))
+        XCTAssertTrue(prompt.contains("use Traditional Chinese"))
+        XCTAssertTrue(prompt.contains("Jyutping with tone numbers"))
+        XCTAssertTrue(prompt.contains("every card candidate back"))
+        XCTAssertTrue(prompt.contains("Format card backs as the Cantonese expression followed by its Jyutping"))
+        XCTAssertTrue(prompt.contains("Do not put the Cantonese answer on the card front"))
+        XCTAssertTrue(prompt.contains("never Mandarin Pinyin"))
+    }
+
+    func testChatModelsAreTriedInRequestedFallbackOrder() async throws {
+        let session = ChatFallbackURLSession()
+        let client = GeminiAIClient(apiKey: "test-key", urlSession: session)
+
+        let result = try await client.lookup(
+            "Hej",
+            preferredLanguage: .swedish,
+            targetLanguage: nil,
+            explanationLanguage: .japanese
+        )
+
+        XCTAssertEqual(result.input, "Hej")
+        let requestedModelIDs = await session.requestedModelIDs
+        XCTAssertEqual(requestedModelIDs, GeminiAIClient.chatModelIDs)
+    }
+
     func testOCRLocalGradingMatchesAcceptableAnswer() async throws {
         let exercise = Exercise(
             id: "ex",
@@ -139,4 +188,36 @@ final class AIParsingTests: XCTestCase {
         XCTAssertEqual(result.score, 1)
         XCTAssertEqual(result.recognizedText, "nei5 hou2")
     }
+}
+
+private actor ChatFallbackURLSession: URLSessionProtocol {
+    private(set) var requestedModelIDs: [String] = []
+
+    func data(for request: URLRequest) async throws -> (Data, URLResponse) {
+        let modelID = request.url?
+            .pathComponents
+            .first(where: { $0.hasPrefix("gemini-") })?
+            .replacingOccurrences(of: ":generateContent", with: "") ?? ""
+        requestedModelIDs.append(modelID)
+
+        let statusCode = requestedModelIDs.count == GeminiAIClient.chatModelIDs.count ? 200 : 503
+        let body = statusCode == 200 ? Self.successResponse : Data("temporarily unavailable".utf8)
+        let response = HTTPURLResponse(
+            url: request.url!,
+            statusCode: statusCode,
+            httpVersion: nil,
+            headerFields: nil
+        )!
+        return (body, response)
+    }
+
+    private static let successResponse: Data = {
+        let chatJSON = #"{"input":"Hej","explanation_language":"japanese","meaning":"あいさつ","translation":"こんにちは","example":"Hej!","example_translation":"こんにちは。","nuance":"気軽です。","detected_language":"swedish","card_candidates":[]}"#
+        let envelope = [
+            "candidates": [[
+                "content": ["parts": [["text": chatJSON]]]
+            ]]
+        ]
+        return try! JSONSerialization.data(withJSONObject: envelope)
+    }()
 }

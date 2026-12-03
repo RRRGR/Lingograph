@@ -64,6 +64,21 @@ final class CardAndSRSTests: XCTestCase {
     }
 
     @MainActor
+    func testChatCardsCanDefaultToDetectedLanguageUnknownVocabularyDeck() {
+        let store = AppStore()
+        let deckID = store.unknownVocabularyDeckID(for: .swedish)
+        let cards = store.createCards(
+            from: [CardDraft(front: "Hej", back: "こんにちは", language: .swedish)],
+            source: .chat(query: "Hej"),
+            deckID: deckID
+        )
+
+        XCTAssertEqual(store.deckName(for: deckID), "スウェーデン語 未知単語")
+        XCTAssertEqual(cards.first?.deckID, deckID)
+        XCTAssertEqual(store.unknownVocabularyDeckID(for: .swedish), deckID)
+    }
+
+    @MainActor
     func testAppStoreDeleteCardRemovesCardAndReviewLogs() throws {
         let userDataStore = RecordingUserDataStore()
         let firstCard = Card(language: .english, front: "take off", back: "離陸する", source: .manual)
@@ -147,6 +162,162 @@ final class CardAndSRSTests: XCTestCase {
 
         XCTAssertGreaterThan(outcome.card.intervalDays, card.intervalDays)
         XCTAssertGreaterThan(outcome.card.easeFactor, card.easeFactor)
+    }
+
+    func testManualReverseCardCreatesTwoDirectionsWithTagsAndDeck() {
+        let deckID = UUID()
+        let cards = CardFactory().makeManualCards(
+            language: .german,
+            front: "Hallo",
+            back: "こんにちは",
+            deckID: deckID,
+            tags: ["greeting, A0"],
+            kind: .reverse
+        )
+
+        XCTAssertEqual(cards.count, 2)
+        XCTAssertEqual(cards.map(\.front), ["Hallo", "こんにちは"])
+        XCTAssertEqual(cards.map(\.deckID), [deckID, deckID])
+        XCTAssertEqual(cards[0].tags, ["greeting", "a0"])
+        XCTAssertEqual(cards[1].kind, .reverse)
+    }
+
+    func testManualClozeCardExpandsClozePrompt() {
+        let cards = CardFactory().makeManualCards(
+            language: .swedish,
+            front: "Jag {{c1::heter}} Sara.",
+            back: "I am called Sara.",
+            deckID: nil,
+            tags: [],
+            kind: .cloze
+        )
+
+        XCTAssertEqual(cards.count, 1)
+        XCTAssertEqual(cards[0].front, "Jag [...] Sara.")
+        XCTAssertTrue(cards[0].back.contains("heter"))
+        XCTAssertEqual(cards[0].kind, .cloze)
+    }
+
+    @MainActor
+    func testAppStoreSkipsDuplicateCards() {
+        let store = AppStore()
+
+        let first = store.createManualCards(
+            language: .english,
+            front: "take off",
+            back: "離陸する",
+            kind: .basic
+        )
+        let second = store.createManualCards(
+            language: .english,
+            front: " take off ",
+            back: "離陸する",
+            kind: .basic
+        )
+
+        XCTAssertEqual(first.count, 1)
+        XCTAssertEqual(second.count, 0)
+        XCTAssertEqual(store.cards.count, 1)
+    }
+
+    func testDueCardsRespectDailyLimitsAndSortByDueDate() {
+        let now = Date(timeIntervalSince1970: 10_000)
+        let olderDue = now.addingTimeInterval(-200)
+        let newerDue = now.addingTimeInterval(-100)
+        let cards = [
+            Card(language: .english, front: "b", back: "B", source: .manual, dueAt: newerDue),
+            Card(language: .english, front: "a", back: "A", source: .manual, dueAt: olderDue),
+            Card(language: .english, front: "c", back: "C", source: .manual, dueAt: now)
+        ]
+
+        let due = SRSService().dueCards(
+            from: cards,
+            reviewLogs: [],
+            options: StudyOptions(dailyNewLimit: 2, dailyReviewLimit: 10),
+            at: now
+        )
+
+        XCTAssertEqual(due.map(\.front), ["a", "b"])
+    }
+
+    func testDueCardsRespectDeckDailyLimits() {
+        let deck = Deck(name: "Small", dailyNewLimit: 1, dailyReviewLimit: 1)
+        let cards = [
+            Card(deckID: deck.id, language: .english, front: "a", back: "A", source: .manual),
+            Card(deckID: deck.id, language: .english, front: "b", back: "B", source: .manual)
+        ]
+
+        let due = SRSService().dueCards(
+            from: cards,
+            reviewLogs: [],
+            options: StudyOptions(dailyNewLimit: 20, dailyReviewLimit: 100),
+            decks: [deck]
+        )
+
+        XCTAssertEqual(due.count, 1)
+    }
+
+    func testCardLibraryFiltersSortsAndReportsStats() {
+        let deckID = UUID()
+        let reviewed = Card(
+            deckID: deckID,
+            language: .german,
+            front: "Hallo",
+            back: "こんにちは",
+            source: .manual,
+            tags: ["greeting"],
+            intervalDays: 2,
+            state: .review
+        )
+        let newCard = Card(
+            language: .swedish,
+            front: "Hej",
+            back: "こんにちは",
+            source: .manual,
+            tags: ["greeting"],
+            state: .new
+        )
+        let service = CardLibraryService()
+
+        let filtered = service.filter([newCard, reviewed], query: CardSearchQuery(text: "hall", deckID: deckID))
+        let stats = service.stats(
+            cards: [reviewed, newCard],
+            logs: [
+                ReviewLog(
+                    cardID: reviewed.id,
+                    rating: .good,
+                    reviewedAt: Date(),
+                    previousIntervalDays: 1,
+                    newIntervalDays: 2,
+                    nextReviewAt: Date()
+                )
+            ]
+        )
+
+        XCTAssertEqual(filtered, [reviewed])
+        XCTAssertEqual(stats.totalCards, 2)
+        XCTAssertEqual(stats.newCards, 1)
+        XCTAssertEqual(stats.correctRate, 1)
+    }
+
+    func testCSVImportExportRoundTripsBasicCards() {
+        let deck = Deck(name: "German")
+        let card = Card(
+            deckID: deck.id,
+            language: .german,
+            front: "Hallo",
+            back: "こんにちは",
+            source: .manual,
+            tags: ["greeting"]
+        )
+        let service = CardLibraryService()
+
+        let csv = service.exportCardsCSV([card], decks: [deck])
+        let imported = service.importCardsCSV(csv, defaultDeckID: deck.id, defaultLanguage: .german)
+
+        XCTAssertEqual(imported.count, 1)
+        XCTAssertEqual(imported[0].front, "Hallo")
+        XCTAssertEqual(imported[0].tags, ["greeting"])
     }
 }
 

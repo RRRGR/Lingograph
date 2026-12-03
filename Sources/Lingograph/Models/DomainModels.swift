@@ -6,6 +6,7 @@ public enum Language: String, CaseIterable, Codable, Identifiable, Sendable {
     case korean
     case swedish
     case english
+    case japanese
 
     public var id: String { rawValue }
 
@@ -16,6 +17,7 @@ public enum Language: String, CaseIterable, Codable, Identifiable, Sendable {
         case .korean: "韓国語"
         case .swedish: "スウェーデン語"
         case .english: "英語"
+        case .japanese: "日本語"
         }
     }
 
@@ -272,40 +274,236 @@ public struct VocabularyItem: Identifiable, Codable, Equatable, Sendable {
     }
 }
 
+public struct Deck: Identifiable, Codable, Equatable, Sendable {
+    public var id: UUID
+    public var name: String
+    public var parentID: UUID?
+    public var dailyNewLimit: Int
+    public var dailyReviewLimit: Int
+    public var createdAt: Date
+    public var updatedAt: Date
+    public var deletedAt: Date?
+
+    public init(
+        id: UUID = UUID(),
+        name: String,
+        parentID: UUID? = nil,
+        dailyNewLimit: Int = 20,
+        dailyReviewLimit: Int = 100,
+        createdAt: Date = Date(),
+        updatedAt: Date = Date(),
+        deletedAt: Date? = nil
+    ) {
+        self.id = id
+        self.name = name
+        self.parentID = parentID
+        self.dailyNewLimit = dailyNewLimit
+        self.dailyReviewLimit = dailyReviewLimit
+        self.createdAt = createdAt
+        self.updatedAt = updatedAt
+        self.deletedAt = deletedAt
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case name
+        case parentID = "parentId"
+        case dailyNewLimit
+        case dailyReviewLimit
+        case createdAt
+        case updatedAt
+        case deletedAt
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.id = try container.decode(UUID.self, forKey: .id)
+        self.name = try container.decode(String.self, forKey: .name)
+        self.parentID = try container.decodeIfPresent(UUID.self, forKey: .parentID)
+        self.dailyNewLimit = try container.decodeIfPresent(Int.self, forKey: .dailyNewLimit) ?? 20
+        self.dailyReviewLimit = try container.decodeIfPresent(Int.self, forKey: .dailyReviewLimit) ?? 100
+        self.createdAt = try container.decodeIfPresent(Date.self, forKey: .createdAt) ?? Date()
+        self.updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt) ?? self.createdAt
+        self.deletedAt = try container.decodeIfPresent(Date.self, forKey: .deletedAt)
+    }
+}
+
+public enum CardKind: String, CaseIterable, Codable, Identifiable, Sendable {
+    case basic
+    case reverse
+    case cloze
+
+    public var id: String { rawValue }
+
+    public var titleJa: String {
+        switch self {
+        case .basic: "基本"
+        case .reverse: "リバース"
+        case .cloze: "穴埋め"
+        }
+    }
+}
+
+public enum CardStudyState: String, Codable, CaseIterable, Identifiable, Sendable {
+    case new
+    case learning
+    case review
+    case relearning
+
+    public var id: String { rawValue }
+
+    public var titleJa: String {
+        switch self {
+        case .new: "新規"
+        case .learning: "学習中"
+        case .review: "復習"
+        case .relearning: "再学習"
+        }
+    }
+}
+
+public struct MediaAttachment: Identifiable, Codable, Equatable, Sendable {
+    public var id: UUID
+    public var fileName: String
+    public var kind: MediaKind
+
+    public init(id: UUID = UUID(), fileName: String, kind: MediaKind) {
+        self.id = id
+        self.fileName = fileName
+        self.kind = kind
+    }
+}
+
+public enum MediaKind: String, Codable, CaseIterable, Identifiable, Sendable {
+    case audio
+    case image
+
+    public var id: String { rawValue }
+}
+
+public struct Note: Identifiable, Codable, Equatable, Sendable {
+    public var id: UUID
+    public var language: Language
+    public var fields: [String: String]
+    public var tags: [String]
+    public var createdAt: Date
+
+    public init(
+        id: UUID = UUID(),
+        language: Language,
+        fields: [String: String],
+        tags: [String] = [],
+        createdAt: Date = Date()
+    ) {
+        self.id = id
+        self.language = language
+        self.fields = fields
+        self.tags = tags
+        self.createdAt = createdAt
+    }
+}
+
 public struct Card: Identifiable, Codable, Equatable, Sendable {
     public var id: UUID
+    public var noteID: UUID?
+    public var deckID: UUID?
     public var language: Language
     public var front: String
     public var back: String
     public var source: CardSource
+    public var kind: CardKind
+    public var tags: [String]
+    public var media: [MediaAttachment]
     public var createdAt: Date
     public var intervalDays: Int
     public var easeFactor: Double
     public var dueAt: Date
     public var lapses: Int
+    public var state: CardStudyState
+    public var updatedAt: Date
+    public var deletedAt: Date?
 
     public init(
         id: UUID = UUID(),
+        noteID: UUID? = nil,
+        deckID: UUID? = nil,
         language: Language,
         front: String,
         back: String,
         source: CardSource,
+        kind: CardKind = .basic,
+        tags: [String] = [],
+        media: [MediaAttachment] = [],
         createdAt: Date = Date(),
         intervalDays: Int = 0,
         easeFactor: Double = 2.5,
         dueAt: Date = Date(),
-        lapses: Int = 0
+        lapses: Int = 0,
+        state: CardStudyState = .new,
+        updatedAt: Date = Date(),
+        deletedAt: Date? = nil
     ) {
         self.id = id
+        self.noteID = noteID
+        self.deckID = deckID
         self.language = language
         self.front = front
         self.back = back
         self.source = source
+        self.kind = kind
+        self.tags = tags
+        self.media = media
         self.createdAt = createdAt
         self.intervalDays = intervalDays
         self.easeFactor = easeFactor
         self.dueAt = dueAt
         self.lapses = lapses
+        self.state = state
+        self.updatedAt = updatedAt
+        self.deletedAt = deletedAt
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case noteID = "noteId"
+        case deckID = "deckId"
+        case language
+        case front
+        case back
+        case source
+        case kind
+        case tags
+        case media
+        case createdAt
+        case intervalDays
+        case easeFactor
+        case dueAt
+        case lapses
+        case state
+        case updatedAt
+        case deletedAt
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.id = try container.decode(UUID.self, forKey: .id)
+        self.noteID = try container.decodeIfPresent(UUID.self, forKey: .noteID)
+        self.deckID = try container.decodeIfPresent(UUID.self, forKey: .deckID)
+        self.language = try container.decode(Language.self, forKey: .language)
+        self.front = try container.decode(String.self, forKey: .front)
+        self.back = try container.decode(String.self, forKey: .back)
+        self.source = try container.decode(CardSource.self, forKey: .source)
+        self.kind = try container.decodeIfPresent(CardKind.self, forKey: .kind) ?? .basic
+        self.tags = try container.decodeIfPresent([String].self, forKey: .tags) ?? []
+        self.media = try container.decodeIfPresent([MediaAttachment].self, forKey: .media) ?? []
+        self.createdAt = try container.decode(Date.self, forKey: .createdAt)
+        self.intervalDays = try container.decode(Int.self, forKey: .intervalDays)
+        self.easeFactor = try container.decode(Double.self, forKey: .easeFactor)
+        self.dueAt = try container.decode(Date.self, forKey: .dueAt)
+        self.lapses = try container.decodeIfPresent(Int.self, forKey: .lapses) ?? 0
+        self.state = try container.decodeIfPresent(CardStudyState.self, forKey: .state) ?? (intervalDays == 0 ? .new : .review)
+        self.updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt) ?? self.createdAt
+        self.deletedAt = try container.decodeIfPresent(Date.self, forKey: .deletedAt)
     }
 }
 
@@ -314,6 +512,67 @@ public enum CardSource: Codable, Equatable, Sendable {
     case mistake(attemptID: UUID)
     case chat(query: String)
     case manual
+
+    private enum CodingKeys: String, CodingKey {
+        case lesson
+        case mistake
+        case chat
+        case manual
+    }
+
+    private enum LessonCodingKeys: String, CodingKey {
+        case lessonID = "lessonId"
+        case exerciseID = "exerciseId"
+    }
+
+    private enum MistakeCodingKeys: String, CodingKey {
+        case attemptID = "attemptId"
+    }
+
+    private enum ChatCodingKeys: String, CodingKey {
+        case query
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        if container.contains(.lesson) {
+            let values = try container.nestedContainer(keyedBy: LessonCodingKeys.self, forKey: .lesson)
+            self = .lesson(
+                lessonID: try values.decode(String.self, forKey: .lessonID),
+                exerciseID: try values.decodeIfPresent(String.self, forKey: .exerciseID)
+            )
+        } else if container.contains(.mistake) {
+            let values = try container.nestedContainer(keyedBy: MistakeCodingKeys.self, forKey: .mistake)
+            self = .mistake(attemptID: try values.decode(UUID.self, forKey: .attemptID))
+        } else if container.contains(.chat) {
+            let values = try container.nestedContainer(keyedBy: ChatCodingKeys.self, forKey: .chat)
+            self = .chat(query: try values.decode(String.self, forKey: .query))
+        } else if container.contains(.manual) {
+            self = .manual
+        } else {
+            throw DecodingError.dataCorrupted(
+                .init(codingPath: decoder.codingPath, debugDescription: "Unknown card source")
+            )
+        }
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        var container = encoder.container(keyedBy: CodingKeys.self)
+        switch self {
+        case .lesson(let lessonID, let exerciseID):
+            var values = container.nestedContainer(keyedBy: LessonCodingKeys.self, forKey: .lesson)
+            try values.encode(lessonID, forKey: .lessonID)
+            try values.encodeIfPresent(exerciseID, forKey: .exerciseID)
+        case .mistake(let attemptID):
+            var values = container.nestedContainer(keyedBy: MistakeCodingKeys.self, forKey: .mistake)
+            try values.encode(attemptID, forKey: .attemptID)
+        case .chat(let query):
+            var values = container.nestedContainer(keyedBy: ChatCodingKeys.self, forKey: .chat)
+            try values.encode(query, forKey: .query)
+        case .manual:
+            try container.encode([String: String](), forKey: .manual)
+        }
+    }
 }
 
 public struct Attempt: Identifiable, Codable, Equatable, Sendable {
@@ -324,6 +583,8 @@ public struct Attempt: Identifiable, Codable, Equatable, Sendable {
     public var submittedAnswer: String
     public var gradingResult: GradingResult
     public var createdAt: Date
+    public var updatedAt: Date
+    public var deletedAt: Date?
 
     public init(
         id: UUID = UUID(),
@@ -332,7 +593,9 @@ public struct Attempt: Identifiable, Codable, Equatable, Sendable {
         inputMode: AnswerInputMode,
         submittedAnswer: String,
         gradingResult: GradingResult,
-        createdAt: Date = Date()
+        createdAt: Date = Date(),
+        updatedAt: Date = Date(),
+        deletedAt: Date? = nil
     ) {
         self.id = id
         self.lessonID = lessonID
@@ -341,6 +604,33 @@ public struct Attempt: Identifiable, Codable, Equatable, Sendable {
         self.submittedAnswer = submittedAnswer
         self.gradingResult = gradingResult
         self.createdAt = createdAt
+        self.updatedAt = updatedAt
+        self.deletedAt = deletedAt
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case lessonID = "lessonId"
+        case exerciseID = "exerciseId"
+        case inputMode
+        case submittedAnswer
+        case gradingResult
+        case createdAt
+        case updatedAt
+        case deletedAt
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.id = try container.decode(UUID.self, forKey: .id)
+        self.lessonID = try container.decode(String.self, forKey: .lessonID)
+        self.exerciseID = try container.decode(String.self, forKey: .exerciseID)
+        self.inputMode = try container.decode(AnswerInputMode.self, forKey: .inputMode)
+        self.submittedAnswer = try container.decode(String.self, forKey: .submittedAnswer)
+        self.gradingResult = try container.decode(GradingResult.self, forKey: .gradingResult)
+        self.createdAt = try container.decodeIfPresent(Date.self, forKey: .createdAt) ?? Date()
+        self.updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt) ?? self.createdAt
+        self.deletedAt = try container.decodeIfPresent(Date.self, forKey: .deletedAt)
     }
 }
 
@@ -378,5 +668,181 @@ public struct ReviewLog: Identifiable, Codable, Equatable, Sendable {
         self.previousIntervalDays = previousIntervalDays
         self.newIntervalDays = newIntervalDays
         self.nextReviewAt = nextReviewAt
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case cardID = "cardId"
+        case rating
+        case reviewedAt
+        case previousIntervalDays
+        case newIntervalDays
+        case nextReviewAt
+    }
+}
+
+public struct StudyOptions: Codable, Equatable, Sendable {
+    public var dailyNewLimit: Int
+    public var dailyReviewLimit: Int
+    public var learningAgainMinutes: Int
+    public var relearningAgainMinutes: Int
+    public var updatedAt: Date
+
+    public init(
+        dailyNewLimit: Int = 20,
+        dailyReviewLimit: Int = 100,
+        learningAgainMinutes: Int = 10,
+        relearningAgainMinutes: Int = 10,
+        updatedAt: Date = Date()
+    ) {
+        self.dailyNewLimit = dailyNewLimit
+        self.dailyReviewLimit = dailyReviewLimit
+        self.learningAgainMinutes = learningAgainMinutes
+        self.relearningAgainMinutes = relearningAgainMinutes
+        self.updatedAt = updatedAt
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case dailyNewLimit
+        case dailyReviewLimit
+        case learningAgainMinutes
+        case relearningAgainMinutes
+        case updatedAt
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.dailyNewLimit = try container.decodeIfPresent(Int.self, forKey: .dailyNewLimit) ?? 20
+        self.dailyReviewLimit = try container.decodeIfPresent(Int.self, forKey: .dailyReviewLimit) ?? 100
+        self.learningAgainMinutes = try container.decodeIfPresent(Int.self, forKey: .learningAgainMinutes) ?? 10
+        self.relearningAgainMinutes = try container.decodeIfPresent(Int.self, forKey: .relearningAgainMinutes) ?? 10
+        self.updatedAt = try container.decodeIfPresent(Date.self, forKey: .updatedAt) ?? Date()
+    }
+}
+
+public enum SyncEntityKind: String, Codable, CaseIterable, Sendable {
+    case deck
+    case card
+    case reviewLog
+    case attempt
+    case lessonProgress
+    case studyOptions
+}
+
+public struct SyncTombstone: Identifiable, Codable, Equatable, Sendable {
+    public var id: String
+    public var entityKind: SyncEntityKind
+    public var entityID: String
+    public var deletedAt: Date
+
+    public init(entityKind: SyncEntityKind, entityID: String, deletedAt: Date = Date()) {
+        self.entityKind = entityKind
+        self.entityID = entityID
+        self.deletedAt = deletedAt
+        self.id = "\(entityKind.rawValue):\(entityID)"
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case id
+        case entityKind
+        case entityID = "entityId"
+        case deletedAt
+    }
+}
+
+public struct SyncMetadata: Codable, Equatable, Sendable {
+    public var isEnabled: Bool
+    public var deviceID: UUID
+    public var serverBaseURLString: String
+    public var lastSyncedAt: Date?
+    public var lastErrorMessage: String?
+
+    public init(
+        isEnabled: Bool = false,
+        deviceID: UUID = UUID(),
+        serverBaseURLString: String = "",
+        lastSyncedAt: Date? = nil,
+        lastErrorMessage: String? = nil
+    ) {
+        self.isEnabled = isEnabled
+        self.deviceID = deviceID
+        self.serverBaseURLString = serverBaseURLString
+        self.lastSyncedAt = lastSyncedAt
+        self.lastErrorMessage = lastErrorMessage
+    }
+
+    private enum CodingKeys: String, CodingKey {
+        case isEnabled
+        case deviceID = "deviceId"
+        case serverBaseURLString = "serverBaseUrlString"
+        case lastSyncedAt
+        case lastErrorMessage
+    }
+
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        self.isEnabled = try container.decodeIfPresent(Bool.self, forKey: .isEnabled) ?? false
+        self.deviceID = try container.decodeIfPresent(UUID.self, forKey: .deviceID) ?? UUID()
+        self.serverBaseURLString = try container.decodeIfPresent(String.self, forKey: .serverBaseURLString) ?? ""
+        self.lastSyncedAt = try container.decodeIfPresent(Date.self, forKey: .lastSyncedAt)
+        self.lastErrorMessage = try container.decodeIfPresent(String.self, forKey: .lastErrorMessage)
+    }
+}
+
+public struct ReviewStats: Equatable, Sendable {
+    public var totalCards: Int
+    public var newCards: Int
+    public var learningCards: Int
+    public var reviewCards: Int
+    public var dueCards: Int
+    public var totalReviews: Int
+    public var correctReviews: Int
+
+    public var correctRate: Double {
+        guard totalReviews > 0 else { return 0 }
+        return Double(correctReviews) / Double(totalReviews)
+    }
+}
+
+public enum CardSortOrder: String, CaseIterable, Identifiable, Sendable {
+    case dueSoonest
+    case newest
+    case front
+    case interval
+
+    public var id: String { rawValue }
+
+    public var titleJa: String {
+        switch self {
+        case .dueSoonest: "期限順"
+        case .newest: "新しい順"
+        case .front: "表面順"
+        case .interval: "間隔順"
+        }
+    }
+}
+
+public struct CardSearchQuery: Equatable, Sendable {
+    public var text: String
+    public var deckID: UUID?
+    public var tag: String?
+    public var language: Language?
+    public var state: CardStudyState?
+    public var sortOrder: CardSortOrder
+
+    public init(
+        text: String = "",
+        deckID: UUID? = nil,
+        tag: String? = nil,
+        language: Language? = nil,
+        state: CardStudyState? = nil,
+        sortOrder: CardSortOrder = .dueSoonest
+    ) {
+        self.text = text
+        self.deckID = deckID
+        self.tag = tag
+        self.language = language
+        self.state = state
+        self.sortOrder = sortOrder
     }
 }
