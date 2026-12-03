@@ -1,0 +1,761 @@
+{
+  "language": "swedish",
+  "level": "a2",
+  "units": [
+    {
+      "id": "swedish-a2-v2-unit-01",
+      "language": "swedish",
+      "level": "a2",
+      "title_ja": "応用：予定・経験・選択（基幹3課）",
+      "lessons": [
+        {
+          "id": "swedish-a2-v2-lesson-01",
+          "language": "swedish",
+          "level": "a2",
+          "unit_id": "swedish-a2-v2-unit-01",
+          "title_ja": "01 過去の出来事",
+          "goal_ja": "昨日したことと現在につながる経験を話せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "I går jobbade jag.",
+                  "translation_ja": "昨日私は働きました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Jag har läst boken.",
+                  "translation_ja": "私はその本を読んだことがあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Jag gick till skolan i går.",
+                  "translation_ja": "昨日学校へ行きました。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "過去の特定時点を語るときは preteritum（過去形）。jobbar→jobbade、läser→läste、går→gick。現在に関係する経験は har＋supinum（jobbat、läst、gått）。例えば I går läste jag ... と Jag har läst ... を使い分ける。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "har läste ではなく har läst。i går のような過去の特定時点と完了形を機械的に組み合わせない。動詞の過去形とsupinumはセットで覚える。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "preteritum",
+            "perfekt",
+            "har＋supinum"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-a2-v2-lesson-01-vocab-1",
+              "language": "swedish",
+              "term": "i går",
+              "reading": null,
+              "meaning_ja": "昨日",
+              "example": "I går jobbade jag.",
+              "example_translation_ja": "昨日私は働きました。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-vocab-2",
+              "language": "swedish",
+              "term": "läsa",
+              "reading": null,
+              "meaning_ja": "読む",
+              "example": "Jag har läst boken.",
+              "example_translation_ja": "私はその本を読んだことがあります。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-vocab-3",
+              "language": "swedish",
+              "term": "gå",
+              "reading": null,
+              "meaning_ja": "歩いて行く",
+              "example": "Jag gick till skolan i går.",
+              "example_translation_ja": "昨日学校へ行きました。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：時刻と移動】「9時に着きます。」（nio）",
+              "expected_answers": [
+                "Jag kommer klockan nio."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：日課を説明する】「君は今日働きますか。」",
+              "expected_answers": [
+                "Jobbar du i dag?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「昨日、私はその本を読みました。」I går から始める。",
+              "expected_answers": [
+                "I går läste jag boken."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "i går",
+                "gå"
+              ],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「その本を読んだことがありますか。」完了形で。",
+              "expected_answers": [
+                "Har du läst boken?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「昨日、私たちは駅に歩いて行きました。」",
+              "expected_answers": [
+                "Vi gick till stationen i går."
+              ],
+              "acceptable_answers": [
+                "I går gick vi till stationen."
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "i går",
+                "gå"
+              ],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-ex-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「私は今日すでに働きました。」完了形と redan。",
+              "expected_answers": [
+                "Jag har redan jobbat i dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "swedish-a2-v2-lesson-02",
+          "language": "swedish",
+          "level": "a2",
+          "unit_id": "swedish-a2-v2-unit-01",
+          "title_ja": "02 理由と予定を話す",
+          "goal_ja": "理由を添えて誘いを断り、代替案を出せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Jag stannar hemma för att jag är trött.",
+                  "translation_ja": "疲れているので家にいます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Jag kan inte komma i dag.",
+                  "translation_ja": "今日は行けません。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "I morgon ska jag jobba.",
+                  "translation_ja": "明日は働く予定です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "理由の för att は従属節を導き、従属節では inte は定形動詞の前（för att jag inte kan ...）。主節の否定位置とは逆。kan は可能、ska は予定・意志。助動詞の後は動詞の原形を使う。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "för att は不定詞を伴って目的も表すが、ここでは主語＋動詞を伴う理由節を扱う。Jag kan inte komma と för att jag inte kan komma を対比して覚える。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "för att",
+            "bisatsのinte",
+            "kan/ska"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-a2-v2-lesson-02-vocab-1",
+              "language": "swedish",
+              "term": "för att",
+              "reading": null,
+              "meaning_ja": "～なので",
+              "example": "Jag stannar hemma för att jag är trött.",
+              "example_translation_ja": "疲れているので家にいます。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-vocab-2",
+              "language": "swedish",
+              "term": "kan",
+              "reading": null,
+              "meaning_ja": "～できる",
+              "example": "Jag kan inte komma i dag.",
+              "example_translation_ja": "今日は行けません。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-vocab-3",
+              "language": "swedish",
+              "term": "i morgon",
+              "reading": null,
+              "meaning_ja": "明日",
+              "example": "I morgon ska jag jobba.",
+              "example_translation_ja": "明日は働く予定です。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：過去の出来事】「昨日、私はその本を読みました。」I går から始める。",
+              "expected_answers": [
+                "I går läste jag boken."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：持ち物と定冠詞】「私は椅子を一脚持っています。」",
+              "expected_answers": [
+                "Jag har en stol."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「疲れているので、今日は行けません。」",
+              "expected_answers": [
+                "Jag kan inte komma i dag för att jag är trött."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "för att",
+                "kan"
+              ],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「時間がないので、家にいます。」inte har tid を使う。",
+              "expected_answers": [
+                "Jag stannar hemma för att jag inte har tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "för att"
+              ],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「明日なら行けます。」I morgon から始める。",
+              "expected_answers": [
+                "I morgon kan jag komma."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kan",
+                "i morgon"
+              ],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-ex-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「今日は働く予定です。でも明日は行けます。」men を使う。",
+              "expected_answers": [
+                "I dag ska jag jobba, men i morgon kan jag komma."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kan",
+                "i morgon"
+              ],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "swedish-a2-v2-lesson-03",
+          "language": "swedish",
+          "level": "a2",
+          "unit_id": "swedish-a2-v2-unit-01",
+          "title_ja": "03 物を比較して選ぶ",
+          "goal_ja": "形容詞を名詞に一致させ、比較して選べる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Jag har en stor bok.",
+                  "translation_ja": "私は大きい本を持っています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Det är ett billigt bord.",
+                  "translation_ja": "それは安いテーブルです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Den här boken är bättre än den där.",
+                  "translation_ja": "この本はあの本より良いです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "不定単数の形容詞は en stor bok、ett stort bord。複数なら stora。比較級は多くの場合 -are（billig→billigare）、不規則形もある（bra→bättre）。比較対象を än で示す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "ett の名詞には通常形容詞にも -t が必要。比較級は名詞の性で変化しない。英語式に mer bättre と二重に比較しない。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "形容詞の一致",
+            "komparativ",
+            "än"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-a2-v2-lesson-03-vocab-1",
+              "language": "swedish",
+              "term": "stor",
+              "reading": null,
+              "meaning_ja": "大きい",
+              "example": "Jag har en stor bok.",
+              "example_translation_ja": "私は大きい本を持っています。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-vocab-2",
+              "language": "swedish",
+              "term": "billig",
+              "reading": null,
+              "meaning_ja": "安い",
+              "example": "Det är ett billigt bord.",
+              "example_translation_ja": "それは安いテーブルです。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-vocab-3",
+              "language": "swedish",
+              "term": "bättre",
+              "reading": null,
+              "meaning_ja": "より良い",
+              "example": "Den här boken är bättre än den där.",
+              "example_translation_ja": "この本はあの本より良いです。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：理由と予定を話す】「疲れているので、今日は行けません。」",
+              "expected_answers": [
+                "Jag kan inte komma i dag för att jag är trött."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【復習：時刻と移動】「今日は学校へ行きます。」I dag、går を使う。",
+              "expected_answers": [
+                "I dag går jag till skolan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「それは大きなテーブルです。」ett bord を使う。",
+              "expected_answers": [
+                "Det är ett stort bord."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "stor"
+              ],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「私は安い椅子を持っています。」en stol。",
+              "expected_answers": [
+                "Jag har en billig stol."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "billig"
+              ],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「この本はあの本より安いです。」billigare と den här/den där。",
+              "expected_answers": [
+                "Den här boken är billigare än den där."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "billig"
+              ],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-ex-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "「このテーブルは大きいですが、あのテーブルのほうが良いです。」det här/det där。",
+              "expected_answers": [
+                "Det här bordet är stort, men det där bordet är bättre."
+              ],
+              "acceptable_answers": [
+                "Det här bordet är stort, men det där är bättre."
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "stor",
+                "bättre"
+              ],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

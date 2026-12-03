@@ -1,0 +1,72 @@
+@a0|挨拶と名前|名前を名乗り、相手の名前を尋ねられる|jag heter・du heter・vad|Hej は日常の挨拶、Tack は感謝。heta（～という名前だ）の現在形は heter で、jag でも du でも変わらない。Vad heter du? は名前を尋ねる定型文。jag の g は会話で弱まることがあるので音声も聞く。|スウェーデン語では一般に du が広く使われる。jag は文頭でない限り小文字。英語の I のように常に大文字にはしない。
+E|hej|こんにちは||Hej, jag heter Sara.|こんにちは、私はサーラといいます。|
+E|heta|～という名前である||Jag heter Ken.|私はケンといいます。|
+E|vad|何||Vad heter du?|名前は何といいますか。|
+P|「私はミカといいます。」|Jag heter Mika.
+P|「名前は何といいますか。」|Vad heter du?
+P|「こんにちは、私はユイといいます。」|Hej, jag heter Yui.|Hej! Jag heter Yui.
+P|「ありがとう、サーラ。」Tack を使う。|Tack, Sara.
+@a0|物の名前と冠詞|en/ett を使い、身近な物を紹介できる|det är・en/ett・名詞の性|単数の可算名詞には en または ett を付ける。en bok、ett bord のように名詞とセットで覚える。指し示して紹介する表現は Det är ...。det は紹介する対象の性にかかわらず使える。|en/ett は名詞ごとに決まるので英語の a/an のような音の違いではない。å、ä、ö は独立した文字。böcker と bocker のような違いに注意する。
+E|en bok|本||Det är en bok.|それは本です。|
+E|ett bord|机・テーブル||Det är ett bord.|それはテーブルです。|
+E|en stol|椅子||Det är en stol.|それは椅子です。|
+P|「それは本です。」|Det är en bok.
+P|「それは椅子です。」|Det är en stol.
+P|「それは家です。」（ett hus）|Det är ett hus.
+P|「それはテーブルですか。」är を先頭に。|Är det ett bord?
+@a0|飲み物を頼む|飲み物を丁寧に注文できる|vill ha・en/ett・tack|注文では Jag vill ha ...（～が欲しい）や En kaffe, tack. のような定型表現が使える。vill は助動詞で、ha は原形。水を一杯注文するときは ett glas vatten と言うと量が明確になる。|vill har のように ha を現在形にしない。tack は注文の末尾にも添えられる。kaffe は飲料全体なら無冠詞だが一杯の注文で en kaffe とも言う。
+E|en kaffe|コーヒー一杯||En kaffe, tack.|コーヒーを一杯お願いします。|
+E|vatten|水||Jag vill ha ett glas vatten.|水を一杯お願いします。|
+E|te|お茶・紅茶||Jag vill ha en kopp te, tack.|紅茶を一杯お願いします。|
+P|「コーヒーを一杯お願いします。」短い注文で。|En kaffe, tack.
+P|「水を一杯お願いします。」ett glas を使う。|Ett glas vatten, tack.|Jag vill ha ett glas vatten, tack.
+P|「紅茶を一杯欲しいです。」Jag vill ha で始める。|Jag vill ha en kopp te.
+P|「コーヒー一杯と水一杯をお願いします。」och を使う。|En kaffe och ett glas vatten, tack.
+@a1|日課を説明する|時を先頭に置き、日課を話せる|現在形・V2・ja/nej疑問文|スウェーデン語の現在形は主語の人称で変わらない（läser、jobbar）。主節の平叙文では定形動詞は第2要素。På morgonen jobbar jag. のように時の語群が先頭なら主語は動詞の後。はい・いいえの疑問文は動詞を先頭に置く。|I dag jag jobbar は標準的な主節の語順ではない。V2は単語数でなく要素数。日本語のように主語を通常省略しない。
+E|jobba|働く||Jag jobbar i dag.|私は今日働きます。|
+E|läsa|読む・勉強する||På morgonen läser jag.|朝、私は読書します。|
+E|studera|勉強する||Studerar du svenska?|スウェーデン語を勉強していますか。|
+P|「今日は私は読書します。」I dag から始める。|I dag läser jag.
+P|「君は今日働きますか。」|Jobbar du i dag?
+P|「朝、私たちは働きます。」På morgonen から始める。|På morgonen jobbar vi.
+P|「私はスウェーデン語を勉強しています。」studera を使う。|Jag studerar svenska.
+@a1|持ち物と定冠詞|既に話題にした物を指し、否定できる|har・定形語尾 -en/-et・inte|初めて登場する物は en bok、既に特定された物は boken。ett bord は bordet。定形は名詞の末尾に付く。主節の否定 inte は通常、定形動詞の後ろに置く。複数や不規則形は名詞ごとに確認する。|boken は「その本」。英語の the に合わせて常に den bok としない（形容詞のある定形は別規則）。Jag inte har ... ではなく Jag har inte ...。
+E|ha|持つ||Jag har en bok.|私は本を一冊持っています。|
+E|boken|その本||Boken är här.|その本はここにあります。|
+E|bordet|そのテーブル||Bordet är inte här.|そのテーブルはここにありません。|
+P|「その本はここにありません。」|Boken är inte här.
+P|「私は椅子を一脚持っています。」|Jag har en stol.
+P|「その椅子はここにあります。」stol を定形に。|Stolen är här.
+P|「今日、私は働きません。」I dag から始める。|I dag jobbar jag inte.
+@a1|時刻と移動|時刻を指定して、場所への移動と到着を話せる|klockan・till・på/i|時刻は klockan åtta（8時に）のように表す。till は行き先、på/i は場所などを示すが場所ごとに慣用的な使い方がある。学校へは till skolan、学校にいるは i skolan または文脈により på skolan。kommer は来る・到着する。|時刻を表すのに英語の at を直訳して på klockan åtta としない。går till は歩いて行く意味のことが多い。交通機関での移動は åker till が自然。
+E|klockan åtta|8時に||Jag kommer klockan åtta.|8時に着きます。|
+E|skolan|学校（定形）||Jag går till skolan.|学校へ行きます。|
+E|stationen|駅（定形）||Vi åker till stationen.|私たちは駅へ向かいます。|
+P|「9時に着きます。」（nio）|Jag kommer klockan nio.
+P|「今日は学校へ行きます。」I dag、går を使う。|I dag går jag till skolan.
+P|「何時に来ますか。」När を使う。|När kommer du?
+P|「私たちは8時に駅へ向かいます。」åker を使う。|Vi åker till stationen klockan åtta.|Klockan åtta åker vi till stationen.
+@a2|過去の出来事|昨日したことと現在につながる経験を話せる|preteritum・perfekt・har＋supinum|過去の特定時点を語るときは preteritum（過去形）。jobbar→jobbade、läser→läste、går→gick。現在に関係する経験は har＋supinum（jobbat、läst、gått）。例えば I går läste jag ... と Jag har läst ... を使い分ける。|har läste ではなく har läst。i går のような過去の特定時点と完了形を機械的に組み合わせない。動詞の過去形とsupinumはセットで覚える。
+E|i går|昨日||I går jobbade jag.|昨日私は働きました。|
+E|läsa|読む||Jag har läst boken.|私はその本を読んだことがあります。|
+E|gå|歩いて行く||Jag gick till skolan i går.|昨日学校へ行きました。|
+P|「昨日、私はその本を読みました。」I går から始める。|I går läste jag boken.
+P|「その本を読んだことがありますか。」完了形で。|Har du läst boken?
+P|「昨日、私たちは駅に歩いて行きました。」|Vi gick till stationen i går.|I går gick vi till stationen.
+P|「私は今日すでに働きました。」完了形と redan。|Jag har redan jobbat i dag.
+@a2|理由と予定を話す|理由を添えて誘いを断り、代替案を出せる|för att・bisatsのinte・kan/ska|理由の för att は従属節を導き、従属節では inte は定形動詞の前（för att jag inte kan ...）。主節の否定位置とは逆。kan は可能、ska は予定・意志。助動詞の後は動詞の原形を使う。|för att は不定詞を伴って目的も表すが、ここでは主語＋動詞を伴う理由節を扱う。Jag kan inte komma と för att jag inte kan komma を対比して覚える。
+E|för att|～なので||Jag stannar hemma för att jag är trött.|疲れているので家にいます。|
+E|kan|～できる||Jag kan inte komma i dag.|今日は行けません。|
+E|i morgon|明日||I morgon ska jag jobba.|明日は働く予定です。|
+P|「疲れているので、今日は行けません。」|Jag kan inte komma i dag för att jag är trött.
+P|「時間がないので、家にいます。」inte har tid を使う。|Jag stannar hemma för att jag inte har tid.
+P|「明日なら行けます。」I morgon から始める。|I morgon kan jag komma.
+P|「今日は働く予定です。でも明日は行けます。」men を使う。|I dag ska jag jobba, men i morgon kan jag komma.
+@a2|物を比較して選ぶ|形容詞を名詞に一致させ、比較して選べる|形容詞の一致・komparativ・än|不定単数の形容詞は en stor bok、ett stort bord。複数なら stora。比較級は多くの場合 -are（billig→billigare）、不規則形もある（bra→bättre）。比較対象を än で示す。|ett の名詞には通常形容詞にも -t が必要。比較級は名詞の性で変化しない。英語式に mer bättre と二重に比較しない。
+E|stor|大きい||Jag har en stor bok.|私は大きい本を持っています。|
+E|billig|安い||Det är ett billigt bord.|それは安いテーブルです。|
+E|bättre|より良い||Den här boken är bättre än den där.|この本はあの本より良いです。|
+P|「それは大きなテーブルです。」ett bord を使う。|Det är ett stort bord.
+P|「私は安い椅子を持っています。」en stol。|Jag har en billig stol.
+P|「この本はあの本より安いです。」billigare と den här/den där。|Den här boken är billigare än den där.
+P|「このテーブルは大きいですが、あのテーブルのほうが良いです。」det här/det där。|Det här bordet är stort, men det där bordet är bättre.|Det här bordet är stort, men det där är bättre.
