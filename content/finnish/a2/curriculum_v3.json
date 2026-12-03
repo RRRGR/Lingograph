@@ -1,0 +1,2405 @@
+{
+  "language": "finnish",
+  "level": "a2",
+  "units": [
+    {
+      "id": "finnish-a2-v3-unit-01",
+      "language": "finnish",
+      "level": "a2",
+      "title_ja": "生活と経験（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "finnish-a2-v3-lesson-01",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "01 目的語の格と完了性",
+          "goal_ja": "行為の途中と完了した結果を区別できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Luen kirjaa.",
+                  "translation_ja": "本を読んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Luen kirjan tänään.",
+                  "translation_ja": "今日その本を読み切ります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Juon vettä.",
+                  "translation_ja": "水を飲みます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "Luen kirjaa. は読んでいる途中、Luen kirjan. は一冊を読み切る行為。否定文の目的語は部分格（En lue kirjaa.）。全体目的語は構文によって主格・属格形など。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "部分格は「一部」だけではなく、未完了・否定・量の不定などにも使う。日本語の「を」を常に同じ格で訳さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "partitiivi",
+            "全体目的語",
+            "genetiivi"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v3-lesson-01-vocab-01",
+              "language": "finnish",
+              "term": "kirjaa",
+              "reading": null,
+              "meaning_ja": "本を（部分格）",
+              "example": "Luen kirjaa.",
+              "example_translation_ja": "本を読んでいます。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-vocab-02",
+              "language": "finnish",
+              "term": "kirjan",
+              "reading": null,
+              "meaning_ja": "本を（全体）",
+              "example": "Luen kirjan tänään.",
+              "example_translation_ja": "今日その本を読み切ります。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-vocab-03",
+              "language": "finnish",
+              "term": "vettä",
+              "reading": null,
+              "meaning_ja": "水を",
+              "example": "Juon vettä.",
+              "example_translation_ja": "水を飲みます。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "私は本を読んでいません。",
+              "expected_answers": [
+                "En lue kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirjaa"
+              ],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "今日はその本を読み切ります。Tänään から。",
+              "expected_answers": [
+                "Tänään luen kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirjan"
+              ],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "私は水を飲みます。",
+              "expected_answers": [
+                "Juon vettä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "vettä"
+              ],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「本を読んでいます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Luen kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「今日その本を読み切ります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Luen kirjan tänään."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 06 学校と日課（総合読解）】第1の文で何時に学校へ行きますか。",
+              "expected_answers": [
+                "Kello kolme."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語",
+                "否定動詞 ei",
+                "人称",
+                "疑問詞",
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi",
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle",
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 04 所有と外格】私は本を持っていません。",
+              "expected_answers": [
+                "Minulla ei ole kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A0 06 カフェでの短い会話（総合読解）】「こんにちは。私は日本出身です。」",
+              "expected_answers": [
+                "Hei! Olen Japanista."
+              ],
+              "acceptable_answers": [
+                "Hei! Minä olen Japanista."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-01",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-04",
+              "finnish-a1-v3-lesson-02",
+              "finnish-a1-v3-lesson-04"
+            ],
+            "introduced_forms": [
+              {
+                "key": "kirjaa",
+                "display": "kirjaa",
+                "meaning_ja": "本を（部分格）",
+                "reading": null
+              },
+              {
+                "key": "kirjan",
+                "display": "kirjan",
+                "meaning_ja": "本を（全体）",
+                "reading": null
+              },
+              {
+                "key": "tänään",
+                "display": "tänään",
+                "meaning_ja": "今日",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a2-v3-lesson-02",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "02 昨日の出来事",
+          "goal_ja": "過去の行動を肯定・否定で述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Eilen menin kouluun.",
+                  "translation_ja": "昨日学校へ行きました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Luin kirjan eilen.",
+                  "translation_ja": "昨日本を読み切りました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "En mennyt kirjastoon.",
+                  "translation_ja": "図書館へ行きませんでした。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "過去は i が入り、puhun→puhuin、menen→menin、olen→olin。語幹の変化もある。否定過去は en puhunut, en mennyt、複数 emme puhuneet。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "en puhuin とはしない。肯定と否定の過去では動詞形が異なる。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "imperfekti",
+            "否定過去",
+            "過去分詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v3-lesson-02-vocab-01",
+              "language": "finnish",
+              "term": "eilen",
+              "reading": null,
+              "meaning_ja": "昨日",
+              "example": "Eilen menin kouluun.",
+              "example_translation_ja": "昨日学校へ行きました。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-vocab-02",
+              "language": "finnish",
+              "term": "luin",
+              "reading": null,
+              "meaning_ja": "読んだ",
+              "example": "Luin kirjan eilen.",
+              "example_translation_ja": "昨日本を読み切りました。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-vocab-03",
+              "language": "finnish",
+              "term": "en mennyt",
+              "reading": null,
+              "meaning_ja": "行かなかった",
+              "example": "En mennyt kirjastoon.",
+              "example_translation_ja": "図書館へ行きませんでした。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "昨日フィンランド語を話しました。",
+              "expected_answers": [
+                "Eilen puhuin suomea."
+              ],
+              "acceptable_answers": [
+                "Puhuin suomea eilen."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "昨日学校へ行きませんでした。",
+              "expected_answers": [
+                "En mennyt kouluun eilen."
+              ],
+              "acceptable_answers": [
+                "Eilen en mennyt kouluun."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "eilen"
+              ],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "昨日本を読み切りました。",
+              "expected_answers": [
+                "Luin kirjan eilen."
+              ],
+              "acceptable_answers": [
+                "Eilen luin kirjan."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "eilen"
+              ],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「昨日学校へ行きました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Eilen menin kouluun."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「図書館へ行きませんでした。」を学習言語で書いてください。",
+              "expected_answers": [
+                "En mennyt kirjastoon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 01 目的語の格と完了性】私は本を読んでいません。",
+              "expected_answers": [
+                "En lue kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirjaa"
+              ],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 05 時刻と日課】月曜日に学校へ行きます。",
+              "expected_answers": [
+                "Menen kouluun maanantaina."
+              ],
+              "acceptable_answers": [
+                "Maanantaina menen kouluun."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "maanantaina"
+              ],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 01 日課と動詞の現在形】私たちはフィンランド語を勉強します。",
+              "expected_answers": [
+                "Opiskelemme suomea."
+              ],
+              "acceptable_answers": [
+                "Me opiskelemme suomea."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-02",
+            "prerequisite_lesson_ids": [
+              "finnish-a1-v3-lesson-01",
+              "finnish-a1-v3-lesson-02",
+              "finnish-a2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "eilen",
+                "display": "eilen",
+                "meaning_ja": "昨日",
+                "reading": null
+              },
+              {
+                "key": "luin",
+                "display": "luin",
+                "meaning_ja": "読んだ",
+                "reading": null
+              },
+              {
+                "key": "menin",
+                "display": "menin",
+                "meaning_ja": "行きました",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a2-v3-lesson-03",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "03 経験と現在のつながり",
+          "goal_ja": "これまでの経験を完了形で語れる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Olen lukenut tämän kirjan.",
+                  "translation_ja": "この本を読んだことがあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Oletko koskaan käynyt Suomessa?",
+                  "translation_ja": "フィンランドに行ったことがありますか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "En ole käynyt Suomessa.",
+                  "translation_ja": "フィンランドに行ったことがありません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "olen lukenut は現在に関連する経験や完了。否定は en ole lukenut。完了形は olla の現在形＋能動過去分詞。Oletko koskaan käynyt ...? で経験を尋ねる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "昨日など特定の過去時点を語るときは通常 imperfekti。複数は olemme lukeneet。käydä は場所に行ってくる経験。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "perfekti",
+            "olla＋過去分詞",
+            "koskaan"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v3-lesson-03-vocab-01",
+              "language": "finnish",
+              "term": "olen lukenut",
+              "reading": null,
+              "meaning_ja": "読んだことがある",
+              "example": "Olen lukenut tämän kirjan.",
+              "example_translation_ja": "この本を読んだことがあります。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-vocab-02",
+              "language": "finnish",
+              "term": "koskaan",
+              "reading": null,
+              "meaning_ja": "これまでに・一度でも",
+              "example": "Oletko koskaan käynyt Suomessa?",
+              "example_translation_ja": "フィンランドに行ったことがありますか。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-vocab-03",
+              "language": "finnish",
+              "term": "en ole käynyt",
+              "reading": null,
+              "meaning_ja": "行ったことがない",
+              "example": "En ole käynyt Suomessa.",
+              "example_translation_ja": "フィンランドに行ったことがありません。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "この本を読んだことがありますか。",
+              "expected_answers": [
+                "Oletko lukenut tämän kirjan?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "日本に行ったことがありません。",
+              "expected_answers": [
+                "En ole käynyt Japanissa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "フィンランド語を勉強したことがあります。",
+              "expected_answers": [
+                "Olen opiskellut suomea."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「この本を読んだことがあります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Olen lukenut tämän kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「フィンランドに行ったことがありますか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Oletko koskaan käynyt Suomessa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「フィンランドに行ったことがありません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "En ole käynyt Suomessa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 02 昨日の出来事】昨日フィンランド語を話しました。",
+              "expected_answers": [
+                "Eilen puhuin suomea."
+              ],
+              "acceptable_answers": [
+                "Puhuin suomea eilen."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 06 学校と日課（総合読解）】第2の文で持っていないものを答える。",
+              "expected_answers": [
+                "Laukkua."
+              ],
+              "acceptable_answers": [
+                "Laukku."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語",
+                "否定動詞 ei",
+                "人称",
+                "疑問詞",
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi",
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle",
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 02 否定と質問】私たちはスウェーデン語を勉強しません。",
+              "expected_answers": [
+                "Emme opiskele ruotsia."
+              ],
+              "acceptable_answers": [
+                "Me emme opiskele ruotsia."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A0 01 挨拶と音の長さ】「こんにちは。」と書く。",
+              "expected_answers": [
+                "Hei!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-03",
+            "prerequisite_lesson_ids": [
+              "finnish-a2-v3-lesson-02",
+              "finnish-a1-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "koskaan",
+                "display": "koskaan",
+                "meaning_ja": "これまでに・一度でも",
+                "reading": null
+              },
+              {
+                "key": "lukea",
+                "display": "lukea",
+                "meaning_ja": "読む",
+                "reading": null
+              },
+              {
+                "key": "lukenut",
+                "display": "lukenut",
+                "meaning_ja": "読んだ",
+                "reading": null
+              },
+              {
+                "key": "tämän",
+                "display": "tämän",
+                "meaning_ja": "この",
+                "reading": null
+              },
+              {
+                "key": "käynyt",
+                "display": "käynyt",
+                "meaning_ja": "行ったことがある",
+                "reading": null
+              },
+              {
+                "key": "suomessa",
+                "display": "suomessa",
+                "meaning_ja": "フィンランドに",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a2-v3-lesson-04",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "04 希望・必要・能力",
+          "goal_ja": "予定や必要なことを伝えられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Haluan oppia suomea.",
+                  "translation_ja": "フィンランド語を学びたいです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Voin tulla huomenna.",
+                  "translation_ja": "明日来られます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Minun täytyy mennä kotiin.",
+                  "translation_ja": "家へ帰らなければなりません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "haluan＋不定詞は希望、voin は可能。必要は Minun täytyy mennä. のように属格の経験者＋täytyy＋不定詞。予定は現在形と明日などの時間表現でも示す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "täytyy は主語に合わせて変化しない。Minä täytyy ではなく Minun täytyy。否定 ei tarvitse は「する必要がない」。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "haluta/voida＋不定詞",
+            "täytyä"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v3-lesson-04-vocab-01",
+              "language": "finnish",
+              "term": "haluan",
+              "reading": null,
+              "meaning_ja": "～したい",
+              "example": "Haluan oppia suomea.",
+              "example_translation_ja": "フィンランド語を学びたいです。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-vocab-02",
+              "language": "finnish",
+              "term": "voin",
+              "reading": null,
+              "meaning_ja": "～できる",
+              "example": "Voin tulla huomenna.",
+              "example_translation_ja": "明日来られます。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-vocab-03",
+              "language": "finnish",
+              "term": "minun täytyy",
+              "reading": null,
+              "meaning_ja": "私は～しなければならない",
+              "example": "Minun täytyy mennä kotiin.",
+              "example_translation_ja": "家へ帰らなければなりません。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "この本を読みたいです。読み切る意味。",
+              "expected_answers": [
+                "Haluan lukea tämän kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "明日来られますか。",
+              "expected_answers": [
+                "Voitko tulla huomenna?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "私は勉強しなければなりません。",
+              "expected_answers": [
+                "Minun täytyy opiskella."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「フィンランド語を学びたいです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Haluan oppia suomea."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「明日来られます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Voin tulla huomenna."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「家へ帰らなければなりません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Minun täytyy mennä kotiin."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 03 経験と現在のつながり】この本を読んだことがありますか。",
+              "expected_answers": [
+                "Oletko lukenut tämän kirjan?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 01 目的語の格と完了性】今日はその本を読み切ります。Tänään から。",
+              "expected_answers": [
+                "Tänään luen kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirjan"
+              ],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 03 場所・移動と内格】図書館へ行きます。kirjasto→kirjastoon。",
+              "expected_answers": [
+                "Menen kirjastoon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A0 02 名前と出身】私の名前はミカです。",
+              "expected_answers": [
+                "Minun nimeni on Mika."
+              ],
+              "acceptable_answers": [
+                "Nimeni on Mika."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-04",
+            "prerequisite_lesson_ids": [
+              "finnish-a1-v3-lesson-01",
+              "finnish-a1-v3-lesson-02",
+              "finnish-a2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "haluan",
+                "display": "haluan",
+                "meaning_ja": "～したい",
+                "reading": null
+              },
+              {
+                "key": "voin",
+                "display": "voin",
+                "meaning_ja": "～できる",
+                "reading": null
+              },
+              {
+                "key": "hyvä",
+                "display": "hyvä",
+                "meaning_ja": "良い",
+                "reading": null
+              },
+              {
+                "key": "täytyy",
+                "display": "täytyy",
+                "meaning_ja": "～しなければならない",
+                "reading": null
+              },
+              {
+                "key": "huomenna",
+                "display": "huomenna",
+                "meaning_ja": "明日",
+                "reading": null
+              },
+              {
+                "key": "tulla",
+                "display": "tulla",
+                "meaning_ja": "来る",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a2-v3-lesson-05",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "05 比較と形容詞",
+          "goal_ja": "特徴を比べて選択できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Tämä kirja on halvempi kuin tuo.",
+                  "translation_ja": "この本はあれより安いです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Tämä on parempi.",
+                  "translation_ja": "こちらのほうが良いです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Asun pienessä talossa.",
+                  "translation_ja": "小さな家に住んでいます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "pieni→pienempi、iso→isompi、hyvä→parempi。比較対象は kuin。形容詞は名詞の格・数に一致する（pienessä talossa）。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "parempi は不規則。属格や部分格でも形容詞を合わせる。比較級は元の語幹が変化する場合がある。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "komparatiivi -mpi",
+            "kuin",
+            "形容詞の一致"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v3-lesson-05-vocab-01",
+              "language": "finnish",
+              "term": "halvempi",
+              "reading": null,
+              "meaning_ja": "より安い",
+              "example": "Tämä kirja on halvempi kuin tuo.",
+              "example_translation_ja": "この本はあれより安いです。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-vocab-02",
+              "language": "finnish",
+              "term": "parempi",
+              "reading": null,
+              "meaning_ja": "より良い",
+              "example": "Tämä on parempi.",
+              "example_translation_ja": "こちらのほうが良いです。",
+              "level": "a2",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-vocab-03",
+              "language": "finnish",
+              "term": "pienessä talossa",
+              "reading": null,
+              "meaning_ja": "小さな家に",
+              "example": "Asun pienessä talossa.",
+              "example_translation_ja": "小さな家に住んでいます。",
+              "level": "a2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "これはあれより大きいです。isompi",
+              "expected_answers": [
+                "Tämä on isompi kuin tuo."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "この本はあの本より安いです。",
+              "expected_answers": [
+                "Tämä kirja on halvempi kuin tuo kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "halvempi"
+              ],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "私は小さな家に住んでいます。",
+              "expected_answers": [
+                "Asun pienessä talossa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "pienessä talossa"
+              ],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「この本はあれより安いです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Tämä kirja on halvempi kuin tuo."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【再想起】例文を見ずに「こちらのほうが良いです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Tämä on parempi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 04 希望・必要・能力】この本を読みたいです。読み切る意味。",
+              "expected_answers": [
+                "Haluan lukea tämän kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 02 昨日の出来事】昨日学校へ行きませんでした。",
+              "expected_answers": [
+                "En mennyt kouluun eilen."
+              ],
+              "acceptable_answers": [
+                "Eilen en mennyt kouluun."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "eilen"
+              ],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 04 所有と外格】そのかばんは机の上にあります。",
+              "expected_answers": [
+                "Laukku on pöydällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "pöydällä"
+              ],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A0 03 物を指し示す】これはかばんです。",
+              "expected_answers": [
+                "Tämä on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "laukku"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-05",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-03",
+              "finnish-a1-v3-lesson-03",
+              "finnish-a2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "halvempi",
+                "display": "halvempi",
+                "meaning_ja": "より安い",
+                "reading": null
+              },
+              {
+                "key": "parempi",
+                "display": "parempi",
+                "meaning_ja": "より良い",
+                "reading": null
+              },
+              {
+                "key": "kuin",
+                "display": "kuin",
+                "meaning_ja": "～より",
+                "reading": null
+              },
+              {
+                "key": "tuo",
+                "display": "tuo",
+                "meaning_ja": "あれ",
+                "reading": null
+              },
+              {
+                "key": "pienessä",
+                "display": "pienessä",
+                "meaning_ja": "小さい（内格）",
+                "reading": null
+              },
+              {
+                "key": "talossa",
+                "display": "talossa",
+                "meaning_ja": "家に",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a2-v3-lesson-06",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "06 読書と経験（総合読解）",
+          "goal_ja": "過去と完了、希望、比較を読み取れる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "第1の文で昨日どこへ行きましたか。",
+              "expected_answers": [
+                "Kirjastoon."
+              ],
+              "acceptable_answers": [
+                "Menin kirjastoon."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi",
+                "imperfekti",
+                "否定過去",
+                "過去分詞",
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan",
+                "haluta/voida＋不定詞",
+                "täytyä",
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "第2の文でどこへ行った経験がありませんか。",
+              "expected_answers": [
+                "Suomessa."
+              ],
+              "acceptable_answers": [
+                "En ole käynyt Suomessa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi",
+                "imperfekti",
+                "否定過去",
+                "過去分詞",
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan",
+                "haluta/voida＋不定詞",
+                "täytyä",
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "「昨日本を読みました。明日勉強しなければなりません。」一冊読み切った意味で。",
+              "expected_answers": [
+                "Luin kirjan eilen. Minun täytyy opiskella huomenna."
+              ],
+              "acceptable_answers": [
+                "Eilen luin kirjan. Huomenna minun täytyy opiskella."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi",
+                "imperfekti",
+                "否定過去",
+                "過去分詞",
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan",
+                "haluta/voida＋不定詞",
+                "täytyä",
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 05 比較と形容詞】これはあれより大きいです。isompi",
+              "expected_answers": [
+                "Tämä on isompi kuin tuo."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A2 03 経験と現在のつながり】日本に行ったことがありません。",
+              "expected_answers": [
+                "En ole käynyt Japanissa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A1 05 時刻と日課】何時に学校へ行きますか。",
+              "expected_answers": [
+                "Mihin aikaan menet kouluun?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-06-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：A0 04 カフェで注文する】紅茶をお願いします。tee を使う。",
+              "expected_answers": [
+                "Tee, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-06",
+            "prerequisite_lesson_ids": [
+              "finnish-a2-v3-lesson-01",
+              "finnish-a2-v3-lesson-02",
+              "finnish-a2-v3-lesson-03",
+              "finnish-a2-v3-lesson-04",
+              "finnish-a2-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "Eilen menin kirjastoon. Luin kirjaa. Tänään haluan lukea kirjan. Olen lukenut tämän kirjan. Se on hyvä. Minun täytyy opiskella huomenna.",
+                "translation_ja": "昨日図書館へ行きました。本を読んでいました。今日は本を読み切りたいです。この本は読んだことがあります。良い本です。明日は勉強しなければなりません。",
+                "reading": null,
+                "tokens": [
+                  "eilen",
+                  "menin",
+                  "kirjastoon",
+                  "luin",
+                  "kirjaa",
+                  "tänään",
+                  "haluan",
+                  "lukea",
+                  "kirjan",
+                  "olen",
+                  "lukenut",
+                  "tämän",
+                  "kirjan",
+                  "se",
+                  "on",
+                  "hyvä",
+                  "minun",
+                  "täytyy",
+                  "opiskella",
+                  "huomenna"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "eilen",
+                    "display": "eilen",
+                    "meaning_ja": "昨日",
+                    "reading": null
+                  },
+                  {
+                    "key": "menin",
+                    "display": "menin",
+                    "meaning_ja": "行きました",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjastoon",
+                    "display": "kirjastoon",
+                    "meaning_ja": "図書館へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "luin",
+                    "display": "luin",
+                    "meaning_ja": "読みました",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjaa",
+                    "display": "kirjaa",
+                    "meaning_ja": "本を（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "tänään",
+                    "display": "tänään",
+                    "meaning_ja": "今日",
+                    "reading": null
+                  },
+                  {
+                    "key": "haluan",
+                    "display": "haluan",
+                    "meaning_ja": "～したい",
+                    "reading": null
+                  },
+                  {
+                    "key": "lukea",
+                    "display": "lukea",
+                    "meaning_ja": "読む",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjan",
+                    "display": "kirjan",
+                    "meaning_ja": "本を（全体）",
+                    "reading": null
+                  },
+                  {
+                    "key": "olen",
+                    "display": "olen",
+                    "meaning_ja": "～です・完了助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "lukenut",
+                    "display": "lukenut",
+                    "meaning_ja": "読んだ",
+                    "reading": null
+                  },
+                  {
+                    "key": "tämän",
+                    "display": "tämän",
+                    "meaning_ja": "この",
+                    "reading": null
+                  },
+                  {
+                    "key": "se",
+                    "display": "se",
+                    "meaning_ja": "それ",
+                    "reading": null
+                  },
+                  {
+                    "key": "on",
+                    "display": "on",
+                    "meaning_ja": "～です",
+                    "reading": null
+                  },
+                  {
+                    "key": "hyvä",
+                    "display": "hyvä",
+                    "meaning_ja": "良い",
+                    "reading": null
+                  },
+                  {
+                    "key": "minun",
+                    "display": "minun",
+                    "meaning_ja": "私の",
+                    "reading": null
+                  },
+                  {
+                    "key": "täytyy",
+                    "display": "täytyy",
+                    "meaning_ja": "～しなければならない",
+                    "reading": null
+                  },
+                  {
+                    "key": "opiskella",
+                    "display": "opiskella",
+                    "meaning_ja": "勉強する",
+                    "reading": null
+                  },
+                  {
+                    "key": "huomenna",
+                    "display": "huomenna",
+                    "meaning_ja": "明日",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 20,
+                "before_prep_known_tokens": 12
+              },
+              {
+                "id": "reading-02",
+                "text": "En ole käynyt Suomessa. Huomenna voin tulla kirjastoon. Tämä kirja on halvempi kuin tuo. Asun pienessä talossa. Haluan lukea kirjan tänään.",
+                "translation_ja": "フィンランドへ行ったことがありません。明日は図書館へ来られます。この本はあれより安いです。小さな家に住んでいます。今日は本を読み切りたいです。",
+                "reading": null,
+                "tokens": [
+                  "en",
+                  "ole",
+                  "käynyt",
+                  "suomessa",
+                  "huomenna",
+                  "voin",
+                  "tulla",
+                  "kirjastoon",
+                  "tämä",
+                  "kirja",
+                  "on",
+                  "halvempi",
+                  "kuin",
+                  "tuo",
+                  "asun",
+                  "pienessä",
+                  "talossa",
+                  "haluan",
+                  "lukea",
+                  "kirjan",
+                  "tänään"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "en",
+                    "display": "en",
+                    "meaning_ja": "私は～ない",
+                    "reading": null
+                  },
+                  {
+                    "key": "ole",
+                    "display": "ole",
+                    "meaning_ja": "ある（否定形）",
+                    "reading": null
+                  },
+                  {
+                    "key": "käynyt",
+                    "display": "käynyt",
+                    "meaning_ja": "行ったことがある",
+                    "reading": null
+                  },
+                  {
+                    "key": "suomessa",
+                    "display": "suomessa",
+                    "meaning_ja": "フィンランドに",
+                    "reading": null
+                  },
+                  {
+                    "key": "huomenna",
+                    "display": "huomenna",
+                    "meaning_ja": "明日",
+                    "reading": null
+                  },
+                  {
+                    "key": "voin",
+                    "display": "voin",
+                    "meaning_ja": "できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "tulla",
+                    "display": "tulla",
+                    "meaning_ja": "来る",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjastoon",
+                    "display": "kirjastoon",
+                    "meaning_ja": "図書館へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "tämä",
+                    "display": "tämä",
+                    "meaning_ja": "これ",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirja",
+                    "display": "kirja",
+                    "meaning_ja": "本",
+                    "reading": null
+                  },
+                  {
+                    "key": "on",
+                    "display": "on",
+                    "meaning_ja": "～です",
+                    "reading": null
+                  },
+                  {
+                    "key": "halvempi",
+                    "display": "halvempi",
+                    "meaning_ja": "より安い",
+                    "reading": null
+                  },
+                  {
+                    "key": "kuin",
+                    "display": "kuin",
+                    "meaning_ja": "～より",
+                    "reading": null
+                  },
+                  {
+                    "key": "tuo",
+                    "display": "tuo",
+                    "meaning_ja": "あれ",
+                    "reading": null
+                  },
+                  {
+                    "key": "asun",
+                    "display": "asun",
+                    "meaning_ja": "住みます",
+                    "reading": null
+                  },
+                  {
+                    "key": "pienessä",
+                    "display": "pienessä",
+                    "meaning_ja": "小さい（内格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "talossa",
+                    "display": "talossa",
+                    "meaning_ja": "家に",
+                    "reading": null
+                  },
+                  {
+                    "key": "haluan",
+                    "display": "haluan",
+                    "meaning_ja": "～したい",
+                    "reading": null
+                  },
+                  {
+                    "key": "lukea",
+                    "display": "lukea",
+                    "meaning_ja": "読む",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjan",
+                    "display": "kirjan",
+                    "meaning_ja": "本を（全体）",
+                    "reading": null
+                  },
+                  {
+                    "key": "tänään",
+                    "display": "tänään",
+                    "meaning_ja": "今日",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 21,
+                "before_prep_known_tokens": 11
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

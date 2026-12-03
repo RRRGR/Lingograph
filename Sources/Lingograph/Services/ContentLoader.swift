@@ -7,6 +7,7 @@ public enum ContentLoaderError: Error, Equatable {
     case emptyExpectedAnswers(exerciseID: String)
     case languageMismatch(lessonID: String)
     case levelMismatch(lessonID: String)
+    case invalidLearningPlan(lessonID: String)
 }
 
 public struct ContentManifest: Codable, Equatable, Sendable {
@@ -58,13 +59,14 @@ public struct ContentLoader: Sendable {
             }
         }
 
-        return Language.courseLanguages.map { language in
+        return try Language.courseLanguages.map { language in
             let units = unitsByLanguage[language, default: []].sorted {
                 if $0.level.sortIndex == $1.level.sortIndex {
                     return $0.id < $1.id
                 }
                 return $0.level.sortIndex < $1.level.sortIndex
             }
+            try validateLearningOrder(units)
             let levels = Array(Set(units.map(\.level))).sorted { $0.sortIndex < $1.sortIndex }
             return Course(
                 id: "\(language.rawValue)-course",
@@ -73,6 +75,44 @@ public struct ContentLoader: Sendable {
                 levels: levels,
                 units: units
             )
+        }
+    }
+
+    /// Check prerequisites and the published reader coverage against the actual preceding lessons.
+    public func validateLearningOrder(_ units: [Unit]) throws {
+        var seen = Set<String>()
+        var grammarKeys = Set<String>()
+        var forms = Set<String>()
+        for lesson in units.flatMap(\.lessons) {
+            guard !seen.contains(lesson.id) else {
+                throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+            }
+            if let plan = lesson.learningPlan {
+                let prerequisites = Set(plan.prerequisiteLessonIds)
+                guard prerequisites.count == plan.prerequisiteLessonIds.count,
+                      prerequisites.isSubset(of: seen),
+                      !grammarKeys.contains(plan.grammarKey),
+                      (grammarKeys.isEmpty || !prerequisites.isEmpty) else {
+                    throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                }
+                for reading in plan.readings {
+                    let glosses = Set(reading.vocabulary.map(\.key))
+                    let known = reading.knownTokenCount(knownForms: forms)
+                    guard !reading.tokens.isEmpty,
+                          Set(reading.tokens).isSubset(of: glosses),
+                          known == reading.plannedKnownTokens,
+                          reading.coverage(knownForms: forms) >= 0.98 else {
+                        throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                    }
+                }
+                for form in plan.introducedForms {
+                    guard !form.key.isEmpty, !form.meaningJa.isEmpty, forms.insert(form.key).inserted else {
+                        throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                    }
+                }
+                grammarKeys.insert(plan.grammarKey)
+            }
+            seen.insert(lesson.id)
         }
     }
 

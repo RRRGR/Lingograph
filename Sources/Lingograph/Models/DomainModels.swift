@@ -5,6 +5,7 @@ public enum Language: String, CaseIterable, Codable, Identifiable, Sendable {
     case german
     case korean
     case swedish
+    case finnish
     case english
     case japanese
 
@@ -16,13 +17,14 @@ public enum Language: String, CaseIterable, Codable, Identifiable, Sendable {
         case .german: "ドイツ語"
         case .korean: "韓国語"
         case .swedish: "スウェーデン語"
+        case .finnish: "フィンランド語"
         case .english: "英語"
         case .japanese: "日本語"
         }
     }
 
     public static var courseLanguages: [Language] {
-        [.cantonese, .german, .korean, .swedish]
+        [.cantonese, .german, .korean, .swedish, .finnish]
     }
 }
 
@@ -94,6 +96,7 @@ public struct Lesson: Identifiable, Codable, Equatable, Sendable {
     public var targetGrammar: [String]
     public var targetVocab: [VocabularyItem]
     public var exercises: [Exercise]
+    public var learningPlan: LessonLearningPlan?
 
     public init(
         id: String,
@@ -105,7 +108,8 @@ public struct Lesson: Identifiable, Codable, Equatable, Sendable {
         lessonSections: [LessonSection],
         targetGrammar: [String],
         targetVocab: [VocabularyItem],
-        exercises: [Exercise]
+        exercises: [Exercise],
+        learningPlan: LessonLearningPlan? = nil
     ) {
         self.id = id
         self.language = language
@@ -117,6 +121,7 @@ public struct Lesson: Identifiable, Codable, Equatable, Sendable {
         self.targetGrammar = targetGrammar
         self.targetVocab = targetVocab
         self.exercises = exercises
+        self.learningPlan = learningPlan
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -130,7 +135,44 @@ public struct Lesson: Identifiable, Codable, Equatable, Sendable {
         case targetGrammar
         case targetVocab
         case exercises
+        case learningPlan
     }
+}
+
+/// A spelling/form, rather than a lemma or a claim of mastery.
+public struct LearningWordForm: Identifiable, Codable, Equatable, Sendable {
+    public var key: String
+    public var display: String
+    public var meaningJa: String
+    public var reading: String?
+    public var id: String { key }
+}
+
+public struct ControlledReading: Identifiable, Codable, Equatable, Sendable {
+    public var id: String
+    public var text: String
+    public var translationJa: String
+    public var reading: String?
+    public var tokens: [String]
+    public var vocabulary: [LearningWordForm]
+    public var plannedKnownTokens: Int
+    public var beforePrepKnownTokens: Int
+
+    public func knownTokenCount(knownForms: Set<String>) -> Int {
+        tokens.filter { knownForms.contains($0) }.count
+    }
+
+    public func coverage(knownForms: Set<String>) -> Double {
+        guard !tokens.isEmpty else { return 0 }
+        return Double(knownTokenCount(knownForms: knownForms)) / Double(tokens.count)
+    }
+}
+
+public struct LessonLearningPlan: Codable, Equatable, Sendable {
+    public var grammarKey: String
+    public var prerequisiteLessonIds: [String]
+    public var introducedForms: [LearningWordForm]
+    public var readings: [ControlledReading]
 }
 
 public struct LessonSection: Identifiable, Codable, Equatable, Sendable {

@@ -404,3 +404,7 @@ Lingograph用の教材JSONを作ってください。
 - `target_vocab` と `target_grammar` の参照関係を検証する
 - JSONを正規化してアプリ用JSON、SQLite、またはバイナリcontent bundleに出力する
 - 変換後の成果物だけをアプリに同梱し、元JSONは教材編集・レビュー用として管理する
+
+## 教材 v3 の拡張
+
+フィンランド語（`finnish`）を含む5言語でA0〜B2を扱います。各Lessonに任意の `learning_plan` を追加しました。前提課・導入語形・読解文・語形ごとの注釈・計画上の語彙率を定義します。詳細は [教材v3の仕様](curriculum-v3.md) を参照してください。

@@ -1,0 +1,2637 @@
+{
+  "language": "korean",
+  "level": "b1",
+  "units": [
+    {
+      "id": "korean-b1-v3-unit-01",
+      "language": "korean",
+      "level": "b1",
+      "title_ja": "経験と意見（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "korean-b1-v3-lesson-01",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "01 出来事の順序と背景",
+          "goal_ja": "経験を時間順に説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "밥을 먹고 나서 공부해요.",
+                  "translation_ja": "食事をしてから勉強します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "자기 전에 책을 읽어요.",
+                  "translation_ja": "寝る前に本を読みます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "학교에 갈 때 버스를 타요.",
+                  "translation_ja": "学校へ行くときバスに乗ります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "고 나서 は完了後、기 전에 は前。-(으)ㄹ 때 は時点や場面。主語が同じ場合も省略可能。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "고 나서 と -면서 は順序と同時進行の違い。기 전에 の前の動詞は辞書形の 다 を取る。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "고 나서",
+            "기 전에",
+            "-(으)ㄹ 때"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b1-v3-lesson-01-vocab-01",
+              "language": "korean",
+              "term": "고 나서",
+              "reading": null,
+              "meaning_ja": "～してから",
+              "example": "밥을 먹고 나서 공부해요.",
+              "example_translation_ja": "食事をしてから勉強します。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-vocab-02",
+              "language": "korean",
+              "term": "기 전에",
+              "reading": null,
+              "meaning_ja": "～する前に",
+              "example": "자기 전에 책을 읽어요.",
+              "example_translation_ja": "寝る前に本を読みます。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-vocab-03",
+              "language": "korean",
+              "term": "때",
+              "reading": null,
+              "meaning_ja": "～するとき",
+              "example": "학교에 갈 때 버스를 타요.",
+              "example_translation_ja": "学校へ行くときバスに乗ります。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "仕事を終えてから家へ帰ります。끝내다",
+              "expected_answers": [
+                "일을 끝내고 나서 집에 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "고 나서"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "食事の前に水を飲みます。",
+              "expected_answers": [
+                "밥을 먹기 전에 물을 마셔요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "기 전에"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "図書館へ行くとき本を持っていきます。가져가다",
+              "expected_answers": [
+                "도서관에 갈 때 책을 가져가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "때"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「食事をしてから勉強します。」を学習言語で書いてください。",
+              "expected_answers": [
+                "밥을 먹고 나서 공부해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「寝る前に本を読みます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "자기 전에 책을 읽어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「学校へ行くときバスに乗ります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "학교에 갈 때 버스를 타요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 06 週末の予定変更（総合読解）】第1の文で明日どうやって図書館へ行きますか。",
+              "expected_answers": [
+                "지하철로 가요."
+              ],
+              "acceptable_answers": [
+                "지하철로"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요",
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다",
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다",
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요",
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 04 道案内と移動】右へ進んでください。오른쪽",
+              "expected_answers": [
+                "오른쪽으로 가세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 06 一日の約束（総合読解）】「明日3時に先生に会います。」선생님을 만나다。",
+              "expected_answers": [
+                "내일 세 시에 선생님을 만나요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아요/어요",
+                "해요",
+                "을/를",
+                "에",
+                "에서",
+                "가다",
+                "있다/없다",
+                "았/었어요",
+                "했어요",
+                "안",
+                "이/가",
+                "(으)시",
+                "께서",
+                "시/분",
+                "부터/까지"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-01-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A0 05 物を指して尋ねる】あれは何ですか。口語で。",
+              "expected_answers": [
+                "저거 뭐예요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-01",
+            "prerequisite_lesson_ids": [
+              "korean-a1-v2-lesson-03",
+              "korean-a2-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "때",
+                "display": "때",
+                "meaning_ja": "～するとき",
+                "reading": null
+              },
+              {
+                "key": "일을",
+                "display": "일을",
+                "meaning_ja": "仕事を",
+                "reading": null
+              },
+              {
+                "key": "나서",
+                "display": "나서",
+                "meaning_ja": "～してから",
+                "reading": null
+              },
+              {
+                "key": "공부하는",
+                "display": "공부하는",
+                "meaning_ja": "勉強する",
+                "reading": null
+              },
+              {
+                "key": "친구는",
+                "display": "친구는",
+                "meaning_ja": "友人は",
+                "reading": null
+              },
+              {
+                "key": "바쁘다고",
+                "display": "바쁘다고",
+                "meaning_ja": "忙しいと",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b1-v3-lesson-02",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "02 条件と提案",
+          "goal_ja": "条件に応じた代替案を出せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "시간이 있으면 같이 가요.",
+                  "translation_ja": "時間があれば一緒に行きましょう。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "내일 만나는 게 어때요?",
+                  "translation_ja": "明日会うのはどうですか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "함께 공부합시다.",
+                  "translation_ja": "一緒に勉強しましょう。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "母音・ㄹ終わりには 면、それ以外は 으면。는 게 어때요? は提案。함께 は一緒に。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "-(으)ㅂ시다 は相手との関係により硬く聞こえる。親しい丁寧会話では -(으)ㄹ까요? も使う。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "(으)면",
+            "는 게 어때요",
+            "-(으)ㅂ시다"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b1-v3-lesson-02-vocab-01",
+              "language": "korean",
+              "term": "시간이 있으면",
+              "reading": null,
+              "meaning_ja": "時間があれば",
+              "example": "시간이 있으면 같이 가요.",
+              "example_translation_ja": "時間があれば一緒に行きましょう。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-vocab-02",
+              "language": "korean",
+              "term": "어때요",
+              "reading": null,
+              "meaning_ja": "どうですか",
+              "example": "내일 만나는 게 어때요?",
+              "example_translation_ja": "明日会うのはどうですか。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-vocab-03",
+              "language": "korean",
+              "term": "함께",
+              "reading": null,
+              "meaning_ja": "一緒に",
+              "example": "함께 공부합시다.",
+              "example_translation_ja": "一緒に勉強しましょう。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "雨が降れば家にいます。비가 오다",
+              "expected_answers": [
+                "비가 오면 집에 있을 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "週末に会うのはどうですか。",
+              "expected_answers": [
+                "주말에 만나는 게 어때요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "어때요"
+              ],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "時間があれば一緒に映画を見ましょう。",
+              "expected_answers": [
+                "시간이 있으면 같이 영화를 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "시간이 있으면"
+              ],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「時間があれば一緒に行きましょう。」を学習言語で書いてください。",
+              "expected_answers": [
+                "시간이 있으면 같이 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「明日会うのはどうですか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "내일 만나는 게 어때요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「一緒に勉強しましょう。」を学習言語で書いてください。",
+              "expected_answers": [
+                "함께 공부합시다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 01 出来事の順序と背景】仕事を終えてから家へ帰ります。끝내다",
+              "expected_answers": [
+                "일을 끝내고 나서 집에 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "고 나서"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 05 比較と選択】小さい本が欲しいです。작다",
+              "expected_answers": [
+                "작은 책을 갖고 싶어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 01 希望と予定を話す】「週末に何をする予定ですか。」뭐 を使う。",
+              "expected_answers": [
+                "주말에 뭐 할 거예요?"
+              ],
+              "acceptable_answers": [
+                "주말에 뭐를 할 거예요?"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "주말"
+              ],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-02-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A0 06 カフェの会話（総合読解）】第1の会話で頼んだ個数を答える。",
+              "expected_answers": [
+                "두 개"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ",
+                "定型挨拶",
+                "합니다体",
+                "저는",
+                "이에요/예요",
+                "은/는",
+                "固有数詞",
+                "漢数詞",
+                "얼마예요",
+                "이/그/저",
+                "뭐",
+                "의"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-02",
+            "prerequisite_lesson_ids": [
+              "korean-a2-v2-lesson-01",
+              "korean-a2-v2-lesson-02",
+              "korean-b1-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "어때요",
+                "display": "어때요",
+                "meaning_ja": "どうですか",
+                "reading": null
+              },
+              {
+                "key": "함께",
+                "display": "함께",
+                "meaning_ja": "一緒に",
+                "reading": null
+              },
+              {
+                "key": "친구를",
+                "display": "친구를",
+                "meaning_ja": "友人に",
+                "reading": null
+              },
+              {
+                "key": "시간이",
+                "display": "시간이",
+                "meaning_ja": "時間が",
+                "reading": null
+              },
+              {
+                "key": "있으면",
+                "display": "있으면",
+                "meaning_ja": "あれば",
+                "reading": null
+              },
+              {
+                "key": "같이",
+                "display": "같이",
+                "meaning_ja": "一緒に",
+                "reading": null
+              },
+              {
+                "key": "게",
+                "display": "게",
+                "meaning_ja": "ことが",
+                "reading": null
+              },
+              {
+                "key": "만나는",
+                "display": "만나는",
+                "meaning_ja": "会う",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b1-v3-lesson-03",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "03 伝聞を伝える",
+          "goal_ja": "他者の発言と質問を間接話法で伝えられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "친구가 내일 간다고 했어요.",
+                  "translation_ja": "友人は明日行くと言いました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "그분은 학생이라고 했어요.",
+                  "translation_ja": "その方は学生だと言いました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "친구가 어디에 가냐고 물었어요.",
+                  "translation_ja": "友人はどこへ行くのかと尋ねました。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "平叙文の引用は動作動詞の現在形で -ㄴ/는다고、形容詞は -다고、名詞は -(이)라고。疑問は -냐고。過去は -았/었다고。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "간다고（行くと言う）と 가라고（行けと言う）は違う。文末の丁寧語尾は引用内でそのまま残さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "다고/라고 하다",
+            "냐고 하다"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b1-v3-lesson-03-vocab-01",
+              "language": "korean",
+              "term": "간다고",
+              "reading": null,
+              "meaning_ja": "行くと",
+              "example": "친구가 내일 간다고 했어요.",
+              "example_translation_ja": "友人は明日行くと言いました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-vocab-02",
+              "language": "korean",
+              "term": "학생이라고",
+              "reading": null,
+              "meaning_ja": "学生だと",
+              "example": "그분은 학생이라고 했어요.",
+              "example_translation_ja": "その方は学生だと言いました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-vocab-03",
+              "language": "korean",
+              "term": "냐고",
+              "reading": null,
+              "meaning_ja": "～かと",
+              "example": "친구가 어디에 가냐고 물었어요.",
+              "example_translation_ja": "友人はどこへ行くのかと尋ねました。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "友人は忙しいと言いました。",
+              "expected_answers": [
+                "친구가 바쁘다고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "彼は明日来ると言いました。",
+              "expected_answers": [
+                "그는 내일 온다고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "先生は何をするのかと尋ねました。뭐 하다",
+              "expected_answers": [
+                "선생님께서 뭐 하냐고 물으셨어요."
+              ],
+              "acceptable_answers": [
+                "선생님이 뭐 하냐고 물어보셨어요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "냐고"
+              ],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「友人は明日行くと言いました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "친구가 내일 간다고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「その方は学生だと言いました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "그분은 학생이라고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「友人はどこへ行くのかと尋ねました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "친구가 어디에 가냐고 물었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】雨が降れば家にいます。비가 오다",
+              "expected_answers": [
+                "비가 오면 집에 있을 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 06 週末の予定変更（総合読解）】第2の文ではどんなかばんが必要ですか。",
+              "expected_answers": [
+                "작은 가방"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요",
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다",
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다",
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요",
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 02 理由と対比を説明する】「今日は行けません。でも明日は行けます。」",
+              "expected_answers": [
+                "오늘은 갈 수 없어요. 하지만 내일은 갈 수 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "하지만"
+              ],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-03-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 01 日課と目的語】「朝パンを食べて、水を飲みます。」2文で書く。",
+              "expected_answers": [
+                "아침에 빵을 먹어요. 물을 마셔요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아요/어요",
+                "해요",
+                "을/를"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-03",
+            "prerequisite_lesson_ids": [
+              "korean-a0-v2-lesson-03",
+              "korean-a1-v2-lesson-03",
+              "korean-a2-v2-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "간다고",
+                "display": "간다고",
+                "meaning_ja": "行くと",
+                "reading": null
+              },
+              {
+                "key": "학생이라고",
+                "display": "학생이라고",
+                "meaning_ja": "学生だと",
+                "reading": null
+              },
+              {
+                "key": "냐고",
+                "display": "냐고",
+                "meaning_ja": "～かと",
+                "reading": null
+              },
+              {
+                "key": "친구가",
+                "display": "친구가",
+                "meaning_ja": "友人が",
+                "reading": null
+              },
+              {
+                "key": "했어요",
+                "display": "했어요",
+                "meaning_ja": "言いました・しました",
+                "reading": null
+              },
+              {
+                "key": "좋겠어요",
+                "display": "좋겠어요",
+                "meaning_ja": "よさそうです",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b1-v3-lesson-04",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "04 対比と背景説明",
+          "goal_ja": "背景を示しながら、相反する状況を話せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "지금 공부하는데 전화가 왔어요.",
+                  "translation_ja": "今勉強していたら電話が来ました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "비싸지만 좋아요.",
+                  "translation_ja": "高いですが良いです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "기다리는 동안 책을 읽어요.",
+                  "translation_ja": "待つ間、本を読みます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "動詞には 는데、形容詞には -(으)ㄴ데 がつき、対比や背景を示す。지만 は明示的な逆接。는 동안 は継続する間。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "인데 と 있는데 を混同しない。는데 は後続の発話を促すこともあり、いつも「しかし」と訳さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "는데/은데",
+            "지만",
+            "는 동안"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b1-v3-lesson-04-vocab-01",
+              "language": "korean",
+              "term": "는데",
+              "reading": null,
+              "meaning_ja": "～なのですが",
+              "example": "지금 공부하는데 전화가 왔어요.",
+              "example_translation_ja": "今勉強していたら電話が来ました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-vocab-02",
+              "language": "korean",
+              "term": "지만",
+              "reading": null,
+              "meaning_ja": "～だが",
+              "example": "비싸지만 좋아요.",
+              "example_translation_ja": "高いですが良いです。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-vocab-03",
+              "language": "korean",
+              "term": "동안",
+              "reading": null,
+              "meaning_ja": "間",
+              "example": "기다리는 동안 책을 읽어요.",
+              "example_translation_ja": "待つ間、本を読みます。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "疲れていますが、勉強します。지만",
+              "expected_answers": [
+                "피곤하지만 공부해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "지만"
+              ],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "電車を待つ間、本を読みました。기차",
+              "expected_answers": [
+                "기차를 기다리는 동안 책을 읽었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "동안"
+              ],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "今忙しいのですが、明日は大丈夫です。는데",
+              "expected_answers": [
+                "지금 바쁜데 내일은 괜찮아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「今勉強していたら電話が来ました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "지금 공부하는데 전화가 왔어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「高いですが良いです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "비싸지만 좋아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「待つ間、本を読みます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "기다리는 동안 책을 읽어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 03 伝聞を伝える】友人は忙しいと言いました。",
+              "expected_answers": [
+                "친구가 바쁘다고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 01 出来事の順序と背景】食事の前に水を飲みます。",
+              "expected_answers": [
+                "밥을 먹기 전에 물을 마셔요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "기 전에"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 03 丁寧に頼む・経験を尋ねる】「キムチを食べたことがありません。」",
+              "expected_answers": [
+                "김치를 먹어 본 적이 없어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-04-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 02 行き先と行動する場所】「学校へ行って、学校で勉強します。」2文で。",
+              "expected_answers": [
+                "학교에 가요. 학교에서 공부해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "학교"
+              ],
+              "target_grammar": [
+                "에",
+                "에서",
+                "가다",
+                "있다/없다"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-04",
+            "prerequisite_lesson_ids": [
+              "korean-a2-v2-lesson-02",
+              "korean-b1-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "는데",
+                "display": "는데",
+                "meaning_ja": "～なのですが",
+                "reading": null
+              },
+              {
+                "key": "지만",
+                "display": "지만",
+                "meaning_ja": "～だが",
+                "reading": null
+              },
+              {
+                "key": "동안",
+                "display": "동안",
+                "meaning_ja": "間",
+                "reading": null
+              },
+              {
+                "key": "기다리는",
+                "display": "기다리는",
+                "meaning_ja": "待つ",
+                "reading": null
+              },
+              {
+                "key": "오늘",
+                "display": "오늘",
+                "meaning_ja": "今日",
+                "reading": null
+              },
+              {
+                "key": "메모했어요",
+                "display": "메모했어요",
+                "meaning_ja": "メモしました",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b1-v3-lesson-05",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "05 目的と決意",
+          "goal_ja": "何のために行動するか、決めたことを説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "한국어를 배우려고 한국에 갔어요.",
+                  "translation_ja": "韓国語を学ぶため韓国へ行きました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "매일 공부하기로 했어요.",
+                  "translation_ja": "毎日勉強することにしました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "잊지 않도록 써요.",
+                  "translation_ja": "忘れないよう書きます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "려고 は意図、기로 하다 は決定。도록 は目的や到達する状態を表し、主語が異なる場合もある。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "려고 は意図的な動作を述べるのが基本。기로 했어요 は決定済み、고 싶어요 は希望。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "(으)려고",
+            "기로 하다",
+            "도록"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b1-v3-lesson-05-vocab-01",
+              "language": "korean",
+              "term": "으려고",
+              "reading": null,
+              "meaning_ja": "～するつもりで",
+              "example": "한국어를 배우려고 한국에 갔어요.",
+              "example_translation_ja": "韓国語を学ぶため韓国へ行きました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-vocab-02",
+              "language": "korean",
+              "term": "기로 하다",
+              "reading": null,
+              "meaning_ja": "～することにする",
+              "example": "매일 공부하기로 했어요.",
+              "example_translation_ja": "毎日勉強することにしました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-vocab-03",
+              "language": "korean",
+              "term": "잊지 않도록",
+              "reading": null,
+              "meaning_ja": "忘れないように",
+              "example": "잊지 않도록 써요.",
+              "example_translation_ja": "忘れないよう書きます。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "本を買うため書店に行きます。서점",
+              "expected_answers": [
+                "책을 사려고 서점에 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "明日会うことにしました。",
+              "expected_answers": [
+                "내일 만나기로 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "忘れないようメモします。메모하다",
+              "expected_answers": [
+                "잊지 않도록 메모해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "잊지 않도록"
+              ],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「韓国語を学ぶため韓国へ行きました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "한국어를 배우려고 한국에 갔어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「毎日勉強することにしました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "매일 공부하기로 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「忘れないよう書きます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "잊지 않도록 써요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 04 対比と背景説明】疲れていますが、勉強します。지만",
+              "expected_answers": [
+                "피곤하지만 공부해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "지만"
+              ],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】週末に会うのはどうですか。",
+              "expected_answers": [
+                "주말에 만나는 게 어때요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "어때요"
+              ],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 04 道案内と移動】駅から図書館まで歩きます。",
+              "expected_answers": [
+                "역에서 도서관까지 걸어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "역"
+              ],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-05-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 03 昨日何をしたか】「昨日図書館へ行きました。そこで本を読みました。」거기에서 または 거기서 を使う。",
+              "expected_answers": [
+                "어제 도서관에 갔어요. 거기에서 책을 읽었어요."
+              ],
+              "acceptable_answers": [
+                "어제 도서관에 갔어요. 거기서 책을 읽었어요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "어제"
+              ],
+              "target_grammar": [
+                "았/었어요",
+                "했어요",
+                "안"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-05",
+            "prerequisite_lesson_ids": [
+              "korean-a2-v2-lesson-01",
+              "korean-b1-v3-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "으려고",
+                "display": "으려고",
+                "meaning_ja": "～するつもりで",
+                "reading": null
+              },
+              {
+                "key": "끝내고",
+                "display": "끝내고",
+                "meaning_ja": "終えて",
+                "reading": null
+              },
+              {
+                "key": "만났어요",
+                "display": "만났어요",
+                "meaning_ja": "会いました",
+                "reading": null
+              },
+              {
+                "key": "배우려고",
+                "display": "배우려고",
+                "meaning_ja": "学ぶため",
+                "reading": null
+              },
+              {
+                "key": "한국에",
+                "display": "한국에",
+                "meaning_ja": "韓国へ",
+                "reading": null
+              },
+              {
+                "key": "매일",
+                "display": "매일",
+                "meaning_ja": "毎日",
+                "reading": null
+              },
+              {
+                "key": "공부하기로",
+                "display": "공부하기로",
+                "meaning_ja": "勉強することに",
+                "reading": null
+              },
+              {
+                "key": "잊지",
+                "display": "잊지",
+                "meaning_ja": "忘れず",
+                "reading": null
+              },
+              {
+                "key": "않도록",
+                "display": "않도록",
+                "meaning_ja": "～しないように",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b1-v3-lesson-06",
+          "language": "korean",
+          "level": "b1",
+          "unit_id": "korean-b1-v3-unit-01",
+          "title_ja": "06 友人との学習計画（総合読解）",
+          "goal_ja": "時間順、伝聞、提案を読み取れる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "korean-b1-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "第1の文で友人が韓国へ行く目的を答える。",
+              "expected_answers": [
+                "한국어를 배우려고"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때",
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다",
+                "다고/라고 하다",
+                "냐고 하다",
+                "는데/은데",
+                "지만",
+                "는 동안",
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "第2の文で待つ間に何をしましたか。",
+              "expected_answers": [
+                "책을 읽었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때",
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다",
+                "다고/라고 하다",
+                "냐고 하다",
+                "는데/은데",
+                "지만",
+                "는 동안",
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "「友人は明日来ると言いました。明日一緒に勉強することにしました。」",
+              "expected_answers": [
+                "친구가 내일 온다고 했어요. 내일 같이 공부하기로 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때",
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다",
+                "다고/라고 하다",
+                "냐고 하다",
+                "는데/은데",
+                "지만",
+                "는 동안",
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 05 目的と決意】本を買うため書店に行きます。서점",
+              "expected_answers": [
+                "책을 사려고 서점에 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 03 伝聞を伝える】彼は明日来ると言いました。",
+              "expected_answers": [
+                "그는 내일 온다고 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 05 比較と選択】これが一番安いです。",
+              "expected_answers": [
+                "이게 제일 싸요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "제일"
+              ],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ]
+            },
+            {
+              "id": "korean-b1-v3-lesson-06-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 04 家族と敬語】先生は学校にいらっしゃいます。",
+              "expected_answers": [
+                "선생님께서 학교에 계세요."
+              ],
+              "acceptable_answers": [
+                "선생님이 학교에 계세요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/가",
+                "(으)시",
+                "께서"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-06",
+            "prerequisite_lesson_ids": [
+              "korean-b1-v3-lesson-01",
+              "korean-b1-v3-lesson-02",
+              "korean-b1-v3-lesson-03",
+              "korean-b1-v3-lesson-04",
+              "korean-b1-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "어제 일을 끝내고 나서 친구를 만났어요. 친구가 한국어를 배우려고 한국에 간다고 했어요. 시간이 있으면 같이 공부하는 게 어때요? 매일 공부하기로 했어요. 잊지 않도록 메모했어요.",
+                "translation_ja": "昨日仕事を終えて友人に会いました。友人は韓国語を学ぶため韓国へ行くと言いました。時間があれば一緒に勉強するのはどうですか。毎日勉強することにしました。忘れないようにメモしました。",
+                "reading": null,
+                "tokens": [
+                  "어제",
+                  "일을",
+                  "끝내고",
+                  "나서",
+                  "친구를",
+                  "만났어요",
+                  "친구가",
+                  "한국어를",
+                  "배우려고",
+                  "한국에",
+                  "간다고",
+                  "했어요",
+                  "시간이",
+                  "있으면",
+                  "같이",
+                  "공부하는",
+                  "게",
+                  "어때요",
+                  "매일",
+                  "공부하기로",
+                  "했어요",
+                  "잊지",
+                  "않도록",
+                  "메모했어요"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "어제",
+                    "display": "어제",
+                    "meaning_ja": "昨日",
+                    "reading": null
+                  },
+                  {
+                    "key": "일을",
+                    "display": "일을",
+                    "meaning_ja": "仕事を",
+                    "reading": null
+                  },
+                  {
+                    "key": "끝내고",
+                    "display": "끝내고",
+                    "meaning_ja": "終えて",
+                    "reading": null
+                  },
+                  {
+                    "key": "나서",
+                    "display": "나서",
+                    "meaning_ja": "～してから",
+                    "reading": null
+                  },
+                  {
+                    "key": "친구를",
+                    "display": "친구를",
+                    "meaning_ja": "友人に",
+                    "reading": null
+                  },
+                  {
+                    "key": "만났어요",
+                    "display": "만났어요",
+                    "meaning_ja": "会いました",
+                    "reading": null
+                  },
+                  {
+                    "key": "친구가",
+                    "display": "친구가",
+                    "meaning_ja": "友人が",
+                    "reading": null
+                  },
+                  {
+                    "key": "한국어를",
+                    "display": "한국어를",
+                    "meaning_ja": "韓国語を",
+                    "reading": null
+                  },
+                  {
+                    "key": "배우려고",
+                    "display": "배우려고",
+                    "meaning_ja": "学ぶため",
+                    "reading": null
+                  },
+                  {
+                    "key": "한국에",
+                    "display": "한국에",
+                    "meaning_ja": "韓国へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "간다고",
+                    "display": "간다고",
+                    "meaning_ja": "行くと",
+                    "reading": null
+                  },
+                  {
+                    "key": "했어요",
+                    "display": "했어요",
+                    "meaning_ja": "言いました・しました",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간이",
+                    "display": "시간이",
+                    "meaning_ja": "時間が",
+                    "reading": null
+                  },
+                  {
+                    "key": "있으면",
+                    "display": "있으면",
+                    "meaning_ja": "あれば",
+                    "reading": null
+                  },
+                  {
+                    "key": "같이",
+                    "display": "같이",
+                    "meaning_ja": "一緒に",
+                    "reading": null
+                  },
+                  {
+                    "key": "공부하는",
+                    "display": "공부하는",
+                    "meaning_ja": "勉強する",
+                    "reading": null
+                  },
+                  {
+                    "key": "게",
+                    "display": "게",
+                    "meaning_ja": "ことが",
+                    "reading": null
+                  },
+                  {
+                    "key": "어때요",
+                    "display": "어때요",
+                    "meaning_ja": "どうですか",
+                    "reading": null
+                  },
+                  {
+                    "key": "매일",
+                    "display": "매일",
+                    "meaning_ja": "毎日",
+                    "reading": null
+                  },
+                  {
+                    "key": "공부하기로",
+                    "display": "공부하기로",
+                    "meaning_ja": "勉強することに",
+                    "reading": null
+                  },
+                  {
+                    "key": "잊지",
+                    "display": "잊지",
+                    "meaning_ja": "忘れず",
+                    "reading": null
+                  },
+                  {
+                    "key": "않도록",
+                    "display": "않도록",
+                    "meaning_ja": "～しないように",
+                    "reading": null
+                  },
+                  {
+                    "key": "메모했어요",
+                    "display": "메모했어요",
+                    "meaning_ja": "メモしました",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 24,
+                "before_prep_known_tokens": 4
+              },
+              {
+                "id": "reading-02",
+                "text": "친구를 기다리는 동안 책을 읽었어요. 친구는 오늘 바쁘다고 했어요. 내일 만나는 게 좋겠어요. 잊지 않도록 메모했어요. 시간이 있으면 같이 공부하기로 했어요. 매일 한국어를 공부하기로 했어요.",
+                "translation_ja": "友人を待つ間に本を読みました。友人は今日は忙しいと言いました。明日会うのがよさそうです。忘れないようメモしました。時間があれば一緒に勉強することにしました。毎日韓国語を勉強することにしました。",
+                "reading": null,
+                "tokens": [
+                  "친구를",
+                  "기다리는",
+                  "동안",
+                  "책을",
+                  "읽었어요",
+                  "친구는",
+                  "오늘",
+                  "바쁘다고",
+                  "했어요",
+                  "내일",
+                  "만나는",
+                  "게",
+                  "좋겠어요",
+                  "잊지",
+                  "않도록",
+                  "메모했어요",
+                  "시간이",
+                  "있으면",
+                  "같이",
+                  "공부하기로",
+                  "했어요",
+                  "매일",
+                  "한국어를",
+                  "공부하기로",
+                  "했어요"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "친구를",
+                    "display": "친구를",
+                    "meaning_ja": "友人に",
+                    "reading": null
+                  },
+                  {
+                    "key": "기다리는",
+                    "display": "기다리는",
+                    "meaning_ja": "待つ",
+                    "reading": null
+                  },
+                  {
+                    "key": "동안",
+                    "display": "동안",
+                    "meaning_ja": "間",
+                    "reading": null
+                  },
+                  {
+                    "key": "책을",
+                    "display": "책을",
+                    "meaning_ja": "本を",
+                    "reading": null
+                  },
+                  {
+                    "key": "읽었어요",
+                    "display": "읽었어요",
+                    "meaning_ja": "読みました",
+                    "reading": null
+                  },
+                  {
+                    "key": "친구는",
+                    "display": "친구는",
+                    "meaning_ja": "友人は",
+                    "reading": null
+                  },
+                  {
+                    "key": "오늘",
+                    "display": "오늘",
+                    "meaning_ja": "今日",
+                    "reading": null
+                  },
+                  {
+                    "key": "바쁘다고",
+                    "display": "바쁘다고",
+                    "meaning_ja": "忙しいと",
+                    "reading": null
+                  },
+                  {
+                    "key": "했어요",
+                    "display": "했어요",
+                    "meaning_ja": "言いました・しました",
+                    "reading": null
+                  },
+                  {
+                    "key": "내일",
+                    "display": "내일",
+                    "meaning_ja": "明日",
+                    "reading": null
+                  },
+                  {
+                    "key": "만나는",
+                    "display": "만나는",
+                    "meaning_ja": "会う",
+                    "reading": null
+                  },
+                  {
+                    "key": "게",
+                    "display": "게",
+                    "meaning_ja": "ことが",
+                    "reading": null
+                  },
+                  {
+                    "key": "좋겠어요",
+                    "display": "좋겠어요",
+                    "meaning_ja": "よさそうです",
+                    "reading": null
+                  },
+                  {
+                    "key": "잊지",
+                    "display": "잊지",
+                    "meaning_ja": "忘れず",
+                    "reading": null
+                  },
+                  {
+                    "key": "않도록",
+                    "display": "않도록",
+                    "meaning_ja": "～しないように",
+                    "reading": null
+                  },
+                  {
+                    "key": "메모했어요",
+                    "display": "메모했어요",
+                    "meaning_ja": "メモしました",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간이",
+                    "display": "시간이",
+                    "meaning_ja": "時間が",
+                    "reading": null
+                  },
+                  {
+                    "key": "있으면",
+                    "display": "있으면",
+                    "meaning_ja": "あれば",
+                    "reading": null
+                  },
+                  {
+                    "key": "같이",
+                    "display": "같이",
+                    "meaning_ja": "一緒に",
+                    "reading": null
+                  },
+                  {
+                    "key": "공부하기로",
+                    "display": "공부하기로",
+                    "meaning_ja": "勉強することに",
+                    "reading": null
+                  },
+                  {
+                    "key": "매일",
+                    "display": "매일",
+                    "meaning_ja": "毎日",
+                    "reading": null
+                  },
+                  {
+                    "key": "한국어를",
+                    "display": "한국어를",
+                    "meaning_ja": "韓国語を",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 25,
+                "before_prep_known_tokens": 5
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

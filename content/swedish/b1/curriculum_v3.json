@@ -1,0 +1,2712 @@
+{
+  "language": "swedish",
+  "level": "b1",
+  "units": [
+    {
+      "id": "swedish-b1-v3-unit-01",
+      "language": "swedish",
+      "level": "b1",
+      "title_ja": "経験と意見（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "swedish-b1-v3-lesson-01",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "01 過去の背景を語る",
+          "goal_ja": "時系列と背景を説明し、経験を話せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Jag läste medan jag väntade.",
+                  "translation_ja": "待っている間に読みました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Jag hade redan läst boken.",
+                  "translation_ja": "その本はすでに読んでいました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "När jag kom hem var jag trött.",
+                  "translation_ja": "家に帰ったとき疲れていました。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "när は時点、medan は同時進行。hade＋supinum は過去の基準時点より前の出来事。従属節を先頭にすると主節の定動詞が直後に来る。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "När jag kom ... の後に jag var ... と続けず var jag ...。har と hade を区別。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "när",
+            "medan",
+            "pluskvamperfekt"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b1-v3-lesson-01-vocab-01",
+              "language": "swedish",
+              "term": "medan",
+              "reading": null,
+              "meaning_ja": "～する間",
+              "example": "Jag läste medan jag väntade.",
+              "example_translation_ja": "待っている間に読みました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-vocab-02",
+              "language": "swedish",
+              "term": "hade läst",
+              "reading": null,
+              "meaning_ja": "読んでいた（大過去）",
+              "example": "Jag hade redan läst boken.",
+              "example_translation_ja": "その本はすでに読んでいました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-vocab-03",
+              "language": "swedish",
+              "term": "när",
+              "reading": null,
+              "meaning_ja": "～したとき",
+              "example": "När jag kom hem var jag trött.",
+              "example_translation_ja": "家に帰ったとき疲れていました。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "駅に着いたとき、彼はもう出発していました。åkt",
+              "expected_answers": [
+                "När jag kom till stationen hade han redan åkt."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "待っている間にコーヒーを飲みました。",
+              "expected_answers": [
+                "Jag drack kaffe medan jag väntade."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "medan"
+              ],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "家に帰ったとき、私は疲れていました。När から。",
+              "expected_answers": [
+                "När jag kom hem var jag trött."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「待っている間に読みました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Jag läste medan jag väntade."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「その本はすでに読んでいました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Jag hade redan läst boken."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 06 体調と一日の予定（総合読解）】第1の文でどこが痛いですか。",
+              "expected_answers": [
+                "I huvudet."
+              ],
+              "acceptable_answers": [
+                "Huvudet."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum",
+                "för att",
+                "bisatsのinte",
+                "kan/ska",
+                "形容詞の一致",
+                "komparativ",
+                "än",
+                "ha ont i",
+                "bör",
+                "sedan",
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 04 体調と助言】水を飲んだほうがいいよ。",
+              "expected_answers": [
+                "Du bör dricka vatten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "bör"
+              ],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 06 駅で会う（総合読解）】「明日私は9時に来ます。」I morgonから。",
+              "expected_answers": [
+                "I morgon kommer jag klockan nio."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文",
+                "har",
+                "定形語尾 -en/-et",
+                "inte",
+                "klockan",
+                "till",
+                "på/i",
+                "複数形",
+                "min/mitt/mina",
+                "imperativ",
+                "var/hur"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-01-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A0 05 出身と人を紹介する】私はスウェーデン出身です。",
+              "expected_answers": [
+                "Jag kommer från Sverige."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kommer från",
+                "bor i",
+                "han/hon"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-01",
+            "prerequisite_lesson_ids": [
+              "swedish-a2-v2-lesson-01",
+              "swedish-a2-v2-lesson-02",
+              "swedish-a2-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "medan",
+                "display": "medan",
+                "meaning_ja": "～する間",
+                "reading": null
+              },
+              {
+                "key": "när",
+                "display": "när",
+                "meaning_ja": "～したとき",
+                "reading": null
+              },
+              {
+                "key": "kom",
+                "display": "kom",
+                "meaning_ja": "来た",
+                "reading": null
+              },
+              {
+                "key": "redan",
+                "display": "redan",
+                "meaning_ja": "すでに",
+                "reading": null
+              },
+              {
+                "key": "läst",
+                "display": "läst",
+                "meaning_ja": "読んだ",
+                "reading": null
+              },
+              {
+                "key": "varje",
+                "display": "varje",
+                "meaning_ja": "毎～",
+                "reading": null
+              },
+              {
+                "key": "väntade",
+                "display": "väntade",
+                "meaning_ja": "待った",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "swedish-b1-v3-lesson-02",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "02 条件と提案",
+          "goal_ja": "条件を示して提案や仮定を述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Om du har tid kan vi ses.",
+                  "translation_ja": "時間があれば会えます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Om jag hade tid skulle jag läsa mer.",
+                  "translation_ja": "時間があればもっと読めるのに。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Jag har ett förslag.",
+                  "translation_ja": "提案があります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "om は条件を導く。現実的な条件は Om du har tid ...、仮定的なら Om jag hade tid, skulle jag ...。skulle＋原形。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "om 節の語順と主節のV2を区別。仮定に過去形を用いても過去の出来事とは限らない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "om",
+            "skulle",
+            "kunde"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b1-v3-lesson-02-vocab-01",
+              "language": "swedish",
+              "term": "om",
+              "reading": null,
+              "meaning_ja": "もし～なら",
+              "example": "Om du har tid kan vi ses.",
+              "example_translation_ja": "時間があれば会えます。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-vocab-02",
+              "language": "swedish",
+              "term": "skulle",
+              "reading": null,
+              "meaning_ja": "～だろう・～するのに",
+              "example": "Om jag hade tid skulle jag läsa mer.",
+              "example_translation_ja": "時間があればもっと読めるのに。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-vocab-03",
+              "language": "swedish",
+              "term": "förslag",
+              "reading": null,
+              "meaning_ja": "提案",
+              "example": "Jag har ett förslag.",
+              "example_translation_ja": "提案があります。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "時間があれば、一緒に勉強できます。Om から。",
+              "expected_answers": [
+                "Om du har tid kan vi studera tillsammans."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "もっと時間があれば、もっと働くのに。",
+              "expected_answers": [
+                "Om jag hade mer tid skulle jag jobba mer."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "skulle"
+              ],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "明日会うのはどうですか。ska vi を使う。",
+              "expected_answers": [
+                "Ska vi ses i morgon?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「時間があれば会えます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Om du har tid kan vi ses."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「時間があればもっと読めるのに。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Om jag hade tid skulle jag läsa mer."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「提案があります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Jag har ett förslag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 01 過去の背景を語る】駅に着いたとき、彼はもう出発していました。åkt",
+              "expected_answers": [
+                "När jag kom till stationen hade han redan åkt."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 05 計画を組み立てる】それから水を飲む予定です。",
+              "expected_answers": [
+                "Sedan ska jag dricka vatten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 01 過去の出来事】「昨日、私たちは駅に歩いて行きました。」",
+              "expected_answers": [
+                "Vi gick till stationen i går."
+              ],
+              "acceptable_answers": [
+                "I går gick vi till stationen."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "i går",
+                "gå"
+              ],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-02-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A0 06 カフェで買い物（総合読解）】第1の会話で頼んだ飲み物は何ですか。",
+              "expected_answers": [
+                "Kaffe."
+              ],
+              "acceptable_answers": [
+                "En kaffe."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "jag heter",
+                "du heter",
+                "vad",
+                "det är",
+                "en/ett",
+                "名詞の性",
+                "vill ha",
+                "tack",
+                "数詞",
+                "hur mycket",
+                "kostar",
+                "kommer från",
+                "bor i",
+                "han/hon"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-02",
+            "prerequisite_lesson_ids": [
+              "swedish-a2-v2-lesson-02",
+              "swedish-b1-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "skulle",
+                "display": "skulle",
+                "meaning_ja": "～だろう・～するのに",
+                "reading": null
+              },
+              {
+                "key": "förslag",
+                "display": "förslag",
+                "meaning_ja": "提案",
+                "reading": null
+              },
+              {
+                "key": "hade",
+                "display": "hade",
+                "meaning_ja": "持っていた・過去完了助動詞",
+                "reading": null
+              },
+              {
+                "key": "allt",
+                "display": "allt",
+                "meaning_ja": "すべて",
+                "reading": null
+              },
+              {
+                "key": "mer",
+                "display": "mer",
+                "meaning_ja": "もっと",
+                "reading": null
+              },
+              {
+                "key": "ville",
+                "display": "ville",
+                "meaning_ja": "望んだ",
+                "reading": null
+              },
+              {
+                "key": "ses",
+                "display": "ses",
+                "meaning_ja": "会う",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "swedish-b1-v3-lesson-03",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "03 他者の発言を伝える",
+          "goal_ja": "発言や質問を間接話法で伝えられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Hon sa att hon var trött.",
+                  "translation_ja": "彼女は疲れていると言いました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Han frågade om jag hade tid.",
+                  "translation_ja": "彼は私に時間があるか尋ねました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Hon berättade var hon bodde.",
+                  "translation_ja": "彼女は住んでいる場所を話しました。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "att は発言内容、om ははい/いいえの間接疑問。疑問詞の間接疑問は主語＋動詞の順。従属節の inte は定動詞の前。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "Han frågade var jag bodde. とし、var bodde jag の直接疑問語順を残さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "att",
+            "omの間接疑問",
+            "bisats"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b1-v3-lesson-03-vocab-01",
+              "language": "swedish",
+              "term": "säga",
+              "reading": null,
+              "meaning_ja": "言う",
+              "example": "Hon sa att hon var trött.",
+              "example_translation_ja": "彼女は疲れていると言いました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-vocab-02",
+              "language": "swedish",
+              "term": "fråga",
+              "reading": null,
+              "meaning_ja": "尋ねる",
+              "example": "Han frågade om jag hade tid.",
+              "example_translation_ja": "彼は私に時間があるか尋ねました。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-vocab-03",
+              "language": "swedish",
+              "term": "berätta",
+              "reading": null,
+              "meaning_ja": "語る",
+              "example": "Hon berättade var hon bodde.",
+              "example_translation_ja": "彼女は住んでいる場所を話しました。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "彼女は明日働くと言いました。",
+              "expected_answers": [
+                "Hon sa att hon skulle jobba i morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "彼は私にどこに住んでいるか尋ねました。",
+              "expected_answers": [
+                "Han frågade var jag bodde."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "fråga"
+              ],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "彼女は今日来ないと言いました。",
+              "expected_answers": [
+                "Hon sa att hon inte skulle komma i dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「彼女は疲れていると言いました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Hon sa att hon var trött."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「彼は私に時間があるか尋ねました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Han frågade om jag hade tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「彼女は住んでいる場所を話しました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Hon berättade var hon bodde."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】時間があれば、一緒に勉強できます。Om から。",
+              "expected_answers": [
+                "Om du har tid kan vi studera tillsammans."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 06 体調と一日の予定（総合読解）】第2の文で最初に予定していることは何ですか。",
+              "expected_answers": [
+                "Vila och dricka vatten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum",
+                "för att",
+                "bisatsのinte",
+                "kan/ska",
+                "形容詞の一致",
+                "komparativ",
+                "än",
+                "ha ont i",
+                "bör",
+                "sedan",
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 02 理由と予定を話す】「明日なら行けます。」I morgon から始める。",
+              "expected_answers": [
+                "I morgon kan jag komma."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kan",
+                "i morgon"
+              ],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-03-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 01 日課を説明する】「私はスウェーデン語を勉強しています。」studera を使う。",
+              "expected_answers": [
+                "Jag studerar svenska."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "studera"
+              ],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-03",
+            "prerequisite_lesson_ids": [
+              "swedish-a1-v2-lesson-01",
+              "swedish-a2-v2-lesson-02",
+              "swedish-b1-v3-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "säga",
+                "display": "säga",
+                "meaning_ja": "言う",
+                "reading": null
+              },
+              {
+                "key": "fråga",
+                "display": "fråga",
+                "meaning_ja": "尋ねる",
+                "reading": null
+              },
+              {
+                "key": "berätta",
+                "display": "berätta",
+                "meaning_ja": "語る",
+                "reading": null
+              },
+              {
+                "key": "sa",
+                "display": "sa",
+                "meaning_ja": "言った",
+                "reading": null
+              },
+              {
+                "key": "tid",
+                "display": "tid",
+                "meaning_ja": "時間",
+                "reading": null
+              },
+              {
+                "key": "frågade",
+                "display": "frågade",
+                "meaning_ja": "尋ねた",
+                "reading": null
+              },
+              {
+                "key": "förstår",
+                "display": "förstår",
+                "meaning_ja": "理解する",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "swedish-b1-v3-lesson-04",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "04 関係節で物を特定する",
+          "goal_ja": "人物や物の特徴を追加して説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Boken som jag läser är bra.",
+                  "translation_ja": "私が読んでいる本は良いです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Det är en kollega som bor här.",
+                  "translation_ja": "ここに住む同僚です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Jag känner en person vars syster bor här.",
+                  "translation_ja": "姉妹がここに住む人を知っています。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "som は先行詞を修飾する関係詞。目的語の場合は省略可能だが主語の場合は省略しない。vars は所有関係。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "Boken som jag läser は「私が読んでいる本」。som は名詞の性で変わらない。定形の形容詞句も確認する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "som",
+            "vars",
+            "定形名詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b1-v3-lesson-04-vocab-01",
+              "language": "swedish",
+              "term": "som",
+              "reading": null,
+              "meaning_ja": "～する（関係詞）",
+              "example": "Boken som jag läser är bra.",
+              "example_translation_ja": "私が読んでいる本は良いです。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-vocab-02",
+              "language": "swedish",
+              "term": "kollega",
+              "reading": null,
+              "meaning_ja": "同僚",
+              "example": "Det är en kollega som bor här.",
+              "example_translation_ja": "ここに住む同僚です。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-vocab-03",
+              "language": "swedish",
+              "term": "vars",
+              "reading": null,
+              "meaning_ja": "その～が",
+              "example": "Jag känner en person vars syster bor här.",
+              "example_translation_ja": "姉妹がここに住む人を知っています。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "これは私が必要としている本です。",
+              "expected_answers": [
+                "Det här är boken som jag behöver."
+              ],
+              "acceptable_answers": [
+                "Det här är boken jag behöver."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "som"
+              ],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "ここに住む女性は私の同僚です。kvinnan",
+              "expected_answers": [
+                "Kvinnan som bor här är min kollega."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "som",
+                "kollega"
+              ],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "昨日読んだ本は良いです。",
+              "expected_answers": [
+                "Boken som jag läste i går är bra."
+              ],
+              "acceptable_answers": [
+                "Boken jag läste i går är bra."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "som"
+              ],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「私が読んでいる本は良いです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Boken som jag läser är bra."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「ここに住む同僚です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Det är en kollega som bor här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「姉妹がここに住む人を知っています。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Jag känner en person vars syster bor här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 03 他者の発言を伝える】彼女は明日働くと言いました。",
+              "expected_answers": [
+                "Hon sa att hon skulle jobba i morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 01 過去の背景を語る】待っている間にコーヒーを飲みました。",
+              "expected_answers": [
+                "Jag drack kaffe medan jag väntade."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "medan"
+              ],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 03 物を比較して選ぶ】「この本はあの本より安いです。」billigare と den här/den där。",
+              "expected_answers": [
+                "Den här boken är billigare än den där."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "billig"
+              ],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-04-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 02 持ち物と定冠詞】「今日、私は働きません。」I dag から始める。",
+              "expected_answers": [
+                "I dag jobbar jag inte."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-04",
+            "prerequisite_lesson_ids": [
+              "swedish-a1-v2-lesson-02",
+              "swedish-a2-v2-lesson-03",
+              "swedish-b1-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "som",
+                "display": "som",
+                "meaning_ja": "～する（関係詞）",
+                "reading": null
+              },
+              {
+                "key": "kollega",
+                "display": "kollega",
+                "meaning_ja": "同僚",
+                "reading": null
+              },
+              {
+                "key": "vars",
+                "display": "vars",
+                "meaning_ja": "その～が",
+                "reading": null
+              },
+              {
+                "key": "bor",
+                "display": "bor",
+                "meaning_ja": "住む",
+                "reading": null
+              },
+              {
+                "key": "här",
+                "display": "här",
+                "meaning_ja": "ここ",
+                "reading": null
+              },
+              {
+                "key": "tillsammans",
+                "display": "tillsammans",
+                "meaning_ja": "一緒に",
+                "reading": null
+              },
+              {
+                "key": "bra",
+                "display": "bra",
+                "meaning_ja": "良い",
+                "reading": null
+              },
+              {
+                "key": "läser",
+                "display": "läser",
+                "meaning_ja": "読む（現在）",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "swedish-b1-v3-lesson-05",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "05 問題を説明して依頼する",
+          "goal_ja": "不都合を伝え、丁寧な解決策を依頼できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Skulle du kunna hjälpa mig?",
+                  "translation_ja": "手伝っていただけますか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Jag behöver ändra tiden.",
+                  "translation_ja": "時間を変更する必要があります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Skriv det så att jag inte glömmer.",
+                  "translation_ja": "忘れないよう書いてください。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "Skulle du kunna ...? は控えめな依頼。behöva＋原形は必要性。så att は目的・結果。事情を述べた後具体的に頼む。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "ska と skulle のニュアンスを区別。tack för hjälpen で締めると自然。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "skulle kunna",
+            "behöva",
+            "så att"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b1-v3-lesson-05-vocab-01",
+              "language": "swedish",
+              "term": "skulle kunna",
+              "reading": null,
+              "meaning_ja": "～していただけますか",
+              "example": "Skulle du kunna hjälpa mig?",
+              "example_translation_ja": "手伝っていただけますか。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-vocab-02",
+              "language": "swedish",
+              "term": "behöva",
+              "reading": null,
+              "meaning_ja": "必要とする",
+              "example": "Jag behöver ändra tiden.",
+              "example_translation_ja": "時間を変更する必要があります。",
+              "level": "b1",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-vocab-03",
+              "language": "swedish",
+              "term": "så att",
+              "reading": null,
+              "meaning_ja": "～するように",
+              "example": "Skriv det så att jag inte glömmer.",
+              "example_translation_ja": "忘れないよう書いてください。",
+              "level": "b1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "もう一度言っていただけますか。säga det igen",
+              "expected_answers": [
+                "Skulle du kunna säga det igen?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "予約を変更する必要があります。bokningen",
+              "expected_answers": [
+                "Jag behöver ändra bokningen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "理解できるようゆっくり話してください。",
+              "expected_answers": [
+                "Tala långsamt så att jag förstår."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "så att"
+              ],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「手伝っていただけますか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Skulle du kunna hjälpa mig?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「時間を変更する必要があります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Jag behöver ändra tiden."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【再想起】例文を見ずに「忘れないよう書いてください。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Skriv det så att jag inte glömmer."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 04 関係節で物を特定する】これは私が必要としている本です。",
+              "expected_answers": [
+                "Det här är boken som jag behöver."
+              ],
+              "acceptable_answers": [
+                "Det här är boken jag behöver."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "som"
+              ],
+              "target_grammar": [
+                "som",
+                "vars",
+                "定形名詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】もっと時間があれば、もっと働くのに。",
+              "expected_answers": [
+                "Om jag hade mer tid skulle jag jobba mer."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "skulle"
+              ],
+              "target_grammar": [
+                "om",
+                "skulle",
+                "kunde"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 04 体調と助言】昨日から疲れています。trött",
+              "expected_answers": [
+                "Jag har varit trött sedan i går."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "sedan i går"
+              ],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-05-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 03 時刻と移動】「私たちは8時に駅へ向かいます。」åker を使う。",
+              "expected_answers": [
+                "Vi åker till stationen klockan åtta."
+              ],
+              "acceptable_answers": [
+                "Klockan åtta åker vi till stationen."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "klockan åtta",
+                "stationen"
+              ],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-05",
+            "prerequisite_lesson_ids": [
+              "swedish-a2-v2-lesson-02",
+              "swedish-b1-v3-lesson-02",
+              "swedish-b1-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "behöva",
+                "display": "behöva",
+                "meaning_ja": "必要とする",
+                "reading": null
+              },
+              {
+                "key": "kursen",
+                "display": "kursen",
+                "meaning_ja": "講座",
+                "reading": null
+              },
+              {
+                "key": "förstod",
+                "display": "förstod",
+                "meaning_ja": "理解した",
+                "reading": null
+              },
+              {
+                "key": "kunde",
+                "display": "kunde",
+                "meaning_ja": "できた・できる",
+                "reading": null
+              },
+              {
+                "key": "hjälpa",
+                "display": "hjälpa",
+                "meaning_ja": "助ける",
+                "reading": null
+              },
+              {
+                "key": "mig",
+                "display": "mig",
+                "meaning_ja": "私を",
+                "reading": null
+              },
+              {
+                "key": "så",
+                "display": "så",
+                "meaning_ja": "そのように",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "swedish-b1-v3-lesson-06",
+          "language": "swedish",
+          "level": "b1",
+          "unit_id": "swedish-b1-v3-unit-01",
+          "title_ja": "06 学習の体験を語る（総合読解）",
+          "goal_ja": "時系列と仮定、発言を理解できる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "第1の文の人物は講座に来る前に何を済ませていましたか。",
+              "expected_answers": [
+                "Jag hade redan läst boken."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt",
+                "om",
+                "skulle",
+                "kunde",
+                "att",
+                "omの間接疑問",
+                "bisats",
+                "som",
+                "vars",
+                "定形名詞",
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "第2の文ではいつ会えると言っていますか。",
+              "expected_answers": [
+                "I morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt",
+                "om",
+                "skulle",
+                "kunde",
+                "att",
+                "omの間接疑問",
+                "bisats",
+                "som",
+                "vars",
+                "定形名詞",
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "もっと時間があれば毎日勉強するのに、と書く。studera。",
+              "expected_answers": [
+                "Om jag hade mer tid skulle jag studera varje dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "när",
+                "medan",
+                "pluskvamperfekt",
+                "om",
+                "skulle",
+                "kunde",
+                "att",
+                "omの間接疑問",
+                "bisats",
+                "som",
+                "vars",
+                "定形名詞",
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 05 問題を説明して依頼する】もう一度言っていただけますか。säga det igen",
+              "expected_answers": [
+                "Skulle du kunna säga det igen?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "skulle kunna",
+                "behöva",
+                "så att"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：B1 03 他者の発言を伝える】彼は私にどこに住んでいるか尋ねました。",
+              "expected_answers": [
+                "Han frågade var jag bodde."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "fråga"
+              ],
+              "target_grammar": [
+                "att",
+                "omの間接疑問",
+                "bisats"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A2 05 計画を組み立てる】スウェーデン語を学ぶため毎日勉強します。varje dag",
+              "expected_answers": [
+                "Jag studerar varje dag för att lära mig svenska."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "för att lära mig"
+              ],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ]
+            },
+            {
+              "id": "swedish-b1-v3-lesson-06-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b1",
+              "prompt_ja": "【累積復習：A1 04 家族と複数形】私の妹はスウェーデンに住んでいます。",
+              "expected_answers": [
+                "Min syster bor i Sverige."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "min/mitt/mina",
+                "har"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-06",
+            "prerequisite_lesson_ids": [
+              "swedish-b1-v3-lesson-01",
+              "swedish-b1-v3-lesson-02",
+              "swedish-b1-v3-lesson-03",
+              "swedish-b1-v3-lesson-04",
+              "swedish-b1-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "När jag kom till kursen hade jag redan läst boken, men jag förstod inte allt. En kollega som bor här sa att hon kunde hjälpa mig. Om jag hade mer tid skulle jag läsa varje dag.",
+                "translation_ja": "講座へ来たとき本はすでに読んでいましたが全部は理解できませんでした。ここに住む同僚が助けられると言いました。もっと時間があれば毎日読むのですが。",
+                "reading": null,
+                "tokens": [
+                  "när",
+                  "jag",
+                  "kom",
+                  "till",
+                  "kursen",
+                  "hade",
+                  "jag",
+                  "redan",
+                  "läst",
+                  "boken",
+                  "men",
+                  "jag",
+                  "förstod",
+                  "inte",
+                  "allt",
+                  "en",
+                  "kollega",
+                  "som",
+                  "bor",
+                  "här",
+                  "sa",
+                  "att",
+                  "hon",
+                  "kunde",
+                  "hjälpa",
+                  "mig",
+                  "om",
+                  "jag",
+                  "hade",
+                  "mer",
+                  "tid",
+                  "skulle",
+                  "jag",
+                  "läsa",
+                  "varje",
+                  "dag"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "när",
+                    "display": "när",
+                    "meaning_ja": "～したとき",
+                    "reading": null
+                  },
+                  {
+                    "key": "jag",
+                    "display": "jag",
+                    "meaning_ja": "私",
+                    "reading": null
+                  },
+                  {
+                    "key": "kom",
+                    "display": "kom",
+                    "meaning_ja": "来た",
+                    "reading": null
+                  },
+                  {
+                    "key": "till",
+                    "display": "till",
+                    "meaning_ja": "～へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "kursen",
+                    "display": "kursen",
+                    "meaning_ja": "講座",
+                    "reading": null
+                  },
+                  {
+                    "key": "hade",
+                    "display": "hade",
+                    "meaning_ja": "持っていた・過去完了助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "redan",
+                    "display": "redan",
+                    "meaning_ja": "すでに",
+                    "reading": null
+                  },
+                  {
+                    "key": "läst",
+                    "display": "läst",
+                    "meaning_ja": "読んだ",
+                    "reading": null
+                  },
+                  {
+                    "key": "boken",
+                    "display": "boken",
+                    "meaning_ja": "本",
+                    "reading": null
+                  },
+                  {
+                    "key": "men",
+                    "display": "men",
+                    "meaning_ja": "しかし",
+                    "reading": null
+                  },
+                  {
+                    "key": "förstod",
+                    "display": "förstod",
+                    "meaning_ja": "理解した",
+                    "reading": null
+                  },
+                  {
+                    "key": "inte",
+                    "display": "inte",
+                    "meaning_ja": "～ない",
+                    "reading": null
+                  },
+                  {
+                    "key": "allt",
+                    "display": "allt",
+                    "meaning_ja": "すべて",
+                    "reading": null
+                  },
+                  {
+                    "key": "en",
+                    "display": "en",
+                    "meaning_ja": "一つの",
+                    "reading": null
+                  },
+                  {
+                    "key": "kollega",
+                    "display": "kollega",
+                    "meaning_ja": "同僚",
+                    "reading": null
+                  },
+                  {
+                    "key": "som",
+                    "display": "som",
+                    "meaning_ja": "～する（関係詞）",
+                    "reading": null
+                  },
+                  {
+                    "key": "bor",
+                    "display": "bor",
+                    "meaning_ja": "住む",
+                    "reading": null
+                  },
+                  {
+                    "key": "här",
+                    "display": "här",
+                    "meaning_ja": "ここ",
+                    "reading": null
+                  },
+                  {
+                    "key": "sa",
+                    "display": "sa",
+                    "meaning_ja": "言った",
+                    "reading": null
+                  },
+                  {
+                    "key": "att",
+                    "display": "att",
+                    "meaning_ja": "～ということ",
+                    "reading": null
+                  },
+                  {
+                    "key": "hon",
+                    "display": "hon",
+                    "meaning_ja": "彼女",
+                    "reading": null
+                  },
+                  {
+                    "key": "kunde",
+                    "display": "kunde",
+                    "meaning_ja": "できた・できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "hjälpa",
+                    "display": "hjälpa",
+                    "meaning_ja": "助ける",
+                    "reading": null
+                  },
+                  {
+                    "key": "mig",
+                    "display": "mig",
+                    "meaning_ja": "私を",
+                    "reading": null
+                  },
+                  {
+                    "key": "om",
+                    "display": "om",
+                    "meaning_ja": "もし",
+                    "reading": null
+                  },
+                  {
+                    "key": "mer",
+                    "display": "mer",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "tid",
+                    "display": "tid",
+                    "meaning_ja": "時間",
+                    "reading": null
+                  },
+                  {
+                    "key": "skulle",
+                    "display": "skulle",
+                    "meaning_ja": "～するのに",
+                    "reading": null
+                  },
+                  {
+                    "key": "läsa",
+                    "display": "läsa",
+                    "meaning_ja": "読む",
+                    "reading": null
+                  },
+                  {
+                    "key": "varje",
+                    "display": "varje",
+                    "meaning_ja": "毎～",
+                    "reading": null
+                  },
+                  {
+                    "key": "dag",
+                    "display": "dag",
+                    "meaning_ja": "日",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 36,
+                "before_prep_known_tokens": 19
+              },
+              {
+                "id": "reading-02",
+                "text": "Medan jag väntade frågade en kollega om jag ville läsa tillsammans. Hon sa att vi kan ses i morgon. Om vi läser tillsammans förstår jag mer. Det är bra.",
+                "translation_ja": "待っている間に同僚が一緒に読むかと尋ねました。明日会えると言いました。一緒に読めばもっと理解できます。それは良いです。",
+                "reading": null,
+                "tokens": [
+                  "medan",
+                  "jag",
+                  "väntade",
+                  "frågade",
+                  "en",
+                  "kollega",
+                  "om",
+                  "jag",
+                  "ville",
+                  "läsa",
+                  "tillsammans",
+                  "hon",
+                  "sa",
+                  "att",
+                  "vi",
+                  "kan",
+                  "ses",
+                  "i",
+                  "morgon",
+                  "om",
+                  "vi",
+                  "läser",
+                  "tillsammans",
+                  "förstår",
+                  "jag",
+                  "mer",
+                  "det",
+                  "är",
+                  "bra"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "medan",
+                    "display": "medan",
+                    "meaning_ja": "～する間",
+                    "reading": null
+                  },
+                  {
+                    "key": "jag",
+                    "display": "jag",
+                    "meaning_ja": "私",
+                    "reading": null
+                  },
+                  {
+                    "key": "väntade",
+                    "display": "väntade",
+                    "meaning_ja": "待った",
+                    "reading": null
+                  },
+                  {
+                    "key": "frågade",
+                    "display": "frågade",
+                    "meaning_ja": "尋ねた",
+                    "reading": null
+                  },
+                  {
+                    "key": "en",
+                    "display": "en",
+                    "meaning_ja": "一つの",
+                    "reading": null
+                  },
+                  {
+                    "key": "kollega",
+                    "display": "kollega",
+                    "meaning_ja": "同僚",
+                    "reading": null
+                  },
+                  {
+                    "key": "om",
+                    "display": "om",
+                    "meaning_ja": "もし",
+                    "reading": null
+                  },
+                  {
+                    "key": "ville",
+                    "display": "ville",
+                    "meaning_ja": "望んだ",
+                    "reading": null
+                  },
+                  {
+                    "key": "läsa",
+                    "display": "läsa",
+                    "meaning_ja": "読む",
+                    "reading": null
+                  },
+                  {
+                    "key": "tillsammans",
+                    "display": "tillsammans",
+                    "meaning_ja": "一緒に",
+                    "reading": null
+                  },
+                  {
+                    "key": "hon",
+                    "display": "hon",
+                    "meaning_ja": "彼女",
+                    "reading": null
+                  },
+                  {
+                    "key": "sa",
+                    "display": "sa",
+                    "meaning_ja": "言った",
+                    "reading": null
+                  },
+                  {
+                    "key": "att",
+                    "display": "att",
+                    "meaning_ja": "～ということ",
+                    "reading": null
+                  },
+                  {
+                    "key": "vi",
+                    "display": "vi",
+                    "meaning_ja": "私たち",
+                    "reading": null
+                  },
+                  {
+                    "key": "kan",
+                    "display": "kan",
+                    "meaning_ja": "できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "ses",
+                    "display": "ses",
+                    "meaning_ja": "会う",
+                    "reading": null
+                  },
+                  {
+                    "key": "i",
+                    "display": "i",
+                    "meaning_ja": "～に",
+                    "reading": null
+                  },
+                  {
+                    "key": "morgon",
+                    "display": "morgon",
+                    "meaning_ja": "明日",
+                    "reading": null
+                  },
+                  {
+                    "key": "läser",
+                    "display": "läser",
+                    "meaning_ja": "読む（現在）",
+                    "reading": null
+                  },
+                  {
+                    "key": "förstår",
+                    "display": "förstår",
+                    "meaning_ja": "理解する",
+                    "reading": null
+                  },
+                  {
+                    "key": "mer",
+                    "display": "mer",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "det",
+                    "display": "det",
+                    "meaning_ja": "それ",
+                    "reading": null
+                  },
+                  {
+                    "key": "är",
+                    "display": "är",
+                    "meaning_ja": "～です",
+                    "reading": null
+                  },
+                  {
+                    "key": "bra",
+                    "display": "bra",
+                    "meaning_ja": "良い",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 29,
+                "before_prep_known_tokens": 18
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

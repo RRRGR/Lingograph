@@ -12,11 +12,19 @@ public struct TodayView: View {
                     Label("\(store.dueCards.count)枚のカード", systemImage: "rectangle.stack.badge.play")
                 }
 
-                Section("進行中のレッスン") {
-                    ForEach(store.courses.flatMap(\.units).flatMap(\.lessons)) { lesson in
-                        let progress = store.progressByLessonID[lesson.id]
+                Section("各言語の次のレッスン") {
+                    ForEach(store.courses.compactMap { course in
+                        course.units.flatMap(\.lessons).first { lesson in
+                            let answered = store.progressByLessonID[lesson.id]?.completedExerciseIDs ?? []
+                            return !Set(lesson.exercises.map(\.id)).isSubset(of: answered)
+                        }
+                    }) { lesson in
+                        let answered = store.progressByLessonID[lesson.id]?.completedExerciseIDs ?? []
+                        let answeredCount = lesson.exercises.filter { answered.contains($0.id) }.count
                         HStack {
                             VStack(alignment: .leading, spacing: 4) {
+                                Text("\(lesson.language.displayNameJa) · \(lesson.level.displayName)")
+                                    .font(.caption).foregroundStyle(.secondary)
                                 Text(lesson.titleJa)
                                     .font(.headline)
                                 Text(lesson.goalJa)
@@ -24,9 +32,9 @@ public struct TodayView: View {
                                     .foregroundStyle(.secondary)
                             }
                             Spacer()
-                            Text(progress?.isCompleted == true ? "完了" : "未完了")
+                            Text("\(answeredCount)/\(lesson.exercises.count) 問")
                                 .font(.caption)
-                                .foregroundStyle(progress?.isCompleted == true ? .green : .secondary)
+                                .foregroundStyle(.secondary)
                         }
                     }
                 }
