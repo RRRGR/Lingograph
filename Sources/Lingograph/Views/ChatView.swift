@@ -5,6 +5,7 @@ public struct ChatView: View {
     @FocusState private var isInputFocused: Bool
     @State private var input = ""
     @State private var preferredLanguage: Language?
+    @State private var targetLanguage: Language?
     @State private var explanationLanguage: ChatExplanationLanguage = .japanese
     @State private var result: ChatLookupResult?
     @State private var isLoading = false
@@ -12,6 +13,7 @@ public struct ChatView: View {
     @State private var cardCreationMessage: String?
     @State private var selectedDraftIDs: Set<UUID> = []
     @State private var createdDraftIDs: Set<UUID> = []
+    @State private var selectedDeckID: UUID?
 
     public init() {}
 
@@ -30,13 +32,23 @@ public struct ChatView: View {
                         isInputFocused = false
                         Task { await lookup() }
                     } label: {
-                        Image(systemName: "paperplane.fill")
+                        Group {
+                            if isLoading {
+                                ProgressView()
+                                    .controlSize(.small)
+                                    .tint(.white)
+                            } else {
+                                Image(systemName: "paperplane.fill")
+                            }
+                        }
+                        .frame(width: 18, height: 18)
                     }
+                    .accessibilityLabel(isLoading ? "検索中" : "送信")
                     .buttonStyle(.borderedProminent)
                     .disabled(input.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || isLoading)
                 }
 
-                HStack(spacing: 12) {
+                LazyVGrid(columns: [GridItem(.adaptive(minimum: 100), spacing: 12)], spacing: 8) {
                     VStack(alignment: .leading, spacing: 4) {
                         Text("入力言語")
                             .font(.caption)
@@ -45,6 +57,23 @@ public struct ChatView: View {
                             Text("自動").tag(Language?.none)
                             ForEach(Language.allCases) { language in
                                 Text(language.displayNameJa).tag(Language?.some(language))
+                            }
+                        }
+                        .pickerStyle(.menu)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("翻訳先言語")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                        Picker("翻訳先言語", selection: $targetLanguage) {
+                            Text("自動").tag(Language?.none)
+                            ForEach(Language.allCases) { language in
+                                Text(language.displayNameJa)
+                                    .tag(Language?.some(language))
+                                    .disabled(language == preferredLanguage)
                             }
                         }
                         .pickerStyle(.menu)
@@ -66,6 +95,11 @@ public struct ChatView: View {
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .onChange(of: preferredLanguage) { _, inputLanguage in
+                    if targetLanguage == inputLanguage {
+                        targetLanguage = nil
+                    }
+                }
 
                 if let errorMessage {
                     Text(errorMessage)
@@ -81,11 +115,14 @@ public struct ChatView: View {
                 if let result {
                     ChatResultView(
                         result: result,
+                        decks: store.decks,
+                        selectedDeckID: $selectedDeckID,
                         selectedDraftIDs: $selectedDraftIDs,
                         createdDraftIDs: $createdDraftIDs
-                    ) { selectedDrafts in
-                        let cards = store.createCards(from: selectedDrafts, source: .chat(query: result.input))
-                        cardCreationMessage = "\(cards.count)件のカードを作成しました。現在のカード数: \(store.cards.count)件"
+                    ) { selectedDrafts, deckID in
+                        let cards = store.createCards(from: selectedDrafts, source: .chat(query: result.input), deckID: deckID)
+                        let deckName = store.deckName(for: deckID)
+                        cardCreationMessage = "\(deckName)に\(cards.count)件のカードを作成しました。現在のカード数: \(store.cards.count)件"
                     }
                 } else {
                     Spacer()
@@ -110,38 +147,59 @@ public struct ChatView: View {
     }
 
     private func lookup() async {
+        guard !isLoading else { return }
         isInputFocused = false
         isLoading = true
         errorMessage = nil
         cardCreationMessage = nil
         defer { isLoading = false }
         do {
-            result = try await store.lookupChat(
+            let lookupResult = try await store.lookupChat(
                 input,
                 preferredLanguage: preferredLanguage,
+                targetLanguage: targetLanguage,
                 explanationLanguage: explanationLanguage
             )
-            selectedDraftIDs = Set(result?.cardCandidates.map(\.id) ?? [])
+            result = lookupResult
+            selectedDeckID = initialDeckID(for: lookupResult)
+            selectedDraftIDs = Set(lookupResult.cardCandidates.map(\.id))
             createdDraftIDs = []
         } catch {
             errorMessage = "検索に失敗しました: \(error.localizedDescription)"
         }
     }
+
+    private func initialDeckID(for lookupResult: ChatLookupResult) -> UUID? {
+        let candidateLanguages = Set(lookupResult.cardCandidates.map(\.language))
+        if candidateLanguages.count == 1, let language = candidateLanguages.first {
+            return store.unknownVocabularyDeckID(for: language)
+        }
+        if lookupResult.detectedLanguage != .japanese {
+            return store.unknownVocabularyDeckID(for: lookupResult.detectedLanguage)
+        }
+        return store.defaultDeckID
+    }
 }
 
 public struct ChatResultView: View {
     public var result: ChatLookupResult
+    public var decks: [Deck]
+    @Binding public var selectedDeckID: UUID?
     @Binding public var selectedDraftIDs: Set<UUID>
     @Binding public var createdDraftIDs: Set<UUID>
-    public var createCards: ([CardDraft]) -> Void
+    public var createCards: ([CardDraft], UUID?) -> Void
 
     public init(
         result: ChatLookupResult,
+        decks: [Deck],
+        selectedDeckID: Binding<UUID?>,
         selectedDraftIDs: Binding<Set<UUID>>,
         createdDraftIDs: Binding<Set<UUID>>,
-        createCards: @escaping ([CardDraft]) -> Void
+        createCards: @escaping ([CardDraft], UUID?) -> Void
     ) {
         self.result = result
+        self.decks = decks
+        self._selectedDeckID = selectedDeckID
         self._selectedDraftIDs = selectedDraftIDs
         self._createdDraftIDs = createdDraftIDs
         self.createCards = createCards
@@ -170,6 +228,12 @@ public struct ChatResultView: View {
             }
 
             Section("カード候補") {
+                Picker("保存先デッキ", selection: $selectedDeckID) {
+                    ForEach(decks) { deck in
+                        Text(deck.name).tag(UUID?.some(deck.id))
+                    }
+                }
+
                 ForEach(result.cardCandidates) { draft in
                     Toggle(isOn: Binding(
                         get: { selectedDraftIDs.contains(draft.id) },
@@ -199,7 +263,7 @@ public struct ChatResultView: View {
                 Button {
                     let drafts = selectedUncreatedDrafts
                     guard !drafts.isEmpty else { return }
-                    createCards(drafts)
+                    createCards(drafts, selectedDeckID)
                     createdDraftIDs.formUnion(drafts.map(\.id))
                     selectedDraftIDs.subtract(drafts.map(\.id))
                 } label: {

@@ -468,6 +468,8 @@ private extension Language {
             "sv-SE"
         case .english:
             "en-US"
+        case .japanese:
+            "ja-JP"
         }
     }
 }

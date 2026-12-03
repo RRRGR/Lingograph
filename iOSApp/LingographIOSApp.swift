@@ -8,6 +8,9 @@ struct LingographIOSApp: App {
         WindowGroup {
             RootTabView()
                 .environmentObject(store)
+                .task {
+                    await store.synchronizeIfEnabled()
+                }
         }
     }
 }

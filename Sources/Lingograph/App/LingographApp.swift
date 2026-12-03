@@ -9,6 +9,9 @@ public struct LingographApp: App {
         WindowGroup {
             RootTabView()
                 .environmentObject(store)
+                .task {
+                    await store.synchronizeIfEnabled()
+                }
         }
     }
 }
