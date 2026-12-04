@@ -6,7 +6,7 @@
       "id": "german-b2-v2-unit-01",
       "language": "german",
       "level": "b2",
-      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "title_ja": "情報・議論・書面（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "german-b2-v2-lesson-01",
@@ -124,6 +124,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -150,6 +156,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -174,6 +185,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -200,6 +216,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -224,6 +245,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -250,6 +276,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -274,6 +305,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -298,6 +334,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -322,11 +363,16 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
               "id": "german-b2-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 講座を選ぶ（総合読解）】第1の文で誰が課題の理解を助けたか答える。",
@@ -360,6 +406,24 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "context_text": "Als ich mit dem Kurs begann, hatte ich wenig Zeit. Obwohl ich wenig Zeit hatte, übte ich jeden Tag. Mein Kollege, der hier arbeitet, half mir, die Aufgaben zu verstehen. Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3",
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2",
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4",
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3",
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -386,6 +450,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -423,6 +492,24 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -447,7 +534,162 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "german-b2-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Anträge werden geprüft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Vorgangspassiv",
+                "Zustandspassiv",
+                "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Die Anträge werden geprüft."
+            },
+            {
+              "id": "german-b2-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請書は審査されます。",
+              "expected_answers": [
+                "werden"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Vorgangspassiv",
+                "Zustandspassiv",
+                "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
+              ],
+              "context_text": "Die Anträge ____ geprüft.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Tür ist geöffnet."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Vorgangspassiv",
+                "Zustandspassiv",
+                "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Die Tür ist geöffnet."
+            },
+            {
+              "id": "german-b2-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Antrag muss morgen eingereicht werden."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Vorgangspassiv",
+                "Zustandspassiv",
+                "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Der Antrag muss morgen eingereicht werden."
+            },
+            {
+              "id": "german-b2-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請書は明日提出しなければなりません。",
+              "expected_answers": [
+                "werden"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Vorgangspassiv",
+                "Zustandspassiv",
+                "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
+              ],
+              "context_text": "Der Antrag muss morgen eingereicht ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -457,12 +699,6 @@
               "german-a2-v2-lesson-02"
             ],
             "introduced_forms": [
-              {
-                "key": "prüfen",
-                "display": "prüfen",
-                "meaning_ja": "確認・審査する",
-                "reading": null
-              },
               {
                 "key": "einreichen",
                 "display": "einreichen",
@@ -479,12 +715,6 @@
                 "key": "deshalb",
                 "display": "deshalb",
                 "meaning_ja": "そのため",
-                "reading": null
-              },
-              {
-                "key": "geprüft",
-                "display": "geprüft",
-                "meaning_ja": "検討された",
                 "reading": null
               },
               {
@@ -506,7 +736,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b2-01:1",
+                "title_ja": "Vorgangspassiv",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-01:2",
+                "title_ja": "Zustandspassiv",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-01:3",
+                "title_ja": "助動詞付き受動",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -624,6 +874,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -647,6 +902,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -673,6 +932,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -697,6 +961,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -723,6 +992,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -751,6 +1025,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -775,6 +1054,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -799,6 +1083,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -823,6 +1112,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -849,6 +1143,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -873,11 +1172,16 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
               "id": "german-b2-v2-lesson-02-v3-review-14",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b2",
               "prompt_ja": "【累積復習：A1 06 駅で待ち合わせ（総合読解）】第1の文で兄（弟）は何時に到着しますか。",
@@ -910,7 +1214,206 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "context_text": "Heute fahre ich zum Bahnhof. Mein Bruder kommt um acht Uhr an. Wir gehen zur Apotheke. Die Apotheke ist links. Dann trinken wir Kaffee.",
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Einerseits spart der Kurs Zeit, andererseits kostet er Geld."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Einerseits spart der Kurs Zeit, andererseits kostet er Geld."
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：一方でその講座は時間を節約できるが、他方では費用がかかる。",
+              "expected_answers": [
+                "Einerseits"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": "____ spart der Kurs Zeit, andererseits kostet er Geld.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Kurs ist zwar teuer, aber nützlich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Der Kurs ist zwar teuer, aber nützlich."
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：講座は確かに高いが役立つ。",
+              "expected_answers": [
+                "zwar"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": "Der Kurs ist ____ teuer, aber nützlich.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Je mehr ich übe, desto sicherer werde ich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Je mehr ich übe, desto sicherer werde ich."
+            },
+            {
+              "id": "german-b2-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：練習すればするほど自信がつく。",
+              "expected_answers": [
+                "desto"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "einerseits/andererseits",
+                "zwar/aber",
+                "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
+              ],
+              "context_text": "Je mehr ich übe, ____ sicherer werde ich.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -969,7 +1472,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b2-02:1",
+                "title_ja": "einerseits/andererseits",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-02:2",
+                "title_ja": "zwar/aber",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-02:3",
+                "title_ja": "je/desto",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1088,6 +1611,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -1113,6 +1641,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1138,6 +1672,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1163,6 +1703,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1192,6 +1738,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1217,6 +1769,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1242,6 +1800,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1267,6 +1831,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1292,11 +1862,17 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
               "id": "german-b2-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 講座を選ぶ（総合読解）】第2の文で勉強を続ける目的は何ですか。damit で答える。",
@@ -1328,6 +1904,24 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "context_text": "Nachdem ich die Prüfung bestanden habe, möchte ich weiter lernen, damit ich auch schwierige Texte verstehen kann. Ich denke, dass Erfahrung wichtig ist. Wenn ich mehr Zeit hätte, würde ich jeden Tag üben.",
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3",
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2",
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4",
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3",
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -1353,6 +1947,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -1381,7 +1979,204 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Zeitung berichtet, der Kurs sei erfolgreich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Die Zeitung berichtet, der Kurs sei erfolgreich."
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：新聞は講座が成功していると報じている。",
+              "expected_answers": [
+                "Zeitung"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": "Die ____ berichtet, der Kurs sei erfolgreich.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Laut der Studie lernen die Teilnehmer schneller."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Laut der Studie lernen die Teilnehmer schneller."
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その研究によると参加者はより速く学ぶ。",
+              "expected_answers": [
+                "Laut"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": "____ der Studie lernen die Teilnehmer schneller.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Meiner Ansicht nach fehlen noch Daten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Meiner Ansicht nach fehlen noch Daten."
+            },
+            {
+              "id": "german-b2-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の見解ではまだデータが不足している。",
+              "expected_answers": [
+                "Meiner"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "indirekte Rede",
+                "Konjunktiv I",
+                "soll",
+                "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
+              ],
+              "context_text": "____ Ansicht nach fehlen noch Daten.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1458,7 +2253,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b2-03:1",
+                "title_ja": "indirekte Rede",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-03:2",
+                "title_ja": "Konjunktiv I",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-03:3",
+                "title_ja": "soll",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-03:4",
+                "title_ja": "laut",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1576,6 +2397,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -1600,6 +2426,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -1624,6 +2455,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -1648,6 +2484,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -1672,6 +2513,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -1697,6 +2543,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -1723,6 +2575,11 @@
                 "Vorgangspassiv",
                 "Zustandspassiv",
                 "助動詞付き受動"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3"
               ]
             },
             {
@@ -1750,6 +2607,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1778,7 +2641,193 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wegen des Regens fällt das Treffen aus."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Wegen des Regens fällt das Treffen aus."
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：雨のため会合が中止になる。",
+              "expected_answers": [
+                "Wegen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": "____ des Regens fällt das Treffen aus.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Kosten steigen. Dennoch lohnt sich das Projekt."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Die Kosten steigen. Dennoch lohnt sich das Projekt."
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：費用は上がる。それでもその企画には価値がある。",
+              "expected_answers": [
+                "Dennoch"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": "Die Kosten steigen. ____ lohnt sich das Projekt.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Trotz der Schwierigkeiten machen wir weiter."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Trotz der Schwierigkeiten machen wir weiter."
+            },
+            {
+              "id": "german-b2-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：困難にもかかわらず続ける。",
+              "expected_answers": [
+                "Trotz"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wegen/trotz＋Genitiv",
+                "deshalb/dennoch",
+                "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
+              ],
+              "context_text": "____ der Schwierigkeiten machen wir weiter.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1844,7 +2893,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b2-04:1",
+                "title_ja": "wegen/trotz＋Genitiv",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-04:2",
+                "title_ja": "deshalb/dennoch",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-04:3",
+                "title_ja": "Nominalisierung",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1962,6 +3031,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -1986,6 +3060,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2012,6 +3091,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2036,6 +3120,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2060,6 +3149,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2084,6 +3178,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2108,6 +3207,11 @@
                 "wegen/trotz＋Genitiv",
                 "deshalb/dennoch",
                 "Nominalisierung"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3"
               ]
             },
             {
@@ -2132,6 +3236,11 @@
                 "einerseits/andererseits",
                 "zwar/aber",
                 "je/desto"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3"
               ]
             },
             {
@@ -2156,6 +3265,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -2180,7 +3294,132 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
+            },
+            {
+              "id": "german-b2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich beziehe mich auf Ihre Nachricht."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv IIの丁寧さ",
+                "sich beziehen auf",
+                "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich beziehe mich auf Ihre Nachricht."
+            },
+            {
+              "id": "german-b2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich habe weder eine Antwort noch eine Bestätigung erhalten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv IIの丁寧さ",
+                "sich beziehen auf",
+                "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich habe weder eine Antwort noch eine Bestätigung erhalten."
+            },
+            {
+              "id": "german-b2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag antworten könnten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv IIの丁寧さ",
+                "sich beziehen auf",
+                "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag antworten könnten."
+            },
+            {
+              "id": "german-b2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：金曜までにご回答いただければ幸いです。",
+              "expected_answers": [
+                "dankbar"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv IIの丁寧さ",
+                "sich beziehen auf",
+                "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
+              ],
+              "context_text": "Ich wäre Ihnen ____, wenn Sie mir bis Freitag antworten könnten.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2225,7 +3464,10 @@
                 "key": "wissen",
                 "display": "wissen",
                 "meaning_ja": "知る",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "german.wissen.know"
+                ]
               },
               {
                 "key": "können",
@@ -2258,7 +3500,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b2-05:1",
+                "title_ja": "Konjunktiv IIの丁寧さ",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-05:2",
+                "title_ja": "sich beziehen auf",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b2-05:3",
+                "title_ja": "weder...noch",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2301,7 +3563,7 @@
           "exercises": [
             {
               "id": "german-b2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b2",
               "prompt_ja": "第1の文で、新聞の報道内容を接続法Iで再現してください。",
@@ -2334,6 +3596,25 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "context_text": "Laut der Studie wird der Kurs häufig genutzt. Die Zeitung berichtet, er sei zwar teuer, aber nützlich. Einerseits sparen die Teilnehmer Zeit, andererseits steigen die Kosten. Meiner Ansicht nach fehlen noch Daten. Deshalb sollte das Projekt weiter geprüft werden.",
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3",
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3",
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4",
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3",
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2373,6 +3654,24 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3",
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3",
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4",
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3",
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2410,6 +3709,24 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-01:1",
+                "german.legacy.b2-01:2",
+                "german.legacy.b2-01:3",
+                "german.legacy.b2-02:1",
+                "german.legacy.b2-02:2",
+                "german.legacy.b2-02:3",
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4",
+                "german.legacy.b2-04:1",
+                "german.legacy.b2-04:2",
+                "german.legacy.b2-04:3",
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2434,6 +3751,11 @@
                 "Konjunktiv IIの丁寧さ",
                 "sich beziehen auf",
                 "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
               ]
             },
             {
@@ -2459,6 +3781,12 @@
                 "Konjunktiv I",
                 "soll",
                 "laut"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-03:1",
+                "german.legacy.b2-03:2",
+                "german.legacy.b2-03:3",
+                "german.legacy.b2-03:4"
               ]
             },
             {
@@ -2483,6 +3811,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2507,6 +3840,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             }
           ],
@@ -2893,7 +4231,10 @@
                     "key": "wissen",
                     "display": "wissen",
                     "meaning_ja": "知る",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.wissen.know"
+                    ]
                   },
                   {
                     "key": "desto",
@@ -3025,7 +4366,1669 @@
                 "planned_known_tokens": 33,
                 "before_prep_known_tokens": 14
               }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "german-b2-v4-lesson-07",
+          "language": "german",
+          "level": "b2",
+          "unit_id": "german-b2-v2-unit-01",
+          "title_ja": "07 論証で限定・留保する",
+          "goal_ja": "根拠の範囲を示し、暫定的な結論を述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Soweit ich weiß, fehlen noch Daten.",
+                  "translation_ja": "私の知る限り、まだデータが不足しています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Wir können entscheiden, sofern wir mehr Daten haben.",
+                  "translation_ja": "より多くのデータがあれば判断できます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Die Schlussfolgerung ist allerdings vorläufig.",
+                  "translation_ja": "ただしその結論は暫定的です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "soweit は範囲の限定、sofern は条件、allerdings は留保を示す。eine Schlussfolgerung ziehen は結論を出す。根拠と結論の強さを合わせ、データが不足しているときは断定しない。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "soweit と sofern は常に交換できない。allerdings は接続副詞なので文頭ならV2。条件付きの意見は明確に書く。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "論証で限定・留保する"
+          ],
+          "target_vocab": [
+            {
+              "id": "german-b2-v4-lesson-07-vocab-1",
+              "language": "german",
+              "level": "b2",
+              "term": "soweit",
+              "reading": null,
+              "meaning_ja": "～する限り",
+              "example": "Soweit ich weiß, fehlen noch Daten.",
+              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-2",
+              "language": "german",
+              "level": "b2",
+              "term": "sofern",
+              "reading": null,
+              "meaning_ja": "～という条件で",
+              "example": "Wir können entscheiden, sofern wir mehr Daten haben.",
+              "example_translation_ja": "より多くのデータがあれば判断できます。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-3",
+              "language": "german",
+              "level": "b2",
+              "term": "allerdings",
+              "reading": null,
+              "meaning_ja": "ただし",
+              "example": "Die Schlussfolgerung ist allerdings vorläufig.",
+              "example_translation_ja": "ただしその結論は暫定的です。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-4",
+              "language": "german",
+              "level": "b2",
+              "term": "Schlussfolgerung",
+              "reading": null,
+              "meaning_ja": "結論",
+              "example": "Soweit ich weiß, fehlen noch Daten.",
+              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-5",
+              "language": "german",
+              "level": "b2",
+              "term": "vorläufig",
+              "reading": null,
+              "meaning_ja": "暫定的な",
+              "example": "Wir können entscheiden, sofern wir mehr Daten haben.",
+              "example_translation_ja": "より多くのデータがあれば判断できます。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-6",
+              "language": "german",
+              "level": "b2",
+              "term": "wissen",
+              "reading": null,
+              "meaning_ja": "知る",
+              "example": "Die Schlussfolgerung ist allerdings vorläufig.",
+              "example_translation_ja": "ただしその結論は暫定的です。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-7",
+              "language": "german",
+              "level": "b2",
+              "term": "Ergebnis",
+              "reading": null,
+              "meaning_ja": "結果",
+              "example": "Soweit ich weiß, fehlen noch Daten.",
+              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-vocab-8",
+              "language": "german",
+              "level": "b2",
+              "term": "auswerten",
+              "reading": null,
+              "meaning_ja": "評価・分析する",
+              "example": "Wir können entscheiden, sofern wir mehr Daten haben.",
+              "example_translation_ja": "より多くのデータがあれば判断できます。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-b2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "私の知る限り、講座は役立ちます。soweit。",
+              "expected_answers": [
+                "Soweit ich weiß, ist der Kurs nützlich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "時間があるという条件で勉強を続けます。sofern。",
+              "expected_answers": [
+                "Ich lerne weiter, sofern ich Zeit habe."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "ただし結論は暫定的です。Allerdings から。",
+              "expected_answers": [
+                "Allerdings ist die Schlussfolgerung vorläufig."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-question-4",
+              "type": "guided_writing",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "講座の利点と費用の問題を挙げ、データ不足を理由に暫定的な結論を3〜5文で書く。sofern または soweit を使う。",
+              "expected_answers": [
+                "Einerseits ist der Kurs nützlich, andererseits steigen die Kosten. Soweit ich weiß, fehlen noch Daten. Wir können genauer entscheiden, sofern wir mehr Daten haben. Die Schlussfolgerung ist allerdings vorläufig."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-form-4-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "原形「Schlussfolgerung」（結論）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Schlussfolgerungen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-form-5-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "原形「vorläufig」（暫定的な）の指定された語形を書いてください：形容詞語尾-e",
+              "expected_answers": [
+                "vorläufige"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-form-6-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "原形「wissen」（知る）の指定された語形を書いてください：不定詞",
+              "expected_answers": [
+                "wissen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-form-7-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "原形「Ergebnis」（結果）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Ergebnisse"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-form-8-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "原形「auswerten」（評価・分析する）の指定された語形を書いてください：過去分詞",
+              "expected_answers": [
+                "ausgewertet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "【累積復習：05 形式的なメールと異議申し立て】「ご注文に関してご連絡しています。」Ihre Bestellung を使う。",
+              "expected_answers": [
+                "Ich beziehe mich auf Ihre Bestellung."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv IIの丁寧さ",
+                "sich beziehen auf",
+                "weder...noch"
+              ],
+              "grammar_ids": [
+                "german.legacy.b2-05:1",
+                "german.legacy.b2-05:2",
+                "german.legacy.b2-05:3"
+              ]
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Soweit ich weiß, fehlen noch Daten."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Soweit ich weiß, fehlen noch Daten."
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の知る限り、まだデータが不足しています。",
+              "expected_answers": [
+                "Soweit"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "____ ich weiß, fehlen noch Daten.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wir können entscheiden, sofern wir mehr Daten haben."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Wir können entscheiden, sofern wir mehr Daten haben."
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：より多くのデータがあれば判断できます。",
+              "expected_answers": [
+                "sofern"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "Wir können entscheiden, ____ wir mehr Daten haben.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Schlussfolgerung ist allerdings vorläufig."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Die Schlussfolgerung ist allerdings vorläufig."
+            },
+            {
+              "id": "german-b2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：ただしその結論は暫定的です。",
+              "expected_answers": [
+                "allerdings"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "Die Schlussfolgerung ist ____ vorläufig.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-07",
+            "prerequisite_lesson_ids": [
+              "german-b1-v2-lesson-01",
+              "german-b2-v2-lesson-03",
+              "german-b2-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "soweit",
+                "display": "soweit",
+                "meaning_ja": "～する限り（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.soweit.extent"
+                ]
+              },
+              {
+                "key": "sofern",
+                "display": "sofern",
+                "meaning_ja": "～という条件で（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.sofern.condition"
+                ]
+              },
+              {
+                "key": "allerdings",
+                "display": "allerdings",
+                "meaning_ja": "ただし（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.allerdings.qualification"
+                ]
+              },
+              {
+                "key": "schlussfolgerung",
+                "display": "Schlussfolgerung",
+                "meaning_ja": "結論（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.schlussfolgerung.conclusion"
+                ]
+              },
+              {
+                "key": "schlussfolgerungen",
+                "display": "Schlussfolgerungen",
+                "meaning_ja": "結論（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.schlussfolgerung.conclusion"
+                ]
+              },
+              {
+                "key": "vorläufig",
+                "display": "vorläufig",
+                "meaning_ja": "暫定的な（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.vorläufig.provisional"
+                ]
+              },
+              {
+                "key": "vorläufige",
+                "display": "vorläufige",
+                "meaning_ja": "暫定的な（形容詞語尾-e）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.vorläufig.provisional"
+                ]
+              },
+              {
+                "key": "weiß",
+                "display": "weiß",
+                "meaning_ja": "知る（1・3人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.wissen.know"
+                ]
+              },
+              {
+                "key": "ergebnis",
+                "display": "Ergebnis",
+                "meaning_ja": "結果（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.ergebnis.result"
+                ]
+              },
+              {
+                "key": "ergebnisse",
+                "display": "Ergebnisse",
+                "meaning_ja": "結果（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.ergebnis.result"
+                ]
+              },
+              {
+                "key": "auswerten",
+                "display": "auswerten",
+                "meaning_ja": "評価・分析する（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.auswerten.evaluate"
+                ]
+              },
+              {
+                "key": "ausgewertet",
+                "display": "ausgewertet",
+                "meaning_ja": "評価・分析する（過去分詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.auswerten.evaluate"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.qualification",
+                "title_ja": "論証で限定・留保する",
+                "prerequisite_ids": [
+                  "german.legacy.b1-01:1",
+                  "german.legacy.b2-03:4",
+                  "german.legacy.b2-02:1"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "german.soweit.extent",
+                "lemma": "soweit",
+                "part_of_speech": "conjunction",
+                "sense_id": "extent",
+                "meaning_ja": "～する限り",
+                "forms": [
+                  {
+                    "key": "soweit",
+                    "display": "soweit",
+                    "features": "基本形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.sofern.condition",
+                "lemma": "sofern",
+                "part_of_speech": "conjunction",
+                "sense_id": "condition",
+                "meaning_ja": "～という条件で",
+                "forms": [
+                  {
+                    "key": "sofern",
+                    "display": "sofern",
+                    "features": "基本形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.allerdings.qualification",
+                "lemma": "allerdings",
+                "part_of_speech": "adverb",
+                "sense_id": "qualification",
+                "meaning_ja": "ただし",
+                "forms": [
+                  {
+                    "key": "allerdings",
+                    "display": "allerdings",
+                    "features": "基本形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.schlussfolgerung.conclusion",
+                "lemma": "Schlussfolgerung",
+                "part_of_speech": "noun",
+                "sense_id": "conclusion",
+                "meaning_ja": "結論",
+                "forms": [
+                  {
+                    "key": "schlussfolgerung",
+                    "display": "Schlussfolgerung",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "schlussfolgerungen",
+                    "display": "Schlussfolgerungen",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.vorläufig.provisional",
+                "lemma": "vorläufig",
+                "part_of_speech": "adjective",
+                "sense_id": "provisional",
+                "meaning_ja": "暫定的な",
+                "forms": [
+                  {
+                    "key": "vorläufig",
+                    "display": "vorläufig",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "vorläufige",
+                    "display": "vorläufige",
+                    "features": "形容詞語尾-e",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.wissen.know",
+                "lemma": "wissen",
+                "part_of_speech": "verb",
+                "sense_id": "know",
+                "meaning_ja": "知る",
+                "forms": [
+                  {
+                    "key": "weiß",
+                    "display": "weiß",
+                    "features": "1・3人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "wissen",
+                    "display": "wissen",
+                    "features": "不定詞",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.ergebnis.result",
+                "lemma": "Ergebnis",
+                "part_of_speech": "noun",
+                "sense_id": "result",
+                "meaning_ja": "結果",
+                "forms": [
+                  {
+                    "key": "ergebnis",
+                    "display": "Ergebnis",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "ergebnisse",
+                    "display": "Ergebnisse",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.auswerten.evaluate",
+                "lemma": "auswerten",
+                "part_of_speech": "verb",
+                "sense_id": "evaluate",
+                "meaning_ja": "評価・分析する",
+                "forms": [
+                  {
+                    "key": "auswerten",
+                    "display": "auswerten",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "ausgewertet",
+                    "display": "ausgewertet",
+                    "features": "過去分詞",
+                    "reading": null
+                  }
+                ]
+              }
             ]
+          }
+        },
+        {
+          "id": "german-b2-v4-lesson-08",
+          "language": "german",
+          "level": "b2",
+          "unit_id": "german-b2-v2-unit-01",
+          "title_ja": "08 情報源・留保・結論（発展読解）",
+          "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+          "lesson_sections": [
+            {
+              "id": "strategy",
+              "title_ja": "1. 読解の方略",
+              "body_ja": "訳を隠して、事実、伝聞、意見、条件に印をつけてください。",
+              "examples": []
+            },
+            {
+              "id": "listen",
+              "title_ja": "2. 音声で理解する",
+              "body_ja": "音声だけで要点を再現してから本文と比較してください。",
+              "examples": []
+            },
+            {
+              "id": "compare",
+              "title_ja": "3. 比較する",
+              "body_ja": "二つの文章の情報源、結論、判断に必要な材料を整理してください。",
+              "examples": []
+            },
+            {
+              "id": "write",
+              "title_ja": "4. 記述",
+              "body_ja": "根拠を示しながら暫定的な結論を書いてください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "根拠・留保・結論の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "german-b2-v4-lesson-08-v4-question-1",
+              "type": "reading_comprehension",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "第1の文で、なぜ判断が暫定的なのですか。",
+              "expected_answers": [
+                "Es fehlen noch Daten."
+              ],
+              "acceptable_answers": [
+                "Weil noch Daten fehlen."
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "Laut der Zeitung wird der Kurs weiter geprüft. Die Teilnehmer berichten, der Kurs sei nützlich. Allerdings steigen die Kosten. Soweit wir wissen, fehlen noch Daten. Der Antrag wird deshalb weiter geprüft. Einerseits können wir Zeit sparen, andererseits kostet der Kurs mehr. Wir können genauer entscheiden, sofern wir mehr Daten haben. Die Schlussfolgerung ist vorläufig.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-08-v4-question-2",
+              "type": "reading_comprehension",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "第2の文では何曜日までの返答を求めていますか。",
+              "expected_answers": [
+                "Bis Freitag."
+              ],
+              "acceptable_answers": [
+                "Freitag"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "Ich denke, dass Erfahrung wichtig ist. Die Ergebnisse werden geprüft. Je mehr wir wissen, desto genauer können wir entscheiden. Laut der Studie sparen die Teilnehmer Zeit. Allerdings fehlen noch Daten. Soweit ich weiß, wird der Kurs weiter geprüft. Ich wäre Ihnen dankbar, wenn Sie uns bis Freitag antworten könnten.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-08-v4-question-3",
+              "type": "guided_writing",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "両方の文章を読んで、情報源と不足している情報を区別し、条件付きの結論を4〜6文で述べる。",
+              "expected_answers": [
+                "Laut der Studie sparen die Teilnehmer Zeit. Die Zeitung berichtet, der Kurs sei nützlich. Allerdings steigen die Kosten, und es fehlen noch Daten. Wir können genauer entscheiden, sofern wir mehr Daten haben."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": "Laut der Zeitung wird der Kurs weiter geprüft. Die Teilnehmer berichten, der Kurs sei nützlich. Allerdings steigen die Kosten. Soweit wir wissen, fehlen noch Daten. Der Antrag wird deshalb weiter geprüft. Einerseits können wir Zeit sparen, andererseits kostet der Kurs mehr. Wir können genauer entscheiden, sofern wir mehr Daten haben. Die Schlussfolgerung ist vorläufig.\n\nIch denke, dass Erfahrung wichtig ist. Die Ergebnisse werden geprüft. Je mehr wir wissen, desto genauer können wir entscheiden. Laut der Studie sparen die Teilnehmer Zeit. Allerdings fehlen noch Daten. Soweit ich weiß, wird der Kurs weiter geprüft. Ich wäre Ihnen dankbar, wenn Sie uns bis Freitag antworten könnten.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b2-v4-lesson-08-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b2",
+              "prompt_ja": "【累積復習：07 論証で限定・留保する】私の知る限り、講座は役立ちます。soweit。",
+              "expected_answers": [
+                "Soweit ich weiß, ist der Kurs nützlich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "論証で限定・留保する"
+              ],
+              "grammar_ids": [
+                "german.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-08",
+            "prerequisite_lesson_ids": [
+              "german-b2-v4-lesson-07",
+              "german-b2-v3-lesson-06"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-1",
+                "text": "Laut der Zeitung wird der Kurs weiter geprüft. Die Teilnehmer berichten, der Kurs sei nützlich. Allerdings steigen die Kosten. Soweit wir wissen, fehlen noch Daten. Der Antrag wird deshalb weiter geprüft. Einerseits können wir Zeit sparen, andererseits kostet der Kurs mehr. Wir können genauer entscheiden, sofern wir mehr Daten haben. Die Schlussfolgerung ist vorläufig.",
+                "translation_ja": "新聞によると、講座は引き続き検討されています。参加者は講座が有用だと報告しています。ただし費用が増えています。私たちの知る限り、まだデータが不足しています。そのため申請は引き続き審査されます。時間を節約できる一方で講座はより費用がかかります。さらにデータがあれば、より正確に判断できます。結論は暫定的です。",
+                "reading": null,
+                "tokens": [
+                  "laut",
+                  "der",
+                  "zeitung",
+                  "wird",
+                  "der",
+                  "kurs",
+                  "weiter",
+                  "geprüft",
+                  "die",
+                  "teilnehmer",
+                  "berichten",
+                  "der",
+                  "kurs",
+                  "sei",
+                  "nützlich",
+                  "allerdings",
+                  "steigen",
+                  "die",
+                  "kosten",
+                  "soweit",
+                  "wir",
+                  "wissen",
+                  "fehlen",
+                  "noch",
+                  "daten",
+                  "der",
+                  "antrag",
+                  "wird",
+                  "deshalb",
+                  "weiter",
+                  "geprüft",
+                  "einerseits",
+                  "können",
+                  "wir",
+                  "zeit",
+                  "sparen",
+                  "andererseits",
+                  "kostet",
+                  "der",
+                  "kurs",
+                  "mehr",
+                  "wir",
+                  "können",
+                  "genauer",
+                  "entscheiden",
+                  "sofern",
+                  "wir",
+                  "mehr",
+                  "daten",
+                  "haben",
+                  "die",
+                  "schlussfolgerung",
+                  "ist",
+                  "vorläufig"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "laut",
+                    "display": "laut",
+                    "meaning_ja": "～によると",
+                    "reading": null
+                  },
+                  {
+                    "key": "der",
+                    "display": "der",
+                    "meaning_ja": "その（男性）",
+                    "reading": null
+                  },
+                  {
+                    "key": "zeitung",
+                    "display": "zeitung",
+                    "meaning_ja": "新聞",
+                    "reading": null
+                  },
+                  {
+                    "key": "wird",
+                    "display": "wird",
+                    "meaning_ja": "受動助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "kurs",
+                    "display": "kurs",
+                    "meaning_ja": "講座",
+                    "reading": null
+                  },
+                  {
+                    "key": "weiter",
+                    "display": "weiter",
+                    "meaning_ja": "続けて",
+                    "reading": null
+                  },
+                  {
+                    "key": "geprüft",
+                    "display": "geprüft",
+                    "meaning_ja": "審査する（過去分詞）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.prüfen.inspect"
+                    ]
+                  },
+                  {
+                    "key": "die",
+                    "display": "die",
+                    "meaning_ja": "その（女性定冠詞）",
+                    "reading": null
+                  },
+                  {
+                    "key": "teilnehmer",
+                    "display": "teilnehmer",
+                    "meaning_ja": "参加者",
+                    "reading": null
+                  },
+                  {
+                    "key": "berichten",
+                    "display": "berichten",
+                    "meaning_ja": "報告する",
+                    "reading": null
+                  },
+                  {
+                    "key": "sei",
+                    "display": "sei",
+                    "meaning_ja": "～であると（接続法I）",
+                    "reading": null
+                  },
+                  {
+                    "key": "nützlich",
+                    "display": "nützlich",
+                    "meaning_ja": "役に立つ",
+                    "reading": null
+                  },
+                  {
+                    "key": "allerdings",
+                    "display": "allerdings",
+                    "meaning_ja": "ただし（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.allerdings.qualification"
+                    ]
+                  },
+                  {
+                    "key": "steigen",
+                    "display": "steigen",
+                    "meaning_ja": "増加する",
+                    "reading": null
+                  },
+                  {
+                    "key": "kosten",
+                    "display": "kosten",
+                    "meaning_ja": "値段が～する",
+                    "reading": null
+                  },
+                  {
+                    "key": "soweit",
+                    "display": "soweit",
+                    "meaning_ja": "～する限り（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.soweit.extent"
+                    ]
+                  },
+                  {
+                    "key": "wir",
+                    "display": "wir",
+                    "meaning_ja": "私たち",
+                    "reading": null
+                  },
+                  {
+                    "key": "wissen",
+                    "display": "wissen",
+                    "meaning_ja": "知る",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.wissen.know"
+                    ]
+                  },
+                  {
+                    "key": "fehlen",
+                    "display": "fehlen",
+                    "meaning_ja": "欠けている",
+                    "reading": null
+                  },
+                  {
+                    "key": "noch",
+                    "display": "noch",
+                    "meaning_ja": "まだ",
+                    "reading": null
+                  },
+                  {
+                    "key": "daten",
+                    "display": "daten",
+                    "meaning_ja": "データ",
+                    "reading": null
+                  },
+                  {
+                    "key": "antrag",
+                    "display": "Antrag",
+                    "meaning_ja": "申請（単数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.antrag.application"
+                    ]
+                  },
+                  {
+                    "key": "deshalb",
+                    "display": "deshalb",
+                    "meaning_ja": "そのため",
+                    "reading": null
+                  },
+                  {
+                    "key": "einerseits",
+                    "display": "einerseits",
+                    "meaning_ja": "一方では",
+                    "reading": null
+                  },
+                  {
+                    "key": "können",
+                    "display": "können",
+                    "meaning_ja": "できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "zeit",
+                    "display": "zeit",
+                    "meaning_ja": "時間",
+                    "reading": null
+                  },
+                  {
+                    "key": "sparen",
+                    "display": "sparen",
+                    "meaning_ja": "節約する",
+                    "reading": null
+                  },
+                  {
+                    "key": "andererseits",
+                    "display": "andererseits",
+                    "meaning_ja": "他方では",
+                    "reading": null
+                  },
+                  {
+                    "key": "kostet",
+                    "display": "kostet",
+                    "meaning_ja": "値段が～する",
+                    "reading": null
+                  },
+                  {
+                    "key": "mehr",
+                    "display": "mehr",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "genauer",
+                    "display": "genauer",
+                    "meaning_ja": "より正確に",
+                    "reading": null
+                  },
+                  {
+                    "key": "entscheiden",
+                    "display": "entscheiden",
+                    "meaning_ja": "決定する",
+                    "reading": null
+                  },
+                  {
+                    "key": "sofern",
+                    "display": "sofern",
+                    "meaning_ja": "～という条件で（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.sofern.condition"
+                    ]
+                  },
+                  {
+                    "key": "haben",
+                    "display": "haben",
+                    "meaning_ja": "持つ",
+                    "reading": null
+                  },
+                  {
+                    "key": "schlussfolgerung",
+                    "display": "Schlussfolgerung",
+                    "meaning_ja": "結論（単数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.schlussfolgerung.conclusion"
+                    ]
+                  },
+                  {
+                    "key": "ist",
+                    "display": "ist",
+                    "meaning_ja": "～である",
+                    "reading": null
+                  },
+                  {
+                    "key": "vorläufig",
+                    "display": "vorläufig",
+                    "meaning_ja": "暫定的な（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.vorläufig.provisional"
+                    ]
+                  }
+                ],
+                "planned_known_tokens": 54,
+                "before_prep_known_tokens": 54
+              },
+              {
+                "id": "reading-2",
+                "text": "Ich denke, dass Erfahrung wichtig ist. Die Ergebnisse werden geprüft. Je mehr wir wissen, desto genauer können wir entscheiden. Laut der Studie sparen die Teilnehmer Zeit. Allerdings fehlen noch Daten. Soweit ich weiß, wird der Kurs weiter geprüft. Ich wäre Ihnen dankbar, wenn Sie uns bis Freitag antworten könnten.",
+                "translation_ja": "経験は重要だと思います。結果は検討されます。知れば知るほどより正確に判断できます。研究によると参加者は時間を節約しています。ただしまだデータが不足しています。私の知る限り、講座は引き続き検討されています。金曜日までに回答いただければ幸いです。",
+                "reading": null,
+                "tokens": [
+                  "ich",
+                  "denke",
+                  "dass",
+                  "erfahrung",
+                  "wichtig",
+                  "ist",
+                  "die",
+                  "ergebnisse",
+                  "werden",
+                  "geprüft",
+                  "je",
+                  "mehr",
+                  "wir",
+                  "wissen",
+                  "desto",
+                  "genauer",
+                  "können",
+                  "wir",
+                  "entscheiden",
+                  "laut",
+                  "der",
+                  "studie",
+                  "sparen",
+                  "die",
+                  "teilnehmer",
+                  "zeit",
+                  "allerdings",
+                  "fehlen",
+                  "noch",
+                  "daten",
+                  "soweit",
+                  "ich",
+                  "weiß",
+                  "wird",
+                  "der",
+                  "kurs",
+                  "weiter",
+                  "geprüft",
+                  "ich",
+                  "wäre",
+                  "ihnen",
+                  "dankbar",
+                  "wenn",
+                  "sie",
+                  "uns",
+                  "bis",
+                  "freitag",
+                  "antworten",
+                  "könnten"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "ich",
+                    "display": "ich",
+                    "meaning_ja": "私",
+                    "reading": null
+                  },
+                  {
+                    "key": "denke",
+                    "display": "denke",
+                    "meaning_ja": "思う",
+                    "reading": null
+                  },
+                  {
+                    "key": "dass",
+                    "display": "dass",
+                    "meaning_ja": "～ということ",
+                    "reading": null
+                  },
+                  {
+                    "key": "erfahrung",
+                    "display": "erfahrung",
+                    "meaning_ja": "経験",
+                    "reading": null
+                  },
+                  {
+                    "key": "wichtig",
+                    "display": "wichtig",
+                    "meaning_ja": "大切な",
+                    "reading": null
+                  },
+                  {
+                    "key": "ist",
+                    "display": "ist",
+                    "meaning_ja": "～である",
+                    "reading": null
+                  },
+                  {
+                    "key": "die",
+                    "display": "die",
+                    "meaning_ja": "その（女性定冠詞）",
+                    "reading": null
+                  },
+                  {
+                    "key": "ergebnisse",
+                    "display": "Ergebnisse",
+                    "meaning_ja": "結果（複数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.ergebnis.result"
+                    ]
+                  },
+                  {
+                    "key": "werden",
+                    "display": "werden",
+                    "meaning_ja": "受動不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "geprüft",
+                    "display": "geprüft",
+                    "meaning_ja": "審査する（過去分詞）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.prüfen.inspect"
+                    ]
+                  },
+                  {
+                    "key": "je",
+                    "display": "je",
+                    "meaning_ja": "～すればするほど",
+                    "reading": null
+                  },
+                  {
+                    "key": "mehr",
+                    "display": "mehr",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "wir",
+                    "display": "wir",
+                    "meaning_ja": "私たち",
+                    "reading": null
+                  },
+                  {
+                    "key": "wissen",
+                    "display": "wissen",
+                    "meaning_ja": "知る",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.wissen.know"
+                    ]
+                  },
+                  {
+                    "key": "desto",
+                    "display": "desto",
+                    "meaning_ja": "～するほど",
+                    "reading": null
+                  },
+                  {
+                    "key": "genauer",
+                    "display": "genauer",
+                    "meaning_ja": "より正確に",
+                    "reading": null
+                  },
+                  {
+                    "key": "können",
+                    "display": "können",
+                    "meaning_ja": "できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "entscheiden",
+                    "display": "entscheiden",
+                    "meaning_ja": "決定する",
+                    "reading": null
+                  },
+                  {
+                    "key": "laut",
+                    "display": "laut",
+                    "meaning_ja": "～によると",
+                    "reading": null
+                  },
+                  {
+                    "key": "der",
+                    "display": "der",
+                    "meaning_ja": "その（男性）",
+                    "reading": null
+                  },
+                  {
+                    "key": "studie",
+                    "display": "studie",
+                    "meaning_ja": "研究",
+                    "reading": null
+                  },
+                  {
+                    "key": "sparen",
+                    "display": "sparen",
+                    "meaning_ja": "節約する",
+                    "reading": null
+                  },
+                  {
+                    "key": "teilnehmer",
+                    "display": "teilnehmer",
+                    "meaning_ja": "参加者",
+                    "reading": null
+                  },
+                  {
+                    "key": "zeit",
+                    "display": "zeit",
+                    "meaning_ja": "時間",
+                    "reading": null
+                  },
+                  {
+                    "key": "allerdings",
+                    "display": "allerdings",
+                    "meaning_ja": "ただし（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.allerdings.qualification"
+                    ]
+                  },
+                  {
+                    "key": "fehlen",
+                    "display": "fehlen",
+                    "meaning_ja": "欠けている",
+                    "reading": null
+                  },
+                  {
+                    "key": "noch",
+                    "display": "noch",
+                    "meaning_ja": "まだ",
+                    "reading": null
+                  },
+                  {
+                    "key": "daten",
+                    "display": "daten",
+                    "meaning_ja": "データ",
+                    "reading": null
+                  },
+                  {
+                    "key": "soweit",
+                    "display": "soweit",
+                    "meaning_ja": "～する限り（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.soweit.extent"
+                    ]
+                  },
+                  {
+                    "key": "weiß",
+                    "display": "weiß",
+                    "meaning_ja": "知る（1・3人称単数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "german.wissen.know"
+                    ]
+                  },
+                  {
+                    "key": "wird",
+                    "display": "wird",
+                    "meaning_ja": "受動助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "kurs",
+                    "display": "kurs",
+                    "meaning_ja": "講座",
+                    "reading": null
+                  },
+                  {
+                    "key": "weiter",
+                    "display": "weiter",
+                    "meaning_ja": "続けて",
+                    "reading": null
+                  },
+                  {
+                    "key": "wäre",
+                    "display": "wäre",
+                    "meaning_ja": "（仮に）～なら",
+                    "reading": null
+                  },
+                  {
+                    "key": "ihnen",
+                    "display": "ihnen",
+                    "meaning_ja": "貴方に",
+                    "reading": null
+                  },
+                  {
+                    "key": "dankbar",
+                    "display": "dankbar",
+                    "meaning_ja": "感謝して",
+                    "reading": null
+                  },
+                  {
+                    "key": "wenn",
+                    "display": "wenn",
+                    "meaning_ja": "もし",
+                    "reading": null
+                  },
+                  {
+                    "key": "sie",
+                    "display": "sie",
+                    "meaning_ja": "彼女",
+                    "reading": null
+                  },
+                  {
+                    "key": "uns",
+                    "display": "uns",
+                    "meaning_ja": "私たちに",
+                    "reading": null
+                  },
+                  {
+                    "key": "bis",
+                    "display": "bis",
+                    "meaning_ja": "～までに",
+                    "reading": null
+                  },
+                  {
+                    "key": "freitag",
+                    "display": "freitag",
+                    "meaning_ja": "金曜日",
+                    "reading": null
+                  },
+                  {
+                    "key": "antworten",
+                    "display": "antworten",
+                    "meaning_ja": "返答する",
+                    "reading": null
+                  },
+                  {
+                    "key": "könnten",
+                    "display": "könnten",
+                    "meaning_ja": "～していただけますか",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 49,
+                "before_prep_known_tokens": 49
+              }
+            ],
+            "grammar_concepts": [],
+            "lexemes": []
           }
         }
       ]

@@ -40,6 +40,24 @@ public struct ExerciseView: View {
                 Text(exercise.promptJa)
                     .font(.title3.bold())
 
+                if let context = lesson.exercisePreparedForGrading(exercise).contextText {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("問題の本文").font(.headline)
+                        Text(context).textSelection(.enabled)
+                        SpeechButton(text: context, language: lesson.language)
+                    }
+                }
+                if let audio = exercise.audioText {
+                    HStack {
+                        Text("音声を聞いて書き取る")
+                        SpeechButton(text: audio, language: lesson.language)
+                    }
+                }
+                if exercise.type == .guidedWriting {
+                    Text("自由記述はAI採点を推奨します。ローカル採点は模範解答との一致のみ判定します。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+
                 Picker("入力", selection: $inputMode) {
                     ForEach(AnswerInputMode.allCases) { mode in
                         Text(mode.titleJa).tag(mode)
@@ -72,7 +90,7 @@ public struct ExerciseView: View {
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
-                .disabled(isSubmitting)
+                .disabled(isSubmitting || (inputMode == .keyboard ? typedAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty : (drawingData == nil && recognizedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)))
 
                 if let errorMessage {
                     Text(errorMessage)
@@ -88,6 +106,10 @@ public struct ExerciseView: View {
                     }
                 }
 
+                if let gradingResult, !gradingResult.isCorrect {
+                    Text("修正してもう一度提出するか、あとで復習してください。")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
                 ExerciseNavigationButtons(
                     nextExerciseTitle: nextExerciseTitle,
                     goToNextExercise: goToNextExercise,
@@ -99,6 +121,9 @@ public struct ExerciseView: View {
         }
         .navigationTitle("Exercise")
         .id(exercise.id)
+        .onAppear {
+            if !store.hasGeminiAPIKey { gradingMode = .ocr }
+        }
         .onChange(of: exercise.id) { _, _ in
             resetAnswerState()
         }
@@ -116,7 +141,7 @@ public struct ExerciseView: View {
                 inputMode: inputMode,
                 gradingMode: gradingMode,
                 answerText: inputMode == .keyboard ? typedAnswer : recognizedText,
-                drawingData: drawingData
+                drawingData: inputMode == .handwriting ? drawingData : nil
             )
         } catch {
             errorMessage = "採点に失敗しました: \(error.localizedDescription)"
@@ -184,7 +209,7 @@ public struct GradingResultPanel: View {
                     .font(.headline.monospacedDigit())
             }
 
-            LabeledContent("AIが認識した文字", value: result.recognizedText)
+            LabeledContent("採点対象の文字", value: result.recognizedText)
             LabeledContent("修正文", value: result.correctedAnswer)
             Text(result.feedbackJa)
                 .foregroundStyle(.secondary)

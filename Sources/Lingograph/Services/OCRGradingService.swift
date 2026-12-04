@@ -158,22 +158,22 @@ public struct OCRGradingService: Sendable {
 public struct LocalAnswerGrader: Sendable {
     public static func grade(exercise: Exercise, recognizedText: String) -> GradingResult {
         let candidates = exercise.expectedAnswers + exercise.acceptableAnswers
-        let normalizedRecognition = recognizedText.normalizedForLocalGrading
+        let normalizedRecognition = normalize(recognizedText, language: exercise.language)
         let correctAnswer = exercise.expectedAnswers.first ?? ""
-        let isCorrect = candidates.contains { $0.normalizedForLocalGrading == normalizedRecognition }
+        let isCorrect = !normalizedRecognition.isEmpty && candidates.contains { normalize($0, language: exercise.language) == normalizedRecognition }
 
         let feedback: String
         let mistakes: [Mistake]
         if isCorrect {
-            feedback = "OCRで読み取った回答が正答候補と一致しました。"
+            feedback = "回答が正答候補と一致しました。"
             mistakes = []
         } else {
-            feedback = "OCRで読み取った回答は正答候補と一致しませんでした。文字の形やJyutpingの声調番号を確認してください。"
+            feedback = "正答候補と一致しませんでした。綴り・語順・空白を確認してください。別の正しい表現ならAI採点を試せます。"
             mistakes = [
                 Mistake(
                     original: recognizedText.isEmpty ? "(未認識)" : recognizedText,
                     correction: correctAnswer,
-                    explanationJa: "OCR採点では、読み取った文字列を正答候補と比較しています。"
+                    explanationJa: "ローカル採点は正答候補との比較です。別解の意味・自然さは判断しません。"
                 )
             ]
         }
@@ -190,21 +190,23 @@ public struct LocalAnswerGrader: Sendable {
     }
 }
 
-private extension String {
-    var normalizedForLocalGrading: String {
-        lowercased()
+private extension LocalAnswerGrader {
+    static func normalize(_ text: String, language: Language) -> String {
+        var value = text.precomposedStringWithCanonicalMapping
             .trimmingCharacters(in: .whitespacesAndNewlines)
-            .replacingOccurrences(of: "。", with: "")
-            .replacingOccurrences(of: "，", with: "")
-            .replacingOccurrences(of: "、", with: "")
-            .replacingOccurrences(of: ",", with: "")
-            .replacingOccurrences(of: ".", with: "")
-            .replacingOccurrences(of: "?", with: "")
-            .replacingOccurrences(of: "？", with: "")
-            .replacingOccurrences(of: "!", with: "")
-            .replacingOccurrences(of: "！", with: "")
-            .replacingOccurrences(of: " ", with: "")
-            .replacingOccurrences(of: "\n", with: "")
-            .replacingOccurrences(of: "\t", with: "")
+        // Ignore only terminal sentence punctuation; retain internal punctuation and word boundaries.
+        let terminal = CharacterSet(charactersIn: "。！？.!?")
+        while let scalar = value.unicodeScalars.last, terminal.contains(scalar) {
+            value.unicodeScalars.removeLast()
+        }
+        value = value.split(whereSeparator: { $0.isWhitespace }).joined(separator: " ")
+        if language == .cantonese || language == .japanese {
+            // Han script may be written without spaces; keep Jyutping syllable boundaries.
+            if value.unicodeScalars.contains(where: { (0x3400...0x9FFF).contains($0.value) || (0x20000...0x3134F).contains($0.value) }) {
+                return value.replacingOccurrences(of: " ", with: "")
+            }
+            return value.lowercased()
+        }
+        return value
     }
 }

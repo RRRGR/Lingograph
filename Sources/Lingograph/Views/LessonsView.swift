@@ -30,7 +30,9 @@ public struct LessonsView: View {
     public init() {}
 
     public var body: some View {
-        if horizontalSizeClass == .compact {
+        if let error = store.contentLoadError {
+            ContentUnavailableView("教材の読み込みに失敗", systemImage: "exclamationmark.triangle", description: Text(error))
+        } else if horizontalSizeClass == .compact {
             compactBody
         } else {
             splitBody
@@ -223,10 +225,9 @@ public struct LessonsView: View {
     }
 
     private func nextLesson(after lesson: Lesson) -> Lesson? {
-        guard let index = visibleLessons.firstIndex(where: { $0.id == lesson.id }) else {
-            return nil
-        }
-        return visibleLessons.dropFirst(index + 1).first
+        let lessons = selectedCourse?.units.flatMap(\.lessons) ?? []
+        guard let index = lessons.firstIndex(where: { $0.id == lesson.id }) else { return nil }
+        return lessons.dropFirst(index + 1).first
     }
 
     private func goToNextLesson(after lesson: Lesson) {
@@ -236,7 +237,7 @@ public struct LessonsView: View {
     }
 
     private func lesson(withID lessonID: String) -> Lesson? {
-        visibleLessons.first { $0.id == lessonID }
+        selectedCourse?.units.flatMap(\.lessons).first { $0.id == lessonID }
     }
 
     private func nextExercise(after exercise: Exercise, in lesson: Lesson) -> Exercise? {
@@ -270,7 +271,7 @@ private struct LessonRowView: View {
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
-            Text("回答済み \(attemptedCount)/\(lesson.exercises.count) 問")
+            Text("回答済み \(attemptedCount)/\(lesson.exercises.count) · 正答 \(store.progressService.correctCount(lesson: lesson, progress: store.progressByLessonID[lesson.id]))")
                 .font(.caption)
                 .foregroundStyle(.secondary)
             if !lesson.targetGrammar.isEmpty {
@@ -286,29 +287,13 @@ private struct LessonRowView: View {
 
 public struct LessonDetailView: View {
     @EnvironmentObject private var store: AppStore
-    // Stored per device; marking a form known is explicit and never inferred from lesson completion.
-    @AppStorage("lingograph.knownWordForms.v3") private var knownFormsJSON = "{}"
     @State private var showTranslations = true
     @State private var showKnownForms = false
 
-    private var knownByLanguage: [String: Set<String>] {
-        guard let data = knownFormsJSON.data(using: .utf8) else { return [:] }
-        return (try? JSONDecoder().decode([String: Set<String>].self, from: data)) ?? [:]
-    }
-
-    private var knownForms: Set<String> {
-        knownByLanguage[lesson.language.rawValue] ?? []
-    }
+    private var knownForms: Set<String> { store.knownForms(for: lesson.language) }
 
     private func toggleKnown(_ form: LearningWordForm) {
-        var dictionary = knownByLanguage
-        var words = dictionary[lesson.language.rawValue] ?? []
-        if words.contains(form.key) { words.remove(form.key) } else { words.insert(form.key) }
-        dictionary[lesson.language.rawValue] = words
-        if let data = try? JSONEncoder().encode(dictionary),
-           let json = String(data: data, encoding: .utf8) {
-            knownFormsJSON = json
-        }
+        store.toggleKnownForm(form.key, language: lesson.language)
     }
 
     private func prerequisiteLessons(_ plan: LessonLearningPlan) -> [Lesson] {
@@ -318,8 +303,8 @@ public struct LessonDetailView: View {
     }
 
     private func hasAnsweredAll(_ prerequisite: Lesson) -> Bool {
-        let answered = store.progressByLessonID[prerequisite.id]?.completedExerciseIDs ?? []
-        return Set(prerequisite.exercises.map(\.id)).isSubset(of: answered)
+        let correct = store.progressByLessonID[prerequisite.id]?.correctExerciseIDs ?? []
+        return !prerequisite.exercises.isEmpty && Set(prerequisite.exercises.map(\.id)).isSubset(of: correct)
     }
 
     @ViewBuilder
@@ -413,7 +398,7 @@ public struct LessonDetailView: View {
                         Label("\(prerequisite.level.displayName) \(prerequisite.titleJa)",
                               systemImage: hasAnsweredAll(prerequisite) ? "checkmark.circle" : "circle")
                     }
-                    Text("未回答の前提課を先に学ぶことを推奨します。回答済みは習得の保証ではありません。")
+                    Text("未正答の前提課を先に学ぶことを推奨します。正答状況は長期定着の保証ではありません。")
                         .font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -447,7 +432,7 @@ public struct LessonDetailView: View {
 
             if let plan = lesson.learningPlan, !plan.introducedForms.isEmpty {
                 Section("読解のための語形") {
-                    Text("意味が分かる語だけを既知として登録してください。語形の登録は端末内に保存されます。")
+                    Text("意味が分かる語だけを既知として登録してください。語形の登録は保存され、同期を有効にすると他の端末にも反映されます。")
                         .font(.caption).foregroundStyle(.secondary)
                     Toggle("既知の語形も表示", isOn: $showKnownForms)
                     ForEach(plan.introducedForms.filter { showKnownForms || !knownForms.contains($0.key) }) { form in
@@ -499,6 +484,54 @@ public struct LessonDetailView: View {
                 }
             }
 
+            if let plan = lesson.learningPlan, let lexemes = plan.lexemes, !lexemes.isEmpty {
+                Section("語彙の語形・語義") {
+                    ForEach(lexemes) { lexeme in
+                        DisclosureGroup("\(lexeme.lemma) — \(lexeme.meaningJa)") {
+                            ForEach(lexeme.forms) { form in
+                                HStack {
+                                    VStack(alignment: .leading) {
+                                        Text(form.display).font(.headline)
+                                        Text(form.features).font(.caption).foregroundStyle(.secondary)
+                                    }
+                                    Spacer()
+                                    Button {
+                                        store.toggleKnownForm(form.key, language: lesson.language)
+                                    } label: {
+                                        Label(knownForms.contains(form.key) ? "既知" : "未登録",
+                                              systemImage: knownForms.contains(form.key) ? "checkmark.circle.fill" : "circle")
+                                    }
+                                    .buttonStyle(.borderless)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if let concepts = lesson.learningPlan?.grammarConcepts, !concepts.isEmpty {
+                Section("文法項目の前提・正答状況") {
+                    ForEach(concepts) { concept in
+                        let relevant = lesson.exercises.filter { $0.grammarIDs?.contains(concept.id) == true }
+                        let correct = store.progressByLessonID[lesson.id]?.correctExerciseIDs ?? []
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(concept.titleJa)
+                            Text("関連問題の正答 \(relevant.filter { correct.contains($0.id) }.count)/\(relevant.count)")
+                                .font(.caption).foregroundStyle(.secondary)
+                            if concept.dependencyStatus == "explicit" {
+                                let allConcepts = store.courses.flatMap(\.units).flatMap(\.lessons)
+                                    .flatMap { $0.learningPlan?.grammarConcepts ?? [] }
+                                let titles = concept.prerequisiteIds.compactMap { id in allConcepts.first { $0.id == id }?.titleJa }
+                                Text("前提: \(titles.joined(separator: " / "))")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            } else {
+                                Text("前提は旧教材の課単位で管理").font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                }
+            }
+
             if !lesson.targetGrammar.isEmpty {
                 Section("文法項目") {
                     ForEach(lesson.targetGrammar, id: \.self) { grammar in
@@ -531,7 +564,7 @@ public struct LessonDetailView: View {
     }
 }
 
-private struct SpeechButton: View {
+struct SpeechButton: View {
     var text: String
     var language: Language
     @StateObject private var speaker = ExampleSpeechSynthesizer()

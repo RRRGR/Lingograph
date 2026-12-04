@@ -1,0 +1,428 @@
+[
+  {
+    "id": "german.buch.book",
+    "lemma": "Buch",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "key": "buch",
+        "display": "Buch",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "bücher",
+        "display": "Bücher",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.tisch.table",
+    "lemma": "Tisch",
+    "part_of_speech": "noun",
+    "sense_id": "table",
+    "meaning_ja": "机",
+    "forms": [
+      {
+        "key": "tisch",
+        "display": "Tisch",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "tische",
+        "display": "Tische",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.tasche.bag",
+    "lemma": "Tasche",
+    "part_of_speech": "noun",
+    "sense_id": "bag",
+    "meaning_ja": "かばん",
+    "forms": [
+      {
+        "key": "tasche",
+        "display": "Tasche",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "taschen",
+        "display": "Taschen",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.geben.give",
+    "lemma": "geben",
+    "part_of_speech": "verb",
+    "sense_id": "give",
+    "meaning_ja": "渡す",
+    "forms": [
+      {
+        "key": "geben",
+        "display": "geben",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "gebe",
+        "display": "gebe",
+        "features": "1人称単数",
+        "reading": null
+      },
+      {
+        "key": "gibt",
+        "display": "gibt",
+        "features": "3人称単数",
+        "reading": null
+      },
+      {
+        "key": "gegeben",
+        "display": "gegeben",
+        "features": "過去分詞",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.kind.child",
+    "lemma": "Kind",
+    "part_of_speech": "noun",
+    "sense_id": "child",
+    "meaning_ja": "子ども",
+    "forms": [
+      {
+        "key": "kind",
+        "display": "Kind",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "kinder",
+        "display": "Kinder",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.freund.friend",
+    "lemma": "Freund",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人（男性）",
+    "forms": [
+      {
+        "key": "freund",
+        "display": "Freund",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "freunde",
+        "display": "Freunde",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.freuen.look-forward",
+    "lemma": "freuen",
+    "part_of_speech": "verb",
+    "sense_id": "look-forward",
+    "meaning_ja": "喜ぶ・楽しみにする",
+    "forms": [
+      {
+        "key": "freue",
+        "display": "freue",
+        "features": "1人称単数",
+        "reading": null
+      },
+      {
+        "key": "freust",
+        "display": "freust",
+        "features": "2人称単数",
+        "reading": null
+      },
+      {
+        "key": "freut",
+        "display": "freut",
+        "features": "3人称単数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.interessieren.interest",
+    "lemma": "interessieren",
+    "part_of_speech": "verb",
+    "sense_id": "interest",
+    "meaning_ja": "関心がある（再帰）",
+    "forms": [
+      {
+        "key": "interessiere",
+        "display": "interessiere",
+        "features": "1人称単数",
+        "reading": null
+      },
+      {
+        "key": "interessiert",
+        "display": "interessiert",
+        "features": "3人称単数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.geschenk.gift",
+    "lemma": "Geschenk",
+    "part_of_speech": "noun",
+    "sense_id": "gift",
+    "meaning_ja": "贈り物",
+    "forms": [
+      {
+        "key": "geschenk",
+        "display": "Geschenk",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "geschenke",
+        "display": "Geschenke",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.antrag.application",
+    "lemma": "Antrag",
+    "part_of_speech": "noun",
+    "sense_id": "application",
+    "meaning_ja": "申請",
+    "forms": [
+      {
+        "key": "antrag",
+        "display": "Antrag",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "anträge",
+        "display": "Anträge",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.prüfen.inspect",
+    "lemma": "prüfen",
+    "part_of_speech": "verb",
+    "sense_id": "inspect",
+    "meaning_ja": "審査する",
+    "forms": [
+      {
+        "key": "prüfen",
+        "display": "prüfen",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "prüft",
+        "display": "prüft",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "geprüft",
+        "display": "geprüft",
+        "features": "過去分詞",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.firma.company",
+    "lemma": "Firma",
+    "part_of_speech": "noun",
+    "sense_id": "company",
+    "meaning_ja": "会社",
+    "forms": [
+      {
+        "key": "firma",
+        "display": "Firma",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "firmen",
+        "display": "Firmen",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.soweit.extent",
+    "lemma": "soweit",
+    "part_of_speech": "conjunction",
+    "sense_id": "extent",
+    "meaning_ja": "～する限り",
+    "forms": [
+      {
+        "key": "soweit",
+        "display": "soweit",
+        "features": "基本形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.sofern.condition",
+    "lemma": "sofern",
+    "part_of_speech": "conjunction",
+    "sense_id": "condition",
+    "meaning_ja": "～という条件で",
+    "forms": [
+      {
+        "key": "sofern",
+        "display": "sofern",
+        "features": "基本形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.allerdings.qualification",
+    "lemma": "allerdings",
+    "part_of_speech": "adverb",
+    "sense_id": "qualification",
+    "meaning_ja": "ただし",
+    "forms": [
+      {
+        "key": "allerdings",
+        "display": "allerdings",
+        "features": "基本形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.schlussfolgerung.conclusion",
+    "lemma": "Schlussfolgerung",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "key": "schlussfolgerung",
+        "display": "Schlussfolgerung",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "schlussfolgerungen",
+        "display": "Schlussfolgerungen",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.vorläufig.provisional",
+    "lemma": "vorläufig",
+    "part_of_speech": "adjective",
+    "sense_id": "provisional",
+    "meaning_ja": "暫定的な",
+    "forms": [
+      {
+        "key": "vorläufig",
+        "display": "vorläufig",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "vorläufige",
+        "display": "vorläufige",
+        "features": "形容詞語尾-e",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.wissen.know",
+    "lemma": "wissen",
+    "part_of_speech": "verb",
+    "sense_id": "know",
+    "meaning_ja": "知る",
+    "forms": [
+      {
+        "key": "weiß",
+        "display": "weiß",
+        "features": "1・3人称単数",
+        "reading": null
+      },
+      {
+        "key": "wissen",
+        "display": "wissen",
+        "features": "不定詞",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.ergebnis.result",
+    "lemma": "Ergebnis",
+    "part_of_speech": "noun",
+    "sense_id": "result",
+    "meaning_ja": "結果",
+    "forms": [
+      {
+        "key": "ergebnis",
+        "display": "Ergebnis",
+        "features": "単数",
+        "reading": null
+      },
+      {
+        "key": "ergebnisse",
+        "display": "Ergebnisse",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "german.auswerten.evaluate",
+    "lemma": "auswerten",
+    "part_of_speech": "verb",
+    "sense_id": "evaluate",
+    "meaning_ja": "評価・分析する",
+    "forms": [
+      {
+        "key": "auswerten",
+        "display": "auswerten",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "ausgewertet",
+        "display": "ausgewertet",
+        "features": "過去分詞",
+        "reading": null
+      }
+    ]
+  }
+]

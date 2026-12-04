@@ -6,7 +6,7 @@
       "id": "finnish-a0-v3-unit-01",
       "language": "finnish",
       "level": "a0",
-      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "title_ja": "入門（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "finnish-a0-v3-lesson-01",
@@ -121,6 +121,10 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
             },
             {
@@ -144,6 +148,10 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
             },
             {
@@ -167,6 +175,10 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
             },
             {
@@ -190,6 +202,10 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
             },
             {
@@ -213,7 +229,179 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Hei!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "Hei!"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：こんにちは。",
+              "expected_answers": [
+                "Hei"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": "____!",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kiitos paljon!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "Kiitos paljon!"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：どうもありがとうございます。",
+              "expected_answers": [
+                "Kiitos"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": "____ paljon!",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Anteeksi!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "Anteeksi!"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：すみません。",
+              "expected_answers": [
+                "Anteeksi"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
+              ],
+              "context_text": "____!",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -251,7 +439,21 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a0-01:1",
+                "title_ja": "綴りと発音",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-01:2",
+                "title_ja": "定型挨拶",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -371,6 +573,11 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
             },
             {
@@ -397,6 +604,11 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
             },
             {
@@ -423,6 +635,11 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
             },
             {
@@ -447,6 +664,11 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
             },
             {
@@ -471,6 +693,11 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
             },
             {
@@ -494,7 +721,191 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Minun nimeni on Yui."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Minun nimeni on Yui."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の名前はユイです。",
+              "expected_answers": [
+                "Minun"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": "____ nimeni on Yui.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Olen Japanista."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Olen Japanista."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は日本出身です。",
+              "expected_answers": [
+                "Olen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": "____ Japanista.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Mikä sinun nimesi on?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Mikä sinun nimesi on?"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：あなたの名前は何ですか。",
+              "expected_answers": [
+                "Mikä"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
+              ],
+              "context_text": "____ sinun nimesi on?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -507,7 +918,10 @@
                 "key": "olla",
                 "display": "olla",
                 "meaning_ja": "～である",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.olla.be"
+                ]
               },
               {
                 "key": "mikä",
@@ -540,7 +954,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a0-02:1",
+                "title_ja": "olla現在形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-02:2",
+                "title_ja": "人称代名詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-02:3",
+                "title_ja": "mikä",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -660,6 +1094,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -686,6 +1125,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -712,6 +1156,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -736,6 +1185,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -760,6 +1214,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -784,6 +1243,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -810,7 +1274,192 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Tämä on kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Tämä on kirja."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これは本です。",
+              "expected_answers": [
+                "kirja"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": "Tämä on ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Tuo on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Tuo on laukku."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：あれはかばんです。",
+              "expected_answers": [
+                "laukku"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": "Tuo on ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Onko se kirja?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Onko se kirja?"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：それは本ですか。",
+              "expected_answers": [
+                "kirja"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
+              ],
+              "context_text": "Onko se ____?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -823,7 +1472,10 @@
                 "key": "kirja",
                 "display": "kirja",
                 "meaning_ja": "本",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.kirja.book"
+                ]
               },
               {
                 "key": "laukku",
@@ -850,7 +1502,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a0-03:1",
+                "title_ja": "tämä/tuo/se",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-03:2",
+                "title_ja": "単数主格",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-03:3",
+                "title_ja": "onko",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -968,6 +1640,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -994,6 +1671,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -1018,6 +1700,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -1042,6 +1729,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -1066,6 +1758,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -1092,6 +1789,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             },
             {
@@ -1115,7 +1817,191 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kahvi, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Kahvi, kiitos."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：コーヒーをお願いします。",
+              "expected_answers": [
+                "Kahvi"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": "____, kiitos.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kaksi kahvia, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Kaksi kahvia, kiitos."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：コーヒーを二杯お願いします。",
+              "expected_answers": [
+                "Kaksi"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": "____ kahvia, kiitos.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Vettä, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Vettä, kiitos."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：水をお願いします。",
+              "expected_answers": [
+                "Vettä"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-04:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
+              ],
+              "context_text": "____, kiitos.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1156,7 +2042,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a0-04:1",
+                "title_ja": "数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-04:2",
+                "title_ja": "定型注文",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-04:3",
+                "title_ja": "部分格の導入",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1274,6 +2180,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1300,6 +2211,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1326,6 +2242,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1350,6 +2271,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1374,6 +2300,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1398,6 +2329,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             },
             {
@@ -1424,7 +2360,192 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Paljonko tämä maksaa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Paljonko tämä maksaa?"
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これはいくらですか。",
+              "expected_answers": [
+                "Paljonko"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": "____ tämä maksaa?",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Se maksaa viisi euroa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Se maksaa viisi euroa."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：それは5ユーロです。",
+              "expected_answers": [
+                "maksaa"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": "Se ____ viisi euroa.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kymmenen euroa, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Kymmenen euroa, kiitos."
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：10ユーロです、お願いします。",
+              "expected_answers": [
+                "Kymmenen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ],
+              "context_text": "____ euroa, kiitos.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1477,7 +2598,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a0-05:1",
+                "title_ja": "数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-05:2",
+                "title_ja": "paljonko",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a0-05:3",
+                "title_ja": "maksaa",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1520,7 +2661,7 @@
           "exercises": [
             {
               "id": "finnish-a0-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a0",
               "prompt_ja": "第1の会話の値段を答える。",
@@ -1550,11 +2691,27 @@
                 "部分格の導入",
                 "paljonko",
                 "maksaa"
+              ],
+              "context_text": "Hei! Minun nimeni on Anna. Olen Japanista. Kahvi, kiitos. Paljonko tämä maksaa? Viisi euroa. Kiitos paljon!",
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2",
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3",
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3",
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
               "id": "finnish-a0-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a0",
               "prompt_ja": "第2の会話のコーヒーは何杯ですか。",
@@ -1584,6 +2741,22 @@
                 "部分格の導入",
                 "paljonko",
                 "maksaa"
+              ],
+              "context_text": "Hei! Kaksi kahvia ja vettä, kiitos. Paljonko tämä maksaa? Se maksaa kymmenen euroa. Kiitos paljon!",
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2",
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3",
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3",
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1620,6 +2793,21 @@
                 "部分格の導入",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2",
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3",
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3",
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1644,6 +2832,11 @@
                 "数詞",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
             },
             {
@@ -1670,6 +2863,11 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
             }
           ],
@@ -1906,6 +3104,777 @@
                 ],
                 "planned_known_tokens": 15,
                 "before_prep_known_tokens": 6
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "finnish-a0-v4-lesson-07",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "07 母音調和を意識する",
+          "goal_ja": "語の母音に合わせて疑問の接語を選べる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Syötkö?",
+                  "translation_ja": "食べますか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Juotko vettä?",
+                  "translation_ja": "水を飲みますか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Oletko Japanista?",
+                  "translation_ja": "日本出身ですか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "語中のa/o/uとä/ö/yは通常同じ非複合語で共存しない。e/iは中立。疑問接語-ko/-köは母音調和に従う。Onko、Oletko、Syötkö。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "接語を別の単語として書かない。外来語・複合語には例外がある。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "母音調和を意識する"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v4-lesson-07-vocab-1",
+              "language": "finnish",
+              "level": "a0",
+              "term": "syödä",
+              "reading": null,
+              "meaning_ja": "食べる",
+              "example": "Syötkö?",
+              "example_translation_ja": "食べますか。",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-vocab-2",
+              "language": "finnish",
+              "level": "a0",
+              "term": "juoda",
+              "reading": null,
+              "meaning_ja": "飲む",
+              "example": "Juotko vettä?",
+              "example_translation_ja": "水を飲みますか。",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-vocab-3",
+              "language": "finnish",
+              "level": "a0",
+              "term": "olla",
+              "reading": null,
+              "meaning_ja": "～である",
+              "example": "Oletko Japanista?",
+              "example_translation_ja": "日本出身ですか。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "食べますか。syödä。",
+              "expected_answers": [
+                "Syötkö?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "水を飲みますか。",
+              "expected_answers": [
+                "Juotko vettä?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "日本出身ですか。",
+              "expected_answers": [
+                "Oletko Japanista?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「syödä」（食べる）の指定された語形を書いてください：1人称単数",
+              "expected_answers": [
+                "syön"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「syödä」（食べる）の指定された語形を書いてください：2人称単数",
+              "expected_answers": [
+                "syöt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-1-4",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「syödä」（食べる）の指定された語形を書いてください：疑問",
+              "expected_answers": [
+                "syötkö"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「juoda」（飲む）の指定された語形を書いてください：1人称単数",
+              "expected_answers": [
+                "juon"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「juoda」（飲む）の指定された語形を書いてください：2人称単数",
+              "expected_answers": [
+                "juot"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-2-4",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「juoda」（飲む）の指定された語形を書いてください：疑問",
+              "expected_answers": [
+                "juotko"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「olla」（～である）の指定された語形を書いてください：2人称単数",
+              "expected_answers": [
+                "olet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "原形「olla」（～である）の指定された語形を書いてください：疑問",
+              "expected_answers": [
+                "oletko"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：05 数字と値段】これはいくらですか。",
+              "expected_answers": [
+                "Paljonko tämä maksaa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
+              ]
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Syötkö?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": "Syötkö?"
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：食べますか。",
+              "expected_answers": [
+                "Syötkö"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": "____?",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Juotko vettä?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": "Juotko vettä?"
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：水を飲みますか。",
+              "expected_answers": [
+                "Juotko"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": "____ vettä?",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Oletko Japanista?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": null,
+              "audio_text": "Oletko Japanista?"
+            },
+            {
+              "id": "finnish-a0-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：日本出身ですか。",
+              "expected_answers": [
+                "Oletko"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "母音調和を意識する"
+              ],
+              "grammar_ids": [
+                "finnish.vowel-harmony"
+              ],
+              "context_text": "____ Japanista?",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-07",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-01",
+              "finnish-a0-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "syödä",
+                "display": "syödä",
+                "meaning_ja": "食べる（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.syödä.eat"
+                ]
+              },
+              {
+                "key": "syön",
+                "display": "syön",
+                "meaning_ja": "食べる（1人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.syödä.eat"
+                ]
+              },
+              {
+                "key": "syöt",
+                "display": "syöt",
+                "meaning_ja": "食べる（2人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.syödä.eat"
+                ]
+              },
+              {
+                "key": "syötkö",
+                "display": "syötkö",
+                "meaning_ja": "食べる（疑問）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.syödä.eat"
+                ]
+              },
+              {
+                "key": "juoda",
+                "display": "juoda",
+                "meaning_ja": "飲む（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.juoda.drink"
+                ]
+              },
+              {
+                "key": "juon",
+                "display": "juon",
+                "meaning_ja": "飲む（1人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.juoda.drink"
+                ]
+              },
+              {
+                "key": "juot",
+                "display": "juot",
+                "meaning_ja": "飲む（2人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.juoda.drink"
+                ]
+              },
+              {
+                "key": "juotko",
+                "display": "juotko",
+                "meaning_ja": "飲む（疑問）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.juoda.drink"
+                ]
+              },
+              {
+                "key": "olet",
+                "display": "olet",
+                "meaning_ja": "～である（2人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.olla.be"
+                ]
+              },
+              {
+                "key": "oletko",
+                "display": "oletko",
+                "meaning_ja": "～である（疑問）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.olla.be"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.vowel-harmony",
+                "title_ja": "母音調和を意識する",
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-01:1",
+                  "finnish.legacy.a0-03:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "finnish.syödä.eat",
+                "lemma": "syödä",
+                "part_of_speech": "verb",
+                "sense_id": "eat",
+                "meaning_ja": "食べる",
+                "forms": [
+                  {
+                    "key": "syödä",
+                    "display": "syödä",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "syön",
+                    "display": "syön",
+                    "features": "1人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "syöt",
+                    "display": "syöt",
+                    "features": "2人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "syötkö",
+                    "display": "syötkö",
+                    "features": "疑問",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "finnish.juoda.drink",
+                "lemma": "juoda",
+                "part_of_speech": "verb",
+                "sense_id": "drink",
+                "meaning_ja": "飲む",
+                "forms": [
+                  {
+                    "key": "juoda",
+                    "display": "juoda",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "juon",
+                    "display": "juon",
+                    "features": "1人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "juot",
+                    "display": "juot",
+                    "features": "2人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "juotko",
+                    "display": "juotko",
+                    "features": "疑問",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "finnish.olla.be",
+                "lemma": "olla",
+                "part_of_speech": "verb",
+                "sense_id": "be",
+                "meaning_ja": "～である",
+                "forms": [
+                  {
+                    "key": "olla",
+                    "display": "olla",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "olet",
+                    "display": "olet",
+                    "features": "2人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "oletko",
+                    "display": "oletko",
+                    "features": "疑問",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

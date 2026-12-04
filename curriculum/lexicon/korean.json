@@ -1,0 +1,569 @@
+[
+  {
+    "id": "korean.옷.clothes",
+    "lemma": "옷",
+    "part_of_speech": "noun",
+    "sense_id": "clothes",
+    "meaning_ja": "服",
+    "forms": [
+      {
+        "key": "옷",
+        "display": "옷",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "옷이",
+        "display": "옷이",
+        "features": "主語助詞付き",
+        "reading": null
+      },
+      {
+        "key": "옷을",
+        "display": "옷을",
+        "features": "目的語助詞付き",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.책.book",
+    "lemma": "책",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "key": "책",
+        "display": "책",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "책이",
+        "display": "책이",
+        "features": "主語助詞付き",
+        "reading": null
+      },
+      {
+        "key": "책을",
+        "display": "책을",
+        "features": "目的語助詞付き",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.문.door",
+    "lemma": "문",
+    "part_of_speech": "noun",
+    "sense_id": "door",
+    "meaning_ja": "ドア",
+    "forms": [
+      {
+        "key": "문",
+        "display": "문",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "문이",
+        "display": "문이",
+        "features": "主語助詞付き",
+        "reading": null
+      },
+      {
+        "key": "문을",
+        "display": "문을",
+        "features": "目的語助詞付き",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.누구.who",
+    "lemma": "누구",
+    "part_of_speech": "pronoun",
+    "sense_id": "who",
+    "meaning_ja": "誰",
+    "forms": [
+      {
+        "key": "누구",
+        "display": "누구",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "누가",
+        "display": "누가",
+        "features": "主格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.친구.friend",
+    "lemma": "친구",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人",
+    "forms": [
+      {
+        "key": "친구",
+        "display": "친구",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "친구가",
+        "display": "친구가",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "친구는",
+        "display": "친구는",
+        "features": "主題",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.오다.come",
+    "lemma": "오다",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [
+      {
+        "key": "오다",
+        "display": "오다",
+        "features": "辞書形",
+        "reading": null
+      },
+      {
+        "key": "와요",
+        "display": "와요",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "왔어요",
+        "display": "왔어요",
+        "features": "過去",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.덥다.hot",
+    "lemma": "덥다",
+    "part_of_speech": "adjective",
+    "sense_id": "hot",
+    "meaning_ja": "暑い",
+    "forms": [
+      {
+        "key": "덥다",
+        "display": "덥다",
+        "features": "辞書形",
+        "reading": null
+      },
+      {
+        "key": "더워요",
+        "display": "더워요",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "더웠어요",
+        "display": "더웠어요",
+        "features": "過去",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.듣다.listen",
+    "lemma": "듣다",
+    "part_of_speech": "verb",
+    "sense_id": "listen",
+    "meaning_ja": "聞く",
+    "forms": [
+      {
+        "key": "듣다",
+        "display": "듣다",
+        "features": "辞書形",
+        "reading": null
+      },
+      {
+        "key": "들어요",
+        "display": "들어요",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "들었어요",
+        "display": "들었어요",
+        "features": "過去",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.모르다.not-know",
+    "lemma": "모르다",
+    "part_of_speech": "verb",
+    "sense_id": "not-know",
+    "meaning_ja": "知らない",
+    "forms": [
+      {
+        "key": "모르다",
+        "display": "모르다",
+        "features": "辞書形",
+        "reading": null
+      },
+      {
+        "key": "몰라요",
+        "display": "몰라요",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "몰랐어요",
+        "display": "몰랐어요",
+        "features": "過去",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.읽다.read",
+    "lemma": "읽다",
+    "part_of_speech": "verb",
+    "sense_id": "read",
+    "meaning_ja": "読む",
+    "forms": [
+      {
+        "key": "읽는",
+        "display": "읽는",
+        "features": "現在連体形",
+        "reading": null
+      },
+      {
+        "key": "읽은",
+        "display": "읽은",
+        "features": "過去連体形",
+        "reading": null
+      },
+      {
+        "key": "읽을",
+        "display": "읽을",
+        "features": "未来連体形",
+        "reading": null
+      },
+      {
+        "key": "읽기",
+        "display": "읽기",
+        "features": "名詞化",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.공부하다.study",
+    "lemma": "공부하다",
+    "part_of_speech": "verb",
+    "sense_id": "study",
+    "meaning_ja": "勉強する",
+    "forms": [
+      {
+        "key": "공부하는",
+        "display": "공부하는",
+        "features": "現在連体形",
+        "reading": null
+      },
+      {
+        "key": "공부한",
+        "display": "공부한",
+        "features": "過去連体形",
+        "reading": null
+      },
+      {
+        "key": "공부하기",
+        "display": "공부하기",
+        "features": "名詞化",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.보다.see",
+    "lemma": "보다",
+    "part_of_speech": "verb",
+    "sense_id": "see",
+    "meaning_ja": "見る",
+    "forms": [
+      {
+        "key": "보는",
+        "display": "보는",
+        "features": "現在連体形",
+        "reading": null
+      },
+      {
+        "key": "본",
+        "display": "본",
+        "features": "過去連体形",
+        "reading": null
+      },
+      {
+        "key": "볼",
+        "display": "볼",
+        "features": "未来連体形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.근거.evidence",
+    "lemma": "근거",
+    "part_of_speech": "noun",
+    "sense_id": "evidence",
+    "meaning_ja": "根拠",
+    "forms": [
+      {
+        "key": "근거",
+        "display": "근거",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "근거가",
+        "display": "근거가",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "근거는",
+        "display": "근거는",
+        "features": "主題",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.결론.conclusion",
+    "lemma": "결론",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "key": "결론",
+        "display": "결론",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "결론을",
+        "display": "결론을",
+        "features": "目的格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.현재.present",
+    "lemma": "현재",
+    "part_of_speech": "noun",
+    "sense_id": "present",
+    "meaning_ja": "現在",
+    "forms": [
+      {
+        "key": "현재",
+        "display": "현재",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "현재로서는",
+        "display": "현재로서는",
+        "features": "現時点では",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.자료.data",
+    "lemma": "자료",
+    "part_of_speech": "noun",
+    "sense_id": "data",
+    "meaning_ja": "資料",
+    "forms": [
+      {
+        "key": "자료",
+        "display": "자료",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "자료가",
+        "display": "자료가",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "자료를",
+        "display": "자료를",
+        "features": "目的格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.부족하다.insufficient",
+    "lemma": "부족하다",
+    "part_of_speech": "adjective",
+    "sense_id": "insufficient",
+    "meaning_ja": "不足する",
+    "forms": [
+      {
+        "key": "부족해요",
+        "display": "부족해요",
+        "features": "丁寧現在",
+        "reading": null
+      },
+      {
+        "key": "부족합니다",
+        "display": "부족합니다",
+        "features": "正式現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.필요하다.necessary",
+    "lemma": "필요하다",
+    "part_of_speech": "adjective",
+    "sense_id": "necessary",
+    "meaning_ja": "必要である",
+    "forms": [
+      {
+        "key": "필요해요",
+        "display": "필요해요",
+        "features": "丁寧現在",
+        "reading": null
+      },
+      {
+        "key": "필요합니다",
+        "display": "필요합니다",
+        "features": "正式現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.내리다.conclude",
+    "lemma": "내리다",
+    "part_of_speech": "verb",
+    "sense_id": "conclude",
+    "meaning_ja": "下す（結論）",
+    "forms": [
+      {
+        "key": "내리다",
+        "display": "내리다",
+        "features": "辞書形",
+        "reading": null
+      },
+      {
+        "key": "내리기",
+        "display": "내리기",
+        "features": "名詞化",
+        "reading": null
+      },
+      {
+        "key": "내려요",
+        "display": "내려요",
+        "features": "現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.아직.still",
+    "lemma": "아직",
+    "part_of_speech": "adverb",
+    "sense_id": "still",
+    "meaning_ja": "まだ",
+    "forms": [
+      {
+        "key": "아직",
+        "display": "아직",
+        "features": "基本形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.확인하다.confirm",
+    "lemma": "확인하다",
+    "part_of_speech": "verb",
+    "sense_id": "confirm",
+    "meaning_ja": "確認する",
+    "forms": [
+      {
+        "key": "확인할",
+        "display": "확인할",
+        "features": "未来連体形",
+        "reading": null
+      },
+      {
+        "key": "확인해야",
+        "display": "확인해야",
+        "features": "確認しなければ",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.어렵다.difficult",
+    "lemma": "어렵다",
+    "part_of_speech": "adjective",
+    "sense_id": "difficult",
+    "meaning_ja": "難しい",
+    "forms": [
+      {
+        "key": "어려워요",
+        "display": "어려워요",
+        "features": "丁寧現在",
+        "reading": null
+      },
+      {
+        "key": "어려울",
+        "display": "어려울",
+        "features": "未来連体形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "korean.필요.need",
+    "lemma": "필요",
+    "part_of_speech": "noun",
+    "sense_id": "need",
+    "meaning_ja": "必要性",
+    "forms": [
+      {
+        "key": "필요",
+        "display": "필요",
+        "features": "基本形",
+        "reading": null
+      },
+      {
+        "key": "필요가",
+        "display": "필요가",
+        "features": "主格",
+        "reading": null
+      }
+    ]
+  }
+]

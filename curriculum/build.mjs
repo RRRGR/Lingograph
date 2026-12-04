@@ -4,10 +4,11 @@ import {dirname,join} from "node:path";
 import {fileURLToPath} from "node:url";
 import {buildCurriculum} from "./legacy.mjs";
 import {buildCurriculumV3} from "./compiler.mjs";
+import {extendCurriculum} from "./v4.mjs";
 
 const root=dirname(dirname(fileURLToPath(import.meta.url)));
 const check=process.argv.includes("--check");
-const reports=[];
+const reports=[], quality=[];
 let manifestCount=0;
 const languages=["cantonese","german","korean","swedish","finnish"];
 function source(...parts){return readFileSync(join(root,"curriculum",...parts),"utf8");}
@@ -22,7 +23,10 @@ function output(path,data){
 }
 for(const language of languages){
  const base=language==="finnish"?{}:buildCurriculum(language,source("v2",language+".txt"));
- const {manifests,report}=buildCurriculumV3(language,base,source("v3",language+".txt"),source("v3","readers",language+".txt"));
+ const {manifests: prior,report}=buildCurriculumV3(language,base,source("v3",language+".txt"),source("v3","readers",language+".txt"));
+ const {manifests,stats,lexicon}=extendCurriculum(language,prior,source("v4",language+".txt"),source("v4","readers",language+".txt"));
+ quality.push(stats);
+ output(join(root,"curriculum","lexicon",language+".json"),lexicon);
  for(const [level,manifest] of Object.entries(manifests)){
    const dir=join(root,"content",language,level);
    output(join(dir,"curriculum_v3.json"),manifest);
@@ -32,4 +36,5 @@ for(const language of languages){
  reports.push(report);
 }
 output(join(root,"curriculum","coverage-report.json"),{version:3,languages:reports});
+output(join(root,"curriculum","quality-report.json"),{version:4,languages:quality});
 console.log((check?"Validated ":"Generated ")+manifestCount+" curriculum manifests");

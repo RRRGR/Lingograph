@@ -8,6 +8,7 @@ public struct RemoteSyncSnapshot: Codable, Sendable {
     public var progressByLessonID: [String: LessonProgress]
     public var studyOptions: StudyOptions
     public var tombstones: [SyncTombstone]
+    public var wordKnowledge: WordKnowledge
 
     public init(
         decks: [Deck] = [],
@@ -16,7 +17,8 @@ public struct RemoteSyncSnapshot: Codable, Sendable {
         attempts: [Attempt] = [],
         progressByLessonID: [String: LessonProgress] = [:],
         studyOptions: StudyOptions = StudyOptions(),
-        tombstones: [SyncTombstone] = []
+        tombstones: [SyncTombstone] = [],
+        wordKnowledge: WordKnowledge = [:]
     ) {
         self.decks = decks
         self.cards = cards
@@ -25,6 +27,7 @@ public struct RemoteSyncSnapshot: Codable, Sendable {
         self.progressByLessonID = progressByLessonID
         self.studyOptions = studyOptions
         self.tombstones = tombstones
+        self.wordKnowledge = wordKnowledge
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -35,6 +38,19 @@ public struct RemoteSyncSnapshot: Codable, Sendable {
         case progressByLessonID = "progressByLessonId"
         case studyOptions
         case tombstones
+        case wordKnowledge
+    }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        decks = try c.decodeIfPresent([Deck].self, forKey: .decks) ?? []
+        cards = try c.decodeIfPresent([Card].self, forKey: .cards) ?? []
+        reviewLogs = try c.decodeIfPresent([ReviewLog].self, forKey: .reviewLogs) ?? []
+        attempts = try c.decodeIfPresent([Attempt].self, forKey: .attempts) ?? []
+        progressByLessonID = try c.decodeIfPresent([String: LessonProgress].self, forKey: .progressByLessonID) ?? [:]
+        studyOptions = try c.decodeIfPresent(StudyOptions.self, forKey: .studyOptions) ?? StudyOptions(updatedAt: Date(timeIntervalSince1970: 0))
+        tombstones = try c.decodeIfPresent([SyncTombstone].self, forKey: .tombstones) ?? []
+        wordKnowledge = try c.decodeIfPresent(WordKnowledge.self, forKey: .wordKnowledge) ?? [:]
     }
 }
 
@@ -93,7 +109,8 @@ public struct RemoteSyncService: Sendable {
             progressByLessonID: merged.progressByLessonID,
             studyOptions: merged.studyOptions,
             syncMetadata: metadata,
-            syncTombstones: merged.tombstones
+            syncTombstones: merged.tombstones,
+            wordKnowledge: merged.wordKnowledge
         )
     }
 
@@ -120,7 +137,8 @@ public struct RemoteSyncService: Sendable {
             attempts: data.attempts,
             progressByLessonID: data.progressByLessonID,
             studyOptions: data.studyOptions,
-            tombstones: data.syncTombstones
+            tombstones: data.syncTombstones,
+            wordKnowledge: data.wordKnowledge
         )
     }
 
@@ -133,7 +151,8 @@ public struct RemoteSyncService: Sendable {
             attempts: mergeMutable(local.attempts, remote.attempts, tombstones: tombstones, kind: .attempt, id: \.id, updatedAt: \.updatedAt),
             progressByLessonID: mergeProgress(local.progressByLessonID, remote.progressByLessonID, tombstones: tombstones),
             studyOptions: local.studyOptions.updatedAt >= remote.studyOptions.updatedAt ? local.studyOptions : remote.studyOptions,
-            tombstones: tombstones
+            tombstones: tombstones,
+            wordKnowledge: WordKnowledgeService.merge(local.wordKnowledge, remote.wordKnowledge)
         )
     }
 
@@ -204,7 +223,8 @@ public struct RemoteSyncService: Sendable {
             merged[lessonID] = LessonProgress(
                 lessonID: lessonID,
                 completedExerciseIDs: localProgress.completedExerciseIDs.union(remoteProgress.completedExerciseIDs),
-                isCompleted: localProgress.isCompleted || remoteProgress.isCompleted,
+                isCompleted: false, // Recomputed from merged attempts against the current curriculum by AppStore.
+                correctExerciseIDs: [],
                 updatedAt: max(localProgress.updatedAt, remoteProgress.updatedAt)
             )
         }

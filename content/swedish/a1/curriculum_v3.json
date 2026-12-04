@@ -6,7 +6,7 @@
       "id": "swedish-a1-v2-unit-01",
       "language": "swedish",
       "level": "a1",
-      "title_ja": "日常の基礎（基礎・応用5課＋総合読解）",
+      "title_ja": "日常の基礎（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "swedish-a1-v2-lesson-01",
@@ -123,6 +123,11 @@
                 "vill ha",
                 "en/ett",
                 "tack"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-03:3"
               ]
             },
             {
@@ -147,6 +152,11 @@
                 "jag heter",
                 "du heter",
                 "vad"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3"
               ]
             },
             {
@@ -171,6 +181,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -197,6 +212,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -223,6 +243,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -249,6 +274,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -273,6 +303,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -297,6 +332,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -321,11 +361,16 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
               "id": "swedish-a1-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 カフェで買い物（総合読解）】第1の会話で頼んだ飲み物は何ですか。",
@@ -358,6 +403,23 @@
                 "kommer från",
                 "bor i",
                 "han/hon"
+              ],
+              "context_text": "Hej, jag heter Sara. Jag kommer från Japan. En kaffe, tack. Hur mycket kostar det? Tio kronor. Tack!",
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3",
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3",
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:3",
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3",
+                "swedish.legacy.a0-05:1",
+                "swedish.legacy.a0-05:2",
+                "swedish.legacy.a0-05:3"
               ]
             },
             {
@@ -384,7 +446,162 @@
                 "数詞",
                 "hur mycket",
                 "kostar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "swedish-a1-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag jobbar i dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag jobbar i dag."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は今日働きます。",
+              "expected_answers": [
+                "dag"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
+              ],
+              "context_text": "Jag jobbar i ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "På morgonen läser jag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "På morgonen läser jag."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：朝、私は読書します。",
+              "expected_answers": [
+                "morgonen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
+              ],
+              "context_text": "På ____ läser jag.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Studerar du svenska?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "現在形",
+                "V2",
+                "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Studerar du svenska?"
             }
           ],
           "learning_plan": {
@@ -449,7 +666,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a1-01:1",
+                "title_ja": "現在形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-01:2",
+                "title_ja": "V2",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-01:3",
+                "title_ja": "ja/nej疑問文",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -567,6 +804,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -591,6 +833,11 @@
                 "det är",
                 "en/ett",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3"
               ]
             },
             {
@@ -617,6 +864,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -643,6 +895,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -667,6 +924,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -691,6 +953,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -715,6 +982,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -739,6 +1011,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -763,6 +1040,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -787,6 +1069,11 @@
                 "kommer från",
                 "bor i",
                 "han/hon"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-05:1",
+                "swedish.legacy.a0-05:2",
+                "swedish.legacy.a0-05:3"
               ]
             },
             {
@@ -815,7 +1102,162 @@
                 "jag heter",
                 "du heter",
                 "vad"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3"
               ]
+            },
+            {
+              "id": "swedish-a1-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har en bok."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har en bok."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Boken är här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Boken är här."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その本はここにあります。",
+              "expected_answers": [
+                "Boken"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
+              ],
+              "context_text": "____ är här.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Bordet är inte här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Bordet är inte här."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：そのテーブルはここにありません。",
+              "expected_answers": [
+                "Bordet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "har",
+                "定形語尾 -en/-et",
+                "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
+              ],
+              "context_text": "____ är inte här.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -829,13 +1271,19 @@
                 "key": "boken",
                 "display": "boken",
                 "meaning_ja": "その本",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bok.book"
+                ]
               },
               {
                 "key": "bordet",
                 "display": "bordet",
                 "meaning_ja": "そのテーブル",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bord.table"
+                ]
               },
               {
                 "key": "svänger",
@@ -862,7 +1310,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a1-02:1",
+                "title_ja": "har",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-02:2",
+                "title_ja": "定形語尾 -en/-et",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-02:3",
+                "title_ja": "inte",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -980,6 +1448,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-02:1",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -1006,6 +1479,11 @@
                 "vill ha",
                 "en/ett",
                 "tack"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-03:3"
               ]
             },
             {
@@ -1030,6 +1508,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1056,6 +1539,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1080,6 +1568,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1109,6 +1602,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1133,6 +1631,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1157,6 +1660,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1181,11 +1689,16 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
               "id": "swedish-a1-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 カフェで買い物（総合読解）】第2の会話で水はいくらですか。",
@@ -1216,6 +1729,23 @@
                 "kommer från",
                 "bor i",
                 "han/hon"
+              ],
+              "context_text": "Hej! Jag vill ha ett glas vatten och två kaffe. Hur mycket kostar det? Fem kronor för vatten och tio kronor för en kaffe. Tack!",
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3",
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3",
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:3",
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3",
+                "swedish.legacy.a0-05:1",
+                "swedish.legacy.a0-05:2",
+                "swedish.legacy.a0-05:3"
               ]
             },
             {
@@ -1240,7 +1770,192 @@
                 "det är",
                 "en/ett",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag kommer klockan åtta."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag kommer klockan åtta."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：8時に着きます。",
+              "expected_answers": [
+                "klockan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": "Jag kommer ____ åtta.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag går till skolan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag går till skolan."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：学校へ行きます。",
+              "expected_answers": [
+                "skolan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": "Jag går till ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Vi åker till stationen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Vi åker till stationen."
+            },
+            {
+              "id": "swedish-a1-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私たちは駅へ向かいます。",
+              "expected_answers": [
+                "stationen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "klockan",
+                "till",
+                "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
+              ],
+              "context_text": "Vi åker till ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1293,7 +2008,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a1-03:1",
+                "title_ja": "klockan",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-03:2",
+                "title_ja": "till",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-03:3",
+                "title_ja": "på/i",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1411,6 +2146,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1435,6 +2175,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1459,6 +2204,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1483,6 +2233,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1507,6 +2262,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1531,6 +2291,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1555,6 +2320,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-03:2",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1581,6 +2351,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -1607,7 +2382,132 @@
                 "vill ha",
                 "en/ett",
                 "tack"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "swedish-a1-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Mina föräldrar bor i Japan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "min/mitt/mina",
+                "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Mina föräldrar bor i Japan."
+            },
+            {
+              "id": "swedish-a1-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har en syster."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "min/mitt/mina",
+                "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har en syster."
+            },
+            {
+              "id": "swedish-a1-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：姉妹が一人います。",
+              "expected_answers": [
+                "syster"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "min/mitt/mina",
+                "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
+              ],
+              "context_text": "Jag har en ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Han har två barn."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "min/mitt/mina",
+                "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Han har två barn."
             }
           ],
           "learning_plan": {
@@ -1654,7 +2554,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a1-04:1",
+                "title_ja": "複数形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-04:2",
+                "title_ja": "min/mitt/mina",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-04:3",
+                "title_ja": "har",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1772,6 +2692,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1796,6 +2721,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1823,6 +2753,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1847,6 +2782,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1871,6 +2811,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1895,6 +2840,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -1919,6 +2869,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -1945,6 +2900,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -1969,7 +2929,192 @@
                 "数詞",
                 "hur mycket",
                 "kostar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Gå rakt fram."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Gå rakt fram."
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：まっすぐ進んでください。",
+              "expected_answers": [
+                "rakt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": "Gå ____ fram.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Sväng till vänster."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Sväng till vänster."
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：左へ曲がってください。",
+              "expected_answers": [
+                "till"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": "Sväng ____ vänster.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ursäkta, var ligger stationen?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ursäkta, var ligger stationen?"
+            },
+            {
+              "id": "swedish-a1-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：すみません、駅はどこですか。",
+              "expected_answers": [
+                "Ursäkta"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ],
+              "context_text": "____, var ligger stationen?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2017,7 +3162,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a1-05:1",
+                "title_ja": "imperativ",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-05:2",
+                "title_ja": "var/hur",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a1-05:3",
+                "title_ja": "till",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2060,7 +3225,7 @@
           "exercises": [
             {
               "id": "swedish-a1-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a1",
               "prompt_ja": "第1の文で姉（妹）は何時に来ますか。",
@@ -2090,11 +3255,27 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "context_text": "I dag åker jag till stationen. Min syster kommer klockan åtta. Vi går rakt fram och svänger till vänster. Där ligger skolan. Sedan dricker vi kaffe.",
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
             },
             {
               "id": "swedish-a1-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a1",
               "prompt_ja": "第2の文でどちらに曲がりますか。",
@@ -2124,6 +3305,22 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "context_text": "I morgon kommer min syster klockan nio. Vi går till stationen och svänger till höger. Sedan går vi hem. Hon jobbar på morgonen.",
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
             },
             {
@@ -2158,6 +3355,21 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
             },
             {
@@ -2182,6 +3394,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -2208,6 +3425,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -2234,6 +3456,11 @@
                 "kommer från",
                 "bor i",
                 "han/hon"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-05:1",
+                "swedish.legacy.a0-05:2",
+                "swedish.legacy.a0-05:3"
               ]
             }
           ],
@@ -2584,6 +3811,686 @@
                 ],
                 "planned_known_tokens": 23,
                 "before_prep_known_tokens": 3
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "swedish-a1-v4-lesson-07",
+          "language": "swedish",
+          "level": "a1",
+          "unit_id": "swedish-a1-v2-unit-01",
+          "title_ja": "07 形容詞の定形と指示詞",
+          "goal_ja": "特定の物を形容詞付きで指し示せる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Den stora boken ligger här.",
+                  "translation_ja": "その大きな本はここにあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Det stora bordet är här.",
+                  "translation_ja": "その大きな机はここにあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Min stora bok är här.",
+                  "translation_ja": "私の大きな本はここにあります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "形容詞を伴う定形は den stora boken、det stora bordet、de stora böckerna。den här boken のように指示詞も定形名詞を伴う。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "den stor bok としない。所有詞の後は min stora bok で、名詞は不定形。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "形容詞の定形と指示詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-a1-v4-lesson-07-vocab-1",
+              "language": "swedish",
+              "level": "a1",
+              "term": "bok",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "Den stora boken ligger här.",
+              "example_translation_ja": "その大きな本はここにあります。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-vocab-2",
+              "language": "swedish",
+              "level": "a1",
+              "term": "stor",
+              "reading": null,
+              "meaning_ja": "大きな",
+              "example": "Det stora bordet är här.",
+              "example_translation_ja": "その大きな机はここにあります。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-vocab-3",
+              "language": "swedish",
+              "level": "a1",
+              "term": "bord",
+              "reading": null,
+              "meaning_ja": "机",
+              "example": "Min stora bok är här.",
+              "example_translation_ja": "私の大きな本はここにあります。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "その大きな本はここにあります。",
+              "expected_answers": [
+                "Den stora boken är här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "その大きな机はここにありません。",
+              "expected_answers": [
+                "Det stora bordet är inte här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "私の大きな本はここにあります。",
+              "expected_answers": [
+                "Min stora bok är här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「bok」（本）の指定された語形を書いてください：定単数",
+              "expected_answers": [
+                "boken"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「bok」（本）の指定された語形を書いてください：不定複数",
+              "expected_answers": [
+                "böcker"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-1-4",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「bok」（本）の指定された語形を書いてください：定複数",
+              "expected_answers": [
+                "böckerna"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「stor」（大きな）の指定された語形を書いてください：ett語",
+              "expected_answers": [
+                "stort"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「stor」（大きな）の指定された語形を書いてください：定形・複数",
+              "expected_answers": [
+                "stora"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "原形「bord」（机）の指定された語形を書いてください：定単数",
+              "expected_answers": [
+                "bordet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：05 道を尋ねる】右へ曲がってください。",
+              "expected_answers": [
+                "Sväng till höger."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperativ",
+                "var/hur",
+                "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
+              ]
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Den stora boken ligger här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": "Den stora boken ligger här."
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その大きな本はここにあります。",
+              "expected_answers": [
+                "stora"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": "Den ____ boken ligger här.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Det stora bordet är här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": "Det stora bordet är här."
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その大きな机はここにあります。",
+              "expected_answers": [
+                "stora"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": "Det ____ bordet är här.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Min stora bok är här."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": null,
+              "audio_text": "Min stora bok är här."
+            },
+            {
+              "id": "swedish-a1-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の大きな本はここにあります。",
+              "expected_answers": [
+                "bok"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の定形と指示詞"
+              ],
+              "grammar_ids": [
+                "swedish.double-definiteness"
+              ],
+              "context_text": "Min stora ____ är här.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-07",
+            "prerequisite_lesson_ids": [
+              "swedish-a1-v2-lesson-02",
+              "swedish-a0-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "bok",
+                "display": "bok",
+                "meaning_ja": "本（不定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bok.book"
+                ]
+              },
+              {
+                "key": "böcker",
+                "display": "böcker",
+                "meaning_ja": "本（不定複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bok.book"
+                ]
+              },
+              {
+                "key": "böckerna",
+                "display": "böckerna",
+                "meaning_ja": "本（定複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bok.book"
+                ]
+              },
+              {
+                "key": "stor",
+                "display": "stor",
+                "meaning_ja": "大きな（en語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.stor.large"
+                ]
+              },
+              {
+                "key": "stort",
+                "display": "stort",
+                "meaning_ja": "大きな（ett語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.stor.large"
+                ]
+              },
+              {
+                "key": "stora",
+                "display": "stora",
+                "meaning_ja": "大きな（定形・複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.stor.large"
+                ]
+              },
+              {
+                "key": "bord",
+                "display": "bord",
+                "meaning_ja": "机（不定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bord.table"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.double-definiteness",
+                "title_ja": "形容詞の定形と指示詞",
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-02:2",
+                  "swedish.legacy.a0-02:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "swedish.bok.book",
+                "lemma": "bok",
+                "part_of_speech": "noun",
+                "sense_id": "book",
+                "meaning_ja": "本",
+                "forms": [
+                  {
+                    "key": "bok",
+                    "display": "bok",
+                    "features": "不定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "boken",
+                    "display": "boken",
+                    "features": "定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "böcker",
+                    "display": "böcker",
+                    "features": "不定複数",
+                    "reading": null
+                  },
+                  {
+                    "key": "böckerna",
+                    "display": "böckerna",
+                    "features": "定複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.stor.large",
+                "lemma": "stor",
+                "part_of_speech": "adjective",
+                "sense_id": "large",
+                "meaning_ja": "大きな",
+                "forms": [
+                  {
+                    "key": "stor",
+                    "display": "stor",
+                    "features": "en語",
+                    "reading": null
+                  },
+                  {
+                    "key": "stort",
+                    "display": "stort",
+                    "features": "ett語",
+                    "reading": null
+                  },
+                  {
+                    "key": "stora",
+                    "display": "stora",
+                    "features": "定形・複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.bord.table",
+                "lemma": "bord",
+                "part_of_speech": "noun",
+                "sense_id": "table",
+                "meaning_ja": "机",
+                "forms": [
+                  {
+                    "key": "bord",
+                    "display": "bord",
+                    "features": "不定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "bordet",
+                    "display": "bordet",
+                    "features": "定単数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

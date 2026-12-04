@@ -6,7 +6,7 @@
       "id": "cantonese-b2-v2-unit-01",
       "language": "cantonese",
       "level": "b2",
-      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "title_ja": "情報・議論・書面（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "cantonese-b2-v2-lesson-01",
@@ -128,6 +128,12 @@
                 "唔切",
                 "唔到",
                 "得/唔得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-03:1",
+                "cantonese.legacy.b1-03:2",
+                "cantonese.legacy.b1-03:3",
+                "cantonese.legacy.b1-03:4"
               ]
             },
             {
@@ -156,6 +162,12 @@
                 "緊",
                 "咗",
                 "仲"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-01:1",
+                "cantonese.legacy.b1-01:2",
+                "cantonese.legacy.b1-01:3",
+                "cantonese.legacy.b1-01:4"
               ]
             },
             {
@@ -186,6 +198,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -216,6 +234,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -244,6 +268,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -275,6 +305,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -303,6 +339,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -331,6 +373,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -359,11 +407,17 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
               "id": "cantonese-b2-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 學習經驗：学習の経験（総合読解）】第1の文で以前話せなかった言語は？",
@@ -401,6 +455,27 @@
                 "嗰陣",
                 "一邊...一邊",
                 "突然"
+              ],
+              "context_text": "我以前唔識講廣東話。而家越嚟越識講。嗰陣我一邊飲茶，一邊睇書。如果你得閒，我哋就一齊睇書。不如聽日去啦。",
+              "grammar_ids": [
+                "cantonese.legacy.b1-01:1",
+                "cantonese.legacy.b1-01:2",
+                "cantonese.legacy.b1-01:3",
+                "cantonese.legacy.b1-01:4",
+                "cantonese.legacy.b1-02:1",
+                "cantonese.legacy.b1-02:2",
+                "cantonese.legacy.b1-02:3",
+                "cantonese.legacy.b1-02:4",
+                "cantonese.legacy.b1-03:1",
+                "cantonese.legacy.b1-03:2",
+                "cantonese.legacy.b1-03:3",
+                "cantonese.legacy.b1-03:4",
+                "cantonese.legacy.b1-04:1",
+                "cantonese.legacy.b1-04:2",
+                "cantonese.legacy.b1-04:3",
+                "cantonese.legacy.b1-05:1",
+                "cantonese.legacy.b1-05:2",
+                "cantonese.legacy.b1-05:3"
               ]
             },
             {
@@ -430,6 +505,11 @@
                 "以前/而家",
                 "變得",
                 "越嚟越"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-04:1",
+                "cantonese.legacy.b1-04:2",
+                "cantonese.legacy.b1-04:3"
               ]
             },
             {
@@ -473,6 +553,27 @@
                 "搭",
                 "行",
                 "轉"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a2-01:1",
+                "cantonese.legacy.a2-01:2",
+                "cantonese.legacy.a2-01:3",
+                "cantonese.legacy.a2-01:4",
+                "cantonese.legacy.a2-02:1",
+                "cantonese.legacy.a2-02:2",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.a2-02:4",
+                "cantonese.legacy.a2-03:1",
+                "cantonese.legacy.a2-03:2",
+                "cantonese.legacy.a2-03:3",
+                "cantonese.legacy.a2-03:4",
+                "cantonese.legacy.a2-04:1",
+                "cantonese.legacy.a2-04:2",
+                "cantonese.legacy.a2-04:3",
+                "cantonese.legacy.a2-05:1",
+                "cantonese.legacy.a2-05:2",
+                "cantonese.legacy.a2-05:3",
+                "cantonese.legacy.a2-05:4"
               ]
             },
             {
@@ -502,7 +603,108 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "雖然呢本書好貴，但係好有用。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "雖然呢本書好貴，但係好有用。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我以為會好難，點知反而好易。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "我以為會好難，點知反而好易。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我覺得呢個方法幾好。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "我覺得呢個方法幾好。"
             }
           ],
           "learning_plan": {
@@ -567,7 +769,33 @@
                 "reading": "jau5 jung6"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.b2-01:1",
+                "title_ja": "雖然",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-01:2",
+                "title_ja": "但係",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-01:3",
+                "title_ja": "反而",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-01:4",
+                "title_ja": "我覺得",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -690,6 +918,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -718,6 +952,12 @@
                 "就",
                 "不如",
                 "啦"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-02:1",
+                "cantonese.legacy.b1-02:2",
+                "cantonese.legacy.b1-02:3",
+                "cantonese.legacy.b1-02:4"
               ]
             },
             {
@@ -748,6 +988,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -778,6 +1024,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -808,6 +1060,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -839,6 +1097,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -867,6 +1131,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -895,6 +1165,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -923,6 +1199,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -952,6 +1234,11 @@
                 "嗰陣",
                 "一邊...一邊",
                 "突然"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-05:1",
+                "cantonese.legacy.b1-05:2",
+                "cantonese.legacy.b1-05:3"
               ]
             },
             {
@@ -982,11 +1269,17 @@
                 "緊",
                 "咗",
                 "仲"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-01:1",
+                "cantonese.legacy.b1-01:2",
+                "cantonese.legacy.b1-01:3",
+                "cantonese.legacy.b1-01:4"
               ]
             },
             {
               "id": "cantonese-b2-v2-lesson-02-v3-review-14",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "b2",
               "prompt_ja": "【累積復習：A1 06 家族と学校（総合読解）】第1の文の母はどこにいますか。",
@@ -1021,7 +1314,121 @@
                 "人の量詞個",
                 "幾點",
                 "點鐘"
+              ],
+              "context_text": "今日我去學校。我阿媽喺屋企食飯。我飲水。我三點半嚟。你幾點嚟呀？",
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-05:3",
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.b1-01:3",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4",
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:3",
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2"
               ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "聽講聽日會落雨。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "聽講聽日會落雨。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "據我所知，佢聽日會返工。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "據我所知，佢聽日會返工。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢個方法未必適合你。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "呢個方法未必適合你。"
             }
           ],
           "learning_plan": {
@@ -1062,7 +1469,33 @@
                 "reading": "fong1 faat3"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.b2-02:1",
+                "title_ja": "聽講",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-02:2",
+                "title_ja": "據我所知",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-02:3",
+                "title_ja": "可能",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-02:4",
+                "title_ja": "未必",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1185,6 +1618,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-02:4"
               ]
             },
             {
@@ -1213,6 +1652,12 @@
                 "唔切",
                 "唔到",
                 "得/唔得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-03:1",
+                "cantonese.legacy.b1-03:2",
+                "cantonese.legacy.b1-03:3",
+                "cantonese.legacy.b1-03:4"
               ]
             },
             {
@@ -1241,6 +1686,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1271,6 +1722,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1301,6 +1758,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1331,6 +1794,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1359,6 +1828,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1387,6 +1862,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1415,11 +1896,17 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
               "id": "cantonese-b2-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 學習經驗：学習の経験（総合読解）】第2の文で行ったことがある場所は？",
@@ -1457,6 +1944,27 @@
                 "嗰陣",
                 "一邊...一邊",
                 "突然"
+              ],
+              "context_text": "我去過香港。嗰陣我睇緊書，突然落雨。我未食飯，今日睇唔切呢本書。佢廣東話講得好好。不如我哋一齊睇書啦。",
+              "grammar_ids": [
+                "cantonese.legacy.b1-01:1",
+                "cantonese.legacy.b1-01:2",
+                "cantonese.legacy.b1-01:3",
+                "cantonese.legacy.b1-01:4",
+                "cantonese.legacy.b1-02:1",
+                "cantonese.legacy.b1-02:2",
+                "cantonese.legacy.b1-02:3",
+                "cantonese.legacy.b1-02:4",
+                "cantonese.legacy.b1-03:1",
+                "cantonese.legacy.b1-03:2",
+                "cantonese.legacy.b1-03:3",
+                "cantonese.legacy.b1-03:4",
+                "cantonese.legacy.b1-04:1",
+                "cantonese.legacy.b1-04:2",
+                "cantonese.legacy.b1-04:3",
+                "cantonese.legacy.b1-05:1",
+                "cantonese.legacy.b1-05:2",
+                "cantonese.legacy.b1-05:3"
               ]
             },
             {
@@ -1487,6 +1995,12 @@
                 "就",
                 "不如",
                 "啦"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-02:1",
+                "cantonese.legacy.b1-02:2",
+                "cantonese.legacy.b1-02:3",
+                "cantonese.legacy.b1-02:4"
               ]
             },
             {
@@ -1518,7 +2032,109 @@
                 "會",
                 "可以",
                 "唔可以"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a2-01:1",
+                "cantonese.legacy.a2-01:2",
+                "cantonese.legacy.a2-01:3",
+                "cantonese.legacy.a2-01:4"
               ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "其實我唔係唔想去，而係冇時間。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "其實我唔係唔想去，而係冇時間。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "與其自己去，不如一齊去。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "與其自己去，不如一齊去。"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我明白你嘅意思，但係我有另一個諗法。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我明白你嘅意思，但係我有另一個諗法。"
             }
           ],
           "learning_plan": {
@@ -1571,7 +2187,33 @@
                 "reading": "si4 gaan3"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.b2-03:1",
+                "title_ja": "其實",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-03:2",
+                "title_ja": "唔係...而係",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-03:3",
+                "title_ja": "與其...不如",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-03:4",
+                "title_ja": "語用論",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1694,6 +2336,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1721,6 +2368,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1750,6 +2402,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1777,6 +2434,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1804,6 +2466,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1831,6 +2498,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -1859,6 +2531,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -1889,6 +2567,12 @@
                 "但係",
                 "反而",
                 "我覺得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4"
               ]
             },
             {
@@ -1919,6 +2603,12 @@
                 "唔切",
                 "唔到",
                 "得/唔得"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-03:1",
+                "cantonese.legacy.b1-03:2",
+                "cantonese.legacy.b1-03:3",
+                "cantonese.legacy.b1-03:4"
               ]
             },
             {
@@ -1949,7 +2639,103 @@
                 "所以",
                 "但係",
                 "得閒"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a2-02:1",
+                "cantonese.legacy.a2-02:2",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.a2-02:4"
               ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "大約有十個人。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "大約有十個人。"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "人數增加咗。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "人數增加咗。"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "比起以前，而家方便啲。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "比起以前，而家方便啲。"
             }
           ],
           "learning_plan": {
@@ -1991,7 +2777,27 @@
                 "reading": "jan4"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.b2-04:1",
+                "title_ja": "大約",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-04:2",
+                "title_ja": "增加/減少",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-04:3",
+                "title_ja": "比起",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2116,6 +2922,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2146,6 +2958,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2176,6 +2994,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2204,6 +3028,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2232,6 +3062,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2260,6 +3096,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2289,6 +3131,11 @@
                 "大約",
                 "增加/減少",
                 "比起"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3"
               ]
             },
             {
@@ -2319,6 +3166,12 @@
                 "據我所知",
                 "可能",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2349,6 +3202,11 @@
                 "以前/而家",
                 "變得",
                 "越嚟越"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-04:1",
+                "cantonese.legacy.b1-04:2",
+                "cantonese.legacy.b1-04:3"
               ]
             },
             {
@@ -2380,7 +3238,109 @@
                 "啲",
                 "最",
                 "平/貴"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a2-03:1",
+                "cantonese.legacy.a2-03:2",
+                "cantonese.legacy.a2-03:3",
+                "cantonese.legacy.a2-03:4"
               ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "只要你得閒，我哋就一齊去。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "只要你得閒，我哋就一齊去。"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "除非落雨，否則我會去。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "除非落雨，否則我會去。"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我有一個條件。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "我有一個條件。"
             }
           ],
           "learning_plan": {
@@ -2417,7 +3377,33 @@
                 "reading": "fau2 zak1"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.b2-05:1",
+                "title_ja": "只要...就",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-05:2",
+                "title_ja": "除非",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-05:3",
+                "title_ja": "前提",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.b2-05:4",
+                "title_ja": "未必",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2460,7 +3446,7 @@
           "exercises": [
             {
               "id": "cantonese-b2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "b2",
               "prompt_ja": "第1の文でおよそ何人いると述べていますか。",
@@ -2498,11 +3484,32 @@
                 "只要...就",
                 "除非",
                 "前提"
+              ],
+              "context_text": "聽講聽日會落雨，但係未必會落。據我所知，人數增加咗，大約有二十個人。雖然呢個方法好難，但係我覺得好有用。",
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4",
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-05:4",
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4",
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3",
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3"
               ]
             },
             {
               "id": "cantonese-b2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "b2",
               "prompt_ja": "第2の文で今日行けない理由は？",
@@ -2540,6 +3547,27 @@
                 "只要...就",
                 "除非",
                 "前提"
+              ],
+              "context_text": "其實我唔係唔想去，而係冇時間。與其今日去，不如聽日去。只要你得閒，我哋就一齊去。除非落雨，否則我會去。",
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4",
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-05:4",
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4",
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3",
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3"
               ]
             },
             {
@@ -2582,6 +3610,26 @@
                 "只要...就",
                 "除非",
                 "前提"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-01:1",
+                "cantonese.legacy.b2-01:2",
+                "cantonese.legacy.b2-01:3",
+                "cantonese.legacy.b2-01:4",
+                "cantonese.legacy.b2-02:1",
+                "cantonese.legacy.b2-02:2",
+                "cantonese.legacy.b2-02:3",
+                "cantonese.legacy.b2-05:4",
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4",
+                "cantonese.legacy.b2-04:1",
+                "cantonese.legacy.b2-04:2",
+                "cantonese.legacy.b2-04:3",
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3"
               ]
             },
             {
@@ -2612,6 +3660,12 @@
                 "除非",
                 "前提",
                 "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
               ]
             },
             {
@@ -2642,6 +3696,12 @@
                 "唔係...而係",
                 "與其...不如",
                 "語用論"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-03:1",
+                "cantonese.legacy.b2-03:2",
+                "cantonese.legacy.b2-03:3",
+                "cantonese.legacy.b2-03:4"
               ]
             },
             {
@@ -2672,6 +3732,11 @@
                 "嗰陣",
                 "一邊...一邊",
                 "突然"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b1-05:1",
+                "cantonese.legacy.b1-05:2",
+                "cantonese.legacy.b1-05:3"
               ]
             },
             {
@@ -2701,6 +3766,11 @@
                 "可唔可以",
                 "唔該",
                 "慢啲/多次"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a2-04:1",
+                "cantonese.legacy.a2-04:2",
+                "cantonese.legacy.a2-04:3"
               ]
             }
           ],
@@ -3069,7 +4139,1324 @@
                 "planned_known_tokens": 27,
                 "before_prep_known_tokens": 22
               }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v4-lesson-07",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "07 情報の限界と判断",
+          "goal_ja": "資料不足を明示し暫定的な結論を述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "暫時未有足夠資料。",
+                  "translation_ja": "現時点ではまだ十分な資料がありません。",
+                  "reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+                },
+                {
+                  "id": "example-2",
+                  "text": "我哋未有足夠證據。",
+                  "translation_ja": "私たちにはまだ十分な証拠がありません。",
+                  "reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+                },
+                {
+                  "id": "example-3",
+                  "text": "呢個結論未必啱。",
+                  "translation_ja": "この結論は正しいとは限りません。",
+                  "reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "暫時 zaam6 si4 は現時点、資料 zi1 liu2 は情報・資料。證據 zing3 geoi3 は証拠。結論 git3 leon6 は結論。未有足夠資料は十分な資料がないという意味。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "未有資料と結論が誤りであることを混同しない。論拠と意見を明示する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "情報の限界と判断"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-1",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "暫時",
+              "reading": "zaam6 si4",
+              "meaning_ja": "現時点では",
+              "example": "暫時未有足夠資料。",
+              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
+              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-2",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "資料",
+              "reading": "zi1 liu2",
+              "meaning_ja": "資料",
+              "example": "我哋未有足夠證據。",
+              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
+              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-3",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "證據",
+              "reading": "zing3 geoi3",
+              "meaning_ja": "証拠",
+              "example": "呢個結論未必啱。",
+              "example_translation_ja": "この結論は正しいとは限りません。",
+              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-4",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "足夠",
+              "reading": "zuk1 gau3",
+              "meaning_ja": "十分な",
+              "example": "暫時未有足夠資料。",
+              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
+              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-5",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "結論",
+              "reading": "git3 leon6",
+              "meaning_ja": "結論",
+              "example": "我哋未有足夠證據。",
+              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
+              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-6",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "啱",
+              "reading": "ngaam1",
+              "meaning_ja": "正しい",
+              "example": "呢個結論未必啱。",
+              "example_translation_ja": "この結論は正しいとは限りません。",
+              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-7",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "再",
+              "reading": "zoi3",
+              "meaning_ja": "再び・さらに",
+              "example": "暫時未有足夠資料。",
+              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
+              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-8",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "確認",
+              "reading": "kok3 jing6",
+              "meaning_ja": "確認する",
+              "example": "我哋未有足夠證據。",
+              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
+              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-vocab-9",
+              "language": "cantonese",
+              "level": "b2",
+              "term": "結果",
+              "reading": "git3 gwo2",
+              "meaning_ja": "結果",
+              "example": "呢個結論未必啱。",
+              "example_translation_ja": "この結論は正しいとは限りません。",
+              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "現時点では十分な資料がありません。",
+              "expected_answers": [
+                "暫時未有足夠資料。"
+              ],
+              "acceptable_answers": [
+                "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "私たちには十分な証拠がまだありません。",
+              "expected_answers": [
+                "我哋未有足夠證據。"
+              ],
+              "acceptable_answers": [
+                "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "この結論は正しいとは限りません。",
+              "expected_answers": [
+                "呢個結論未必啱。"
+              ],
+              "acceptable_answers": [
+                "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-question-4",
+              "type": "guided_writing",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "伝聞と自分の意見を区別して、資料不足について3〜5文で書く。",
+              "expected_answers": [
+                "聽講人數增加咗。據我所知，暫時未有足夠資料。我覺得呢個結論未必啱。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 jan4 sou3 zang1 gaa1 zo2 geoi3 ngo5 so2 zi1 zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2 ngo5 gok3 dak1 ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+              ],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：05 条件付きで合意する】時間さえあれば私は行きます。",
+              "expected_answers": [
+                "只要得閒，我就會去。"
+              ],
+              "acceptable_answers": [
+                "zi2 jiu3 dak1 haan4 ngo5 zau6 wui5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "只要"
+              ],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.b2-05:1",
+                "cantonese.legacy.b2-05:2",
+                "cantonese.legacy.b2-05:3",
+                "cantonese.legacy.b2-05:4"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "暫時未有足夠資料。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": "暫時未有足夠資料。"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我哋未有足夠證據。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": "我哋未有足夠證據。"
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢個結論未必啱。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": "呢個結論未必啱。"
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-07",
+            "prerequisite_lesson_ids": [
+              "cantonese-b2-v2-lesson-02",
+              "cantonese-b2-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "暫時",
+                "display": "暫時",
+                "meaning_ja": "現時点では（基本形）",
+                "reading": "zaam6 si4",
+                "lexeme_ids": [
+                  "cantonese.暫時.currently"
+                ]
+              },
+              {
+                "key": "資料",
+                "display": "資料",
+                "meaning_ja": "資料（基本形）",
+                "reading": "zi1 liu2",
+                "lexeme_ids": [
+                  "cantonese.資料.data"
+                ]
+              },
+              {
+                "key": "證據",
+                "display": "證據",
+                "meaning_ja": "証拠（基本形）",
+                "reading": "zing3 geoi3",
+                "lexeme_ids": [
+                  "cantonese.證據.evidence"
+                ]
+              },
+              {
+                "key": "足夠",
+                "display": "足夠",
+                "meaning_ja": "十分な（基本形）",
+                "reading": "zuk1 gau3",
+                "lexeme_ids": [
+                  "cantonese.足夠.sufficient"
+                ]
+              },
+              {
+                "key": "結論",
+                "display": "結論",
+                "meaning_ja": "結論（基本形）",
+                "reading": "git3 leon6",
+                "lexeme_ids": [
+                  "cantonese.結論.conclusion"
+                ]
+              },
+              {
+                "key": "啱",
+                "display": "啱",
+                "meaning_ja": "正しい（基本形）",
+                "reading": "ngaam1",
+                "lexeme_ids": [
+                  "cantonese.啱.correct"
+                ]
+              },
+              {
+                "key": "再",
+                "display": "再",
+                "meaning_ja": "再び・さらに（基本形）",
+                "reading": "zoi3",
+                "lexeme_ids": [
+                  "cantonese.再.again"
+                ]
+              },
+              {
+                "key": "確認",
+                "display": "確認",
+                "meaning_ja": "確認する（基本形）",
+                "reading": "kok3 jing6",
+                "lexeme_ids": [
+                  "cantonese.確認.confirm"
+                ]
+              },
+              {
+                "key": "結果",
+                "display": "結果",
+                "meaning_ja": "結果（基本形）",
+                "reading": "git3 gwo2",
+                "lexeme_ids": [
+                  "cantonese.結果.result"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.evidence-limits",
+                "title_ja": "情報の限界と判断",
+                "prerequisite_ids": [
+                  "cantonese.legacy.b2-02:1",
+                  "cantonese.legacy.b2-02:3",
+                  "cantonese.legacy.b2-05:1"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "cantonese.暫時.currently",
+                "lemma": "暫時",
+                "part_of_speech": "adverb",
+                "sense_id": "currently",
+                "meaning_ja": "現時点では",
+                "forms": [
+                  {
+                    "key": "暫時",
+                    "display": "暫時",
+                    "features": "基本形",
+                    "reading": "zaam6 si4"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.資料.data",
+                "lemma": "資料",
+                "part_of_speech": "noun",
+                "sense_id": "data",
+                "meaning_ja": "資料",
+                "forms": [
+                  {
+                    "key": "資料",
+                    "display": "資料",
+                    "features": "基本形",
+                    "reading": "zi1 liu2"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.證據.evidence",
+                "lemma": "證據",
+                "part_of_speech": "noun",
+                "sense_id": "evidence",
+                "meaning_ja": "証拠",
+                "forms": [
+                  {
+                    "key": "證據",
+                    "display": "證據",
+                    "features": "基本形",
+                    "reading": "zing3 geoi3"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.足夠.sufficient",
+                "lemma": "足夠",
+                "part_of_speech": "adjective",
+                "sense_id": "sufficient",
+                "meaning_ja": "十分な",
+                "forms": [
+                  {
+                    "key": "足夠",
+                    "display": "足夠",
+                    "features": "基本形",
+                    "reading": "zuk1 gau3"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.結論.conclusion",
+                "lemma": "結論",
+                "part_of_speech": "noun",
+                "sense_id": "conclusion",
+                "meaning_ja": "結論",
+                "forms": [
+                  {
+                    "key": "結論",
+                    "display": "結論",
+                    "features": "基本形",
+                    "reading": "git3 leon6"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.啱.correct",
+                "lemma": "啱",
+                "part_of_speech": "adjective",
+                "sense_id": "correct",
+                "meaning_ja": "正しい",
+                "forms": [
+                  {
+                    "key": "啱",
+                    "display": "啱",
+                    "features": "基本形",
+                    "reading": "ngaam1"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.再.again",
+                "lemma": "再",
+                "part_of_speech": "adverb",
+                "sense_id": "again",
+                "meaning_ja": "再び・さらに",
+                "forms": [
+                  {
+                    "key": "再",
+                    "display": "再",
+                    "features": "基本形",
+                    "reading": "zoi3"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.確認.confirm",
+                "lemma": "確認",
+                "part_of_speech": "verb",
+                "sense_id": "confirm",
+                "meaning_ja": "確認する",
+                "forms": [
+                  {
+                    "key": "確認",
+                    "display": "確認",
+                    "features": "基本形",
+                    "reading": "kok3 jing6"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.結果.result",
+                "lemma": "結果",
+                "part_of_speech": "noun",
+                "sense_id": "result",
+                "meaning_ja": "結果",
+                "forms": [
+                  {
+                    "key": "結果",
+                    "display": "結果",
+                    "features": "基本形",
+                    "reading": "git3 gwo2"
+                  }
+                ]
+              }
             ]
+          }
+        },
+        {
+          "id": "cantonese-b2-v4-lesson-08",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "08 情報源・留保・結論（発展読解）",
+          "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+          "lesson_sections": [
+            {
+              "id": "strategy",
+              "title_ja": "1. 読解の方略",
+              "body_ja": "訳を隠して、事実、伝聞、意見、条件に印をつけてください。",
+              "examples": []
+            },
+            {
+              "id": "listen",
+              "title_ja": "2. 音声で理解する",
+              "body_ja": "音声だけで要点を再現してから本文と比較してください。",
+              "examples": []
+            },
+            {
+              "id": "compare",
+              "title_ja": "3. 比較する",
+              "body_ja": "二つの文章の情報源、結論、判断に必要な材料を整理してください。",
+              "examples": []
+            },
+            {
+              "id": "write",
+              "title_ja": "4. 記述",
+              "body_ja": "根拠を示しながら暫定的な結論を書いてください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "根拠・留保・結論の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v4-lesson-08-v4-question-1",
+              "type": "reading_comprehension",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "第1の文で筆者はなぜ結論が正しいとは限らないと言っていますか。",
+              "expected_answers": [
+                "暫時未有足夠資料。"
+              ],
+              "acceptable_answers": [
+                "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": "據我所知，人數增加咗。大約有二十個人。聽講呢個方法好有用，但係暫時未有足夠資料。我哋未有足夠證據。我覺得呢個結論未必啱。雖然呢個方法好難，但係我覺得好有用。我哋要再確認結果。",
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-08-v4-question-2",
+              "type": "reading_comprehension",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "第2の文で行かない条件は何ですか。",
+              "expected_answers": [
+                "落雨。"
+              ],
+              "acceptable_answers": [
+                "lok6 jyu5"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": "聽講聽日會落雨。據我所知，暫時未有足夠資料。我聽日得閒。除非落雨，否則我會去。我覺得呢個方法好有用。只要你得閒，我哋就一齊去。其實我哋要再確認結果。",
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-08-v4-question-3",
+              "type": "guided_writing",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "資料不足と判断の限界を区別し、次の行動を4〜6文で述べる。",
+              "expected_answers": [
+                "聽講人數增加咗。暫時未有足夠資料。我覺得呢個結論未必啱。我哋要再確認結果。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 jan4 sou3 zang1 gaa1 zo2 zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2 ngo5 gok3 dak1 ni1 go3 git3 leon6 mei6 bit1 ngaam1 ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2"
+              ],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": "據我所知，人數增加咗。大約有二十個人。聽講呢個方法好有用，但係暫時未有足夠資料。我哋未有足夠證據。我覺得呢個結論未必啱。雖然呢個方法好難，但係我覺得好有用。我哋要再確認結果。\n\n聽講聽日會落雨。據我所知，暫時未有足夠資料。我聽日得閒。除非落雨，否則我會去。我覺得呢個方法好有用。只要你得閒，我哋就一齊去。其實我哋要再確認結果。",
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-b2-v4-lesson-08-v4-review",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：07 情報の限界と判断】現時点では十分な資料がありません。",
+              "expected_answers": [
+                "暫時未有足夠資料。"
+              ],
+              "acceptable_answers": [
+                "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "情報の限界と判断"
+              ],
+              "grammar_ids": [
+                "cantonese.evidence-limits"
+              ],
+              "context_text": null,
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-08",
+            "prerequisite_lesson_ids": [
+              "cantonese-b2-v4-lesson-07",
+              "cantonese-b2-v3-lesson-06"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-1",
+                "text": "據我所知，人數增加咗。大約有二十個人。聽講呢個方法好有用，但係暫時未有足夠資料。我哋未有足夠證據。我覺得呢個結論未必啱。雖然呢個方法好難，但係我覺得好有用。我哋要再確認結果。",
+                "translation_ja": "私の知る限り人数が増え、およそ20人います。この方法は役立つと聞いていますが、現時点では資料が十分ではありません。私たちには十分な証拠がありません。この結論は正しいとは限らないと思います。この方法は難しいですが、とても役に立つと思います。結果を再確認する必要があります。",
+                "reading": "geoi3 ngo5 so2 zi1 jan4 sou3 zang1 gaa1 zo2 daai6 joek3 jau5 ji6 sap6 go3 jan4 teng1 gong2 ni1 go3 fong1 faat3 hou2 jau5 jung6 daan6 hai6 zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2 ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3 ngo5 gok3 dak1 ni1 go3 git3 leon6 mei6 bit1 ngaam1 seoi1 jin4 ni1 go3 fong1 faat3 hou2 naan4 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6 ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2",
+                "tokens": [
+                  "據我所知",
+                  "人數",
+                  "增加",
+                  "咗",
+                  "大約",
+                  "有",
+                  "二十",
+                  "個",
+                  "人",
+                  "聽講",
+                  "呢個",
+                  "方法",
+                  "好",
+                  "有用",
+                  "但係",
+                  "暫時",
+                  "未",
+                  "有",
+                  "足夠",
+                  "資料",
+                  "我哋",
+                  "未",
+                  "有",
+                  "足夠",
+                  "證據",
+                  "我",
+                  "覺得",
+                  "呢個",
+                  "結論",
+                  "未必",
+                  "啱",
+                  "雖然",
+                  "呢個",
+                  "方法",
+                  "好",
+                  "難",
+                  "但係",
+                  "我",
+                  "覺得",
+                  "好",
+                  "有用",
+                  "我哋",
+                  "要",
+                  "再",
+                  "確認",
+                  "結果"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "據我所知",
+                    "display": "據我所知",
+                    "meaning_ja": "私の知る限り",
+                    "reading": "geoi3 ngo5 so2 zi1"
+                  },
+                  {
+                    "key": "人數",
+                    "display": "人數",
+                    "meaning_ja": "人数",
+                    "reading": "jan4 sou3"
+                  },
+                  {
+                    "key": "增加",
+                    "display": "增加",
+                    "meaning_ja": "増える",
+                    "reading": "zang1 gaa1"
+                  },
+                  {
+                    "key": "咗",
+                    "display": "咗",
+                    "meaning_ja": "完了・変化",
+                    "reading": "zo2"
+                  },
+                  {
+                    "key": "大約",
+                    "display": "大約",
+                    "meaning_ja": "およそ",
+                    "reading": "daai6 joek3"
+                  },
+                  {
+                    "key": "有",
+                    "display": "有",
+                    "meaning_ja": "ある・いる・持っている",
+                    "reading": "jau5"
+                  },
+                  {
+                    "key": "二十",
+                    "display": "二十",
+                    "meaning_ja": "20",
+                    "reading": "ji6 sap6"
+                  },
+                  {
+                    "key": "個",
+                    "display": "個",
+                    "meaning_ja": "人などの量詞",
+                    "reading": "go3"
+                  },
+                  {
+                    "key": "人",
+                    "display": "人",
+                    "meaning_ja": "人",
+                    "reading": "jan4"
+                  },
+                  {
+                    "key": "聽講",
+                    "display": "聽講",
+                    "meaning_ja": "～と聞いた",
+                    "reading": "teng1 gong2"
+                  },
+                  {
+                    "key": "呢個",
+                    "display": "呢個",
+                    "meaning_ja": "この",
+                    "reading": "ni1 go3"
+                  },
+                  {
+                    "key": "方法",
+                    "display": "方法",
+                    "meaning_ja": "方法",
+                    "reading": "fong1 faat3"
+                  },
+                  {
+                    "key": "好",
+                    "display": "好",
+                    "meaning_ja": "とても・良い",
+                    "reading": "hou2"
+                  },
+                  {
+                    "key": "有用",
+                    "display": "有用",
+                    "meaning_ja": "役立つ",
+                    "reading": "jau5 jung6"
+                  },
+                  {
+                    "key": "但係",
+                    "display": "但係",
+                    "meaning_ja": "しかし",
+                    "reading": "daan6 hai6"
+                  },
+                  {
+                    "key": "暫時",
+                    "display": "暫時",
+                    "meaning_ja": "現時点では（基本形）",
+                    "reading": "zaam6 si4",
+                    "lexeme_ids": [
+                      "cantonese.暫時.currently"
+                    ]
+                  },
+                  {
+                    "key": "未",
+                    "display": "未",
+                    "meaning_ja": "まだ～していない",
+                    "reading": "mei6"
+                  },
+                  {
+                    "key": "足夠",
+                    "display": "足夠",
+                    "meaning_ja": "十分な（基本形）",
+                    "reading": "zuk1 gau3",
+                    "lexeme_ids": [
+                      "cantonese.足夠.sufficient"
+                    ]
+                  },
+                  {
+                    "key": "資料",
+                    "display": "資料",
+                    "meaning_ja": "資料（基本形）",
+                    "reading": "zi1 liu2",
+                    "lexeme_ids": [
+                      "cantonese.資料.data"
+                    ]
+                  },
+                  {
+                    "key": "我哋",
+                    "display": "我哋",
+                    "meaning_ja": "私たち",
+                    "reading": "ngo5 dei6"
+                  },
+                  {
+                    "key": "證據",
+                    "display": "證據",
+                    "meaning_ja": "証拠（基本形）",
+                    "reading": "zing3 geoi3",
+                    "lexeme_ids": [
+                      "cantonese.證據.evidence"
+                    ]
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "覺得",
+                    "display": "覺得",
+                    "meaning_ja": "思う",
+                    "reading": "gok3 dak1"
+                  },
+                  {
+                    "key": "結論",
+                    "display": "結論",
+                    "meaning_ja": "結論（基本形）",
+                    "reading": "git3 leon6",
+                    "lexeme_ids": [
+                      "cantonese.結論.conclusion"
+                    ]
+                  },
+                  {
+                    "key": "未必",
+                    "display": "未必",
+                    "meaning_ja": "必ずしも～とは限らない",
+                    "reading": "mei6 bit1"
+                  },
+                  {
+                    "key": "啱",
+                    "display": "啱",
+                    "meaning_ja": "正しい（基本形）",
+                    "reading": "ngaam1",
+                    "lexeme_ids": [
+                      "cantonese.啱.correct"
+                    ]
+                  },
+                  {
+                    "key": "雖然",
+                    "display": "雖然",
+                    "meaning_ja": "～だけれども",
+                    "reading": "seoi1 jin4"
+                  },
+                  {
+                    "key": "難",
+                    "display": "難",
+                    "meaning_ja": "難しい",
+                    "reading": "naan4"
+                  },
+                  {
+                    "key": "要",
+                    "display": "要",
+                    "meaning_ja": "必要・～する／欲しい",
+                    "reading": "jiu3"
+                  },
+                  {
+                    "key": "再",
+                    "display": "再",
+                    "meaning_ja": "再び・さらに（基本形）",
+                    "reading": "zoi3",
+                    "lexeme_ids": [
+                      "cantonese.再.again"
+                    ]
+                  },
+                  {
+                    "key": "確認",
+                    "display": "確認",
+                    "meaning_ja": "確認する（基本形）",
+                    "reading": "kok3 jing6",
+                    "lexeme_ids": [
+                      "cantonese.確認.confirm"
+                    ]
+                  },
+                  {
+                    "key": "結果",
+                    "display": "結果",
+                    "meaning_ja": "結果（基本形）",
+                    "reading": "git3 gwo2",
+                    "lexeme_ids": [
+                      "cantonese.結果.result"
+                    ]
+                  }
+                ],
+                "planned_known_tokens": 46,
+                "before_prep_known_tokens": 46
+              },
+              {
+                "id": "reading-2",
+                "text": "聽講聽日會落雨。據我所知，暫時未有足夠資料。我聽日得閒。除非落雨，否則我會去。我覺得呢個方法好有用。只要你得閒，我哋就一齊去。其實我哋要再確認結果。",
+                "translation_ja": "明日雨が降ると聞いています。私の知る限り現時点では資料が十分ではありません。明日は時間があります。雨でなければ行きます。この方法はとても役に立つと思います。時間さえあれば一緒に行こう。実は結果を再確認する必要があります。",
+                "reading": "teng1 gong2 ting1 jat6 wui5 lok6 jyu5 geoi3 ngo5 so2 zi1 zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2 ngo5 ting1 jat6 dak1 haan4 ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3 ngo5 gok3 dak1 ni1 go3 fong1 faat3 hou2 jau5 jung6 zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3 kei4 sat6 ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2",
+                "tokens": [
+                  "聽講",
+                  "聽日",
+                  "會",
+                  "落雨",
+                  "據我所知",
+                  "暫時",
+                  "未",
+                  "有",
+                  "足夠",
+                  "資料",
+                  "我",
+                  "聽日",
+                  "得閒",
+                  "除非",
+                  "落雨",
+                  "否則",
+                  "我",
+                  "會",
+                  "去",
+                  "我",
+                  "覺得",
+                  "呢個",
+                  "方法",
+                  "好",
+                  "有用",
+                  "只要",
+                  "你",
+                  "得閒",
+                  "我哋",
+                  "就",
+                  "一齊",
+                  "去",
+                  "其實",
+                  "我哋",
+                  "要",
+                  "再",
+                  "確認",
+                  "結果"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "聽講",
+                    "display": "聽講",
+                    "meaning_ja": "～と聞いた",
+                    "reading": "teng1 gong2"
+                  },
+                  {
+                    "key": "聽日",
+                    "display": "聽日",
+                    "meaning_ja": "明日",
+                    "reading": "ting1 jat6"
+                  },
+                  {
+                    "key": "會",
+                    "display": "會",
+                    "meaning_ja": "～する予定",
+                    "reading": "wui5"
+                  },
+                  {
+                    "key": "落雨",
+                    "display": "落雨",
+                    "meaning_ja": "雨が降る",
+                    "reading": "lok6 jyu5"
+                  },
+                  {
+                    "key": "據我所知",
+                    "display": "據我所知",
+                    "meaning_ja": "私の知る限り",
+                    "reading": "geoi3 ngo5 so2 zi1"
+                  },
+                  {
+                    "key": "暫時",
+                    "display": "暫時",
+                    "meaning_ja": "現時点では（基本形）",
+                    "reading": "zaam6 si4",
+                    "lexeme_ids": [
+                      "cantonese.暫時.currently"
+                    ]
+                  },
+                  {
+                    "key": "未",
+                    "display": "未",
+                    "meaning_ja": "まだ～していない",
+                    "reading": "mei6"
+                  },
+                  {
+                    "key": "有",
+                    "display": "有",
+                    "meaning_ja": "ある・いる・持っている",
+                    "reading": "jau5"
+                  },
+                  {
+                    "key": "足夠",
+                    "display": "足夠",
+                    "meaning_ja": "十分な（基本形）",
+                    "reading": "zuk1 gau3",
+                    "lexeme_ids": [
+                      "cantonese.足夠.sufficient"
+                    ]
+                  },
+                  {
+                    "key": "資料",
+                    "display": "資料",
+                    "meaning_ja": "資料（基本形）",
+                    "reading": "zi1 liu2",
+                    "lexeme_ids": [
+                      "cantonese.資料.data"
+                    ]
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "得閒",
+                    "display": "得閒",
+                    "meaning_ja": "暇がある",
+                    "reading": "dak1 haan4"
+                  },
+                  {
+                    "key": "除非",
+                    "display": "除非",
+                    "meaning_ja": "～でない限り",
+                    "reading": "ceoi4 fei1"
+                  },
+                  {
+                    "key": "否則",
+                    "display": "否則",
+                    "meaning_ja": "さもなければ",
+                    "reading": "fau2 zak1"
+                  },
+                  {
+                    "key": "去",
+                    "display": "去",
+                    "meaning_ja": "行く",
+                    "reading": "heoi3"
+                  },
+                  {
+                    "key": "覺得",
+                    "display": "覺得",
+                    "meaning_ja": "思う",
+                    "reading": "gok3 dak1"
+                  },
+                  {
+                    "key": "呢個",
+                    "display": "呢個",
+                    "meaning_ja": "この",
+                    "reading": "ni1 go3"
+                  },
+                  {
+                    "key": "方法",
+                    "display": "方法",
+                    "meaning_ja": "方法",
+                    "reading": "fong1 faat3"
+                  },
+                  {
+                    "key": "好",
+                    "display": "好",
+                    "meaning_ja": "とても・良い",
+                    "reading": "hou2"
+                  },
+                  {
+                    "key": "有用",
+                    "display": "有用",
+                    "meaning_ja": "役立つ",
+                    "reading": "jau5 jung6"
+                  },
+                  {
+                    "key": "只要",
+                    "display": "只要",
+                    "meaning_ja": "～さえすれば",
+                    "reading": "zi2 jiu3"
+                  },
+                  {
+                    "key": "你",
+                    "display": "你",
+                    "meaning_ja": "あなた",
+                    "reading": "nei5"
+                  },
+                  {
+                    "key": "我哋",
+                    "display": "我哋",
+                    "meaning_ja": "私たち",
+                    "reading": "ngo5 dei6"
+                  },
+                  {
+                    "key": "就",
+                    "display": "就",
+                    "meaning_ja": "なら",
+                    "reading": "zau6"
+                  },
+                  {
+                    "key": "一齊",
+                    "display": "一齊",
+                    "meaning_ja": "一緒に",
+                    "reading": "jat1 cai4"
+                  },
+                  {
+                    "key": "其實",
+                    "display": "其實",
+                    "meaning_ja": "実は",
+                    "reading": "kei4 sat6"
+                  },
+                  {
+                    "key": "要",
+                    "display": "要",
+                    "meaning_ja": "必要・～する／欲しい",
+                    "reading": "jiu3"
+                  },
+                  {
+                    "key": "再",
+                    "display": "再",
+                    "meaning_ja": "再び・さらに（基本形）",
+                    "reading": "zoi3",
+                    "lexeme_ids": [
+                      "cantonese.再.again"
+                    ]
+                  },
+                  {
+                    "key": "確認",
+                    "display": "確認",
+                    "meaning_ja": "確認する（基本形）",
+                    "reading": "kok3 jing6",
+                    "lexeme_ids": [
+                      "cantonese.確認.confirm"
+                    ]
+                  },
+                  {
+                    "key": "結果",
+                    "display": "結果",
+                    "meaning_ja": "結果（基本形）",
+                    "reading": "git3 gwo2",
+                    "lexeme_ids": [
+                      "cantonese.結果.result"
+                    ]
+                  }
+                ],
+                "planned_known_tokens": 38,
+                "before_prep_known_tokens": 38
+              }
+            ],
+            "grammar_concepts": [],
+            "lexemes": []
           }
         }
       ]

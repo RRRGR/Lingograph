@@ -39,7 +39,8 @@ final class ContentLoaderTests: XCTestCase {
 
         XCTAssertFalse(exercises.isEmpty)
         for exercise in exercises {
-            XCTAssertEqual(exercise.type, .handwritingAnswer)
+            if exercise.type == .dictation { XCTAssertFalse((exercise.audioText ?? "").isEmpty) }
+            if exercise.type == .readingComprehension { XCTAssertFalse((exercise.contextText ?? "").isEmpty) }
             XCTAssertFalse(exercise.expectedAnswers.isEmpty)
         }
 
@@ -92,6 +93,19 @@ final class ContentLoaderTests: XCTestCase {
             XCTAssertEqual(reading.coverage(knownForms: Set(reading.tokens)), 1)
             XCTAssertGreaterThanOrEqual(Double(reading.plannedKnownTokens) / Double(reading.tokens.count), 0.98)
         }
+    }
+
+    func testV4ConceptsLexemesAndExerciseTypesDecode() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let lessons = courses.flatMap(\.units).flatMap(\.lessons)
+        let exercises = lessons.flatMap(\.exercises)
+        XCTAssertEqual(lessons.count, 180)
+        XCTAssertEqual(exercises.filter { $0.type == .dictation }.count, 450)
+        XCTAssertTrue(exercises.contains { $0.type == .cloze })
+        XCTAssertTrue(exercises.contains { $0.type == .guidedWriting })
+        XCTAssertTrue(lessons.contains { !($0.learningPlan?.lexemes ?? []).isEmpty })
+        XCTAssertTrue(exercises.contains { !($0.grammarIDs ?? []).isEmpty })
+        XCTAssertTrue(lessons.flatMap { $0.learningPlan?.grammarConcepts ?? [] }.contains { !$0.prerequisiteIds.isEmpty })
     }
 
     func testRejectsForwardGrammarPrerequisite() throws {

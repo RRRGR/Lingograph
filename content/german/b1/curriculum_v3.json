@@ -6,7 +6,7 @@
       "id": "german-b1-v2-unit-01",
       "language": "german",
       "level": "b1",
-      "title_ja": "経験と意見（基礎・応用5課＋総合読解）",
+      "title_ja": "経験と意見（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "german-b1-v2-lesson-01",
@@ -123,6 +123,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -147,6 +152,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -173,6 +183,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -199,6 +214,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -223,6 +243,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -250,6 +275,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -274,6 +304,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -298,6 +333,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -322,11 +362,16 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
               "id": "german-b1-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b1",
               "prompt_ja": "【累積復習：A2 06 体調と予定の変更（総合読解）】第1の文の不調の部位はどこですか。",
@@ -361,6 +406,25 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "context_text": "Gestern habe ich gearbeitet. Heute bin ich krank, mir tut der Kopf weh. Ich kann nicht kommen, weil ich zu Hause bleiben muss. Morgen kann ich vielleicht kommen. Du sollst Wasser trinken und dich ausruhen.",
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -387,6 +451,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -424,6 +493,24 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -448,7 +535,192 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich denke, dass Erfahrung wichtig ist."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich denke, dass Erfahrung wichtig ist."
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：経験が大切だと思います。",
+              "expected_answers": [
+                "denke"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": "Ich ____, dass Erfahrung wichtig ist.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Obwohl ich wenig Zeit habe, lerne ich jeden Tag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Obwohl ich wenig Zeit habe, lerne ich jeden Tag."
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：時間が少ないですが、毎日勉強しています。",
+              "expected_answers": [
+                "Obwohl"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": "____ ich wenig Zeit habe, lerne ich jeden Tag.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich finde, dass die Übung nützlich ist."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich finde, dass die Übung nützlich ist."
+            },
+            {
+              "id": "german-b1-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その練習は役に立つと思います。",
+              "expected_answers": [
+                "nützlich"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "dass",
+                "obwohl",
+                "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
+              ],
+              "context_text": "Ich finde, dass die Übung ____ ist.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -525,7 +797,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b1-01:1",
+                "title_ja": "dass",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-01:2",
+                "title_ja": "obwohl",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-01:3",
+                "title_ja": "主節と従属節",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -642,6 +934,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -667,6 +964,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -690,6 +993,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -713,6 +1020,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -738,6 +1049,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -763,6 +1078,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -786,6 +1105,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -809,6 +1132,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -832,6 +1159,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -856,6 +1187,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -882,11 +1218,16 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
               "id": "german-b1-v2-lesson-02-v3-review-14",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b1",
               "prompt_ja": "【累積復習：A0 06 カフェの二人（総合読解）】第1の会話で注文したものは何ですか。冠詞なしで。",
@@ -916,7 +1257,163 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "context_text": "Hallo, ich heiße Anna. Ich bin hier. Einen Kaffee, bitte. Was kostet das? Fünf Euro. Danke!",
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "german-b1-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist der Kollege, der hier arbeitet."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Relativsatz",
+                "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist der Kollege, der hier arbeitet."
+            },
+            {
+              "id": "german-b1-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：こちらがここで働く同僚です。",
+              "expected_answers": [
+                "Kollege"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Relativsatz",
+                "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
+              ],
+              "context_text": "Das ist der ____, der hier arbeitet.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das Buch, das ich lese, ist interessant."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Relativsatz",
+                "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "Das Buch, das ich lese, ist interessant."
+            },
+            {
+              "id": "german-b1-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist die Kollegin, mit der ich arbeite."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Relativsatz",
+                "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist die Kollegin, mit der ich arbeite."
+            },
+            {
+              "id": "german-b1-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：こちらが私が一緒に働く同僚です。",
+              "expected_answers": [
+                "mit"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Relativsatz",
+                "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
+              ],
+              "context_text": "Das ist die Kollegin, ____ der ich arbeite.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -969,7 +1466,21 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b1-02:1",
+                "title_ja": "Relativsatz",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-02:2",
+                "title_ja": "関係代名詞の性と格",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1087,6 +1598,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -1111,6 +1626,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1138,6 +1658,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1165,6 +1691,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1192,6 +1724,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1219,6 +1757,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1244,6 +1788,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1269,6 +1819,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1294,11 +1850,17 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
               "id": "german-b1-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b1",
               "prompt_ja": "【累積復習：A2 06 体調と予定の変更（総合読解）】第2の文の人物は今日どこへ行きますか。",
@@ -1331,6 +1893,25 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "context_text": "Seit gestern ist es besser, aber ich bin noch müde. Heute gehe ich zum Arzt. Ich kann morgen wieder arbeiten, weil es mir besser geht.",
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1358,6 +1939,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -1386,7 +1973,204 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Könnten Sie mir helfen?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Könnten Sie mir helfen?"
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：手伝っていただけますか。",
+              "expected_answers": [
+                "Könnten"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": "____ Sie mir helfen?",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wenn ich Zeit hätte, würde ich mehr lesen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Wenn ich Zeit hätte, würde ich mehr lesen."
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：時間があればもっと読むのですが。",
+              "expected_answers": [
+                "hätte"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": "Wenn ich Zeit ____, würde ich mehr lesen.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Es wäre schön, wenn du kommen könntest."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Es wäre schön, wenn du kommen könntest."
+            },
+            {
+              "id": "german-b1-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：来られるならうれしいです。",
+              "expected_answers": [
+                "wäre"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Konjunktiv II",
+                "könnte",
+                "hätte/wäre",
+                "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
+              ],
+              "context_text": "Es ____ schön, wenn du kommen könntest.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1451,7 +2235,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b1-03:1",
+                "title_ja": "Konjunktiv II",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-03:2",
+                "title_ja": "könnte",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-03:3",
+                "title_ja": "hätte/wäre",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-03:4",
+                "title_ja": "würde",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1569,6 +2379,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1595,6 +2410,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1619,6 +2439,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1643,6 +2468,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1667,6 +2497,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1691,6 +2526,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -1718,6 +2558,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -1744,6 +2590,11 @@
                 "dass",
                 "obwohl",
                 "主節と従属節"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3"
               ]
             },
             {
@@ -1768,6 +2619,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1797,7 +2653,193 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Als ich ankam, war es schon spät."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Als ich ankam, war es schon spät."
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：着いたときはもう遅かった。",
+              "expected_answers": [
+                "Als"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": "____ ich ankam, war es schon spät.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Damals hatte ich wenig Zeit."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Damals hatte ich wenig Zeit."
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：当時は時間があまりなかった。",
+              "expected_answers": [
+                "Damals"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": "____ hatte ich wenig Zeit.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Nachdem ich gegessen hatte, ging ich nach Hause."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Nachdem ich gegessen hatte, ging ich nach Hause."
+            },
+            {
+              "id": "german-b1-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：食事をした後、家へ帰った。",
+              "expected_answers": [
+                "Nachdem"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Präteritum",
+                "als/wenn",
+                "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
+              ],
+              "context_text": "____ ich gegessen hatte, ging ich nach Hause.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1845,7 +2887,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b1-04:1",
+                "title_ja": "Präteritum",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-04:2",
+                "title_ja": "als/wenn",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-04:3",
+                "title_ja": "nachdem",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1963,6 +3025,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -1989,6 +3056,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2013,6 +3085,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2037,6 +3114,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2061,6 +3143,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2085,6 +3172,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2109,6 +3201,11 @@
                 "Präteritum",
                 "als/wenn",
                 "nachdem"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3"
               ]
             },
             {
@@ -2132,6 +3229,10 @@
               "target_grammar": [
                 "Relativsatz",
                 "関係代名詞の性と格"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2"
               ]
             },
             {
@@ -2158,6 +3259,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -2182,7 +3288,162 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
+            },
+            {
+              "id": "german-b1-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich versuche, den Fehler zu finden."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich versuche, den Fehler zu finden."
+            },
+            {
+              "id": "german-b1-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich lerne, um die Prüfung zu bestehen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich lerne, um die Prüfung zu bestehen."
+            },
+            {
+              "id": "german-b1-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：試験に合格するために勉強します。",
+              "expected_answers": [
+                "Prüfung"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ],
+              "context_text": "Ich lerne, um die ____ zu bestehen.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Bitte schreiben Sie es auf, damit ich es nicht vergesse."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Bitte schreiben Sie es auf, damit ich es nicht vergesse."
+            },
+            {
+              "id": "german-b1-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：忘れないよう書いてください。",
+              "expected_answers": [
+                "damit"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ],
+              "context_text": "Bitte schreiben Sie es auf, ____ ich es nicht vergesse.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2230,7 +3491,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.b1-05:1",
+                "title_ja": "um...zu",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-05:2",
+                "title_ja": "damit",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.b1-05:3",
+                "title_ja": "Infinitiv mit zu",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2273,7 +3554,7 @@
           "exercises": [
             {
               "id": "german-b1-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b1",
               "prompt_ja": "第1の文で誰が課題の理解を助けたか答える。",
@@ -2307,11 +3588,29 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "context_text": "Als ich mit dem Kurs begann, hatte ich wenig Zeit. Obwohl ich wenig Zeit hatte, übte ich jeden Tag. Mein Kollege, der hier arbeitet, half mir, die Aufgaben zu verstehen. Wenn ich mehr Zeit hätte, würde ich mehr lesen.",
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3",
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2",
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4",
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3",
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
               "id": "german-b1-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "b1",
               "prompt_ja": "第2の文で勉強を続ける目的は何ですか。damit で答える。",
@@ -2343,6 +3642,24 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "context_text": "Nachdem ich die Prüfung bestanden habe, möchte ich weiter lernen, damit ich auch schwierige Texte verstehen kann. Ich denke, dass Erfahrung wichtig ist. Wenn ich mehr Zeit hätte, würde ich jeden Tag üben.",
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3",
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2",
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4",
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3",
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2379,6 +3696,23 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-01:1",
+                "german.legacy.b1-01:2",
+                "german.legacy.b1-01:3",
+                "german.legacy.b1-02:1",
+                "german.legacy.b1-02:2",
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4",
+                "german.legacy.b1-04:1",
+                "german.legacy.b1-04:2",
+                "german.legacy.b1-04:3",
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2403,6 +3737,11 @@
                 "um...zu",
                 "damit",
                 "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
               ]
             },
             {
@@ -2430,6 +3769,12 @@
                 "könnte",
                 "hätte/wäre",
                 "würde"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-03:1",
+                "german.legacy.b1-03:2",
+                "german.legacy.b1-03:3",
+                "german.legacy.b1-03:4"
               ]
             },
             {
@@ -2454,6 +3799,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -2478,6 +3828,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             }
           ],
@@ -2929,6 +4284,622 @@
                 ],
                 "planned_known_tokens": 33,
                 "before_prep_known_tokens": 16
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "german-b1-v4-lesson-07",
+          "language": "german",
+          "level": "b1",
+          "unit_id": "german-b1-v2-unit-01",
+          "title_ja": "07 受け身と能動の視点を選ぶ",
+          "goal_ja": "日常の作業を動作受動で説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Die Firma prüft den Antrag.",
+                  "translation_ja": "会社は申請を審査します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Der Antrag wird geprüft.",
+                  "translation_ja": "申請は審査されます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Die Anträge werden heute geprüft.",
+                  "translation_ja": "申請は今日審査されます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "能動 Die Firma prüft den Antrag. では行為者が主語。動作受動 Der Antrag wird geprüft. では対象が主語。現在受動は werden の定形＋過去分詞。行為者は必要なら von＋与格で示す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "werden＋原形は未来、werden＋過去分詞は受動。申請がすでに処理されたという場合は時制も変える。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "受け身と能動の視点を選ぶ"
+          ],
+          "target_vocab": [
+            {
+              "id": "german-b1-v4-lesson-07-vocab-1",
+              "language": "german",
+              "level": "b1",
+              "term": "Antrag",
+              "reading": null,
+              "meaning_ja": "申請",
+              "example": "Die Firma prüft den Antrag.",
+              "example_translation_ja": "会社は申請を審査します。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-vocab-2",
+              "language": "german",
+              "level": "b1",
+              "term": "prüfen",
+              "reading": null,
+              "meaning_ja": "審査する",
+              "example": "Der Antrag wird geprüft.",
+              "example_translation_ja": "申請は審査されます。",
+              "example_reading": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-vocab-3",
+              "language": "german",
+              "level": "b1",
+              "term": "Firma",
+              "reading": null,
+              "meaning_ja": "会社",
+              "example": "Die Anträge werden heute geprüft.",
+              "example_translation_ja": "申請は今日審査されます。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-b1-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "申請は明日審査されます。受動。",
+              "expected_answers": [
+                "Der Antrag wird morgen geprüft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "会社は今日申請を審査します。能動。",
+              "expected_answers": [
+                "Die Firma prüft heute den Antrag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "申請（複数）は会社によって審査されます。",
+              "expected_answers": [
+                "Die Anträge werden von der Firma geprüft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "原形「Antrag」（申請）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Anträge"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "原形「prüfen」（審査する）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "prüft"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "原形「prüfen」（審査する）の指定された語形を書いてください：過去分詞",
+              "expected_answers": [
+                "geprüft"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "原形「Firma」（会社）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Firmen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "【累積復習：05 問題を相談して解決する】「時間を節約するため、電車で行きます。」um ... zu。",
+              "expected_answers": [
+                "Ich fahre mit dem Zug, um Zeit zu sparen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um...zu",
+                "damit",
+                "Infinitiv mit zu"
+              ],
+              "grammar_ids": [
+                "german.legacy.b1-05:1",
+                "german.legacy.b1-05:2",
+                "german.legacy.b1-05:3"
+              ]
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Firma prüft den Antrag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": "Die Firma prüft den Antrag."
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：会社は申請を審査します。",
+              "expected_answers": [
+                "Antrag"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": "Die Firma prüft den ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Antrag wird geprüft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": "Der Antrag wird geprüft."
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請は審査されます。",
+              "expected_answers": [
+                "Antrag"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": "Der ____ wird geprüft.",
+              "audio_text": null
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Anträge werden heute geprüft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": null,
+              "audio_text": "Die Anträge werden heute geprüft."
+            },
+            {
+              "id": "german-b1-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "b1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請は今日審査されます。",
+              "expected_answers": [
+                "Anträge"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "受け身と能動の視点を選ぶ"
+              ],
+              "grammar_ids": [
+                "german.passive-intro"
+              ],
+              "context_text": "Die ____ werden heute geprüft.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b1-07",
+            "prerequisite_lesson_ids": [
+              "german-a2-v2-lesson-01",
+              "german-a1-v2-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "antrag",
+                "display": "Antrag",
+                "meaning_ja": "申請（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.antrag.application"
+                ]
+              },
+              {
+                "key": "anträge",
+                "display": "Anträge",
+                "meaning_ja": "申請（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.antrag.application"
+                ]
+              },
+              {
+                "key": "prüfen",
+                "display": "prüfen",
+                "meaning_ja": "審査する（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.prüfen.inspect"
+                ]
+              },
+              {
+                "key": "prüft",
+                "display": "prüft",
+                "meaning_ja": "審査する（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.prüfen.inspect"
+                ]
+              },
+              {
+                "key": "geprüft",
+                "display": "geprüft",
+                "meaning_ja": "審査する（過去分詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.prüfen.inspect"
+                ]
+              },
+              {
+                "key": "firma",
+                "display": "Firma",
+                "meaning_ja": "会社（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.firma.company"
+                ]
+              },
+              {
+                "key": "firmen",
+                "display": "Firmen",
+                "meaning_ja": "会社（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.firma.company"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.passive-intro",
+                "title_ja": "受け身と能動の視点を選ぶ",
+                "prerequisite_ids": [
+                  "german.legacy.a2-01:3",
+                  "german.legacy.a1-01:2"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "german.antrag.application",
+                "lemma": "Antrag",
+                "part_of_speech": "noun",
+                "sense_id": "application",
+                "meaning_ja": "申請",
+                "forms": [
+                  {
+                    "key": "antrag",
+                    "display": "Antrag",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "anträge",
+                    "display": "Anträge",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.prüfen.inspect",
+                "lemma": "prüfen",
+                "part_of_speech": "verb",
+                "sense_id": "inspect",
+                "meaning_ja": "審査する",
+                "forms": [
+                  {
+                    "key": "prüfen",
+                    "display": "prüfen",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "prüft",
+                    "display": "prüft",
+                    "features": "現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "geprüft",
+                    "display": "geprüft",
+                    "features": "過去分詞",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.firma.company",
+                "lemma": "Firma",
+                "part_of_speech": "noun",
+                "sense_id": "company",
+                "meaning_ja": "会社",
+                "forms": [
+                  {
+                    "key": "firma",
+                    "display": "Firma",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "firmen",
+                    "display": "Firmen",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

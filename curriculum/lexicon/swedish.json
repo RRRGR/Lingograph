@@ -1,0 +1,479 @@
+[
+  {
+    "id": "swedish.bröd.bread",
+    "lemma": "bröd",
+    "part_of_speech": "noun",
+    "sense_id": "bread",
+    "meaning_ja": "パン",
+    "forms": [
+      {
+        "key": "bröd",
+        "display": "bröd",
+        "features": "不定形",
+        "reading": null
+      },
+      {
+        "key": "brödet",
+        "display": "brödet",
+        "features": "定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.mjölk.milk",
+    "lemma": "mjölk",
+    "part_of_speech": "noun",
+    "sense_id": "milk",
+    "meaning_ja": "牛乳",
+    "forms": [
+      {
+        "key": "mjölk",
+        "display": "mjölk",
+        "features": "不定形",
+        "reading": null
+      },
+      {
+        "key": "mjölken",
+        "display": "mjölken",
+        "features": "定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.äpple.apple",
+    "lemma": "äpple",
+    "part_of_speech": "noun",
+    "sense_id": "apple",
+    "meaning_ja": "りんご",
+    "forms": [
+      {
+        "key": "äpple",
+        "display": "äpple",
+        "features": "不定形",
+        "reading": null
+      },
+      {
+        "key": "äpplet",
+        "display": "äpplet",
+        "features": "定形",
+        "reading": null
+      },
+      {
+        "key": "äpplen",
+        "display": "äpplen",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.bok.book",
+    "lemma": "bok",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "key": "bok",
+        "display": "bok",
+        "features": "不定単数",
+        "reading": null
+      },
+      {
+        "key": "boken",
+        "display": "boken",
+        "features": "定単数",
+        "reading": null
+      },
+      {
+        "key": "böcker",
+        "display": "böcker",
+        "features": "不定複数",
+        "reading": null
+      },
+      {
+        "key": "böckerna",
+        "display": "böckerna",
+        "features": "定複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.stor.large",
+    "lemma": "stor",
+    "part_of_speech": "adjective",
+    "sense_id": "large",
+    "meaning_ja": "大きな",
+    "forms": [
+      {
+        "key": "stor",
+        "display": "stor",
+        "features": "en語",
+        "reading": null
+      },
+      {
+        "key": "stort",
+        "display": "stort",
+        "features": "ett語",
+        "reading": null
+      },
+      {
+        "key": "stora",
+        "display": "stora",
+        "features": "定形・複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.bord.table",
+    "lemma": "bord",
+    "part_of_speech": "noun",
+    "sense_id": "table",
+    "meaning_ja": "机",
+    "forms": [
+      {
+        "key": "bord",
+        "display": "bord",
+        "features": "不定単数",
+        "reading": null
+      },
+      {
+        "key": "bordet",
+        "display": "bordet",
+        "features": "定単数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.sin.reflexive-possessive",
+    "lemma": "sin",
+    "part_of_speech": "determiner",
+    "sense_id": "reflexive-possessive",
+    "meaning_ja": "自分自身の",
+    "forms": [
+      {
+        "key": "sin",
+        "display": "sin",
+        "features": "en語",
+        "reading": null
+      },
+      {
+        "key": "sitt",
+        "display": "sitt",
+        "features": "ett語",
+        "reading": null
+      },
+      {
+        "key": "sina",
+        "display": "sina",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.hennes.her",
+    "lemma": "hennes",
+    "part_of_speech": "determiner",
+    "sense_id": "her",
+    "meaning_ja": "彼女の",
+    "forms": [
+      {
+        "key": "hennes",
+        "display": "hennes",
+        "features": "固定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.bil.car",
+    "lemma": "bil",
+    "part_of_speech": "noun",
+    "sense_id": "car",
+    "meaning_ja": "車",
+    "forms": [
+      {
+        "key": "bil",
+        "display": "bil",
+        "features": "不定単数",
+        "reading": null
+      },
+      {
+        "key": "bilen",
+        "display": "bilen",
+        "features": "定単数",
+        "reading": null
+      },
+      {
+        "key": "bilar",
+        "display": "bilar",
+        "features": "不定複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.tycka.like",
+    "lemma": "tycka",
+    "part_of_speech": "verb",
+    "sense_id": "like",
+    "meaning_ja": "好きである（tycka om）",
+    "forms": [
+      {
+        "key": "tycka",
+        "display": "tycka",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "tycker",
+        "display": "tycker",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "tyckte",
+        "display": "tyckte",
+        "features": "過去",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.hålla.agree",
+    "lemma": "hålla",
+    "part_of_speech": "verb",
+    "sense_id": "agree",
+    "meaning_ja": "同意する（hålla med）",
+    "forms": [
+      {
+        "key": "hålla",
+        "display": "hålla",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "håller",
+        "display": "håller",
+        "features": "現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.ta.find-out",
+    "lemma": "ta",
+    "part_of_speech": "verb",
+    "sense_id": "find-out",
+    "meaning_ja": "調べる（ta reda på）",
+    "forms": [
+      {
+        "key": "ta",
+        "display": "ta",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "tar",
+        "display": "tar",
+        "features": "現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.såvitt.extent",
+    "lemma": "såvitt",
+    "part_of_speech": "conjunction",
+    "sense_id": "extent",
+    "meaning_ja": "～する限り",
+    "forms": [
+      {
+        "key": "såvitt",
+        "display": "såvitt",
+        "features": "固定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.dock.qualification",
+    "lemma": "dock",
+    "part_of_speech": "adverb",
+    "sense_id": "qualification",
+    "meaning_ja": "ただし",
+    "forms": [
+      {
+        "key": "dock",
+        "display": "dock",
+        "features": "固定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.slutsats.conclusion",
+    "lemma": "slutsats",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "key": "slutsats",
+        "display": "slutsats",
+        "features": "不定単数",
+        "reading": null
+      },
+      {
+        "key": "slutsatsen",
+        "display": "slutsatsen",
+        "features": "定単数",
+        "reading": null
+      },
+      {
+        "key": "slutsatser",
+        "display": "slutsatser",
+        "features": "複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.preliminär.provisional",
+    "lemma": "preliminär",
+    "part_of_speech": "adjective",
+    "sense_id": "provisional",
+    "meaning_ja": "暫定的な",
+    "forms": [
+      {
+        "key": "preliminär",
+        "display": "preliminär",
+        "features": "en語",
+        "reading": null
+      },
+      {
+        "key": "preliminärt",
+        "display": "preliminärt",
+        "features": "ett語",
+        "reading": null
+      },
+      {
+        "key": "preliminära",
+        "display": "preliminära",
+        "features": "定形・複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.veta.know",
+    "lemma": "veta",
+    "part_of_speech": "verb",
+    "sense_id": "know",
+    "meaning_ja": "知る",
+    "forms": [
+      {
+        "key": "vet",
+        "display": "vet",
+        "features": "現在",
+        "reading": null
+      },
+      {
+        "key": "veta",
+        "display": "veta",
+        "features": "不定詞",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.resultat.result",
+    "lemma": "resultat",
+    "part_of_speech": "noun",
+    "sense_id": "result",
+    "meaning_ja": "結果",
+    "forms": [
+      {
+        "key": "resultat",
+        "display": "resultat",
+        "features": "不定形",
+        "reading": null
+      },
+      {
+        "key": "resultaten",
+        "display": "resultaten",
+        "features": "定複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.underlag.evidence",
+    "lemma": "underlag",
+    "part_of_speech": "noun",
+    "sense_id": "evidence",
+    "meaning_ja": "判断材料",
+    "forms": [
+      {
+        "key": "underlag",
+        "display": "underlag",
+        "features": "不定形",
+        "reading": null
+      },
+      {
+        "key": "underlaget",
+        "display": "underlaget",
+        "features": "定形",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.skriva.write",
+    "lemma": "skriva",
+    "part_of_speech": "verb",
+    "sense_id": "write",
+    "meaning_ja": "書く",
+    "forms": [
+      {
+        "key": "skriva",
+        "display": "skriva",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "skriver",
+        "display": "skriver",
+        "features": "現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "swedish.fortsätta.continue",
+    "lemma": "fortsätta",
+    "part_of_speech": "verb",
+    "sense_id": "continue",
+    "meaning_ja": "続ける",
+    "forms": [
+      {
+        "key": "fortsätta",
+        "display": "fortsätta",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "fortsätter",
+        "display": "fortsätter",
+        "features": "現在",
+        "reading": null
+      }
+    ]
+  }
+]

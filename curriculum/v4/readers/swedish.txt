@@ -1,0 +1,5 @@
+R|Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart, men resultaten granskas i morgon. Såvitt jag vet är slutsatsen preliminär. Å ena sidan är det billigt, å andra sidan tar det tid. Vi måste läsa mer. Ju mer vi läser, desto bättre förstår vi resultaten. Vi fortsätter förutsatt att resultaten granskas.|報告によると費用は増えました。企画は完了したとされていますが、結果は明日審査されます。私の知る限り、結論は暫定的です。一方では安いですが、他方では時間がかかります。もっと読まなければなりません。読むほど結果を理解できます。結果を審査することを条件に続けます。
+P|第1の文で継続の条件は何ですか。|Förutsatt att resultaten granskas.|Att resultaten granskas.
+R|Jag skriver angående projektet. Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon och svaret skickas senast fredag. Såvitt jag vet är projektet klart. Slutsatsen är dock preliminär. Jag vore tacksam om du kunde svara i morgon. Vi kan fortsätta förutsatt att vi har tid.|企画について連絡しています。報告によると費用が増えました。結果は明日審査され、回答は遅くとも金曜に送られます。私の知る限り企画は完了しています。ただし結論は暫定的です。明日回答いただければ幸いです。時間があることを条件に続けられます。
+P|第2の文の書き手はいつ回答してほしいと言っていますか。|I morgon.
+W|報告書の情報と暫定結論を要約し、条件付きの提案を4〜6文で述べる。|Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon. Slutsatsen är dock preliminär. Vi kan fortsätta förutsatt att resultaten granskas.

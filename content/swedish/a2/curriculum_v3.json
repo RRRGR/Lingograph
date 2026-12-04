@@ -6,7 +6,7 @@
       "id": "swedish-a2-v2-unit-01",
       "language": "swedish",
       "level": "a2",
-      "title_ja": "生活と経験（基礎・応用5課＋総合読解）",
+      "title_ja": "生活と経験（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "swedish-a2-v2-lesson-01",
@@ -123,6 +123,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -147,6 +152,11 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
             },
             {
@@ -174,6 +184,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -198,6 +213,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -227,6 +247,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -251,6 +276,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -275,6 +305,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -299,6 +334,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -323,11 +363,16 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
               "id": "swedish-a2-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 駅で会う（総合読解）】第1の文で姉（妹）は何時に来ますか。",
@@ -357,6 +402,22 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "context_text": "I dag åker jag till stationen. Min syster kommer klockan åtta. Vi går rakt fram och svänger till vänster. Där ligger skolan. Sedan dricker vi kaffe.",
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
             },
             {
@@ -381,6 +442,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -418,7 +484,173 @@
                 "kommer från",
                 "bor i",
                 "han/hon"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3",
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3",
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:3",
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3",
+                "swedish.legacy.a0-05:1",
+                "swedish.legacy.a0-05:2",
+                "swedish.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "I går jobbade jag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "I går jobbade jag."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日私は働きました。",
+              "expected_answers": [
+                "jobbade"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
+              ],
+              "context_text": "I går ____ jag.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har läst boken."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har läst boken."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私はその本を読んだことがあります。",
+              "expected_answers": [
+                "har"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
+              ],
+              "context_text": "Jag ____ läst boken.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag gick till skolan i går."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "preteritum",
+                "perfekt",
+                "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag gick till skolan i går."
             }
           ],
           "learning_plan": {
@@ -453,7 +685,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a2-01:1",
+                "title_ja": "preteritum",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-01:2",
+                "title_ja": "perfekt",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-01:3",
+                "title_ja": "har＋supinum",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -571,6 +823,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -595,6 +852,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -622,6 +884,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -648,6 +915,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -675,6 +947,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -702,6 +979,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -726,6 +1008,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -750,6 +1037,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -774,6 +1066,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -798,6 +1095,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -824,7 +1126,162 @@
                 "現在形",
                 "V2",
                 "ja/nej疑問文"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3"
               ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag stannar hemma för att jag är trött."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag stannar hemma för att jag är trött."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：疲れているので家にいます。",
+              "expected_answers": [
+                "trött"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
+              ],
+              "context_text": "Jag stannar hemma för att jag är ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag kan inte komma i dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag kan inte komma i dag."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日は行けません。",
+              "expected_answers": [
+                "kan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
+              ],
+              "context_text": "Jag ____ inte komma i dag.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "I morgon ska jag jobba."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "för att",
+                "bisatsのinte",
+                "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "I morgon ska jag jobba."
             }
           ],
           "learning_plan": {
@@ -877,7 +1334,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a2-02:1",
+                "title_ja": "för att",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-02:2",
+                "title_ja": "bisatsのinte",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-02:3",
+                "title_ja": "kan/ska",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -995,6 +1472,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -1019,6 +1501,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1045,6 +1532,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1071,6 +1563,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1097,6 +1594,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1126,6 +1628,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1150,6 +1657,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1174,6 +1686,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1198,11 +1715,16 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
               "id": "swedish-a2-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 駅で会う（総合読解）】第2の文でどちらに曲がりますか。",
@@ -1232,6 +1754,22 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "context_text": "I morgon kommer min syster klockan nio. Vi går till stationen och svänger till höger. Sedan går vi hem. Hon jobbar på morgonen.",
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
             },
             {
@@ -1256,6 +1794,11 @@
                 "har",
                 "定形語尾 -en/-et",
                 "inte"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3"
               ]
             },
             {
@@ -1280,7 +1823,132 @@
                 "jag heter",
                 "du heter",
                 "vad"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-01:1",
+                "swedish.legacy.a0-01:2",
+                "swedish.legacy.a0-01:3"
               ]
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har en stor bok."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har en stor bok."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Det är ett billigt bord."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Det är ett billigt bord."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Den här boken är bättre än den där."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Den här boken är bättre än den där."
+            },
+            {
+              "id": "swedish-a2-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：この本はあの本より良いです。",
+              "expected_answers": [
+                "bättre"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "形容詞の一致",
+                "komparativ",
+                "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
+              ],
+              "context_text": "Den här boken är ____ än den där.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1290,12 +1958,6 @@
               "swedish-a1-v2-lesson-02"
             ],
             "introduced_forms": [
-              {
-                "key": "stor",
-                "display": "stor",
-                "meaning_ja": "大きい",
-                "reading": null
-              },
               {
                 "key": "billig",
                 "display": "billig",
@@ -1315,7 +1977,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a2-03:1",
+                "title_ja": "形容詞の一致",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-03:2",
+                "title_ja": "komparativ",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-03:3",
+                "title_ja": "än",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1433,6 +2115,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1459,6 +2146,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1485,6 +2177,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1509,6 +2206,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1533,6 +2235,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1557,6 +2264,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1583,6 +2295,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -1607,6 +2324,11 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
             },
             {
@@ -1631,6 +2353,11 @@
                 "klockan",
                 "till",
                 "på/i"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3"
               ]
             },
             {
@@ -1657,7 +2384,162 @@
                 "det är",
                 "en/ett",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-02:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "swedish-a2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har ont i huvudet."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har ont i huvudet."
+            },
+            {
+              "id": "swedish-a2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：頭が痛いです。",
+              "expected_answers": [
+                "huvudet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
+              ],
+              "context_text": "Jag har ont i ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Du bör vila."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Du bör vila."
+            },
+            {
+              "id": "swedish-a2-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：休んだほうがいいです。",
+              "expected_answers": [
+                "bör"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
+              ],
+              "context_text": "Du ____ vila.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har varit sjuk sedan i går."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ha ont i",
+                "bör",
+                "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har varit sjuk sedan i går."
             }
           ],
           "learning_plan": {
@@ -1699,7 +2581,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a2-04:1",
+                "title_ja": "ha ont i",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-04:2",
+                "title_ja": "bör",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-04:3",
+                "title_ja": "sedan",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1817,6 +2719,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1841,6 +2748,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1867,6 +2779,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1891,6 +2808,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1915,6 +2837,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1939,6 +2866,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -1963,6 +2895,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             },
             {
@@ -1989,6 +2926,11 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
             },
             {
@@ -2013,6 +2955,11 @@
                 "複数形",
                 "min/mitt/mina",
                 "har"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-04:3"
               ]
             },
             {
@@ -2041,7 +2988,192 @@
                 "vill ha",
                 "en/ett",
                 "tack"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-03:1",
+                "swedish.legacy.a0-03:2",
+                "swedish.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Först måste jag jobba."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Först måste jag jobba."
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：まず働かなければなりません。",
+              "expected_answers": [
+                "Först"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": "____ måste jag jobba.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Sedan ska jag läsa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Sedan ska jag läsa."
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：それから読書します。",
+              "expected_answers": [
+                "ska"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": "Sedan ____ jag läsa.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag läser för att lära mig svenska."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag läser för att lära mig svenska."
+            },
+            {
+              "id": "swedish-a2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：スウェーデン語を学ぶため読書します。",
+              "expected_answers": [
+                "att"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ],
+              "context_text": "Jag läser för ____ lära mig svenska.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2077,7 +3209,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.a2-05:1",
+                "title_ja": "först/sedan",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-05:2",
+                "title_ja": "måste",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.a2-05:3",
+                "title_ja": "för att＋不定詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2120,7 +3272,7 @@
           "exercises": [
             {
               "id": "swedish-a2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a2",
               "prompt_ja": "第1の文でどこが痛いですか。",
@@ -2154,11 +3306,29 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "context_text": "I går jobbade jag. I dag har jag ont i huvudet. Jag kan inte komma för att jag är trött. Du bör dricka vatten och vila. I morgon ska jag först läsa.",
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3",
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3",
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3",
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3",
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
               "id": "swedish-a2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "a2",
               "prompt_ja": "第2の文で最初に予定していることは何ですか。",
@@ -2190,6 +3360,24 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "context_text": "I dag stannar jag hemma, men i morgon ska jag gå till skolan om det är bättre. Först ska jag vila och dricka vatten. Sedan ska jag läsa.",
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3",
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3",
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3",
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3",
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -2226,6 +3414,23 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3",
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3",
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3",
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3",
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -2250,6 +3455,11 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -2276,6 +3486,11 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
             },
             {
@@ -2303,6 +3518,11 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
             },
             {
@@ -2327,6 +3547,11 @@
                 "数詞",
                 "hur mycket",
                 "kostar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a0-04:1",
+                "swedish.legacy.a0-04:2",
+                "swedish.legacy.a0-04:3"
               ]
             }
           ],
@@ -2706,6 +3931,622 @@
                 ],
                 "planned_known_tokens": 28,
                 "before_prep_known_tokens": 18
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "swedish-a2-v4-lesson-07",
+          "language": "swedish",
+          "level": "a2",
+          "unit_id": "swedish-a2-v2-unit-01",
+          "title_ja": "07 再帰所有詞",
+          "goal_ja": "主語自身の所有と他者の所有を区別できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Hon läser sin bok.",
+                  "translation_ja": "彼女は自分の本を読みます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Han kör sin bil.",
+                  "translation_ja": "彼は自分の車を運転します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Hon läser hennes bok.",
+                  "translation_ja": "彼女は別の女性の本を読みます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "sin/sitt/sina は3人称主語自身の所有を示す。Hon läser sin bok. は彼女自身の本。Hon läser hennes bok. は別の女性の本。名詞の性・数で形が変わる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "sin を主語の所有として使わない。Hennes bok ligger här. が自然。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "再帰所有詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-a2-v4-lesson-07-vocab-1",
+              "language": "swedish",
+              "level": "a2",
+              "term": "sin",
+              "reading": null,
+              "meaning_ja": "自分自身の",
+              "example": "Hon läser sin bok.",
+              "example_translation_ja": "彼女は自分の本を読みます。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-vocab-2",
+              "language": "swedish",
+              "level": "a2",
+              "term": "hennes",
+              "reading": null,
+              "meaning_ja": "彼女の",
+              "example": "Han kör sin bil.",
+              "example_translation_ja": "彼は自分の車を運転します。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-vocab-3",
+              "language": "swedish",
+              "level": "a2",
+              "term": "bil",
+              "reading": null,
+              "meaning_ja": "車",
+              "example": "Hon läser hennes bok.",
+              "example_translation_ja": "彼女は別の女性の本を読みます。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "彼女は自分の本を読みます。",
+              "expected_answers": [
+                "Hon läser sin bok."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "彼は自分の車を運転します。",
+              "expected_answers": [
+                "Han kör sin bil."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "彼女は自分の本（複数）を読みます。",
+              "expected_answers": [
+                "Hon läser sina böcker."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "原形「sin」（自分自身の）の指定された語形を書いてください：ett語",
+              "expected_answers": [
+                "sitt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "原形「sin」（自分自身の）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "sina"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "原形「bil」（車）の指定された語形を書いてください：定単数",
+              "expected_answers": [
+                "bilen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "原形「bil」（車）の指定された語形を書いてください：不定複数",
+              "expected_answers": [
+                "bilar"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：05 計画を組み立てる】まず学校へ行かなければなりません。",
+              "expected_answers": [
+                "Först måste jag gå till skolan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "först/sedan",
+                "måste",
+                "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
+              ]
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Hon läser sin bok."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": "Hon läser sin bok."
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：彼女は自分の本を読みます。",
+              "expected_answers": [
+                "sin"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": "Hon läser ____ bok.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Han kör sin bil."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": "Han kör sin bil."
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：彼は自分の車を運転します。",
+              "expected_answers": [
+                "sin"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": "Han kör ____ bil.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Hon läser hennes bok."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": null,
+              "audio_text": "Hon läser hennes bok."
+            },
+            {
+              "id": "swedish-a2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：彼女は別の女性の本を読みます。",
+              "expected_answers": [
+                "hennes"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰所有詞"
+              ],
+              "grammar_ids": [
+                "swedish.reflexive-possessive"
+              ],
+              "context_text": "Hon läser ____ bok.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-07",
+            "prerequisite_lesson_ids": [
+              "swedish-a1-v3-lesson-04",
+              "swedish-a1-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "sin",
+                "display": "sin",
+                "meaning_ja": "自分自身の（en語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.sin.reflexive-possessive"
+                ]
+              },
+              {
+                "key": "sitt",
+                "display": "sitt",
+                "meaning_ja": "自分自身の（ett語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.sin.reflexive-possessive"
+                ]
+              },
+              {
+                "key": "sina",
+                "display": "sina",
+                "meaning_ja": "自分自身の（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.sin.reflexive-possessive"
+                ]
+              },
+              {
+                "key": "hennes",
+                "display": "hennes",
+                "meaning_ja": "彼女の（固定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.hennes.her"
+                ]
+              },
+              {
+                "key": "bil",
+                "display": "bil",
+                "meaning_ja": "車（不定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bil.car"
+                ]
+              },
+              {
+                "key": "bilen",
+                "display": "bilen",
+                "meaning_ja": "車（定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bil.car"
+                ]
+              },
+              {
+                "key": "bilar",
+                "display": "bilar",
+                "meaning_ja": "車（不定複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.bil.car"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.reflexive-possessive",
+                "title_ja": "再帰所有詞",
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-04:2",
+                  "swedish.legacy.a1-02:2"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "swedish.sin.reflexive-possessive",
+                "lemma": "sin",
+                "part_of_speech": "determiner",
+                "sense_id": "reflexive-possessive",
+                "meaning_ja": "自分自身の",
+                "forms": [
+                  {
+                    "key": "sin",
+                    "display": "sin",
+                    "features": "en語",
+                    "reading": null
+                  },
+                  {
+                    "key": "sitt",
+                    "display": "sitt",
+                    "features": "ett語",
+                    "reading": null
+                  },
+                  {
+                    "key": "sina",
+                    "display": "sina",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.hennes.her",
+                "lemma": "hennes",
+                "part_of_speech": "determiner",
+                "sense_id": "her",
+                "meaning_ja": "彼女の",
+                "forms": [
+                  {
+                    "key": "hennes",
+                    "display": "hennes",
+                    "features": "固定形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.bil.car",
+                "lemma": "bil",
+                "part_of_speech": "noun",
+                "sense_id": "car",
+                "meaning_ja": "車",
+                "forms": [
+                  {
+                    "key": "bil",
+                    "display": "bil",
+                    "features": "不定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "bilen",
+                    "display": "bilen",
+                    "features": "定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "bilar",
+                    "display": "bilar",
+                    "features": "不定複数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

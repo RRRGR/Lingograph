@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cantonese.書.book",
+    "lemma": "書",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "key": "書",
+        "display": "書",
+        "features": "基本形",
+        "reading": "syu1"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.張.flat",
+    "lemma": "張",
+    "part_of_speech": "classifier",
+    "sense_id": "flat",
+    "meaning_ja": "平たい物の量詞",
+    "forms": [
+      {
+        "key": "張",
+        "display": "張",
+        "features": "基本形",
+        "reading": "zoeng1"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.紙.paper",
+    "lemma": "紙",
+    "part_of_speech": "noun",
+    "sense_id": "paper",
+    "meaning_ja": "紙",
+    "forms": [
+      {
+        "key": "紙",
+        "display": "紙",
+        "features": "基本形",
+        "reading": "zi2"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.忙.busy",
+    "lemma": "忙",
+    "part_of_speech": "adjective",
+    "sense_id": "busy",
+    "meaning_ja": "忙しい",
+    "forms": [
+      {
+        "key": "忙",
+        "display": "忙",
+        "features": "基本形",
+        "reading": "mong4"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.食.eat",
+    "lemma": "食",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "key": "食",
+        "display": "食",
+        "features": "基本形",
+        "reading": "sik6"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.有冇.whether-have",
+    "lemma": "有冇",
+    "part_of_speech": "expression",
+    "sense_id": "whether-have",
+    "meaning_ja": "あるかどうか",
+    "forms": [
+      {
+        "key": "有冇",
+        "display": "有冇",
+        "features": "正反疑問",
+        "reading": "jau5 mou5"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.畀.give",
+    "lemma": "畀",
+    "part_of_speech": "verb",
+    "sense_id": "give",
+    "meaning_ja": "与える",
+    "forms": [
+      {
+        "key": "畀",
+        "display": "畀",
+        "features": "基本形",
+        "reading": "bei2"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.禮物.gift",
+    "lemma": "禮物",
+    "part_of_speech": "noun",
+    "sense_id": "gift",
+    "meaning_ja": "贈り物",
+    "forms": [
+      {
+        "key": "禮物",
+        "display": "禮物",
+        "features": "基本形",
+        "reading": "lai5 mat6"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.朋友.friend",
+    "lemma": "朋友",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人",
+    "forms": [
+      {
+        "key": "朋友",
+        "display": "朋友",
+        "features": "基本形",
+        "reading": "pang4 jau5"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.入去.enter-away",
+    "lemma": "入去",
+    "part_of_speech": "verb",
+    "sense_id": "enter-away",
+    "meaning_ja": "中へ入っていく",
+    "forms": [
+      {
+        "key": "入去",
+        "display": "入去",
+        "features": "方向補語",
+        "reading": "jap6 heoi3"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.出嚟.come-out",
+    "lemma": "出嚟",
+    "part_of_speech": "verb",
+    "sense_id": "come-out",
+    "meaning_ja": "出てくる",
+    "forms": [
+      {
+        "key": "出嚟",
+        "display": "出嚟",
+        "features": "方向補語",
+        "reading": "ceot1 lai4"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.完.finish",
+    "lemma": "完",
+    "part_of_speech": "complement",
+    "sense_id": "finish",
+    "meaning_ja": "完了する",
+    "forms": [
+      {
+        "key": "完",
+        "display": "完",
+        "features": "結果補語",
+        "reading": "jyun4"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.暫時.currently",
+    "lemma": "暫時",
+    "part_of_speech": "adverb",
+    "sense_id": "currently",
+    "meaning_ja": "現時点では",
+    "forms": [
+      {
+        "key": "暫時",
+        "display": "暫時",
+        "features": "基本形",
+        "reading": "zaam6 si4"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.資料.data",
+    "lemma": "資料",
+    "part_of_speech": "noun",
+    "sense_id": "data",
+    "meaning_ja": "資料",
+    "forms": [
+      {
+        "key": "資料",
+        "display": "資料",
+        "features": "基本形",
+        "reading": "zi1 liu2"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.證據.evidence",
+    "lemma": "證據",
+    "part_of_speech": "noun",
+    "sense_id": "evidence",
+    "meaning_ja": "証拠",
+    "forms": [
+      {
+        "key": "證據",
+        "display": "證據",
+        "features": "基本形",
+        "reading": "zing3 geoi3"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.足夠.sufficient",
+    "lemma": "足夠",
+    "part_of_speech": "adjective",
+    "sense_id": "sufficient",
+    "meaning_ja": "十分な",
+    "forms": [
+      {
+        "key": "足夠",
+        "display": "足夠",
+        "features": "基本形",
+        "reading": "zuk1 gau3"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.結論.conclusion",
+    "lemma": "結論",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "key": "結論",
+        "display": "結論",
+        "features": "基本形",
+        "reading": "git3 leon6"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.啱.correct",
+    "lemma": "啱",
+    "part_of_speech": "adjective",
+    "sense_id": "correct",
+    "meaning_ja": "正しい",
+    "forms": [
+      {
+        "key": "啱",
+        "display": "啱",
+        "features": "基本形",
+        "reading": "ngaam1"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.再.again",
+    "lemma": "再",
+    "part_of_speech": "adverb",
+    "sense_id": "again",
+    "meaning_ja": "再び・さらに",
+    "forms": [
+      {
+        "key": "再",
+        "display": "再",
+        "features": "基本形",
+        "reading": "zoi3"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.確認.confirm",
+    "lemma": "確認",
+    "part_of_speech": "verb",
+    "sense_id": "confirm",
+    "meaning_ja": "確認する",
+    "forms": [
+      {
+        "key": "確認",
+        "display": "確認",
+        "features": "基本形",
+        "reading": "kok3 jing6"
+      }
+    ]
+  },
+  {
+    "id": "cantonese.結果.result",
+    "lemma": "結果",
+    "part_of_speech": "noun",
+    "sense_id": "result",
+    "meaning_ja": "結果",
+    "forms": [
+      {
+        "key": "結果",
+        "display": "結果",
+        "features": "基本形",
+        "reading": "git3 gwo2"
+      }
+    ]
+  }
+]

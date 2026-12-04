@@ -1,0 +1,56 @@
+@a0|文字と綴りの区別|名前や物の綴りを正確に書ける|orthography-nouns|a0-02:3|ドイツ語の名詞は文中でも大文字。ä ö ü は別の母音字で、ß は標準的に無声のsを表す。名詞の性・複数形を一緒に覚えよう。|冠詞は文頭以外小文字。schreiben と Schreiben は動詞・名詞で異なる。スイスではßを用いない。
+V|Buch|noun|book|本|Buch=単数;Bücher=複数
+V|Tisch|noun|table|机|Tisch=単数;Tische=複数
+V|Tasche|noun|bag|かばん|Tasche=単数;Taschen=複数
+E|Das ist ein Buch.|これは本です。
+E|Das ist eine Tasche.|これはかばんです。
+E|Das ist ein Tisch.|これは机です。
+P|「これは本です。」名詞の大文字に注意。|Das ist ein Buch.
+P|「これは机です。」|Das ist ein Tisch.
+P|「これはかばんです。」|Das ist eine Tasche.
+@a1|与格と受け手|人に物を渡す場面で与格を使える|dative-recipient|a1-02:3,a1-03:2|geben は与え手が主語、受け手が与格、物が対格。定冠詞は男性・中性 dem、女性 der、複数 den。Ich gebe dem Kind ein Buch. のように区別する。|ein Kind が受け手なら einem Kind。代名詞 mir/dir/ihm/ihr は与格。名詞の格と語順だけを機械的に対応させない。
+V|geben|verb|give|渡す|geben=不定詞;gebe=1人称単数;gibt=3人称単数;gegeben=過去分詞
+V|Kind|noun|child|子ども|Kind=単数;Kinder=複数
+V|Freund|noun|friend|友人（男性）|Freund=単数;Freunde=複数
+E|Ich gebe dem Kind ein Buch.|子どもに本を一冊渡します。
+E|Sie gibt mir eine Tasche.|彼女は私にかばんを渡します。
+E|Ich gebe meinem Freund einen Stift.|友人にペンを一本渡します。
+P|子どもにペンを一本渡します。dem Kindを使う。|Ich gebe dem Kind einen Stift.
+P|彼女は私に本を渡します。|Sie gibt mir ein Buch.
+P|友人にかばんを渡します。meinem Freund。|Ich gebe meinem Freund eine Tasche.
+@a2|再帰動詞と前置詞|楽しみや関心の対象を適切な前置詞で述べられる|reflexive-preposition|a1-01:1,a1-02:3,a2-02:1|sich freuen auf は未来の楽しみ、sich freuen über は既にある喜び。sich interessieren für は関心。再帰代名詞は ich→mich、du→dich、er/sie→sich。|日本語の「に」を同じ前置詞に訳さない。Ich freue mich auf morgen. と Ich freue mich über das Geschenk. を対比する。
+V|freuen|verb|look-forward|喜ぶ・楽しみにする|freue=1人称単数;freust=2人称単数;freut=3人称単数
+V|interessieren|verb|interest|関心がある（再帰）|interessiere=1人称単数;interessiert=3人称単数
+V|Geschenk|noun|gift|贈り物|Geschenk=単数;Geschenke=複数
+E|Ich freue mich auf morgen.|明日が楽しみです。
+E|Ich freue mich über das Geschenk.|贈り物がうれしいです。
+E|Sie interessiert sich für Deutsch.|彼女はドイツ語に関心があります。
+P|週末が楽しみです。das Wochenende。|Ich freue mich auf das Wochenende.
+P|私はその本がうれしいです（贈られた本）。|Ich freue mich über das Buch.
+P|私はドイツ語に関心があります。|Ich interessiere mich für Deutsch.
+@b1|受け身と能動の視点を選ぶ|日常の作業を動作受動で説明できる|passive-intro|a2-01:3,a1-01:2|能動 Die Firma prüft den Antrag. では行為者が主語。動作受動 Der Antrag wird geprüft. では対象が主語。現在受動は werden の定形＋過去分詞。行為者は必要なら von＋与格で示す。|werden＋原形は未来、werden＋過去分詞は受動。申請がすでに処理されたという場合は時制も変える。
+V|Antrag|noun|application|申請|Antrag=単数;Anträge=複数
+V|prüfen|verb|inspect|審査する|prüfen=不定詞;prüft=現在;geprüft=過去分詞
+V|Firma|noun|company|会社|Firma=単数;Firmen=複数
+E|Die Firma prüft den Antrag.|会社は申請を審査します。
+E|Der Antrag wird geprüft.|申請は審査されます。
+E|Die Anträge werden heute geprüft.|申請は今日審査されます。
+P|申請は明日審査されます。受動。|Der Antrag wird morgen geprüft.
+P|会社は今日申請を審査します。能動。|Die Firma prüft heute den Antrag.
+P|申請（複数）は会社によって審査されます。|Die Anträge werden von der Firma geprüft.
+@b2|論証で限定・留保する|根拠の範囲を示し、暫定的な結論を述べられる|qualification|b1-01:1,b2-03:4,b2-02:1|soweit は範囲の限定、sofern は条件、allerdings は留保を示す。eine Schlussfolgerung ziehen は結論を出す。根拠と結論の強さを合わせ、データが不足しているときは断定しない。|soweit と sofern は常に交換できない。allerdings は接続副詞なので文頭ならV2。条件付きの意見は明確に書く。
+V|soweit|conjunction|extent|～する限り|soweit=基本形
+V|sofern|conjunction|condition|～という条件で|sofern=基本形
+V|allerdings|adverb|qualification|ただし|allerdings=基本形
+V|Schlussfolgerung|noun|conclusion|結論|Schlussfolgerung=単数;Schlussfolgerungen=複数
+V|vorläufig|adjective|provisional|暫定的な|vorläufig=基本形;vorläufige=形容詞語尾-e
+V|wissen|verb|know|知る|weiß=1・3人称単数;wissen=不定詞
+V|Ergebnis|noun|result|結果|Ergebnis=単数;Ergebnisse=複数
+V|auswerten|verb|evaluate|評価・分析する|auswerten=不定詞;ausgewertet=過去分詞
+E|Soweit ich weiß, fehlen noch Daten.|私の知る限り、まだデータが不足しています。
+E|Wir können entscheiden, sofern wir mehr Daten haben.|より多くのデータがあれば判断できます。
+E|Die Schlussfolgerung ist allerdings vorläufig.|ただしその結論は暫定的です。
+P|私の知る限り、講座は役立ちます。soweit。|Soweit ich weiß, ist der Kurs nützlich.
+P|時間があるという条件で勉強を続けます。sofern。|Ich lerne weiter, sofern ich Zeit habe.
+P|ただし結論は暫定的です。Allerdings から。|Allerdings ist die Schlussfolgerung vorläufig.
+W|講座の利点と費用の問題を挙げ、データ不足を理由に暫定的な結論を3〜5文で書く。sofern または soweit を使う。|Einerseits ist der Kurs nützlich, andererseits steigen die Kosten. Soweit ich weiß, fehlen noch Daten. Wir können genauer entscheiden, sofern wir mehr Daten haben. Die Schlussfolgerung ist allerdings vorläufig.

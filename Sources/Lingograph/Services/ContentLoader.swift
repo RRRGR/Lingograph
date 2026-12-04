@@ -82,6 +82,7 @@ public struct ContentLoader: Sendable {
     public func validateLearningOrder(_ units: [Unit]) throws {
         var seen = Set<String>()
         var grammarKeys = Set<String>()
+        var concepts = Set<String>()
         var forms = Set<String>()
         for lesson in units.flatMap(\.lessons) {
             guard !seen.contains(lesson.id) else {
@@ -107,6 +108,21 @@ public struct ContentLoader: Sendable {
                 }
                 for form in plan.introducedForms {
                     guard !form.key.isEmpty, !form.meaningJa.isEmpty, forms.insert(form.key).inserted else {
+                        throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                    }
+                }
+                for concept in plan.grammarConcepts ?? [] {
+                    guard !concept.id.isEmpty, !concept.titleJa.isEmpty,
+                          Set(concept.prerequisiteIds).count == concept.prerequisiteIds.count,
+                          Set(concept.prerequisiteIds).isSubset(of: concepts),
+                          concepts.insert(concept.id).inserted else {
+                        throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                    }
+                }
+                for exercise in lesson.exercises {
+                    guard Set(exercise.grammarIDs ?? []).isSubset(of: concepts),
+                          exercise.type != .dictation || !(exercise.audioText ?? "").isEmpty,
+                          exercise.type != .readingComprehension || !(exercise.contextText ?? "").isEmpty else {
                         throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
                     }
                 }

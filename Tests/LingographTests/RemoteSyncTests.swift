@@ -192,6 +192,14 @@ final class RemoteSyncTests: XCTestCase {
         XCTAssertEqual(result.syncTombstones, [tombstone])
     }
 
+    func testWordKnowledgeMergePreservesNewerUnmark() {
+        let old = WordKnowledgeDecision(isKnown: true, updatedAt: Date(timeIntervalSince1970: 1))
+        let new = WordKnowledgeDecision(isKnown: false, updatedAt: Date(timeIntervalSince1970: 2))
+        let result = WordKnowledgeService.merge(["finnish": ["kirja": old]], ["finnish": ["kirja": new]])
+        XCTAssertEqual(result["finnish"]?["kirja"], new)
+        XCTAssertEqual(WordKnowledgeService.merge(["finnish": ["kirja": new]], ["finnish": ["kirja": old]]), result)
+    }
+
     func testSyncMergesLessonProgressByUnion() async throws {
         let local = LessonProgress(
             lessonID: "lesson-1",
@@ -210,7 +218,7 @@ final class RemoteSyncTests: XCTestCase {
         let result = try await service.synchronize(PersistedUserData(progressByLessonID: ["lesson-1": local]))
 
         XCTAssertEqual(result.progressByLessonID["lesson-1"]?.completedExerciseIDs, ["a", "b"])
-        XCTAssertEqual(result.progressByLessonID["lesson-1"]?.isCompleted, true)
+        XCTAssertEqual(result.progressByLessonID["lesson-1"]?.isCompleted, false)
     }
 }
 

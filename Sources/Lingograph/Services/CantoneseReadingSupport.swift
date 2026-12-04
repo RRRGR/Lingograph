@@ -31,10 +31,15 @@ public extension Lesson {
     }
 
     func exercisePreparedForGrading(_ exercise: Exercise) -> Exercise {
-        let readings = jyutpingReadings(for: exercise)
-        guard !readings.isEmpty else { return exercise }
-
         var prepared = exercise
+        // Legacy reader questions have a Japanese marker but no explicit context field.
+        if prepared.contextText == nil, let readings = learningPlan?.readings, !readings.isEmpty {
+            if prepared.promptJa.contains("第1の") { prepared.contextText = readings.first?.text }
+            else if prepared.promptJa.contains("第2の"), readings.count > 1 { prepared.contextText = readings[1].text }
+        }
+        let readings = jyutpingReadings(for: prepared)
+        guard !readings.isEmpty, prepared.type != .dictation else { return prepared }
+
         let existing = Set(prepared.acceptableAnswers.map { $0.normalizedForReadingMatch })
         let additionalReadings = readings.filter { !existing.contains($0.normalizedForReadingMatch) }
         prepared.acceptableAnswers.append(contentsOf: additionalReadings)
