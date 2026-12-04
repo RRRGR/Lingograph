@@ -116,6 +116,8 @@ public struct OCRGradingService: Sendable {
             ["ko-KR", "en-US"]
         case .swedish:
             ["sv-SE", "en-US"]
+        case .finnish:
+            ["fi-FI", "en-US"]
         case .english:
             ["en-US"]
         case .japanese:

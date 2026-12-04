@@ -143,7 +143,7 @@ public struct LessonsView: View {
                         Text(language.displayNameJa).tag(language)
                     }
                 }
-                .pickerStyle(.segmented)
+                .pickerStyle(.menu)
 
                 Picker("レベル", selection: $selectedLevel) {
                     ForEach(availableLevels) { level in
@@ -285,7 +285,93 @@ private struct LessonRowView: View {
 }
 
 public struct LessonDetailView: View {
+    @EnvironmentObject private var store: AppStore
+    // Stored per device; marking a form known is explicit and never inferred from lesson completion.
+    @AppStorage("lingograph.knownWordForms.v3") private var knownFormsJSON = "{}"
     @State private var showTranslations = true
+    @State private var showKnownForms = false
+
+    private var knownByLanguage: [String: Set<String>] {
+        guard let data = knownFormsJSON.data(using: .utf8) else { return [:] }
+        return (try? JSONDecoder().decode([String: Set<String>].self, from: data)) ?? [:]
+    }
+
+    private var knownForms: Set<String> {
+        knownByLanguage[lesson.language.rawValue] ?? []
+    }
+
+    private func toggleKnown(_ form: LearningWordForm) {
+        var dictionary = knownByLanguage
+        var words = dictionary[lesson.language.rawValue] ?? []
+        if words.contains(form.key) { words.remove(form.key) } else { words.insert(form.key) }
+        dictionary[lesson.language.rawValue] = words
+        if let data = try? JSONEncoder().encode(dictionary),
+           let json = String(data: data, encoding: .utf8) {
+            knownFormsJSON = json
+        }
+    }
+
+    private func prerequisiteLessons(_ plan: LessonLearningPlan) -> [Lesson] {
+        let ids = Set(plan.prerequisiteLessonIds)
+        return store.courses.filter { $0.language == lesson.language }
+            .flatMap(\.units).flatMap(\.lessons).filter { ids.contains($0.id) }
+    }
+
+    private func hasAnsweredAll(_ prerequisite: Lesson) -> Bool {
+        let answered = store.progressByLessonID[prerequisite.id]?.completedExerciseIDs ?? []
+        return Set(prerequisite.exercises.map(\.id)).isSubset(of: answered)
+    }
+
+    @ViewBuilder
+    private func formRow(_ form: LearningWordForm) -> some View {
+        HStack(alignment: .top) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(form.display).font(.headline)
+                if let reading = form.reading { Text(reading).font(.caption.monospaced()) }
+                Text(form.meaningJa).font(.subheadline).foregroundStyle(.secondary)
+            }
+            Spacer()
+            Button {
+                toggleKnown(form)
+            } label: {
+                Label(knownForms.contains(form.key) ? "既知" : "未登録",
+                      systemImage: knownForms.contains(form.key) ? "checkmark.circle.fill" : "circle")
+                    .labelStyle(.titleAndIcon)
+            }
+            .buttonStyle(.borderless)
+            .accessibilityHint("タップして既知語形の登録を切り替えます")
+        }
+    }
+
+    @ViewBuilder
+    private func readingSection(_ reading: ControlledReading, number: Int) -> some View {
+        let ratio = reading.coverage(knownForms: knownForms)
+        Section("読解 \(number)") {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("自己申告の既知語形率：\(ratio.formatted(.percent.precision(.fractionLength(0))))")
+                    .font(.headline)
+                ProgressView(value: ratio)
+                Text("\(reading.knownTokenCount(knownForms: knownForms))/\(reading.tokens.count) 語形（出現回数）")
+                    .font(.caption)
+                Text(ratio >= 0.98 ? "98%の目安に到達。訳を隠して読みましょう。" : "まだ98%未満です。語形を確認してから読むか、注釈付きで挑戦しましょう。")
+                    .font(.subheadline)
+                Text("教材上の導入済み：\(reading.plannedKnownTokens)/\(reading.tokens.count)。本人の習得とは別です。")
+                    .font(.caption).foregroundStyle(.secondary)
+                Text(reading.text).font(.body).lineSpacing(6)
+                    .textSelection(.enabled)
+                SpeechButton(text: reading.text, language: lesson.language)
+                if showTranslations {
+                    if let readingText = reading.reading { Text(readingText).font(.caption.monospaced()) }
+                    Text(reading.translationJa).foregroundStyle(.secondary)
+                }
+            }
+            DisclosureGroup("語形を確認・登録（未登録 \(reading.vocabulary.filter { !knownForms.contains($0.key) }.count)）") {
+                ForEach(reading.vocabulary) { form in
+                    formRow(form)
+                }
+            }
+        }
+    }
     public var lesson: Lesson
     public var nextLessonTitle: String?
     public var goToNextLesson: (() -> Void)?
@@ -321,6 +407,17 @@ public struct LessonDetailView: View {
                     .foregroundStyle(.secondary)
             }
 
+            if let plan = lesson.learningPlan, !plan.prerequisiteLessonIds.isEmpty {
+                Section("先に学ぶ文法・レッスン") {
+                    ForEach(prerequisiteLessons(plan)) { prerequisite in
+                        Label("\(prerequisite.level.displayName) \(prerequisite.titleJa)",
+                              systemImage: hasAnsweredAll(prerequisite) ? "checkmark.circle" : "circle")
+                    }
+                    Text("未回答の前提課を先に学ぶことを推奨します。回答済みは習得の保証ではありません。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+            }
+
             ForEach(lesson.lessonSections) { section in
                 Section(section.titleJa) {
                     Text(section.bodyJa)
@@ -345,6 +442,23 @@ public struct LessonDetailView: View {
                             }
                         }
                     }
+                }
+            }
+
+            if let plan = lesson.learningPlan, !plan.introducedForms.isEmpty {
+                Section("読解のための語形") {
+                    Text("意味が分かる語だけを既知として登録してください。語形の登録は端末内に保存されます。")
+                        .font(.caption).foregroundStyle(.secondary)
+                    Toggle("既知の語形も表示", isOn: $showKnownForms)
+                    ForEach(plan.introducedForms.filter { showKnownForms || !knownForms.contains($0.key) }) { form in
+                        formRow(form)
+                    }
+                }
+            }
+
+            if let plan = lesson.learningPlan {
+                ForEach(Array(plan.readings.enumerated()), id: \.element.id) { index, reading in
+                    readingSection(reading, number: index + 1)
                 }
             }
 
@@ -485,6 +599,8 @@ private extension Language {
             "ko-KR"
         case .swedish:
             "sv-SE"
+        case .finnish:
+            "fi-FI"
         case .english:
             "en-US"
         case .japanese:

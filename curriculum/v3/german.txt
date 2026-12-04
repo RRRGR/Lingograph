@@ -1,0 +1,80 @@
+@a0|Zahlen und Preise：数字と値段|1〜10の数字と値段を尋ねる表現を使える|数詞・wie viel・kosten|数詞は ein(eins), zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn。単独で1を数えるときは eins、名詞の前では ein/eine。Wie viel kostet das? は単数の値段を尋ねる。|Euro は金額の後で通常同形。数字を聞いて書き取るときは zwei と drei の語頭を区別する。
+D|a0-02,a0-03
+E|zwei|2|Zwei Kaffee, bitte.|コーヒーを二杯お願いします。
+E|kosten|値段が～する|Das kostet fünf Euro.|それは5ユーロです。
+E|wie viel|いくら|Wie viel kostet der Tee?|紅茶はいくらですか。
+P|「その本は8ユーロです。」(acht)|Das Buch kostet acht Euro.
+P|「そのかばんはいくらですか。」|Wie viel kostet die Tasche?
+P|「紅茶を3杯お願いします。」(drei)|Drei Tee, bitte.|Drei Tassen Tee, bitte.
+@a0|身元を伝え、確認する|人称と sein の基本形で自己紹介できる|seinの現在形・du/Sie・ja/nein|sein は ich bin, du bist, er/sie ist, wir sind, Sie sind。質問では定動詞を先頭にする。親しい相手には du、初対面の大人には通常 Sie を使う。|英語の you に引きずられて du と Sie を混ぜない。職業を単に述べる場合は Ich bin Studentin. のように冠詞なしが普通。
+D|a0-01,a0-02
+E|Studentin|女子学生|Ich bin Studentin.|私は女子学生です。
+E|aus Deutschland|ドイツ出身|Kommen Sie aus Deutschland?|ドイツ出身ですか。
+E|hier|ここ|Wir sind hier.|私たちはここにいます。
+P|「あなたは学生ですか。」男性の相手に Sie で。|Sind Sie Student?
+P|「私は日本出身です。女子学生です。」|Ich komme aus Japan. Ich bin Studentin.
+P|「君はここにいるの？」du で。|Bist du hier?
+@a1|家族と複数形|家族の人数や持ち物について話せる|複数形・mein/dein・主語の代名詞|複数は Kinder, Bücher, Freunde のように語ごとに異なる。mein Bruder, meine Schwester, meine Eltern のように所有冠詞は後ろの名詞の性・数・格で変化。|mein Schwester ではなく meine Schwester。複数の不定冠詞はない。
+D|a0-02,a1-02
+E|die Eltern|両親|Meine Eltern wohnen in Japan.|両親は日本に住んでいます。
+E|die Schwester|姉・妹|Ich habe eine Schwester.|姉妹が一人います。
+E|das Kind, die Kinder|子ども|Er hat zwei Kinder.|彼には子どもが二人います。
+P|「私の妹はドイツ語を学びます。」|Meine Schwester lernt Deutsch.
+P|「君は子どもが二人いるの？」|Hast du zwei Kinder?
+P|「私の両親は日本に住んでいます。」|Meine Eltern wohnen in Japan.
+@a1|道を尋ねる|相手に丁寧に道順を尋ね、簡単な指示を理解できる|wo・Imperativ Sie・nach links/rechts|Wo ist ...? で位置を尋ねる。丁寧な指示は Gehen Sie ... のように動詞原形＋Sie。geradeaus はまっすぐ、nach links/rechts は左/右へ。|Wo ist der Bahnhof? の ist を落とさない。方向を表す nach links と位置の links を区別する。
+D|a0-01,a1-01,a1-03
+E|geradeaus|まっすぐ|Gehen Sie geradeaus.|まっすぐ進んでください。
+E|links|左|Der Bahnhof ist links.|駅は左側です。
+E|die Apotheke|薬局|Wo ist die Apotheke?|薬局はどこですか。
+P|「すみません、駅はどこですか。」|Entschuldigung, wo ist der Bahnhof?
+P|「右に曲がってください。」abbiegen を使う。|Biegen Sie nach rechts ab.
+P|「まっすぐ進んでください。薬局は左です。」|Gehen Sie geradeaus. Die Apotheke ist links.
+@a2|買い物で特徴を比べる|衣類の特徴を説明し、比較して選べる|Komparativ・als・Adjektivdeklination入門|比較級は klein→kleiner、teuer→teurer、gut→besser。比較対象は als、同程度は so ... wie。述語の形容詞は変化しないが名詞の前では冠詞と格に応じて語尾が付く（ein roter Mantel, einen roten Mantel）。|mehr besser とは言わない。比較の als と同等比較の wie を区別する。
+D|a0-02,a1-02
+E|teuer|高価な|Der Mantel ist teurer als die Jacke.|コートはジャケットより高いです。
+E|passen|合う|Die Jacke passt mir.|ジャケットは私に合います。
+E|rot|赤い|Ich suche einen roten Mantel.|赤いコートを探しています。
+P|「この本はあの本より安い。」billiger、dieses/jenes を使う。|Dieses Buch ist billiger als jenes.
+P|「私は赤いジャケットを探しています。」die Jacke。|Ich suche eine rote Jacke.
+P|「そのコートは高すぎます。でもジャケットは私に合います。」|Der Mantel ist zu teuer. Aber die Jacke passt mir.
+@a2|体調と助言|症状を伝え、簡単な助言を理解できる|Dativ mir/dir・sollen・seit|Mir tut der Kopf weh. は痛む部位が主語、mir が経験者。sollen は助言・指示。seit は起点から現在まで続く状態を述べる。|Ich bin kalt は通常自分が冷たい性質という意味。寒さの感覚は Mir ist kalt.。seit の後は与格。
+D|a1-03,a2-02
+E|wehtun|痛む|Mir tut der Bauch weh.|お腹が痛いです。
+E|seit gestern|昨日から|Seit gestern bin ich krank.|昨日から具合が悪いです。
+E|sich ausruhen|休む|Du sollst dich ausruhen.|休んだほうがいいよ。
+P|「頭が痛いです。」|Mir tut der Kopf weh.
+P|「昨日から疲れています。」müde を使う。|Seit gestern bin ich müde.
+P|「水を飲んで休んだほうがいいよ。」du sollst。|Du sollst Wasser trinken und dich ausruhen.
+@b1|出来事を順序立てて語る|過去の出来事を背景・順序・結果に分けて語れる|Präteritum・als/wenn・nachdem|sein/haben/助動詞の過去形 war, hatte, konnte は会話でもよく使う。als は過去一回の出来事、wenn は反復や条件。nachdem は先行する出来事を示す。|過去の単発の「～したとき」に wenn を機械的に使わない。従属節の定動詞は末尾。
+D|a2-01,a2-02,b1-01
+E|als|（過去一回）～したとき|Als ich ankam, war es schon spät.|着いたときはもう遅かった。
+E|damals|当時|Damals hatte ich wenig Zeit.|当時は時間があまりなかった。
+E|nachdem|～したあとで|Nachdem ich gegessen hatte, ging ich nach Hause.|食事をした後、家へ帰った。
+P|「駅に着いたとき、電車はもう出発していた。」als, abgefahren。|Als ich am Bahnhof ankam, war der Zug schon abgefahren.
+P|「当時はドイツ語が話せなかった。」|Damals konnte ich kein Deutsch sprechen.
+P|「仕事を終えた後で、家に帰った。」nachdem と beenden。|Nachdem ich die Arbeit beendet hatte, ging ich nach Hause.
+@b1|問題を相談して解決する|誤解を説明し、具体的な対応を依頼できる|um...zu・damit・Infinitiv mit zu|主語が同じ目的節は um ... zu＋不定詞、主語が異なる場合は damit＋従属節。versuchen, bitten などは zu不定詞を取れる。|助動詞の後に zu を入れない。分離動詞の zu は einzukaufen のように途中に入る。
+D|a2-02,b1-01,b1-03
+E|versuchen|試みる|Ich versuche, den Fehler zu finden.|誤りを見つけようとしています。
+E|um ... zu|～するために|Ich lerne, um die Prüfung zu bestehen.|試験に合格するために勉強します。
+E|damit|～するために|Bitte schreiben Sie es auf, damit ich es nicht vergesse.|忘れないよう書いてください。
+P|「時間を節約するため、電車で行きます。」um ... zu。|Ich fahre mit dem Zug, um Zeit zu sparen.
+P|「私が理解できるように、ゆっくり話してください。」damit。|Bitte sprechen Sie langsam, damit ich Sie verstehe.
+P|「問題を解決しようとしています。」das Problem lösen。|Ich versuche, das Problem zu lösen.
+@b2|原因・結果を多様に表現する|論説で原因・結果・譲歩を複数の構文で表現できる|wegen/trotz＋Genitiv・deshalb/dennoch・Nominalisierung|wegen は原因、trotz は譲歩を示し、標準的な書き言葉では属格。deshalb と dennoch は文の要素としてV2を要求。名詞化は文章を圧縮できるが、読みやすさとの均衡が必要。|wegen があるから動詞を末尾にするわけではない。口語では与格もあるが、ここでは書面の属格を練習。
+D|a2-02,b1-01,b2-02
+E|wegen|～のため|Wegen des Regens fällt das Treffen aus.|雨のため会合が中止になる。
+E|dennoch|それでも|Die Kosten steigen. Dennoch lohnt sich das Projekt.|費用は上がる。それでもその企画には価値がある。
+E|trotz|～にもかかわらず|Trotz der Schwierigkeiten machen wir weiter.|困難にもかかわらず続ける。
+P|「時間不足のため、会合は中止です。」wegen des Zeitmangels。|Wegen des Zeitmangels fällt das Treffen aus.
+P|「困難にもかかわらず、私たちは続ける。」|Trotz der Schwierigkeiten machen wir weiter.
+P|「費用が上がる。それでも講座には価値がある。」dennoch。|Die Kosten steigen. Dennoch lohnt sich der Kurs.
+@b2|形式的なメールと異議申し立て|事実・要望・期限を丁寧に明示できる|Konjunktiv IIの丁寧さ・sich beziehen auf・weder...noch|書面の苦情では事実（何が起きたか）→影響→要望の順にする。Ich beziehe mich auf ... は参照、Ich wäre Ihnen dankbar, wenn ... は控えめな依頼。weder ... noch は二つの否定を結ぶ。|敬称の Ihnen/Sie/Ihr は大文字。丁寧さと曖昧さは別。期限や望む対応は明示する。
+D|b1-03,b2-01,b2-03
+E|sich beziehen auf|～に関して|Ich beziehe mich auf Ihre Nachricht.|貴方の連絡について申し上げます。
+E|weder ... noch|～も～もない|Ich habe weder eine Antwort noch eine Bestätigung erhalten.|回答も確認も受け取っていません。
+E|dankbar|感謝して|Ich wäre Ihnen dankbar, wenn Sie mir bis Freitag antworten könnten.|金曜までにご回答いただければ幸いです。
+P|「ご注文に関してご連絡しています。」Ihre Bestellung を使う。|Ich beziehe mich auf Ihre Bestellung.
+P|「本も請求書も受け取っていません。」weder ... noch。|Ich habe weder das Buch noch die Rechnung erhalten.
+P|「明日までにご連絡いただければ幸いです。」|Ich wäre Ihnen dankbar, wenn Sie sich bis morgen bei mir melden könnten.

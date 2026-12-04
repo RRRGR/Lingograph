@@ -1,0 +1,1916 @@
+{
+  "language": "finnish",
+  "level": "a0",
+  "units": [
+    {
+      "id": "finnish-a0-v3-unit-01",
+      "language": "finnish",
+      "level": "a0",
+      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "finnish-a0-v3-lesson-01",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "01 挨拶と音の長さ",
+          "goal_ja": "挨拶を書き、長母音と重子音を区別できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Hei!",
+                  "translation_ja": "こんにちは。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Kiitos paljon!",
+                  "translation_ja": "どうもありがとうございます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Anteeksi!",
+                  "translation_ja": "すみません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "フィンランド語では母音と子音の長さが意味を変える。tuli（火）、tuuli（風）、tulli（税関）。ä・öはa・oとは別の文字で、原則として第1音節に強勢がある。Heiは一般的な挨拶、Kiitosは感謝。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "長さと強勢を混同しない。日本語のカナだけでなくTTSの音を聞いて綴りを確認する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "綴りと発音",
+            "定型挨拶"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v3-lesson-01-vocab-01",
+              "language": "finnish",
+              "term": "hei",
+              "reading": null,
+              "meaning_ja": "こんにちは",
+              "example": "Hei!",
+              "example_translation_ja": "こんにちは。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-vocab-02",
+              "language": "finnish",
+              "term": "kiitos",
+              "reading": null,
+              "meaning_ja": "ありがとう",
+              "example": "Kiitos paljon!",
+              "example_translation_ja": "どうもありがとうございます。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-vocab-03",
+              "language": "finnish",
+              "term": "anteeksi",
+              "reading": null,
+              "meaning_ja": "すみません",
+              "example": "Anteeksi!",
+              "example_translation_ja": "すみません。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。」と書く。",
+              "expected_answers": [
+                "Hei!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "「ありがとう。」と書く。",
+              "expected_answers": [
+                "Kiitos!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "「風」（火 tuli との長さの違いに注意）",
+              "expected_answers": [
+                "tuuli"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「どうもありがとうございます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Kiitos paljon!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「すみません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Anteeksi!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-01",
+            "prerequisite_lesson_ids": [],
+            "introduced_forms": [
+              {
+                "key": "hei",
+                "display": "hei",
+                "meaning_ja": "こんにちは",
+                "reading": null
+              },
+              {
+                "key": "kiitos",
+                "display": "kiitos",
+                "meaning_ja": "ありがとう",
+                "reading": null
+              },
+              {
+                "key": "anteeksi",
+                "display": "anteeksi",
+                "meaning_ja": "すみません",
+                "reading": null
+              },
+              {
+                "key": "ja",
+                "display": "ja",
+                "meaning_ja": "と",
+                "reading": null
+              },
+              {
+                "key": "paljon",
+                "display": "paljon",
+                "meaning_ja": "たくさん",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a0-v3-lesson-02",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "02 名前と出身",
+          "goal_ja": "名前と出身を丁寧に尋ねて答えられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Minun nimeni on Yui.",
+                  "translation_ja": "私の名前はユイです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Olen Japanista.",
+                  "translation_ja": "私は日本出身です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Mikä sinun nimesi on?",
+                  "translation_ja": "あなたの名前は何ですか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "olla（～である）は minä olen, sinä olet, hän on, me olemme, te olette, he ovat。Minun nimeni on ... は「私の名前は～」。出身は Olen Japanista. のように -sta/-stä を使う定型句から覚える。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "hän は性別を区別しない。olen だけで主語が分かるため minä は省略できる。母音調和で -sta/-stä が変わる。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "olla現在形",
+            "人称代名詞",
+            "mikä"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v3-lesson-02-vocab-01",
+              "language": "finnish",
+              "term": "minun nimeni",
+              "reading": null,
+              "meaning_ja": "私の名前",
+              "example": "Minun nimeni on Yui.",
+              "example_translation_ja": "私の名前はユイです。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-vocab-02",
+              "language": "finnish",
+              "term": "olla",
+              "reading": null,
+              "meaning_ja": "～である",
+              "example": "Olen Japanista.",
+              "example_translation_ja": "私は日本出身です。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-vocab-03",
+              "language": "finnish",
+              "term": "mikä",
+              "reading": null,
+              "meaning_ja": "何",
+              "example": "Mikä sinun nimesi on?",
+              "example_translation_ja": "あなたの名前は何ですか。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "私の名前はミカです。",
+              "expected_answers": [
+                "Minun nimeni on Mika."
+              ],
+              "acceptable_answers": [
+                "Nimeni on Mika."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "私はフィンランド出身です。Suomi→Suomesta。",
+              "expected_answers": [
+                "Olen Suomesta."
+              ],
+              "acceptable_answers": [
+                "Minä olen Suomesta."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "あなたの名前は何ですか。",
+              "expected_answers": [
+                "Mikä sinun nimesi on?"
+              ],
+              "acceptable_answers": [
+                "Mikä nimesi on?"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「私の名前はユイです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Minun nimeni on Yui."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「私は日本出身です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Olen Japanista."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 01 挨拶と音の長さ】「こんにちは。」と書く。",
+              "expected_answers": [
+                "Hei!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-02",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "olla",
+                "display": "olla",
+                "meaning_ja": "～である",
+                "reading": null
+              },
+              {
+                "key": "mikä",
+                "display": "mikä",
+                "meaning_ja": "何",
+                "reading": null
+              },
+              {
+                "key": "minun",
+                "display": "minun",
+                "meaning_ja": "私の",
+                "reading": null
+              },
+              {
+                "key": "nimeni",
+                "display": "nimeni",
+                "meaning_ja": "私の名前",
+                "reading": null
+              },
+              {
+                "key": "olen",
+                "display": "olen",
+                "meaning_ja": "私は～です",
+                "reading": null
+              },
+              {
+                "key": "japanista",
+                "display": "japanista",
+                "meaning_ja": "日本出身",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a0-v3-lesson-03",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "03 物を指し示す",
+          "goal_ja": "身の回りの物を指して質問できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Tämä on kirja.",
+                  "translation_ja": "これは本です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Tuo on laukku.",
+                  "translation_ja": "あれはかばんです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Onko se kirja?",
+                  "translation_ja": "それは本ですか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "Tämä（これ）、tuo（あれ）、se（それ）。単数名詞の基本形は主格。Tämä on kirja. のように冠詞を使わない。疑問の -ko/-kö を定形動詞に付けるとはい・いいえの質問になる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "Onko tämä kirja? の -ko は疑問詞ではなく接語。英語の a/the を訳す冠詞はない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "tämä/tuo/se",
+            "単数主格",
+            "onko"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v3-lesson-03-vocab-01",
+              "language": "finnish",
+              "term": "kirja",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "Tämä on kirja.",
+              "example_translation_ja": "これは本です。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-vocab-02",
+              "language": "finnish",
+              "term": "laukku",
+              "reading": null,
+              "meaning_ja": "かばん",
+              "example": "Tuo on laukku.",
+              "example_translation_ja": "あれはかばんです。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-vocab-03",
+              "language": "finnish",
+              "term": "onko",
+              "reading": null,
+              "meaning_ja": "～ですか",
+              "example": "Onko se kirja?",
+              "example_translation_ja": "それは本ですか。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "これはかばんです。",
+              "expected_answers": [
+                "Tämä on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "laukku"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "あれは本です。",
+              "expected_answers": [
+                "Tuo on kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirja"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "これは本ですか。",
+              "expected_answers": [
+                "Onko tämä kirja?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirja"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「これは本です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Tämä on kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「あれはかばんです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Tuo on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「それは本ですか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Onko se kirja?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 02 名前と出身】私の名前はミカです。",
+              "expected_answers": [
+                "Minun nimeni on Mika."
+              ],
+              "acceptable_answers": [
+                "Nimeni on Mika."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-03",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "kirja",
+                "display": "kirja",
+                "meaning_ja": "本",
+                "reading": null
+              },
+              {
+                "key": "laukku",
+                "display": "laukku",
+                "meaning_ja": "かばん",
+                "reading": null
+              },
+              {
+                "key": "onko",
+                "display": "onko",
+                "meaning_ja": "～ですか",
+                "reading": null
+              },
+              {
+                "key": "on",
+                "display": "on",
+                "meaning_ja": "～です",
+                "reading": null
+              },
+              {
+                "key": "se",
+                "display": "se",
+                "meaning_ja": "それ",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a0-v3-lesson-04",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "04 カフェで注文する",
+          "goal_ja": "飲み物を一杯頼み、感謝できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Kahvi, kiitos.",
+                  "translation_ja": "コーヒーをお願いします。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Kaksi kahvia, kiitos.",
+                  "translation_ja": "コーヒーを二杯お願いします。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Vettä, kiitos.",
+                  "translation_ja": "水をお願いします。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "Yksi（1）、kaksi（2）、kolme（3）。注文は Kahvi, kiitos. や Haluaisin kupin kahvia.。数詞が2以上なら通常単数部分格（kaksi kahvia）。量を定めない飲み物には部分格（水 vettä、コーヒー kahvia）。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "kahvi は基本形、kahvia は部分格。ここでは注文で頻出の形を覚え、後の課で目的語と格を体系化する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "数詞",
+            "定型注文",
+            "部分格の導入"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v3-lesson-04-vocab-01",
+              "language": "finnish",
+              "term": "kahvi",
+              "reading": null,
+              "meaning_ja": "コーヒー",
+              "example": "Kahvi, kiitos.",
+              "example_translation_ja": "コーヒーをお願いします。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-vocab-02",
+              "language": "finnish",
+              "term": "kaksi",
+              "reading": null,
+              "meaning_ja": "二つ",
+              "example": "Kaksi kahvia, kiitos.",
+              "example_translation_ja": "コーヒーを二杯お願いします。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-vocab-03",
+              "language": "finnish",
+              "term": "vesi",
+              "reading": null,
+              "meaning_ja": "水",
+              "example": "Vettä, kiitos.",
+              "example_translation_ja": "水をお願いします。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "紅茶をお願いします。tee を使う。",
+              "expected_answers": [
+                "Tee, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "コーヒーを三杯お願いします。kolme。",
+              "expected_answers": [
+                "Kolme kahvia, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kahvi"
+              ],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "水をお願いします。vettä。",
+              "expected_answers": [
+                "Vettä, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「コーヒーをお願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Kahvi, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「コーヒーを二杯お願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Kaksi kahvia, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 03 物を指し示す】これはかばんです。",
+              "expected_answers": [
+                "Tämä on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "laukku"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 01 挨拶と音の長さ】「ありがとう。」と書く。",
+              "expected_answers": [
+                "Kiitos!"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-04",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-01",
+              "finnish-a0-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "kahvi",
+                "display": "kahvi",
+                "meaning_ja": "コーヒー",
+                "reading": null
+              },
+              {
+                "key": "kaksi",
+                "display": "kaksi",
+                "meaning_ja": "二つ",
+                "reading": null
+              },
+              {
+                "key": "vesi",
+                "display": "vesi",
+                "meaning_ja": "水",
+                "reading": null
+              },
+              {
+                "key": "kahvia",
+                "display": "kahvia",
+                "meaning_ja": "コーヒー（部分格）",
+                "reading": null
+              },
+              {
+                "key": "vettä",
+                "display": "vettä",
+                "meaning_ja": "水（部分格）",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a0-v3-lesson-05",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "05 数字と値段",
+          "goal_ja": "1〜10と金額を聞いて注文できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Paljonko tämä maksaa?",
+                  "translation_ja": "これはいくらですか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Se maksaa viisi euroa.",
+                  "translation_ja": "それは5ユーロです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Kymmenen euroa, kiitos.",
+                  "translation_ja": "10ユーロです、お願いします。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "1 yksi, 2 kaksi, 3 kolme, 4 neljä, 5 viisi, 6 kuusi, 7 seitsemän, 8 kahdeksan, 9 yhdeksän, 10 kymmenen。Paljonko tämä maksaa? は値段の質問。2以上の数詞の後は euroa。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "yksi euro、viisi euroa。-ko/-köは母音調和に従う。数字の綴りを音声でも確認する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "数詞",
+            "paljonko",
+            "maksaa"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a0-v3-lesson-05-vocab-01",
+              "language": "finnish",
+              "term": "paljonko",
+              "reading": null,
+              "meaning_ja": "いくら",
+              "example": "Paljonko tämä maksaa?",
+              "example_translation_ja": "これはいくらですか。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-vocab-02",
+              "language": "finnish",
+              "term": "viisi euroa",
+              "reading": null,
+              "meaning_ja": "5ユーロ",
+              "example": "Se maksaa viisi euroa.",
+              "example_translation_ja": "それは5ユーロです。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-vocab-03",
+              "language": "finnish",
+              "term": "kymmenen",
+              "reading": null,
+              "meaning_ja": "10",
+              "example": "Kymmenen euroa, kiitos.",
+              "example_translation_ja": "10ユーロです、お願いします。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "これはいくらですか。",
+              "expected_answers": [
+                "Paljonko tämä maksaa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "8ユーロです。",
+              "expected_answers": [
+                "Se maksaa kahdeksan euroa."
+              ],
+              "acceptable_answers": [
+                "Kahdeksan euroa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "2ユーロです。",
+              "expected_answers": [
+                "Se maksaa kaksi euroa."
+              ],
+              "acceptable_answers": [
+                "Kaksi euroa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「それは5ユーロです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Se maksaa viisi euroa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「10ユーロです、お願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Kymmenen euroa, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 04 カフェで注文する】紅茶をお願いします。tee を使う。",
+              "expected_answers": [
+                "Tee, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 02 名前と出身】私はフィンランド出身です。Suomi→Suomesta。",
+              "expected_answers": [
+                "Olen Suomesta."
+              ],
+              "acceptable_answers": [
+                "Minä olen Suomesta."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-05",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-03",
+              "finnish-a0-v3-lesson-04"
+            ],
+            "introduced_forms": [
+              {
+                "key": "paljonko",
+                "display": "paljonko",
+                "meaning_ja": "いくら",
+                "reading": null
+              },
+              {
+                "key": "kymmenen",
+                "display": "kymmenen",
+                "meaning_ja": "10",
+                "reading": null
+              },
+              {
+                "key": "anna",
+                "display": "anna",
+                "meaning_ja": "アンナ",
+                "reading": null
+              },
+              {
+                "key": "tämä",
+                "display": "tämä",
+                "meaning_ja": "これ",
+                "reading": null
+              },
+              {
+                "key": "maksaa",
+                "display": "maksaa",
+                "meaning_ja": "値段が～する",
+                "reading": null
+              },
+              {
+                "key": "viisi",
+                "display": "viisi",
+                "meaning_ja": "5",
+                "reading": null
+              },
+              {
+                "key": "euroa",
+                "display": "euroa",
+                "meaning_ja": "ユーロ（部分格）",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a0-v3-lesson-06",
+          "language": "finnish",
+          "level": "a0",
+          "unit_id": "finnish-a0-v3-unit-01",
+          "title_ja": "06 カフェでの短い会話（総合読解）",
+          "goal_ja": "挨拶と注文、値段を読み取れる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "finnish-a0-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "第1の会話の値段を答える。",
+              "expected_answers": [
+                "Viisi euroa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "第2の会話のコーヒーは何杯ですか。",
+              "expected_answers": [
+                "Kaksi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。私は日本出身です。」",
+              "expected_answers": [
+                "Hei! Olen Japanista."
+              ],
+              "acceptable_answers": [
+                "Hei! Minä olen Japanista."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 05 数字と値段】これはいくらですか。",
+              "expected_answers": [
+                "Paljonko tämä maksaa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a0-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 03 物を指し示す】あれは本です。",
+              "expected_answers": [
+                "Tuo on kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirja"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-06",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-01",
+              "finnish-a0-v3-lesson-02",
+              "finnish-a0-v3-lesson-03",
+              "finnish-a0-v3-lesson-04",
+              "finnish-a0-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "Hei! Minun nimeni on Anna. Olen Japanista. Kahvi, kiitos. Paljonko tämä maksaa? Viisi euroa. Kiitos paljon!",
+                "translation_ja": "こんにちは。アンナです。日本出身です。コーヒーをお願いします。これはいくらですか。5ユーロです。どうもありがとう。",
+                "reading": null,
+                "tokens": [
+                  "hei",
+                  "minun",
+                  "nimeni",
+                  "on",
+                  "anna",
+                  "olen",
+                  "japanista",
+                  "kahvi",
+                  "kiitos",
+                  "paljonko",
+                  "tämä",
+                  "maksaa",
+                  "viisi",
+                  "euroa",
+                  "kiitos",
+                  "paljon"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "hei",
+                    "display": "hei",
+                    "meaning_ja": "こんにちは",
+                    "reading": null
+                  },
+                  {
+                    "key": "minun",
+                    "display": "minun",
+                    "meaning_ja": "私の",
+                    "reading": null
+                  },
+                  {
+                    "key": "nimeni",
+                    "display": "nimeni",
+                    "meaning_ja": "私の名前",
+                    "reading": null
+                  },
+                  {
+                    "key": "on",
+                    "display": "on",
+                    "meaning_ja": "～です",
+                    "reading": null
+                  },
+                  {
+                    "key": "anna",
+                    "display": "anna",
+                    "meaning_ja": "アンナ",
+                    "reading": null
+                  },
+                  {
+                    "key": "olen",
+                    "display": "olen",
+                    "meaning_ja": "私は～です",
+                    "reading": null
+                  },
+                  {
+                    "key": "japanista",
+                    "display": "japanista",
+                    "meaning_ja": "日本出身",
+                    "reading": null
+                  },
+                  {
+                    "key": "kahvi",
+                    "display": "kahvi",
+                    "meaning_ja": "コーヒー",
+                    "reading": null
+                  },
+                  {
+                    "key": "kiitos",
+                    "display": "kiitos",
+                    "meaning_ja": "ありがとう・お願いします",
+                    "reading": null
+                  },
+                  {
+                    "key": "paljonko",
+                    "display": "paljonko",
+                    "meaning_ja": "いくら",
+                    "reading": null
+                  },
+                  {
+                    "key": "tämä",
+                    "display": "tämä",
+                    "meaning_ja": "これ",
+                    "reading": null
+                  },
+                  {
+                    "key": "maksaa",
+                    "display": "maksaa",
+                    "meaning_ja": "値段が～する",
+                    "reading": null
+                  },
+                  {
+                    "key": "viisi",
+                    "display": "viisi",
+                    "meaning_ja": "5",
+                    "reading": null
+                  },
+                  {
+                    "key": "euroa",
+                    "display": "euroa",
+                    "meaning_ja": "ユーロ（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "paljon",
+                    "display": "paljon",
+                    "meaning_ja": "たくさん",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 16,
+                "before_prep_known_tokens": 5
+              },
+              {
+                "id": "reading-02",
+                "text": "Hei! Kaksi kahvia ja vettä, kiitos. Paljonko tämä maksaa? Se maksaa kymmenen euroa. Kiitos paljon!",
+                "translation_ja": "こんにちは。コーヒー二杯と水をお願いします。いくらですか。10ユーロです。どうもありがとう。",
+                "reading": null,
+                "tokens": [
+                  "hei",
+                  "kaksi",
+                  "kahvia",
+                  "ja",
+                  "vettä",
+                  "kiitos",
+                  "paljonko",
+                  "tämä",
+                  "maksaa",
+                  "se",
+                  "maksaa",
+                  "kymmenen",
+                  "euroa",
+                  "kiitos",
+                  "paljon"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "hei",
+                    "display": "hei",
+                    "meaning_ja": "こんにちは",
+                    "reading": null
+                  },
+                  {
+                    "key": "kaksi",
+                    "display": "kaksi",
+                    "meaning_ja": "2",
+                    "reading": null
+                  },
+                  {
+                    "key": "kahvia",
+                    "display": "kahvia",
+                    "meaning_ja": "コーヒー（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "ja",
+                    "display": "ja",
+                    "meaning_ja": "と",
+                    "reading": null
+                  },
+                  {
+                    "key": "vettä",
+                    "display": "vettä",
+                    "meaning_ja": "水（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "kiitos",
+                    "display": "kiitos",
+                    "meaning_ja": "ありがとう・お願いします",
+                    "reading": null
+                  },
+                  {
+                    "key": "paljonko",
+                    "display": "paljonko",
+                    "meaning_ja": "いくら",
+                    "reading": null
+                  },
+                  {
+                    "key": "tämä",
+                    "display": "tämä",
+                    "meaning_ja": "これ",
+                    "reading": null
+                  },
+                  {
+                    "key": "maksaa",
+                    "display": "maksaa",
+                    "meaning_ja": "値段が～する",
+                    "reading": null
+                  },
+                  {
+                    "key": "se",
+                    "display": "se",
+                    "meaning_ja": "それ",
+                    "reading": null
+                  },
+                  {
+                    "key": "kymmenen",
+                    "display": "kymmenen",
+                    "meaning_ja": "10",
+                    "reading": null
+                  },
+                  {
+                    "key": "euroa",
+                    "display": "euroa",
+                    "meaning_ja": "ユーロ（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "paljon",
+                    "display": "paljon",
+                    "meaning_ja": "たくさん",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 15,
+                "before_prep_known_tokens": 6
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

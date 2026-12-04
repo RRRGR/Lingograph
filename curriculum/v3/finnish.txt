@@ -1,0 +1,200 @@
+@a0|挨拶と音の長さ|挨拶を書き、長母音と重子音を区別できる|綴りと発音・定型挨拶|フィンランド語では母音と子音の長さが意味を変える。tuli（火）、tuuli（風）、tulli（税関）。ä・öはa・oとは別の文字で、原則として第1音節に強勢がある。Heiは一般的な挨拶、Kiitosは感謝。|長さと強勢を混同しない。日本語のカナだけでなくTTSの音を聞いて綴りを確認する。
+D|
+E|hei|こんにちは|Hei!|こんにちは。
+E|kiitos|ありがとう|Kiitos paljon!|どうもありがとうございます。
+E|anteeksi|すみません|Anteeksi!|すみません。
+P|「こんにちは。」と書く。|Hei!
+P|「ありがとう。」と書く。|Kiitos!
+P|「風」（火 tuli との長さの違いに注意）|tuuli
+@a0|名前と出身|名前と出身を丁寧に尋ねて答えられる|olla現在形・人称代名詞・mikä|olla（～である）は minä olen, sinä olet, hän on, me olemme, te olette, he ovat。Minun nimeni on ... は「私の名前は～」。出身は Olen Japanista. のように -sta/-stä を使う定型句から覚える。|hän は性別を区別しない。olen だけで主語が分かるため minä は省略できる。母音調和で -sta/-stä が変わる。
+D|a0-01
+E|minun nimeni|私の名前|Minun nimeni on Yui.|私の名前はユイです。
+E|olla|～である|Olen Japanista.|私は日本出身です。
+E|mikä|何|Mikä sinun nimesi on?|あなたの名前は何ですか。
+P|私の名前はミカです。|Minun nimeni on Mika.|Nimeni on Mika.
+P|私はフィンランド出身です。Suomi→Suomesta。|Olen Suomesta.|Minä olen Suomesta.
+P|あなたの名前は何ですか。|Mikä sinun nimesi on?|Mikä nimesi on?
+@a0|物を指し示す|身の回りの物を指して質問できる|tämä/tuo/se・単数主格・onko|Tämä（これ）、tuo（あれ）、se（それ）。単数名詞の基本形は主格。Tämä on kirja. のように冠詞を使わない。疑問の -ko/-kö を定形動詞に付けるとはい・いいえの質問になる。|Onko tämä kirja? の -ko は疑問詞ではなく接語。英語の a/the を訳す冠詞はない。
+D|a0-02
+E|kirja|本|Tämä on kirja.|これは本です。
+E|laukku|かばん|Tuo on laukku.|あれはかばんです。
+E|onko|～ですか|Onko se kirja?|それは本ですか。
+P|これはかばんです。|Tämä on laukku.
+P|あれは本です。|Tuo on kirja.
+P|これは本ですか。|Onko tämä kirja?
+@a0|カフェで注文する|飲み物を一杯頼み、感謝できる|数詞・定型注文・部分格の導入|Yksi（1）、kaksi（2）、kolme（3）。注文は Kahvi, kiitos. や Haluaisin kupin kahvia.。数詞が2以上なら通常単数部分格（kaksi kahvia）。量を定めない飲み物には部分格（水 vettä、コーヒー kahvia）。|kahvi は基本形、kahvia は部分格。ここでは注文で頻出の形を覚え、後の課で目的語と格を体系化する。
+D|a0-01,a0-03
+E|kahvi|コーヒー|Kahvi, kiitos.|コーヒーをお願いします。
+E|kaksi|二つ|Kaksi kahvia, kiitos.|コーヒーを二杯お願いします。
+E|vesi|水|Vettä, kiitos.|水をお願いします。
+P|紅茶をお願いします。tee を使う。|Tee, kiitos.
+P|コーヒーを三杯お願いします。kolme。|Kolme kahvia, kiitos.
+P|水をお願いします。vettä。|Vettä, kiitos.
+@a0|数字と値段|1〜10と金額を聞いて注文できる|数詞・paljonko・maksaa|1 yksi, 2 kaksi, 3 kolme, 4 neljä, 5 viisi, 6 kuusi, 7 seitsemän, 8 kahdeksan, 9 yhdeksän, 10 kymmenen。Paljonko tämä maksaa? は値段の質問。2以上の数詞の後は euroa。|yksi euro、viisi euroa。-ko/-köは母音調和に従う。数字の綴りを音声でも確認する。
+D|a0-03,a0-04
+E|paljonko|いくら|Paljonko tämä maksaa?|これはいくらですか。
+E|viisi euroa|5ユーロ|Se maksaa viisi euroa.|それは5ユーロです。
+E|kymmenen|10|Kymmenen euroa, kiitos.|10ユーロです、お願いします。
+P|これはいくらですか。|Paljonko tämä maksaa?
+P|8ユーロです。|Se maksaa kahdeksan euroa.|Kahdeksan euroa.
+P|2ユーロです。|Se maksaa kaksi euroa.|Kaksi euroa.
+@a1|日課と動詞の現在形|毎日の行動を人称に合わせて述べられる|動詞タイプ1・人称語尾・疑問接語|puhua（話す）は puhun, puhut, puhuu, puhumme, puhutte, puhuvat。asua（住む）も同じ型。動詞はタイプごとに語幹形成が異なる。opiskella→opiskelen（別タイプ）。|puhutko の -ko は定形動詞に付ける。hän puhuu の母音の長さを落とさない。
+D|a0-02,a0-03
+E|puhua|話す|Puhun japania.|私は日本語を話します。
+E|asua|住む|Asun Helsingissä.|ヘルシンキに住んでいます。
+E|opiskella|勉強する|Opiskelen suomea.|フィンランド語を勉強しています。
+P|あなたは日本語を話しますか。|Puhutko japania?
+P|私は日本に住んでいます。|Asun Japanissa.|Minä asun Japanissa.
+P|私たちはフィンランド語を勉強します。|Opiskelemme suomea.|Me opiskelemme suomea.
+@a1|否定と質問|日常の行動を否定し、相手に尋ねられる|否定動詞 ei・人称・疑問詞|否定は en, et, ei, emme, ette, eivät を人称に合わせ、主動詞は人称語尾なしの形（puhu, asu, opiskele）。En puhu suomea.、Et asu täällä.。どこは missä。|en puhun ではなく en puhu。否定動詞を変化させる。ei は3人称単数で全人称共通ではない。
+D|a1-01
+E|en|私は～しない|En puhu ruotsia.|私はスウェーデン語を話しません。
+E|missä|どこに|Missä asut?|どこに住んでいますか。
+E|täällä|ここに|Hän ei asu täällä.|あの人はここに住んでいません。
+P|私はフィンランド語を話しません。|En puhu suomea.|Minä en puhu suomea.
+P|どこに住んでいますか。|Missä asut?
+P|私たちはスウェーデン語を勉強しません。|Emme opiskele ruotsia.|Me emme opiskele ruotsia.
+@a1|場所・移動と内格|どこに・どこから・どこへを区別できる|inessiivi -ssa・elatiivi -sta・illatiivi|内側の位置は talossa、起点は talosta、到着点は taloon。学校は koulussa / koulusta / kouluun。母音調和と語幹の子音交替に注意。|illatiivi は常に -Vn ではなく形が複数ある。辞書で語幹を確認。Missä?（どこに）、Mistä?（どこから）、Mihin?（どこへ）。
+D|a0-02,a1-01,a1-02
+E|koulussa|学校に|Olen koulussa.|学校にいます。
+E|koulusta|学校から|Tulen koulusta.|学校から来ます。
+E|kouluun|学校へ|Menen kouluun.|学校へ行きます。
+P|私は学校にいます。|Olen koulussa.|Minä olen koulussa.
+P|あなたはどこへ行きますか。|Mihin menet?
+P|図書館へ行きます。kirjasto→kirjastoon。|Menen kirjastoon.
+@a1|所有と外格|所有を表し、物の位置を説明できる|adessiivi -lla・ablatiivi -lta・allatiivi -lle|フィンランド語の所有文は Minulla on kirja.（私のところに本がある）。否定は Minulla ei ole kirjaa.。外格は pöydällä（机の上に）、pöydältä（机の上から）、pöydälle（机の上へ）。|Minulla olen としない。存在・所有文の olla は通常3人称単数。pöytä→pöydällä では t が d に変わる。
+D|a0-03,a1-02,a1-03
+E|minulla on|私は～を持っている|Minulla on kirja.|本を持っています。
+E|pöydällä|机の上に|Kirja on pöydällä.|本は机の上にあります。
+E|sinulla|あなたのところに|Onko sinulla kirja?|本を持っていますか。
+P|私はかばんを持っています。|Minulla on laukku.
+P|私は本を持っていません。|Minulla ei ole kirjaa.
+P|そのかばんは机の上にあります。|Laukku on pöydällä.
+@a1|時刻と日課|何時に行動するか説明できる|kello・時刻・曜日のessive|Kello on kolme. は3時。kello kolme で「3時に」。maanantaina は月曜日に、tiistaina は火曜日に。時刻や曜日を文頭に置けるが主語と動詞の関係は変わらない。|時刻を表す kello と時計の kello を文脈で区別。maanantai と maanantaina の格形を区別する。
+D|a0-05,a1-01,a1-03
+E|kello kolme|3時に|Menen kouluun kello kolme.|3時に学校へ行きます。
+E|maanantaina|月曜日に|Opiskelen maanantaina.|月曜日に勉強します。
+E|mihin aikaan|何時に|Mihin aikaan tulet?|何時に来ますか。
+P|5時に来ます。|Tulen kello viisi.
+P|月曜日に学校へ行きます。|Menen kouluun maanantaina.|Maanantaina menen kouluun.
+P|何時に学校へ行きますか。|Mihin aikaan menet kouluun?
+@a2|目的語の格と完了性|行為の途中と完了した結果を区別できる|partitiivi・全体目的語・genetiivi|Luen kirjaa. は読んでいる途中、Luen kirjan. は一冊を読み切る行為。否定文の目的語は部分格（En lue kirjaa.）。全体目的語は構文によって主格・属格形など。|部分格は「一部」だけではなく、未完了・否定・量の不定などにも使う。日本語の「を」を常に同じ格で訳さない。
+D|a0-04,a1-02,a1-04
+E|kirjaa|本を（部分格）|Luen kirjaa.|本を読んでいます。
+E|kirjan|本を（全体）|Luen kirjan tänään.|今日その本を読み切ります。
+E|vettä|水を|Juon vettä.|水を飲みます。
+P|私は本を読んでいません。|En lue kirjaa.
+P|今日はその本を読み切ります。Tänään から。|Tänään luen kirjan.
+P|私は水を飲みます。|Juon vettä.
+@a2|昨日の出来事|過去の行動を肯定・否定で述べられる|imperfekti・否定過去・過去分詞|過去は i が入り、puhun→puhuin、menen→menin、olen→olin。語幹の変化もある。否定過去は en puhunut, en mennyt、複数 emme puhuneet。|en puhuin とはしない。肯定と否定の過去では動詞形が異なる。
+D|a1-01,a1-02,a2-01
+E|eilen|昨日|Eilen menin kouluun.|昨日学校へ行きました。
+E|luin|読んだ|Luin kirjan eilen.|昨日本を読み切りました。
+E|en mennyt|行かなかった|En mennyt kirjastoon.|図書館へ行きませんでした。
+P|昨日フィンランド語を話しました。|Eilen puhuin suomea.|Puhuin suomea eilen.
+P|昨日学校へ行きませんでした。|En mennyt kouluun eilen.|Eilen en mennyt kouluun.
+P|昨日本を読み切りました。|Luin kirjan eilen.|Eilen luin kirjan.
+@a2|経験と現在のつながり|これまでの経験を完了形で語れる|perfekti・olla＋過去分詞・koskaan|olen lukenut は現在に関連する経験や完了。否定は en ole lukenut。完了形は olla の現在形＋能動過去分詞。Oletko koskaan käynyt ...? で経験を尋ねる。|昨日など特定の過去時点を語るときは通常 imperfekti。複数は olemme lukeneet。käydä は場所に行ってくる経験。
+D|a2-02,a1-03
+E|olen lukenut|読んだことがある|Olen lukenut tämän kirjan.|この本を読んだことがあります。
+E|koskaan|これまでに・一度でも|Oletko koskaan käynyt Suomessa?|フィンランドに行ったことがありますか。
+E|en ole käynyt|行ったことがない|En ole käynyt Suomessa.|フィンランドに行ったことがありません。
+P|この本を読んだことがありますか。|Oletko lukenut tämän kirjan?
+P|日本に行ったことがありません。|En ole käynyt Japanissa.
+P|フィンランド語を勉強したことがあります。|Olen opiskellut suomea.
+@a2|希望・必要・能力|予定や必要なことを伝えられる|haluta/voida＋不定詞・täytyä|haluan＋不定詞は希望、voin は可能。必要は Minun täytyy mennä. のように属格の経験者＋täytyy＋不定詞。予定は現在形と明日などの時間表現でも示す。|täytyy は主語に合わせて変化しない。Minä täytyy ではなく Minun täytyy。否定 ei tarvitse は「する必要がない」。
+D|a1-01,a1-02,a2-01
+E|haluan|～したい|Haluan oppia suomea.|フィンランド語を学びたいです。
+E|voin|～できる|Voin tulla huomenna.|明日来られます。
+E|minun täytyy|私は～しなければならない|Minun täytyy mennä kotiin.|家へ帰らなければなりません。
+P|この本を読みたいです。読み切る意味。|Haluan lukea tämän kirjan.
+P|明日来られますか。|Voitko tulla huomenna?
+P|私は勉強しなければなりません。|Minun täytyy opiskella.
+@a2|比較と形容詞|特徴を比べて選択できる|komparatiivi -mpi・kuin・形容詞の一致|pieni→pienempi、iso→isompi、hyvä→parempi。比較対象は kuin。形容詞は名詞の格・数に一致する（pienessä talossa）。|parempi は不規則。属格や部分格でも形容詞を合わせる。比較級は元の語幹が変化する場合がある。
+D|a0-03,a1-03,a2-01
+E|halvempi|より安い|Tämä kirja on halvempi kuin tuo.|この本はあれより安いです。
+E|parempi|より良い|Tämä on parempi.|こちらのほうが良いです。
+E|pienessä talossa|小さな家に|Asun pienessä talossa.|小さな家に住んでいます。
+P|これはあれより大きいです。isompi|Tämä on isompi kuin tuo.
+P|この本はあの本より安いです。|Tämä kirja on halvempi kuin tuo kirja.
+P|私は小さな家に住んでいます。|Asun pienessä talossa.
+@b1|理由と複文|理由と結果を説明して会話をつなげられる|koska・siksi・että|koska は原因、siksi は結果、että は内容節。Olen kotona, koska olen väsynyt.。語順はドイツ語と異なり従属節でも動詞を末尾に移す規則はない。|koska と siksi の因果方向を逆にしない。että は「～ということ」。
+D|a1-02,a2-02,a2-04
+E|koska|～なので|Jään kotiin, koska olen väsynyt.|疲れているので家に残ります。
+E|siksi|だから|Olen sairas. Siksi en tule.|具合が悪いです。だから行きません。
+E|että|～ということ|Luulen, että hän tulee.|彼（女）は来ると思います。
+P|忙しいので来られません。kiireinen|En voi tulla, koska olen kiireinen.
+P|具合が悪い。だから家にいます。|Olen sairas. Siksi olen kotona.
+P|明日来ると思います。（彼/彼女）|Luulen, että hän tulee huomenna.
+@b1|条件と控えめな依頼|条件に応じた提案や丁寧な依頼ができる|jos・konditionaali -isi・voisitko|jos は条件。条件法は tulisin, haluaisin, voisin, olisin など、非現実の仮定・控えめな希望・依頼に使う。Jos minulla olisi aikaa, lukisin enemmän.。|jos 節も条件法になる場合がある。voisitko は控えめな依頼、voitko は直接的な可能の質問。
+D|a1-04,a2-04,b1-01
+E|jos|もし～なら|Jos sataa, jään kotiin.|雨なら家にいます。
+E|voisitko|～してくれませんか|Voisitko auttaa minua?|手伝ってもらえますか。
+E|olisin|～だったら|Jos olisin vapaa, tulisin.|空いていれば来るのですが。
+P|もう一度言っていただけますか。sanoa sen uudelleen|Voisitko sanoa sen uudelleen?
+P|時間があれば、もっと読みますのに。|Jos minulla olisi aikaa, lukisin enemmän.
+P|雨なら家にいます。|Jos sataa, jään kotiin.
+@b1|関係節と名詞の修飾|人物や物を特定し、情報を追加できる|joka/jonka/jossa・関係詞の格|joka は直前の名詞を修飾し、格は関係節内の役割で決まる。kirja, jonka luin（読んだ本）、talo, jossa asun（住む家）。主格は joka、複数主格は jotka。|jossa は場所を表す内格。先行詞の格ではなく関係節内の役割を確認する。
+D|a1-03,a2-01,a2-02,b1-01
+E|joka|～する（関係詞）|Tunnen ihmisen, joka asuu täällä.|ここに住む人を知っています。
+E|jonka|～を（関係詞）|Kirja, jonka luin, oli hyvä.|読んだ本は良かったです。
+E|jossa|～の中で（関係詞）|Talo, jossa asun, on pieni.|住んでいる家は小さいです。
+P|私が昨日読んだ本は良かったです。|Kirja, jonka luin eilen, oli hyvä.
+P|ここに住む人を知っています。|Tunnen ihmisen, joka asuu täällä.
+P|私が住む家は小さいです。|Talo, jossa asun, on pieni.
+@b1|過去の背景と時系列|過去の出来事を前後関係とともに語れる|kun・ennen kuin・pluskvamperfekti|kun は時を示す。olla の過去形＋過去分詞は過去の基準時点より前の出来事（olin lukenut）。ennen kuin は「～する前に」。|過去完了は単に昔のことを指すのではなく、基準時点が過去。kun の中でも通常の語順。
+D|a2-02,a2-03,b1-01
+E|kun|～したとき|Kun tulin kotiin, olin väsynyt.|帰宅したとき疲れていました。
+E|olin lukenut|読んでいた（大過去）|Olin jo lukenut kirjan.|もうその本を読んでいました。
+E|ennen kuin|～する前に|Join vettä ennen kuin lähdin.|出発前に水を飲みました。
+P|家に帰ったとき、私は疲れていました。Kunから。|Kun tulin kotiin, olin väsynyt.
+P|彼はその本をすでに読んでいました。|Hän oli jo lukenut kirjan.
+P|出発する前に水を飲みました。|Join vettä ennen kuin lähdin.
+@b1|同意と対比|理由を添えて反対意見や代替案を出せる|vaikka・mutta・mielestäni|vaikka は譲歩、mutta は対比。mielestäni は「私の考えでは」。意見を述べて理由や条件を添える。|vaikka 節と主節の内容が本当に対立しているかを確認。mielestäni は事実の情報源ではない。
+D|b1-01,b1-02,a2-05
+E|vaikka|～にもかかわらず|Vaikka olen väsynyt, opiskelen.|疲れていますが勉強します。
+E|mielestäni|私の考えでは|Mielestäni tämä on hyvä idea.|これは良い考えだと思います。
+E|mutta|しかし|Se on kallis, mutta hyvä.|高いですが良いです。
+P|忙しいですが勉強します。vaikka|Vaikka olen kiireinen, opiskelen.
+P|こちらのほうが良いと思います。|Mielestäni tämä on parempi.
+P|高いですが役に立ちます。hyödyllinen|Se on kallis, mutta hyödyllinen.
+@b2|過程と制度を説明する|手順を非人称の受動形で説明できる|passiivi現在・過去・否定|フィンランド語の受動は行為者が明示されない人間の行為を表す（Hakemus käsitellään.）。過去 käsiteltiin、否定 ei käsitellä。全体目的語は受動で主格形になることが多い。|英語の受動と同じく主語を立てる構造と考えない。受動＋me は口語で一人称複数としても使われるが、書き言葉の me käsittelemme と区別。
+D|a2-01,a2-02,b1-04
+E|hakemus|申請|Hakemus käsitellään tänään.|申請は今日処理されます。
+E|lähetetään|送られる|Vastaus lähetetään huomenna.|回答は明日送られます。
+E|ei hyväksytä|承認されない|Hakemusta ei hyväksytä.|申請は承認されません。
+P|申請は昨日処理されました。käsitelläの受動過去。|Hakemus käsiteltiin eilen.
+P|回答は明日送られます。|Vastaus lähetetään huomenna.
+P|申請は処理されません。|Hakemusta ei käsitellä.
+@b2|情報源と推測|情報源、推測、評価を区別して説明できる|mukaan・saattaa・näyttää siltä että|報告によると Raportin mukaan ...（属格＋mukaan）。saattaa＋不定詞 は可能性。Näyttää siltä, että ... は観察からの推測。確認済み事実と推測を区別する。|mukaan の前の名詞を属格にする。saattaa は確実性の保証ではない。
+D|b1-01,b1-05,b2-01
+E|raportin mukaan|報告によると|Raportin mukaan hinnat nousivat.|報告によると価格が上昇した。
+E|saattaa|～かもしれない|Se saattaa kestää kauan.|長くかかるかもしれない。
+E|näyttää siltä|～のように見える|Näyttää siltä, että hän tulee.|来るようです。
+P|報告によると価格が上昇しました。|Raportin mukaan hinnat nousivat.
+P|明日雨が降るかもしれません。|Huomenna saattaa sataa.
+P|申請が承認されるようです。|Näyttää siltä, että hakemus hyväksytään.
+@b2|目的と同時性を圧縮する|書き言葉の不定詞・分詞構文を理解し使える|MA不定詞・ESSA構文・VA分詞|menen lukemaan（読みに行く）、olen lukemassa（読んでいるところ）、tulen lukemasta（読んで帰る）ではMA不定詞の格を使う。lukiessani（私が読むとき）はESSA構文。lukeva henkilö（読んでいる人）は能動現在分詞。|lukiessani は所有接尾辞 -ni が動作主を示す。異なる動作主のときは属格で示すなど構造が変わる。曖昧なら kun節を使う。
+D|a1-03,a2-04,b1-03,b1-04
+E|lukemaan|読みに|Menen kirjastoon lukemaan.|図書館へ読みに行きます。
+E|lukiessani|私が読むとき|Teen muistiinpanoja lukiessani.|読んでいるときメモを取ります。
+E|lukeva|読んでいる（分詞）|Kirjaa lukeva henkilö on ystäväni.|本を読んでいる人は私の友人です。
+P|フィンランド語を勉強しに図書館へ行きます。|Menen kirjastoon opiskelemaan suomea.
+P|読んでいるときメモを取ります。ESSA構文。|Teen muistiinpanoja lukiessani.
+P|本を読んでいる人は私の友人です。VA分詞。|Kirjaa lukeva henkilö on ystäväni.
+@b2|正式な依頼と連絡|状況と要望、期限を丁寧な文章で伝えられる|pyytää・koskien・olisin kiitollinen jos|Kirjoitan ... koskien は〜に関して書く表現（自然な代替は Kirjoitan ... asiasta）。Pyydän teitä ... は依頼。Olisin kiitollinen, jos ... で控えめに頼む。|丁寧な te の使用は場面による。依頼の期限は perjantaihin mennessä（木曜なども同じ構造）。文面に連絡の目的を明示。
+D|b1-02,b2-01,b2-02
+E|koskien|～に関して|Kirjoitan hakemustani koskien.|申請に関して連絡します。
+E|pyydän|お願いします|Pyydän teitä tarkistamaan tiedot.|情報をご確認ください。
+E|kiitollinen|感謝して|Olisin kiitollinen, jos vastaisitte pian.|早めにご回答いただければ幸いです。
+P|情報をご確認ください。pyytää teitä を使う。|Pyydän teitä tarkistamaan tiedot.
+P|金曜日までにご回答いただければ幸いです。|Olisin kiitollinen, jos vastaisitte perjantaihin mennessä.
+P|申請について連絡しています。|Kirjoitan hakemustani koskien.|Kirjoitan hakemukseeni liittyen.
+@b2|論拠から結論を導く|対立する論点と条件付き結論を構成できる|toisaalta・siitä huolimatta・edellyttäen että・mitä...sitä|toisaalta ... toisaalta は二つの側面。siitä huolimatta はそれにもかかわらず。edellyttäen että は条件を明示する書き言葉。mitä enemmän ... sitä paremmin ... は程度の相関。|相関を因果と断定しない。edellyttäen että の条件を満たすかどうかを結論で明確にする。
+D|a2-05,b1-02,b1-05,b2-02
+E|toisaalta|一方では|Toisaalta se säästää aikaa, toisaalta se maksaa.|時間を節約する一方で費用がかかる。
+E|siitä huolimatta|それにもかかわらず|Se on vaikeaa. Siitä huolimatta jatkan.|難しい。それでも続ける。
+E|mitä enemmän|～すればするほど|Mitä enemmän luen, sitä paremmin ymmärrän.|読めば読むほど理解が深まる。
+P|一方では安いが、他方では時間がかかる。|Toisaalta se on halpa, toisaalta se vie aikaa.
+P|難しい。それでも続けます。|Se on vaikeaa. Siitä huolimatta jatkan.
+P|練習すればするほど、上手に話します。harjoittelen, puhun|Mitä enemmän harjoittelen, sitä paremmin puhun.

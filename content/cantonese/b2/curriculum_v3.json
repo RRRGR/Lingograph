@@ -1,0 +1,3078 @@
+{
+  "language": "cantonese",
+  "level": "b2",
+  "units": [
+    {
+      "id": "cantonese-b2-v2-unit-01",
+      "language": "cantonese",
+      "level": "b2",
+      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "cantonese-b2-v2-lesson-01",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "01 譲歩と対比",
+          "goal_ja": "利点と欠点を整理し、自分の意見を説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "雖然呢本書好貴，但係好有用。",
+                  "translation_ja": "この本は高いけれども、とても役に立ちます。",
+                  "reading": "seoi1 jin4 ni1 bun2 syu1 hou2 gwai3 daan6 hai6 hou2 jau5 jung6"
+                },
+                {
+                  "id": "example-2",
+                  "text": "我以為會好難，點知反而好易。",
+                  "translation_ja": "難しいと思っていたら、意外にもむしろ簡単でした。",
+                  "reading": "ngo5 ji5 wai4 wui5 hou2 naan4 dim2 zi1 faan2 ji4 hou2 ji6"
+                },
+                {
+                  "id": "example-3",
+                  "text": "我覺得呢個方法幾好。",
+                  "translation_ja": "この方法はかなり良いと思います。",
+                  "reading": "ngo5 gok3 dak1 ni1 go3 fong1 faat3 gei2 hou2"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "雖然 seoi1 jin4 は譲歩を示し、但係 は予想と異なる内容をつなぐ。反而 faan2 ji4 は期待と逆の結果を強調する。我覺得 ngo5 gok3 dak1 は自分の意見を導く。議論では事実と評価を分けて話す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "雖然 と 但係 を併用するのは自然。反而 は単なる「また一方で」ではなく、予想と逆の展開で用いる。書面での正式な語彙と日常会話の語彙の違いに注意。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "雖然",
+            "但係",
+            "反而",
+            "我覺得"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v2-lesson-01-vocab-1",
+              "language": "cantonese",
+              "term": "雖然",
+              "reading": "seoi1 jin4",
+              "meaning_ja": "～だけれども",
+              "example": "雖然呢本書好貴，但係好有用。",
+              "example_translation_ja": "この本は高いけれども、とても役に立ちます。",
+              "level": "b2",
+              "example_reading": "seoi1 jin4 ni1 bun2 syu1 hou2 gwai3 daan6 hai6 hou2 jau5 jung6"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-vocab-2",
+              "language": "cantonese",
+              "term": "反而",
+              "reading": "faan2 ji4",
+              "meaning_ja": "かえって",
+              "example": "我以為會好難，點知反而好易。",
+              "example_translation_ja": "難しいと思っていたら、意外にもむしろ簡単でした。",
+              "level": "b2",
+              "example_reading": "ngo5 ji5 wai4 wui5 hou2 naan4 dim2 zi1 faan2 ji4 hou2 ji6"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-vocab-3",
+              "language": "cantonese",
+              "term": "我覺得",
+              "reading": "ngo5 gok3 dak1",
+              "meaning_ja": "私は～と思う",
+              "example": "我覺得呢個方法幾好。",
+              "example_translation_ja": "この方法はかなり良いと思います。",
+              "level": "b2",
+              "example_reading": "ngo5 gok3 dak1 ni1 go3 fong1 faat3 gei2 hou2"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：程度と結果を伝える】「私は（音が）聞こえません。」聽唔到 を使う。",
+              "expected_answers": [
+                "我聽唔到。"
+              ],
+              "acceptable_answers": [
+                "ngo5 teng1 m4 dou2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "得",
+                "唔切",
+                "唔到",
+                "得/唔得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：経験と今の状態】「私は今コーヒーを飲んでいます。」緊 を使う。",
+              "expected_answers": [
+                "我而家飲緊咖啡。"
+              ],
+              "acceptable_answers": [
+                "ngo5 ji4 gaa1 jam2 gan2 gaa3 fe1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "過",
+                "緊",
+                "咗",
+                "仲"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「この方法は難しいけれど、とても役に立ちます。」雖然 と 但係。",
+              "expected_answers": [
+                "雖然呢個方法好難，但係好有用。"
+              ],
+              "acceptable_answers": [
+                "seoi1 jin4 ni1 go3 fong1 faat3 hou2 naan4 daan6 hai6 hou2 jau5 jung6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "雖然"
+              ],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「この本は少し高いと思います。」我覺得 と 有啲 を使う。",
+              "expected_answers": [
+                "我覺得呢本書有啲貴。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gok3 dak1 ni1 bun2 syu1 jau5 di1 gwai3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我覺得"
+              ],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「簡単だと思っていたら、意外にも難しかった。」我以為 と 點知 を使う。",
+              "expected_answers": [
+                "我以為會好易，點知好難。"
+              ],
+              "acceptable_answers": [
+                "ngo5 ji5 wai4 wui5 hou2 ji6 dim2 zi1 hou2 naan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「高いけれど、とても役立つと思います。」雖然 で始める。",
+              "expected_answers": [
+                "雖然好貴，但係我覺得好有用。"
+              ],
+              "acceptable_answers": [
+                "seoi1 jin4 hou2 gwai3 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "雖然",
+                "我覺得"
+              ],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-recall-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「この本は高いけれども、とても役に立ちます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "雖然呢本書好貴，但係好有用。"
+              ],
+              "acceptable_answers": [
+                "seoi1 jin4 ni1 bun2 syu1 hou2 gwai3 daan6 hai6 hou2 jau5 jung6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-recall-08",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「難しいと思っていたら、意外にもむしろ簡単でした。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我以為會好難，點知反而好易。"
+              ],
+              "acceptable_answers": [
+                "ngo5 ji5 wai4 wui5 hou2 naan4 dim2 zi1 faan2 ji4 hou2 ji6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-recall-09",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「この方法はかなり良いと思います。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我覺得呢個方法幾好。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gok3 dak1 ni1 go3 fong1 faat3 gei2 hou2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 06 學習經驗：学習の経験（総合読解）】第1の文で以前話せなかった言語は？",
+              "expected_answers": [
+                "廣東話。"
+              ],
+              "acceptable_answers": [
+                "gwong2 dung1 waa2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "過",
+                "緊",
+                "咗",
+                "仲",
+                "如果",
+                "就",
+                "不如",
+                "啦",
+                "得",
+                "唔切",
+                "唔到",
+                "得/唔得",
+                "以前/而家",
+                "變得",
+                "越嚟越",
+                "嗰陣",
+                "一邊...一邊",
+                "突然"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 04 変化と把握】今はますます寒くなっています。",
+              "expected_answers": [
+                "而家越嚟越凍。"
+              ],
+              "acceptable_answers": [
+                "ji4 gaa1 jyut6 lai4 jyut6 dung3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "越嚟越"
+              ],
+              "target_grammar": [
+                "以前/而家",
+                "變得",
+                "越嚟越"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 06 予定の変更と交通手段（総合読解）】今日は時間がありません。でも明日は時間があります。",
+              "expected_answers": [
+                "今日唔得閒，但係聽日得閒。"
+              ],
+              "acceptable_answers": [
+                "gam1 jat6 m4 dak1 haan4 daan6 hai6 ting1 jat6 dak1 haan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽日",
+                "會",
+                "可以",
+                "唔可以",
+                "因為",
+                "所以",
+                "但係",
+                "得閒",
+                "比",
+                "啲",
+                "最",
+                "平/貴",
+                "可唔可以",
+                "唔該",
+                "慢啲/多次",
+                "點去",
+                "搭",
+                "行",
+                "轉"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-01-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A1 05 時間と待ち合わせ】今は8時です。",
+              "expected_answers": [
+                "而家八點。"
+              ],
+              "acceptable_answers": [
+                "ji4 gaa1 baat3 dim2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "而家"
+              ],
+              "target_grammar": [
+                "幾點",
+                "點鐘",
+                "時間語"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-01",
+            "prerequisite_lesson_ids": [
+              "cantonese-a2-v2-lesson-02",
+              "cantonese-b1-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "雖然",
+                "display": "雖然",
+                "meaning_ja": "～だけれども",
+                "reading": "seoi1 jin4"
+              },
+              {
+                "key": "反而",
+                "display": "反而",
+                "meaning_ja": "かえって",
+                "reading": "faan2 ji4"
+              },
+              {
+                "key": "我覺得",
+                "display": "我覺得",
+                "meaning_ja": "私は～と思う",
+                "reading": "ngo5 gok3 dak1"
+              },
+              {
+                "key": "個",
+                "display": "個",
+                "meaning_ja": "人などの量詞",
+                "reading": "go3"
+              },
+              {
+                "key": "呢個",
+                "display": "呢個",
+                "meaning_ja": "この",
+                "reading": "ni1 go3"
+              },
+              {
+                "key": "好",
+                "display": "好",
+                "meaning_ja": "とても・良い",
+                "reading": "hou2"
+              },
+              {
+                "key": "難",
+                "display": "難",
+                "meaning_ja": "難しい",
+                "reading": "naan4"
+              },
+              {
+                "key": "覺得",
+                "display": "覺得",
+                "meaning_ja": "思う",
+                "reading": "gok3 dak1"
+              },
+              {
+                "key": "有用",
+                "display": "有用",
+                "meaning_ja": "役立つ",
+                "reading": "jau5 jung6"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v2-lesson-02",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "02 発言と根拠を区別する",
+          "goal_ja": "伝聞・推測・自身の判断を分けて説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "聽講聽日會落雨。",
+                  "translation_ja": "明日は雨が降ると聞きました。",
+                  "reading": "teng1 gong2 ting1 jat6 wui5 lok6 jyu5"
+                },
+                {
+                  "id": "example-2",
+                  "text": "據我所知，佢聽日會返工。",
+                  "translation_ja": "私の知る限り、あの人は明日仕事に行きます。",
+                  "reading": "geoi3 ngo5 so2 zi1 keoi5 ting1 jat6 wui5 faan1 gung1"
+                },
+                {
+                  "id": "example-3",
+                  "text": "呢個方法未必適合你。",
+                  "translation_ja": "この方法があなたに合うとは限りません。",
+                  "reading": "ni1 go3 fong1 faat3 mei6 bit1 sik1 hap6 nei5"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "聽講 teng1 gong2 は聞いた話を導き、據我所知 geoi3 ngo5 so2 zi1 は自分の知る限りと限定する。可能 ho2 nang4 は可能性、未必 mei6 bit1 は必ずしも～ではない。事実が確認できていないときに断定を避ける。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "聽講 は直接確認済みという意味ではない。未必 は強い否定ではなく「そうとは限らない」。可能 と 一定 jat1 ding6（必ず）を使い分ける。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "聽講",
+            "據我所知",
+            "可能",
+            "未必"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v2-lesson-02-vocab-1",
+              "language": "cantonese",
+              "term": "聽講",
+              "reading": "teng1 gong2",
+              "meaning_ja": "～と聞いた",
+              "example": "聽講聽日會落雨。",
+              "example_translation_ja": "明日は雨が降ると聞きました。",
+              "level": "b2",
+              "example_reading": "teng1 gong2 ting1 jat6 wui5 lok6 jyu5"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-vocab-2",
+              "language": "cantonese",
+              "term": "據我所知",
+              "reading": "geoi3 ngo5 so2 zi1",
+              "meaning_ja": "私の知る限り",
+              "example": "據我所知，佢聽日會返工。",
+              "example_translation_ja": "私の知る限り、あの人は明日仕事に行きます。",
+              "level": "b2",
+              "example_reading": "geoi3 ngo5 so2 zi1 keoi5 ting1 jat6 wui5 faan1 gung1"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-vocab-3",
+              "language": "cantonese",
+              "term": "未必",
+              "reading": "mei6 bit1",
+              "meaning_ja": "必ずしも～とは限らない",
+              "example": "呢個方法未必適合你。",
+              "example_translation_ja": "この方法があなたに合うとは限りません。",
+              "level": "b2",
+              "example_reading": "ni1 go3 fong1 faat3 mei6 bit1 sik1 hap6 nei5"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：譲歩と対比】「この方法は難しいけれど、とても役に立ちます。」雖然 と 但係。",
+              "expected_answers": [
+                "雖然呢個方法好難，但係好有用。"
+              ],
+              "acceptable_answers": [
+                "seoi1 jin4 ni1 go3 fong1 faat3 hou2 naan4 daan6 hai6 hou2 jau5 jung6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：条件と提案】「今日はお茶を飲もうよ。」不如 で。",
+              "expected_answers": [
+                "不如今日飲茶啦。"
+              ],
+              "acceptable_answers": [
+                "bat1 jyu4 gam1 jat6 jam2 caa4 laa1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "如果",
+                "就",
+                "不如",
+                "啦"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「明日は寒くなると聞きました。」凍 dung3 を使う。",
+              "expected_answers": [
+                "聽講聽日會凍。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 ting1 jat6 wui5 dung3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "聽講"
+              ],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あの人は今日は来るとは限りません。」未必 を使う。",
+              "expected_answers": [
+                "佢今日未必會嚟。"
+              ],
+              "acceptable_answers": [
+                "keoi5 gam1 jat6 mei6 bit1 wui5 lai4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "未必"
+              ],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「私の知る限り、あの人は明日香港へ行きます。」",
+              "expected_answers": [
+                "據我所知，佢聽日會去香港。"
+              ],
+              "acceptable_answers": [
+                "geoi3 ngo5 so2 zi1 keoi5 ting1 jat6 wui5 heoi3 hoeng1 gong2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "據我所知"
+              ],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「明日は雨が降ると聞きました。でも必ず降るとは限りません。」",
+              "expected_answers": [
+                "聽講聽日會落雨，但係未必會落。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 ting1 jat6 wui5 lok6 jyu5 daan6 hai6 mei6 bit1 wui5 lok6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "聽講",
+                "未必"
+              ],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-recall-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「明日は雨が降ると聞きました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "聽講聽日會落雨。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 ting1 jat6 wui5 lok6 jyu5"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-recall-08",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「私の知る限り、あの人は明日仕事に行きます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "據我所知，佢聽日會返工。"
+              ],
+              "acceptable_answers": [
+                "geoi3 ngo5 so2 zi1 keoi5 ting1 jat6 wui5 faan1 gung1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-recall-09",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「この方法があなたに合うとは限りません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "呢個方法未必適合你。"
+              ],
+              "acceptable_answers": [
+                "ni1 go3 fong1 faat3 mei6 bit1 sik1 hap6 nei5"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 05 出来事の背景を語る】コーヒーを飲みながら本を読みます。",
+              "expected_answers": [
+                "我一邊飲咖啡，一邊睇書。"
+              ],
+              "acceptable_answers": [
+                "ngo5 jat1 bin1 jam2 gaa3 fe1 jat1 bin1 tai2 syu1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一邊"
+              ],
+              "target_grammar": [
+                "嗰陣",
+                "一邊...一邊",
+                "突然"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 01 経験と今の状態】「あなたは日本に行ったことがありますか。」過 と 未 を使う。",
+              "expected_answers": [
+                "你去過日本未呀？"
+              ],
+              "acceptable_answers": [
+                "nei5 heoi3 gwo3 jat6 bun2 mei6 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "去過"
+              ],
+              "target_grammar": [
+                "過",
+                "緊",
+                "咗",
+                "仲"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-02-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A1 06 家族と学校（総合読解）】第1の文の母はどこにいますか。",
+              "expected_answers": [
+                "喺屋企。"
+              ],
+              "acceptable_answers": [
+                "hai2 uk1 kei2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "主語＋動詞＋目的語",
+                "唔",
+                "時間語",
+                "喺",
+                "去",
+                "邊度",
+                "有/冇",
+                "咗",
+                "未",
+                "尋日",
+                "未呀",
+                "嘅",
+                "人の量詞個",
+                "幾點",
+                "點鐘"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-02",
+            "prerequisite_lesson_ids": [
+              "cantonese-a2-v2-lesson-01",
+              "cantonese-b1-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "聽講",
+                "display": "聽講",
+                "meaning_ja": "～と聞いた",
+                "reading": "teng1 gong2"
+              },
+              {
+                "key": "據我所知",
+                "display": "據我所知",
+                "meaning_ja": "私の知る限り",
+                "reading": "geoi3 ngo5 so2 zi1"
+              },
+              {
+                "key": "未必",
+                "display": "未必",
+                "meaning_ja": "必ずしも～とは限らない",
+                "reading": "mei6 bit1"
+              },
+              {
+                "key": "落",
+                "display": "落",
+                "meaning_ja": "降る",
+                "reading": "lok6"
+              },
+              {
+                "key": "方法",
+                "display": "方法",
+                "meaning_ja": "方法",
+                "reading": "fong1 faat3"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v2-lesson-03",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "03 丁寧な異議と交渉",
+          "goal_ja": "相手の意見を認めつつ、自分の提案を根拠付きで述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "其實我唔係唔想去，而係冇時間。",
+                  "translation_ja": "実は行きたくないのではなく、時間がないのです。",
+                  "reading": "kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3"
+                },
+                {
+                  "id": "example-2",
+                  "text": "與其自己去，不如一齊去。",
+                  "translation_ja": "一人で行くより、一緒に行こう。",
+                  "reading": "jyu5 kei4 zi6 gei2 heoi3 bat1 jyu4 jat1 cai4 heoi3"
+                },
+                {
+                  "id": "example-3",
+                  "text": "我明白你嘅意思，但係我有另一個諗法。",
+                  "translation_ja": "おっしゃることは分かりますが、私は別の考えがあります。",
+                  "reading": "ngo5 ming4 baak6 nei5 ge3 ji3 si1 daan6 hai6 ngo5 jau5 ling6 jat1 go3 nam2 faat3"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "其實 kei4 sat6 は実情を説明するが、相手への訂正にも聞こえる。唔係 A，而係 B は誤解を明確に修正する。與其 A，不如 B はAよりBを選ぶ提案。日常会話では理由を述べ、語気を柔らかくすると交渉しやすい。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "唔係...而係 は直接的な訂正なので、相手の面子に配慮する。與其...不如 は比較的整った表現で、くだけた会話なら 不如 だけでも自然な場合がある。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "其實",
+            "唔係...而係",
+            "與其...不如",
+            "語用論"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v2-lesson-03-vocab-1",
+              "language": "cantonese",
+              "term": "其實",
+              "reading": "kei4 sat6",
+              "meaning_ja": "実は",
+              "example": "其實我唔係唔想去，而係冇時間。",
+              "example_translation_ja": "実は行きたくないのではなく、時間がないのです。",
+              "level": "b2",
+              "example_reading": "kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-vocab-2",
+              "language": "cantonese",
+              "term": "與其",
+              "reading": "jyu5 kei4",
+              "meaning_ja": "～するよりは",
+              "example": "與其自己去，不如一齊去。",
+              "example_translation_ja": "一人で行くより、一緒に行こう。",
+              "level": "b2",
+              "example_reading": "jyu5 kei4 zi6 gei2 heoi3 bat1 jyu4 jat1 cai4 heoi3"
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-vocab-3",
+              "language": "cantonese",
+              "term": "明白",
+              "reading": "ming4 baak6",
+              "meaning_ja": "理解する",
+              "example": "我明白你嘅意思，但係我有另一個諗法。",
+              "example_translation_ja": "おっしゃることは分かりますが、私は別の考えがあります。",
+              "level": "b2",
+              "example_reading": "ngo5 ming4 baak6 nei5 ge3 ji3 si1 daan6 hai6 ngo5 jau5 ling6 jat1 go3 nam2 faat3"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：発言と根拠を区別する】「明日は寒くなると聞きました。」凍 dung3 を使う。",
+              "expected_answers": [
+                "聽講聽日會凍。"
+              ],
+              "acceptable_answers": [
+                "teng1 gong2 ting1 jat6 wui5 dung3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【復習：程度と結果を伝える】「今日は食事をする時間がありません。」食唔切 を使う。",
+              "expected_answers": [
+                "我今日食唔切飯。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gam1 jat6 sik6 m4 cit3 faan6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "得",
+                "唔切",
+                "唔到",
+                "得/唔得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「行きたくないのではなく、時間がないのです。」唔係...而係 を使う。",
+              "expected_answers": [
+                "唔係唔想去，而係冇時間。"
+              ],
+              "acceptable_answers": [
+                "m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「今日行くより、明日行こう。」與其...不如。",
+              "expected_answers": [
+                "與其今日去，不如聽日去。"
+              ],
+              "acceptable_answers": [
+                "jyu5 kei4 gam1 jat6 heoi3 bat1 jyu4 ting1 jat6 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "與其"
+              ],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「あなたの考えは分かりますが、今日は行けません。」",
+              "expected_answers": [
+                "我明白你嘅諗法，但係今日唔可以去。"
+              ],
+              "acceptable_answers": [
+                "ngo5 ming4 baak6 nei5 ge3 nam2 faat3 daan6 hai6 gam1 jat6 m4 ho2 ji5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "明白"
+              ],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "「実は行きたくないのではなく、今日は時間がないのです。明日行こう。」",
+              "expected_answers": [
+                "其實我唔係唔想去，而係今日冇時間。不如聽日去啦。"
+              ],
+              "acceptable_answers": [
+                "kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 gam1 jat6 mou5 si4 gaan3 bat1 jyu4 ting1 jat6 heoi3 laa1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "其實"
+              ],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-recall-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「実は行きたくないのではなく、時間がないのです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "其實我唔係唔想去，而係冇時間。"
+              ],
+              "acceptable_answers": [
+                "kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-recall-08",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「一人で行くより、一緒に行こう。」を学習言語で書いてください。",
+              "expected_answers": [
+                "與其自己去，不如一齊去。"
+              ],
+              "acceptable_answers": [
+                "jyu5 kei4 zi6 gei2 heoi3 bat1 jyu4 jat1 cai4 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-recall-09",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「おっしゃることは分かりますが、私は別の考えがあります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我明白你嘅意思，但係我有另一個諗法。"
+              ],
+              "acceptable_answers": [
+                "ngo5 ming4 baak6 nei5 ge3 ji3 si1 daan6 hai6 ngo5 jau5 ling6 jat1 go3 nam2 faat3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 06 學習經驗：学習の経験（総合読解）】第2の文で行ったことがある場所は？",
+              "expected_answers": [
+                "香港。"
+              ],
+              "acceptable_answers": [
+                "hoeng1 gong2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "過",
+                "緊",
+                "咗",
+                "仲",
+                "如果",
+                "就",
+                "不如",
+                "啦",
+                "得",
+                "唔切",
+                "唔到",
+                "得/唔得",
+                "以前/而家",
+                "變得",
+                "越嚟越",
+                "嗰陣",
+                "一邊...一邊",
+                "突然"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】「一緒に学校へ行こう。」我哋 から始める。",
+              "expected_answers": [
+                "我哋一齊去學校啦。"
+              ],
+              "acceptable_answers": [
+                "ngo5 dei6 jat1 cai4 heoi3 hok6 haau6 laa1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一齊"
+              ],
+              "target_grammar": [
+                "如果",
+                "就",
+                "不如",
+                "啦"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v2-lesson-03-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 01 予定と可能性】「私は今日は行けません。明日なら行けます。」2文で。",
+              "expected_answers": [
+                "我今日唔可以去。聽日可以去。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gam1 jat6 m4 ho2 ji5 heoi3 ting1 jat6 ho2 ji5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "聽日",
+                "可以"
+              ],
+              "target_grammar": [
+                "聽日",
+                "會",
+                "可以",
+                "唔可以"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-03",
+            "prerequisite_lesson_ids": [
+              "cantonese-b2-v2-lesson-01",
+              "cantonese-b1-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "其實",
+                "display": "其實",
+                "meaning_ja": "実は",
+                "reading": "kei4 sat6"
+              },
+              {
+                "key": "與其",
+                "display": "與其",
+                "meaning_ja": "～するよりは",
+                "reading": "jyu5 kei4"
+              },
+              {
+                "key": "明白",
+                "display": "明白",
+                "meaning_ja": "理解する",
+                "reading": "ming4 baak6"
+              },
+              {
+                "key": "唔係",
+                "display": "唔係",
+                "meaning_ja": "～ではない",
+                "reading": "m4 hai6"
+              },
+              {
+                "key": "唔想",
+                "display": "唔想",
+                "meaning_ja": "したくない",
+                "reading": "m4 soeng2"
+              },
+              {
+                "key": "而係",
+                "display": "而係",
+                "meaning_ja": "むしろ～である",
+                "reading": "ji4 hai6"
+              },
+              {
+                "key": "時間",
+                "display": "時間",
+                "meaning_ja": "時間",
+                "reading": "si4 gaan3"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v3-lesson-04",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "04 数量と傾向を述べる",
+          "goal_ja": "調査結果の増減を慎重に説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "大約有十個人。",
+                  "translation_ja": "およそ10人います。",
+                  "reading": "daai6 joek3 jau5 sap6 go3 jan4"
+                },
+                {
+                  "id": "example-02",
+                  "text": "人數增加咗。",
+                  "translation_ja": "人数が増えました。",
+                  "reading": "jan4 sou3 zang1 gaa1 zo2"
+                },
+                {
+                  "id": "example-03",
+                  "text": "比起以前，而家方便啲。",
+                  "translation_ja": "以前より今は便利です。",
+                  "reading": "bei2 hei2 ji5 cin4 ji4 gaa1 fong1 bin6 di1"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "大約 daai6 joek3 は概数。增加 zang1 gaa1、減少 gaam2 siu2 は増減。比起 bei2 hei2 で比較基準を明示する。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "大約と準確な値を混同しない。増加咗は増えた量、增加到は到達した量を示し得る。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "大約",
+            "增加/減少",
+            "比起"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v3-lesson-04-vocab-01",
+              "language": "cantonese",
+              "term": "大約",
+              "reading": "daai6 joek3",
+              "meaning_ja": "およそ",
+              "example": "大約有十個人。",
+              "example_translation_ja": "およそ10人います。",
+              "level": "b2",
+              "example_reading": "daai6 joek3 jau5 sap6 go3 jan4"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-vocab-02",
+              "language": "cantonese",
+              "term": "增加",
+              "reading": "zang1 gaa1",
+              "meaning_ja": "増える",
+              "example": "人數增加咗。",
+              "example_translation_ja": "人数が増えました。",
+              "level": "b2",
+              "example_reading": "jan4 sou3 zang1 gaa1 zo2"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-vocab-03",
+              "language": "cantonese",
+              "term": "比起",
+              "reading": "bei2 hei2",
+              "meaning_ja": "～に比べて",
+              "example": "比起以前，而家方便啲。",
+              "example_translation_ja": "以前より今は便利です。",
+              "level": "b2",
+              "example_reading": "bei2 hei2 ji5 cin4 ji4 gaa1 fong1 bin6 di1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "およそ20人います。",
+              "expected_answers": [
+                "大約有二十個人。"
+              ],
+              "acceptable_answers": [
+                "daai6 joek3 jau5 ji6 sap6 go3 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "大約"
+              ],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "人数が減りました。",
+              "expected_answers": [
+                "人數減少咗。"
+              ],
+              "acceptable_answers": [
+                "jan4 sou3 gaam2 siu2 zo2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "以前より今は忙しいです。",
+              "expected_answers": [
+                "比起以前，而家忙啲。"
+              ],
+              "acceptable_answers": [
+                "bei2 hei2 ji5 cin4 ji4 gaa1 mong4 di1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "比起"
+              ],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「およそ10人います。」を学習言語で書いてください。",
+              "expected_answers": [
+                "大約有十個人。"
+              ],
+              "acceptable_answers": [
+                "daai6 joek3 jau5 sap6 go3 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「人数が増えました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "人數增加咗。"
+              ],
+              "acceptable_answers": [
+                "jan4 sou3 zang1 gaa1 zo2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「以前より今は便利です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "比起以前，而家方便啲。"
+              ],
+              "acceptable_answers": [
+                "bei2 hei2 ji5 cin4 ji4 gaa1 fong1 bin6 di1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 03 丁寧な異議と交渉】「行きたくないのではなく、時間がないのです。」唔係...而係 を使う。",
+              "expected_answers": [
+                "唔係唔想去，而係冇時間。"
+              ],
+              "acceptable_answers": [
+                "m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 01 譲歩と対比】「この本は少し高いと思います。」我覺得 と 有啲 を使う。",
+              "expected_answers": [
+                "我覺得呢本書有啲貴。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gok3 dak1 ni1 bun2 syu1 jau5 di1 gwai3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我覺得"
+              ],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 03 程度と結果を伝える】「あの人は日本語をとても上手に話します。」日文 jat6 man4 を使う。",
+              "expected_answers": [
+                "佢日文講得好好。"
+              ],
+              "acceptable_answers": [
+                "keoi5 jat6 man4 gong2 dak1 hou2 hou2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "講得好"
+              ],
+              "target_grammar": [
+                "得",
+                "唔切",
+                "唔到",
+                "得/唔得"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-04-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 02 理由と代替案】「私は今日は仕事がある。明日は時間がある。」2文で。",
+              "expected_answers": [
+                "我今日要返工。我聽日得閒。"
+              ],
+              "acceptable_answers": [
+                "ngo5 gam1 jat6 jiu3 faan1 gung1 ngo5 ting1 jat6 dak1 haan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "得閒"
+              ],
+              "target_grammar": [
+                "因為",
+                "所以",
+                "但係",
+                "得閒"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-04",
+            "prerequisite_lesson_ids": [
+              "cantonese-a2-v2-lesson-03",
+              "cantonese-b1-v3-lesson-04",
+              "cantonese-b2-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "大約",
+                "display": "大約",
+                "meaning_ja": "およそ",
+                "reading": "daai6 joek3"
+              },
+              {
+                "key": "增加",
+                "display": "增加",
+                "meaning_ja": "増える",
+                "reading": "zang1 gaa1"
+              },
+              {
+                "key": "比起",
+                "display": "比起",
+                "meaning_ja": "～に比べて",
+                "reading": "bei2 hei2"
+              },
+              {
+                "key": "人數",
+                "display": "人數",
+                "meaning_ja": "人数",
+                "reading": "jan4 sou3"
+              },
+              {
+                "key": "人",
+                "display": "人",
+                "meaning_ja": "人",
+                "reading": "jan4"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v3-lesson-05",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "05 条件付きで合意する",
+          "goal_ja": "留保付きの賛成と条件を説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "只要你得閒，我哋就一齊去。",
+                  "translation_ja": "時間さえあれば一緒に行こう。",
+                  "reading": "zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3"
+                },
+                {
+                  "id": "example-02",
+                  "text": "除非落雨，否則我會去。",
+                  "translation_ja": "雨が降らない限り行きます。",
+                  "reading": "ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3"
+                },
+                {
+                  "id": "example-03",
+                  "text": "我有一個條件。",
+                  "translation_ja": "一つ条件があります。",
+                  "reading": "ngo5 jau5 jat1 go3 tiu4 gin6"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "只要...就 は十分条件、除非は例外条件を表す。條件 tiu4 gin6（条件）を明示して提案に留保を付ける。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "只要と只有を混同しない。未必で不確実性を示すときは理由を添える。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "只要...就",
+            "除非",
+            "前提",
+            "未必"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-b2-v3-lesson-05-vocab-01",
+              "language": "cantonese",
+              "term": "只要",
+              "reading": "zi2 jiu3",
+              "meaning_ja": "～さえすれば",
+              "example": "只要你得閒，我哋就一齊去。",
+              "example_translation_ja": "時間さえあれば一緒に行こう。",
+              "level": "b2",
+              "example_reading": "zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-vocab-02",
+              "language": "cantonese",
+              "term": "除非",
+              "reading": "ceoi4 fei1",
+              "meaning_ja": "～でない限り",
+              "example": "除非落雨，否則我會去。",
+              "example_translation_ja": "雨が降らない限り行きます。",
+              "level": "b2",
+              "example_reading": "ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3"
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-vocab-03",
+              "language": "cantonese",
+              "term": "條件",
+              "reading": "tiu4 gin6",
+              "meaning_ja": "条件",
+              "example": "我有一個條件。",
+              "example_translation_ja": "一つ条件があります。",
+              "level": "b2",
+              "example_reading": "ngo5 jau5 jat1 go3 tiu4 gin6"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "時間さえあれば私は行きます。",
+              "expected_answers": [
+                "只要得閒，我就會去。"
+              ],
+              "acceptable_answers": [
+                "zi2 jiu3 dak1 haan4 ngo5 zau6 wui5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "只要"
+              ],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "忙しくない限り、行きます。（除非忙）",
+              "expected_answers": [
+                "除非忙，否則我會去。"
+              ],
+              "acceptable_answers": [
+                "ceoi4 fei1 mong4 fau2 zak1 ngo5 wui5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "除非"
+              ],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "私は一つ条件があります。明日は時間があるとは限りません。",
+              "expected_answers": [
+                "我有一個條件。我聽日未必得閒。"
+              ],
+              "acceptable_answers": [
+                "ngo5 jau5 jat1 go3 tiu4 gin6 ngo5 ting1 jat6 mei6 bit1 dak1 haan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "條件"
+              ],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「時間さえあれば一緒に行こう。」を学習言語で書いてください。",
+              "expected_answers": [
+                "只要你得閒，我哋就一齊去。"
+              ],
+              "acceptable_answers": [
+                "zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「雨が降らない限り行きます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "除非落雨，否則我會去。"
+              ],
+              "acceptable_answers": [
+                "ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「一つ条件があります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我有一個條件。"
+              ],
+              "acceptable_answers": [
+                "ngo5 jau5 jat1 go3 tiu4 gin6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 04 数量と傾向を述べる】およそ20人います。",
+              "expected_answers": [
+                "大約有二十個人。"
+              ],
+              "acceptable_answers": [
+                "daai6 joek3 jau5 ji6 sap6 go3 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "大約"
+              ],
+              "target_grammar": [
+                "大約",
+                "增加/減少",
+                "比起"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 02 発言と根拠を区別する】「あの人は今日は来るとは限りません。」未必 を使う。",
+              "expected_answers": [
+                "佢今日未必會嚟。"
+              ],
+              "acceptable_answers": [
+                "keoi5 gam1 jat6 mei6 bit1 wui5 lai4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "未必"
+              ],
+              "target_grammar": [
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 04 変化と把握】以前は話せなかったが、今は話せる。（広東語）",
+              "expected_answers": [
+                "以前唔識講廣東話，而家識講。"
+              ],
+              "acceptable_answers": [
+                "ji5 cin4 m4 sik1 gong2 gwong2 dung1 waa2 ji4 gaa1 sik1 gong2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "以前",
+                "識"
+              ],
+              "target_grammar": [
+                "以前/而家",
+                "變得",
+                "越嚟越"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-05-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 03 比較して選ぶ】「このお茶が一番安いです。この一杯をお願いします。」",
+              "expected_answers": [
+                "呢杯茶最平。要呢杯，唔該。"
+              ],
+              "acceptable_answers": [
+                "ni1 bui1 caa4 zeoi3 peng4 jiu3 ni1 bui1 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "平",
+                "最"
+              ],
+              "target_grammar": [
+                "比",
+                "啲",
+                "最",
+                "平/貴"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-05",
+            "prerequisite_lesson_ids": [
+              "cantonese-b1-v2-lesson-02",
+              "cantonese-b2-v2-lesson-01",
+              "cantonese-b2-v2-lesson-02",
+              "cantonese-b2-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "只要",
+                "display": "只要",
+                "meaning_ja": "～さえすれば",
+                "reading": "zi2 jiu3"
+              },
+              {
+                "key": "除非",
+                "display": "除非",
+                "meaning_ja": "～でない限り",
+                "reading": "ceoi4 fei1"
+              },
+              {
+                "key": "條件",
+                "display": "條件",
+                "meaning_ja": "条件",
+                "reading": "tiu4 gin6"
+              },
+              {
+                "key": "否則",
+                "display": "否則",
+                "meaning_ja": "さもなければ",
+                "reading": "fau2 zak1"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-b2-v3-lesson-06",
+          "language": "cantonese",
+          "level": "b2",
+          "unit_id": "cantonese-b2-v2-unit-01",
+          "title_ja": "06 意見と情報源（総合読解）",
+          "goal_ja": "伝聞と自分の判断、条件を読み分けられる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "第1の文でおよそ何人いると述べていますか。",
+              "expected_answers": [
+                "大約有二十個人。"
+              ],
+              "acceptable_answers": [
+                "daai6 joek3 jau5 ji6 sap6 go3 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得",
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必",
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論",
+                "大約",
+                "增加/減少",
+                "比起",
+                "只要...就",
+                "除非",
+                "前提"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "第2の文で今日行けない理由は？",
+              "expected_answers": [
+                "冇時間。"
+              ],
+              "acceptable_answers": [
+                "mou5 si4 gaan3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得",
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必",
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論",
+                "大約",
+                "增加/減少",
+                "比起",
+                "只要...就",
+                "除非",
+                "前提"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "難しいですが役に立つと思います。雖然 と 但係。",
+              "expected_answers": [
+                "雖然好難，但係我覺得好有用。"
+              ],
+              "acceptable_answers": [
+                "seoi1 jin4 hou2 naan4 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "雖然",
+                "但係",
+                "反而",
+                "我覺得",
+                "聽講",
+                "據我所知",
+                "可能",
+                "未必",
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論",
+                "大約",
+                "增加/減少",
+                "比起",
+                "只要...就",
+                "除非",
+                "前提"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 05 条件付きで合意する】時間さえあれば私は行きます。",
+              "expected_answers": [
+                "只要得閒，我就會去。"
+              ],
+              "acceptable_answers": [
+                "zi2 jiu3 dak1 haan4 ngo5 zau6 wui5 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "只要"
+              ],
+              "target_grammar": [
+                "只要...就",
+                "除非",
+                "前提",
+                "未必"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 03 丁寧な異議と交渉】「今日行くより、明日行こう。」與其...不如。",
+              "expected_answers": [
+                "與其今日去，不如聽日去。"
+              ],
+              "acceptable_answers": [
+                "jyu5 kei4 gam1 jat6 heoi3 bat1 jyu4 ting1 jat6 heoi3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "與其"
+              ],
+              "target_grammar": [
+                "其實",
+                "唔係...而係",
+                "與其...不如",
+                "語用論"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 05 出来事の背景を語る】その時私は歩いていました。突然雨が降りました。",
+              "expected_answers": [
+                "嗰陣我行緊路。突然落雨。"
+              ],
+              "acceptable_answers": [
+                "go2 zan6 ngo5 haang4 gan2 lou6 dat6 jin4 lok6 jyu5"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "嗰陣",
+                "突然"
+              ],
+              "target_grammar": [
+                "嗰陣",
+                "一邊...一邊",
+                "突然"
+              ]
+            },
+            {
+              "id": "cantonese-b2-v3-lesson-06-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 04 依頼と聞き返し】もう一度言っていただけますか。可唔可以を使う。",
+              "expected_answers": [
+                "可唔可以講多次呀？"
+              ],
+              "acceptable_answers": [
+                "ho2 m4 ho2 ji5 gong2 do1 ci3 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "講多次"
+              ],
+              "target_grammar": [
+                "可唔可以",
+                "唔該",
+                "慢啲/多次"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-06",
+            "prerequisite_lesson_ids": [
+              "cantonese-b2-v2-lesson-01",
+              "cantonese-b2-v2-lesson-02",
+              "cantonese-b2-v2-lesson-03",
+              "cantonese-b2-v3-lesson-04",
+              "cantonese-b2-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "聽講聽日會落雨，但係未必會落。據我所知，人數增加咗，大約有二十個人。雖然呢個方法好難，但係我覺得好有用。",
+                "translation_ja": "明日は雨が降ると聞きましたが必ず降るとは限りません。私の知る限り人数は増え、およそ20人います。この方法は難しいですがとても役立つと思います。",
+                "reading": "teng1 gong2 ting1 jat6 wui5 lok6 jyu5 daan6 hai6 mei6 bit1 wui5 lok6 geoi3 ngo5 so2 zi1 jan4 sou3 zang1 gaa1 zo2 daai6 joek3 jau5 ji6 sap6 go3 jan4 seoi1 jin4 ni1 go3 fong1 faat3 hou2 naan4 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6",
+                "tokens": [
+                  "聽講",
+                  "聽日",
+                  "會",
+                  "落雨",
+                  "但係",
+                  "未必",
+                  "會",
+                  "落",
+                  "據我所知",
+                  "人數",
+                  "增加",
+                  "咗",
+                  "大約",
+                  "有",
+                  "二十",
+                  "個",
+                  "人",
+                  "雖然",
+                  "呢個",
+                  "方法",
+                  "好",
+                  "難",
+                  "但係",
+                  "我",
+                  "覺得",
+                  "好",
+                  "有用"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "聽講",
+                    "display": "聽講",
+                    "meaning_ja": "～と聞く",
+                    "reading": "teng1 gong2"
+                  },
+                  {
+                    "key": "聽日",
+                    "display": "聽日",
+                    "meaning_ja": "明日",
+                    "reading": "ting1 jat6"
+                  },
+                  {
+                    "key": "會",
+                    "display": "會",
+                    "meaning_ja": "～するだろう",
+                    "reading": "wui5"
+                  },
+                  {
+                    "key": "落雨",
+                    "display": "落雨",
+                    "meaning_ja": "雨が降る",
+                    "reading": "lok6 jyu5"
+                  },
+                  {
+                    "key": "但係",
+                    "display": "但係",
+                    "meaning_ja": "しかし",
+                    "reading": "daan6 hai6"
+                  },
+                  {
+                    "key": "未必",
+                    "display": "未必",
+                    "meaning_ja": "必ずしも～ない",
+                    "reading": "mei6 bit1"
+                  },
+                  {
+                    "key": "落",
+                    "display": "落",
+                    "meaning_ja": "降る",
+                    "reading": "lok6"
+                  },
+                  {
+                    "key": "據我所知",
+                    "display": "據我所知",
+                    "meaning_ja": "私の知る限り",
+                    "reading": "geoi3 ngo5 so2 zi1"
+                  },
+                  {
+                    "key": "人數",
+                    "display": "人數",
+                    "meaning_ja": "人数",
+                    "reading": "jan4 sou3"
+                  },
+                  {
+                    "key": "增加",
+                    "display": "增加",
+                    "meaning_ja": "増える",
+                    "reading": "zang1 gaa1"
+                  },
+                  {
+                    "key": "咗",
+                    "display": "咗",
+                    "meaning_ja": "完了",
+                    "reading": "zo2"
+                  },
+                  {
+                    "key": "大約",
+                    "display": "大約",
+                    "meaning_ja": "およそ",
+                    "reading": "daai6 joek3"
+                  },
+                  {
+                    "key": "有",
+                    "display": "有",
+                    "meaning_ja": "ある",
+                    "reading": "jau5"
+                  },
+                  {
+                    "key": "二十",
+                    "display": "二十",
+                    "meaning_ja": "20",
+                    "reading": "ji6 sap6"
+                  },
+                  {
+                    "key": "個",
+                    "display": "個",
+                    "meaning_ja": "人などの量詞",
+                    "reading": "go3"
+                  },
+                  {
+                    "key": "人",
+                    "display": "人",
+                    "meaning_ja": "人",
+                    "reading": "jan4"
+                  },
+                  {
+                    "key": "雖然",
+                    "display": "雖然",
+                    "meaning_ja": "～だけれども",
+                    "reading": "seoi1 jin4"
+                  },
+                  {
+                    "key": "呢個",
+                    "display": "呢個",
+                    "meaning_ja": "この",
+                    "reading": "ni1 go3"
+                  },
+                  {
+                    "key": "方法",
+                    "display": "方法",
+                    "meaning_ja": "方法",
+                    "reading": "fong1 faat3"
+                  },
+                  {
+                    "key": "好",
+                    "display": "好",
+                    "meaning_ja": "とても・良い",
+                    "reading": "hou2"
+                  },
+                  {
+                    "key": "難",
+                    "display": "難",
+                    "meaning_ja": "難しい",
+                    "reading": "naan4"
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "覺得",
+                    "display": "覺得",
+                    "meaning_ja": "思う",
+                    "reading": "gok3 dak1"
+                  },
+                  {
+                    "key": "有用",
+                    "display": "有用",
+                    "meaning_ja": "役立つ",
+                    "reading": "jau5 jung6"
+                  }
+                ],
+                "planned_known_tokens": 27,
+                "before_prep_known_tokens": 16
+              },
+              {
+                "id": "reading-02",
+                "text": "其實我唔係唔想去，而係冇時間。與其今日去，不如聽日去。只要你得閒，我哋就一齊去。除非落雨，否則我會去。",
+                "translation_ja": "実は行きたくないのではなく時間がないのです。今日行くより明日行こう。あなたに時間があれば一緒に行こう。雨が降らなければ行きます。",
+                "reading": "kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3 jyu5 kei4 gam1 jat6 heoi3 bat1 jyu4 ting1 jat6 heoi3 zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3 ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3",
+                "tokens": [
+                  "其實",
+                  "我",
+                  "唔係",
+                  "唔想",
+                  "去",
+                  "而係",
+                  "冇",
+                  "時間",
+                  "與其",
+                  "今日",
+                  "去",
+                  "不如",
+                  "聽日",
+                  "去",
+                  "只要",
+                  "你",
+                  "得閒",
+                  "我哋",
+                  "就",
+                  "一齊",
+                  "去",
+                  "除非",
+                  "落雨",
+                  "否則",
+                  "我",
+                  "會",
+                  "去"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "其實",
+                    "display": "其實",
+                    "meaning_ja": "実は",
+                    "reading": "kei4 sat6"
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "唔係",
+                    "display": "唔係",
+                    "meaning_ja": "～ではない",
+                    "reading": "m4 hai6"
+                  },
+                  {
+                    "key": "唔想",
+                    "display": "唔想",
+                    "meaning_ja": "したくない",
+                    "reading": "m4 soeng2"
+                  },
+                  {
+                    "key": "去",
+                    "display": "去",
+                    "meaning_ja": "行く",
+                    "reading": "heoi3"
+                  },
+                  {
+                    "key": "而係",
+                    "display": "而係",
+                    "meaning_ja": "むしろ～である",
+                    "reading": "ji4 hai6"
+                  },
+                  {
+                    "key": "冇",
+                    "display": "冇",
+                    "meaning_ja": "ない",
+                    "reading": "mou5"
+                  },
+                  {
+                    "key": "時間",
+                    "display": "時間",
+                    "meaning_ja": "時間",
+                    "reading": "si4 gaan3"
+                  },
+                  {
+                    "key": "與其",
+                    "display": "與其",
+                    "meaning_ja": "～するより",
+                    "reading": "jyu5 kei4"
+                  },
+                  {
+                    "key": "今日",
+                    "display": "今日",
+                    "meaning_ja": "今日",
+                    "reading": "gam1 jat6"
+                  },
+                  {
+                    "key": "不如",
+                    "display": "不如",
+                    "meaning_ja": "～しよう",
+                    "reading": "bat1 jyu4"
+                  },
+                  {
+                    "key": "聽日",
+                    "display": "聽日",
+                    "meaning_ja": "明日",
+                    "reading": "ting1 jat6"
+                  },
+                  {
+                    "key": "只要",
+                    "display": "只要",
+                    "meaning_ja": "～さえすれば",
+                    "reading": "zi2 jiu3"
+                  },
+                  {
+                    "key": "你",
+                    "display": "你",
+                    "meaning_ja": "あなた",
+                    "reading": "nei5"
+                  },
+                  {
+                    "key": "得閒",
+                    "display": "得閒",
+                    "meaning_ja": "時間がある",
+                    "reading": "dak1 haan4"
+                  },
+                  {
+                    "key": "我哋",
+                    "display": "我哋",
+                    "meaning_ja": "私たち",
+                    "reading": "ngo5 dei6"
+                  },
+                  {
+                    "key": "就",
+                    "display": "就",
+                    "meaning_ja": "なら",
+                    "reading": "zau6"
+                  },
+                  {
+                    "key": "一齊",
+                    "display": "一齊",
+                    "meaning_ja": "一緒に",
+                    "reading": "jat1 cai4"
+                  },
+                  {
+                    "key": "除非",
+                    "display": "除非",
+                    "meaning_ja": "～でない限り",
+                    "reading": "ceoi4 fei1"
+                  },
+                  {
+                    "key": "落雨",
+                    "display": "落雨",
+                    "meaning_ja": "雨が降る",
+                    "reading": "lok6 jyu5"
+                  },
+                  {
+                    "key": "否則",
+                    "display": "否則",
+                    "meaning_ja": "さもなければ",
+                    "reading": "fau2 zak1"
+                  },
+                  {
+                    "key": "會",
+                    "display": "會",
+                    "meaning_ja": "～するだろう",
+                    "reading": "wui5"
+                  }
+                ],
+                "planned_known_tokens": 27,
+                "before_prep_known_tokens": 22
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

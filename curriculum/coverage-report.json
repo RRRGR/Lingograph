@@ -1,0 +1,715 @@
+{
+  "version": 3,
+  "languages": [
+    {
+      "language": "cantonese",
+      "levels": {
+        "a0": {
+          "lessons": 6,
+          "exercises": 39,
+          "lexical_forms_introduced": 24,
+          "readings": 2
+        },
+        "a1": {
+          "lessons": 6,
+          "exercises": 56,
+          "lexical_forms_introduced": 27,
+          "readings": 2
+        },
+        "a2": {
+          "lessons": 6,
+          "exercises": 61,
+          "lexical_forms_introduced": 28,
+          "readings": 2
+        },
+        "b1": {
+          "lessons": 6,
+          "exercises": 64,
+          "lexical_forms_introduced": 29,
+          "readings": 2
+        },
+        "b2": {
+          "lessons": 6,
+          "exercises": 64,
+          "lexical_forms_introduced": 30,
+          "readings": 2
+        }
+      },
+      "readings": [
+        {
+          "level": "a0",
+          "lesson_id": "cantonese-a0-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 16,
+          "known_before_prep": 9,
+          "known_after_prep": 16,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a0",
+          "lesson_id": "cantonese-a0-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 15,
+          "known_before_prep": 12,
+          "known_after_prep": 15,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "cantonese-a1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 19,
+          "known_before_prep": 13,
+          "known_after_prep": 19,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "cantonese-a1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 20,
+          "known_before_prep": 11,
+          "known_after_prep": 20,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "cantonese-a2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 26,
+          "known_before_prep": 16,
+          "known_after_prep": 26,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "cantonese-a2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 21,
+          "known_before_prep": 15,
+          "known_after_prep": 21,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "cantonese-b1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 29,
+          "known_before_prep": 22,
+          "known_after_prep": 29,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "cantonese-b1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 29,
+          "known_before_prep": 14,
+          "known_after_prep": 29,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "cantonese-b2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 27,
+          "known_before_prep": 16,
+          "known_after_prep": 27,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "cantonese-b2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 27,
+          "known_before_prep": 22,
+          "known_after_prep": 27,
+          "coverage": 1,
+          "unknown": []
+        }
+      ],
+      "grammar_nodes": 30,
+      "grammar_edges": 75,
+      "unique_lexical_forms": 138,
+      "total_reading_tokens": 229,
+      "known_reading_tokens": 229
+    },
+    {
+      "language": "german",
+      "levels": {
+        "a0": {
+          "lessons": 6,
+          "exercises": 41,
+          "lexical_forms_introduced": 30,
+          "readings": 2
+        },
+        "a1": {
+          "lessons": 6,
+          "exercises": 56,
+          "lexical_forms_introduced": 36,
+          "readings": 2
+        },
+        "a2": {
+          "lessons": 6,
+          "exercises": 62,
+          "lexical_forms_introduced": 38,
+          "readings": 2
+        },
+        "b1": {
+          "lessons": 6,
+          "exercises": 64,
+          "lexical_forms_introduced": 39,
+          "readings": 2
+        },
+        "b2": {
+          "lessons": 6,
+          "exercises": 63,
+          "lexical_forms_introduced": 47,
+          "readings": 2
+        }
+      },
+      "readings": [
+        {
+          "level": "a0",
+          "lesson_id": "german-a0-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 16,
+          "known_before_prep": 1,
+          "known_after_prep": 16,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a0",
+          "lesson_id": "german-a0-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 21,
+          "known_before_prep": 1,
+          "known_after_prep": 21,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "german-a1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 24,
+          "known_before_prep": 5,
+          "known_after_prep": 24,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "german-a1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 21,
+          "known_before_prep": 0,
+          "known_after_prep": 21,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "german-a2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 35,
+          "known_before_prep": 14,
+          "known_after_prep": 35,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "german-a2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 25,
+          "known_before_prep": 11,
+          "known_after_prep": 25,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "german-b1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 39,
+          "known_before_prep": 17,
+          "known_after_prep": 39,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "german-b1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 33,
+          "known_before_prep": 16,
+          "known_after_prep": 33,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "german-b2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 39,
+          "known_before_prep": 18,
+          "known_after_prep": 39,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "german-b2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 33,
+          "known_before_prep": 14,
+          "known_after_prep": 33,
+          "coverage": 1,
+          "unknown": []
+        }
+      ],
+      "grammar_nodes": 30,
+      "grammar_edges": 76,
+      "unique_lexical_forms": 190,
+      "total_reading_tokens": 286,
+      "known_reading_tokens": 286
+    },
+    {
+      "language": "korean",
+      "levels": {
+        "a0": {
+          "lessons": 6,
+          "exercises": 37,
+          "lexical_forms_introduced": 26,
+          "readings": 2
+        },
+        "a1": {
+          "lessons": 6,
+          "exercises": 57,
+          "lexical_forms_introduced": 38,
+          "readings": 2
+        },
+        "a2": {
+          "lessons": 6,
+          "exercises": 62,
+          "lexical_forms_introduced": 36,
+          "readings": 2
+        },
+        "b1": {
+          "lessons": 6,
+          "exercises": 57,
+          "lexical_forms_introduced": 35,
+          "readings": 2
+        },
+        "b2": {
+          "lessons": 6,
+          "exercises": 57,
+          "lexical_forms_introduced": 60,
+          "readings": 2
+        }
+      },
+      "readings": [
+        {
+          "level": "a0",
+          "lesson_id": "korean-a0-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 12,
+          "known_before_prep": 3,
+          "known_after_prep": 12,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a0",
+          "lesson_id": "korean-a0-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 14,
+          "known_before_prep": 3,
+          "known_after_prep": 14,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "korean-a1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 16,
+          "known_before_prep": 2,
+          "known_after_prep": 16,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "korean-a1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 16,
+          "known_before_prep": 2,
+          "known_after_prep": 16,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "korean-a2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 20,
+          "known_before_prep": 4,
+          "known_after_prep": 20,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "korean-a2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 19,
+          "known_before_prep": 3,
+          "known_after_prep": 19,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "korean-b1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 24,
+          "known_before_prep": 4,
+          "known_after_prep": 24,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "korean-b1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 25,
+          "known_before_prep": 5,
+          "known_after_prep": 25,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "korean-b2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 27,
+          "known_before_prep": 4,
+          "known_after_prep": 27,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "korean-b2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 29,
+          "known_before_prep": 4,
+          "known_after_prep": 29,
+          "coverage": 1,
+          "unknown": []
+        }
+      ],
+      "grammar_nodes": 30,
+      "grammar_edges": 81,
+      "unique_lexical_forms": 195,
+      "total_reading_tokens": 202,
+      "known_reading_tokens": 202
+    },
+    {
+      "language": "swedish",
+      "levels": {
+        "a0": {
+          "lessons": 6,
+          "exercises": 40,
+          "lexical_forms_introduced": 29,
+          "readings": 2
+        },
+        "a1": {
+          "lessons": 6,
+          "exercises": 57,
+          "lexical_forms_introduced": 34,
+          "readings": 2
+        },
+        "a2": {
+          "lessons": 6,
+          "exercises": 62,
+          "lexical_forms_introduced": 24,
+          "readings": 2
+        },
+        "b1": {
+          "lessons": 6,
+          "exercises": 56,
+          "lexical_forms_introduced": 36,
+          "readings": 2
+        },
+        "b2": {
+          "lessons": 6,
+          "exercises": 57,
+          "lexical_forms_introduced": 34,
+          "readings": 2
+        }
+      },
+      "readings": [
+        {
+          "level": "a0",
+          "lesson_id": "swedish-a0-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 18,
+          "known_before_prep": 2,
+          "known_after_prep": 18,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a0",
+          "lesson_id": "swedish-a0-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 25,
+          "known_before_prep": 6,
+          "known_after_prep": 25,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "swedish-a1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 26,
+          "known_before_prep": 6,
+          "known_after_prep": 26,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "swedish-a1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 23,
+          "known_before_prep": 3,
+          "known_after_prep": 23,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "swedish-a2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 32,
+          "known_before_prep": 20,
+          "known_after_prep": 32,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "swedish-a2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 28,
+          "known_before_prep": 18,
+          "known_after_prep": 28,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "swedish-b1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 36,
+          "known_before_prep": 19,
+          "known_after_prep": 36,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "swedish-b1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 29,
+          "known_before_prep": 18,
+          "known_after_prep": 29,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "swedish-b2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 37,
+          "known_before_prep": 16,
+          "known_after_prep": 37,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "swedish-b2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 29,
+          "known_before_prep": 16,
+          "known_after_prep": 29,
+          "coverage": 1,
+          "unknown": []
+        }
+      ],
+      "grammar_nodes": 30,
+      "grammar_edges": 84,
+      "unique_lexical_forms": 157,
+      "total_reading_tokens": 283,
+      "known_reading_tokens": 283
+    },
+    {
+      "language": "finnish",
+      "levels": {
+        "a0": {
+          "lessons": 6,
+          "exercises": 37,
+          "lexical_forms_introduced": 28,
+          "readings": 2
+        },
+        "a1": {
+          "lessons": 6,
+          "exercises": 48,
+          "lexical_forms_introduced": 27,
+          "readings": 2
+        },
+        "a2": {
+          "lessons": 6,
+          "exercises": 52,
+          "lexical_forms_introduced": 24,
+          "readings": 2
+        },
+        "b1": {
+          "lessons": 6,
+          "exercises": 52,
+          "lexical_forms_introduced": 35,
+          "readings": 2
+        },
+        "b2": {
+          "lessons": 6,
+          "exercises": 50,
+          "lexical_forms_introduced": 36,
+          "readings": 2
+        }
+      },
+      "readings": [
+        {
+          "level": "a0",
+          "lesson_id": "finnish-a0-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 16,
+          "known_before_prep": 5,
+          "known_after_prep": 16,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a0",
+          "lesson_id": "finnish-a0-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 15,
+          "known_before_prep": 6,
+          "known_after_prep": 15,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "finnish-a1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 19,
+          "known_before_prep": 10,
+          "known_after_prep": 19,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a1",
+          "lesson_id": "finnish-a1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 17,
+          "known_before_prep": 7,
+          "known_after_prep": 17,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "finnish-a2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 20,
+          "known_before_prep": 12,
+          "known_after_prep": 20,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "a2",
+          "lesson_id": "finnish-a2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 21,
+          "known_before_prep": 11,
+          "known_after_prep": 21,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "finnish-b1-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 28,
+          "known_before_prep": 14,
+          "known_after_prep": 28,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b1",
+          "lesson_id": "finnish-b1-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 27,
+          "known_before_prep": 13,
+          "known_after_prep": 27,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "finnish-b2-v3-lesson-06",
+          "reading_id": "reading-01",
+          "tokens": 25,
+          "known_before_prep": 12,
+          "known_after_prep": 25,
+          "coverage": 1,
+          "unknown": []
+        },
+        {
+          "level": "b2",
+          "lesson_id": "finnish-b2-v3-lesson-06",
+          "reading_id": "reading-02",
+          "tokens": 24,
+          "known_before_prep": 10,
+          "known_after_prep": 24,
+          "coverage": 1,
+          "unknown": []
+        }
+      ],
+      "grammar_nodes": 30,
+      "grammar_edges": 90,
+      "unique_lexical_forms": 150,
+      "total_reading_tokens": 212,
+      "known_reading_tokens": 212
+    }
+  ]
+}

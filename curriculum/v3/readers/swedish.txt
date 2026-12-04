@@ -1,0 +1,37 @@
+@a0|カフェで買い物|注文と値段を会話から読み取れる|a0-01,a0-02,a0-03,a0-04,a0-05
+V|hej~こんにちは;jag~私;heter~～という名前;sara~サーラ;kommer~来る;från~～から;japan~日本;en~一つの;kaffe~コーヒー;tack~ありがとう・お願いします;hur~どのように;mycket~多く;kostar~値段が～する;det~それ;tio~10;kronor~クローナ;vill~～したい;ha~持つ;ett~一つの;glas~グラス;vatten~水;och~と;två~2;fem~5
+R|Hej, jag heter Sara. Jag kommer från Japan. En kaffe, tack. Hur mycket kostar det? Tio kronor. Tack!|こんにちは、サーラです。日本出身です。コーヒーを一杯お願いします。いくらですか。10クローナです。ありがとう。
+R|Hej! Jag vill ha ett glas vatten och två kaffe. Hur mycket kostar det? Fem kronor för vatten och tio kronor för en kaffe. Tack!|こんにちは。水一杯とコーヒー二杯をお願いします。いくらですか。水は5クローナ、コーヒー一杯は10クローナです。ありがとう。
+V|för~～に対して
+P|第1の会話で頼んだ飲み物は何ですか。|Kaffe.|En kaffe.
+P|第2の会話で水はいくらですか。|Fem kronor.
+P|「水一杯とコーヒー一杯をお願いします。」Jag vill ha から。|Jag vill ha ett glas vatten och en kaffe, tack.|Jag vill ha ett glas vatten och en kaffe.
+@a1|駅で会う|時刻・家族・道順を理解できる|a1-01,a1-02,a1-03,a1-04,a1-05
+V|i~～に;dag~日（i dag:今日）;åker~乗り物で行く;jag~私;till~～へ;stationen~駅;min~私の;syster~姉妹;kommer~来る;klockan~時刻;åtta~8;vi~私たち;går~歩いて行く;rakt~まっすぐ;fram~前へ;och~と;svänger~曲がる;vänster~左;där~そこ;ligger~位置する;skolan~学校;sedan~それから;dricker~飲む;kaffe~コーヒー;morgon~朝・明日（i morgon）;nio~9;höger~右;hem~家へ;hon~彼女;jobbar~働く;på~～に;morgonen~朝（定形）
+R|I dag åker jag till stationen. Min syster kommer klockan åtta. Vi går rakt fram och svänger till vänster. Där ligger skolan. Sedan dricker vi kaffe.|今日駅に向かいます。姉（妹）が8時に来ます。まっすぐ進んで左へ曲がります。そこに学校があります。それからコーヒーを飲みます。
+R|I morgon kommer min syster klockan nio. Vi går till stationen och svänger till höger. Sedan går vi hem. Hon jobbar på morgonen.|明日姉（妹）が9時に来ます。駅へ歩いて右に曲がります。それから家に帰ります。彼女は朝働きます。
+P|第1の文で姉（妹）は何時に来ますか。|Klockan åtta.
+P|第2の文でどちらに曲がりますか。|Till höger.
+P|「明日私は9時に来ます。」I morgonから。|I morgon kommer jag klockan nio.
+@a2|体調と一日の予定|過去の状態と助言、代替案を読み取れる|a2-01,a2-02,a2-03,a2-04,a2-05
+V|i~～に;går~昨日（i går）・行く;jobbade~働いた;jag~私;dag~今日（i dag）;har~持つ・完了助動詞;ont~痛み;huvudet~頭;kan~できる;inte~～ない;komma~来る;för~～のため;att~～ということ;är~～である;trött~疲れた;du~君;bör~～すべき;dricka~飲む;vatten~水;och~と;vila~休む;morgon~明日;ska~～する予定;först~まず;läsa~読む;sedan~それから;gå~歩いて行く;till~～へ;skolan~学校;om~もし;det~それ;bättre~より良い;stannar~留まる;hemma~家に;men~しかし
+R|I går jobbade jag. I dag har jag ont i huvudet. Jag kan inte komma för att jag är trött. Du bör dricka vatten och vila. I morgon ska jag först läsa.|昨日働きました。今日は頭が痛いです。疲れているので行けません。水を飲んで休んだほうがいいよ。明日はまず読書します。
+R|I dag stannar jag hemma, men i morgon ska jag gå till skolan om det är bättre. Först ska jag vila och dricka vatten. Sedan ska jag läsa.|今日は家にいますが、明日良くなれば学校へ行きます。まず休んで水を飲みます。それから読書します。
+P|第1の文でどこが痛いですか。|I huvudet.|Huvudet.
+P|第2の文で最初に予定していることは何ですか。|Vila och dricka vatten.
+P|「疲れているので家にいます。明日なら来られます。」|Jag stannar hemma för att jag är trött. I morgon kan jag komma.
+@b1|学習の体験を語る|時系列と仮定、発言を理解できる|b1-01,b1-02,b1-03,b1-04,b1-05
+V|när~～したとき;jag~私;kom~来た;till~～へ;kursen~講座;hade~持っていた・過去完了助動詞;redan~すでに;läst~読んだ;boken~本;men~しかし;förstod~理解した;inte~～ない;allt~すべて;en~一つの;kollega~同僚;som~～する（関係詞）;bor~住む;här~ここ;sa~言った;att~～ということ;hon~彼女;kunde~できた・できる;hjälpa~助ける;mig~私を;om~もし;mer~もっと;tid~時間;skulle~～するのに;varje~毎～;dag~日;medan~～する間;väntade~待った;frågade~尋ねた;ville~望んだ;läsa~読む;tillsammans~一緒に;vi~私たち;kan~できる;ses~会う;i~～に;morgon~明日;så~そのように;förstår~理解する;det~それ;är~～です;bra~良い
+R|När jag kom till kursen hade jag redan läst boken, men jag förstod inte allt. En kollega som bor här sa att hon kunde hjälpa mig. Om jag hade mer tid skulle jag läsa varje dag.|講座へ来たとき本はすでに読んでいましたが全部は理解できませんでした。ここに住む同僚が助けられると言いました。もっと時間があれば毎日読むのですが。
+R|Medan jag väntade frågade en kollega om jag ville läsa tillsammans. Hon sa att vi kan ses i morgon. Om vi läser tillsammans förstår jag mer. Det är bra.|待っている間に同僚が一緒に読むかと尋ねました。明日会えると言いました。一緒に読めばもっと理解できます。それは良いです。
+V|läser~読む（現在）
+P|第1の文の人物は講座に来る前に何を済ませていましたか。|Jag hade redan läst boken.
+P|第2の文ではいつ会えると言っていますか。|I morgon.
+P|もっと時間があれば毎日勉強するのに、と書く。studera。|Om jag hade mer tid skulle jag studera varje dag.
+@b2|調査と提案|情報源・対比・条件付きの結論を区別できる|b2-01,b2-02,b2-03,b2-04,b2-05
+V|enligt~～によると;rapporten~報告;har~完了助動詞;kostnaderna~費用;ökat~増加した;projektet~企画;uppges~～とされる;vara~～である;klart~完了した;men~しかし;å~（å ena sidan等）;ena~一方の;sidan~側;är~～である;det~それ;billigt~安い;andra~他方の;tar~かかる;tid~時間;även~～も（även om）;om~もし;vi~私たち;fortsätter~続ける;måste~～しなければならない;resultaten~結果;granskas~審査される;ju~～すればするほど;mer~もっと;läser~読む;desto~～するほど;bättre~より良い;förstår~理解する;svaret~回答;skickas~送られる;troligen~おそらく;i~～に;morgon~明日;jag~私;vore~～であれば;tacksam~感謝して;du~君;kunde~できれば;svara~回答する;senast~遅くとも;fredag~金曜;förutsatt~条件として;att~～ということ
+R|Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart. Å ena sidan är det billigt, å andra sidan tar det tid. Även om vi fortsätter måste resultaten granskas. Ju mer vi läser, desto bättre förstår vi resultaten.|報告によると費用は増加しました。企画は完了したとされています。一方では安いですが、他方では時間がかかります。続ける場合でも結果は検討されなければなりません。読むほど結果をより理解できます。
+R|Svaret skickas troligen i morgon. Jag vore tacksam om du kunde svara senast fredag. Vi fortsätter förutsatt att resultaten granskas. Enligt rapporten är projektet klart, men det tar tid.|回答はおそらく明日送られます。金曜までに回答いただければ幸いです。結果が検討されることを条件に続けます。報告によると企画は完了していますが時間がかかります。
+P|第1の文で、報告では何が増加したと述べていますか。|Kostnaderna.|Kostnaderna har ökat.
+P|第2の文で継続の条件を förutsatt att から書く。|Förutsatt att resultaten granskas.
+P|「一方では安い。他方では時間がかかる。結果は検討されなければならない。」|Å ena sidan är det billigt. Å andra sidan tar det tid. Resultaten måste granskas.
