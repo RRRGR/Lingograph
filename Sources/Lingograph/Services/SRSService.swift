@@ -75,16 +75,31 @@ public struct SRSService: Sendable {
         let decksByID = Dictionary(uniqueKeysWithValues: decks.map { ($0.id, $0) })
         let startOfDay = calendar.startOfDay(for: date)
         let todaysLogs = reviewLogs.filter { $0.reviewedAt >= startOfDay && $0.reviewedAt <= date }
-        let reviewedCardIDs = Set(todaysLogs.map(\.cardID))
-        let newReviewedToday = cards.filter { $0.state == .new && reviewedCardIDs.contains($0.id) }.count
+        // A card's first-ever review consumes a new-card slot even after its state changes.
+        let firstReviews = Dictionary(grouping: reviewLogs.filter { $0.reviewedAt <= date }, by: \.cardID)
+            .compactMapValues { $0.map(\.reviewedAt).min() }
+        let newIDs = Set(firstReviews.filter { $0.value >= startOfDay }.map(\.key))
+        let newReviewedToday = newIDs.count
+        let cardDecks = Dictionary(uniqueKeysWithValues: cards.compactMap { card in
+            card.deckID.map { (card.id, $0) }
+        })
+        var consumedNewByDeck: [UUID: Int] = [:]
+        var consumedReviewByDeck: [UUID: Int] = [:]
+        for cardID in newIDs {
+            if let deck = cardDecks[cardID] { consumedNewByDeck[deck, default: 0] += 1 }
+        }
+        for log in todaysLogs {
+            if let deck = cardDecks[log.cardID] { consumedReviewByDeck[deck, default: 0] += 1 }
+        }
         let reviewCountLeft = max(0, options.dailyReviewLimit - todaysLogs.count)
         let newCountLeft = max(0, options.dailyNewLimit - newReviewedToday)
 
         var newCount = 0
         var reviewCount = 0
-        var newCountByDeck: [UUID: Int] = [:]
-        var reviewCountByDeck: [UUID: Int] = [:]
-        return due.filter { card in
+        var newCountByDeck = consumedNewByDeck
+        var reviewCountByDeck = consumedReviewByDeck
+        // Prioritize scheduled reviews over new material when the daily budget is scarce.
+        return (due.filter { $0.state != .new } + due.filter { $0.state == .new }).filter { card in
             let deckNewLimit = card.deckID.flatMap { decksByID[$0]?.dailyNewLimit } ?? options.dailyNewLimit
             let deckReviewLimit = card.deckID.flatMap { decksByID[$0]?.dailyReviewLimit } ?? options.dailyReviewLimit
             let deckNewCount = card.deckID.flatMap { newCountByDeck[$0] } ?? 0

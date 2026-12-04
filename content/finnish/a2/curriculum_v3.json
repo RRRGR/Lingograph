@@ -6,7 +6,7 @@
       "id": "finnish-a2-v3-unit-01",
       "language": "finnish",
       "level": "a2",
-      "title_ja": "生活と経験（基礎・応用5課＋総合読解）",
+      "title_ja": "生活と経験（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "finnish-a2-v3-lesson-01",
@@ -125,6 +125,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -151,6 +156,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -177,6 +187,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -201,6 +216,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -225,11 +245,16 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
               "id": "finnish-a2-v3-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 学校と日課（総合読解）】第1の文で何時に学校へ行きますか。",
@@ -261,6 +286,24 @@
                 "kello",
                 "時刻",
                 "曜日のessive"
+              ],
+              "context_text": "Maanantaina menen kouluun kello kolme. Koulussa opiskelen suomea. Minulla on kirja. Kirja on pöydällä. En asu täällä, asun Japanissa.",
+              "grammar_ids": [
+                "finnish.legacy.a1-01:1",
+                "finnish.legacy.a1-01:2",
+                "finnish.legacy.a1-01:3",
+                "finnish.legacy.a1-02:1",
+                "finnish.legacy.a1-02:2",
+                "finnish.legacy.a1-02:3",
+                "finnish.legacy.a1-03:1",
+                "finnish.legacy.a1-03:2",
+                "finnish.legacy.a1-03:3",
+                "finnish.legacy.a1-04:1",
+                "finnish.legacy.a1-04:2",
+                "finnish.legacy.a1-04:3",
+                "finnish.legacy.a1-05:1",
+                "finnish.legacy.a1-05:2",
+                "finnish.legacy.a1-05:3"
               ]
             },
             {
@@ -285,6 +328,11 @@
                 "adessiivi -lla",
                 "ablatiivi -lta",
                 "allatiivi -lle"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-04:1",
+                "finnish.legacy.a1-04:2",
+                "finnish.legacy.a1-04:3"
               ]
             },
             {
@@ -321,7 +369,172 @@
                 "部分格の導入",
                 "paljonko",
                 "maksaa"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2",
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3",
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3",
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3",
+                "finnish.legacy.a0-05:2",
+                "finnish.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Luen kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Luen kirjaa."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：本を読んでいます。",
+              "expected_answers": [
+                "kirjaa"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
+              ],
+              "context_text": "Luen ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Luen kirjan tänään."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Luen kirjan tänään."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日その本を読み切ります。",
+              "expected_answers": [
+                "kirjan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
+              ],
+              "context_text": "Luen ____ tänään.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Juon vettä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "partitiivi",
+                "全体目的語",
+                "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Juon vettä."
             }
           ],
           "learning_plan": {
@@ -351,7 +564,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a2-01:1",
+                "title_ja": "partitiivi",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-01:2",
+                "title_ja": "全体目的語",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-01:3",
+                "title_ja": "genetiivi",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -471,6 +704,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -499,6 +737,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -527,6 +770,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -551,6 +799,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -575,6 +828,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -601,6 +859,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -629,6 +892,11 @@
                 "kello",
                 "時刻",
                 "曜日のessive"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-05:1",
+                "finnish.legacy.a1-05:2",
+                "finnish.legacy.a1-05:3"
               ]
             },
             {
@@ -655,7 +923,162 @@
                 "動詞タイプ1",
                 "人称語尾",
                 "疑問接語"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-01:1",
+                "finnish.legacy.a1-01:2",
+                "finnish.legacy.a1-01:3"
               ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Eilen menin kouluun."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Eilen menin kouluun."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日学校へ行きました。",
+              "expected_answers": [
+                "Eilen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
+              ],
+              "context_text": "____ menin kouluun.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Luin kirjan eilen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Luin kirjan eilen."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日本を読み切りました。",
+              "expected_answers": [
+                "eilen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
+              ],
+              "context_text": "Luin kirjan ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "En mennyt kirjastoon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "imperfekti",
+                "否定過去",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "En mennyt kirjastoon."
             }
           ],
           "learning_plan": {
@@ -685,7 +1108,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a2-02:1",
+                "title_ja": "imperfekti",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-02:2",
+                "title_ja": "否定過去",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-02:3",
+                "title_ja": "過去分詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -803,6 +1246,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -827,6 +1275,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -851,6 +1304,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -875,6 +1333,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -899,6 +1362,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -923,6 +1391,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -949,11 +1422,16 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
               "id": "finnish-a2-v3-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 学校と日課（総合読解）】第2の文で持っていないものを答える。",
@@ -987,6 +1465,24 @@
                 "kello",
                 "時刻",
                 "曜日のessive"
+              ],
+              "context_text": "Tiistaina menen kirjastoon kello viisi. Onko sinulla laukku? Minulla ei ole laukkua. Minulla on kirja. Tulen koulusta.",
+              "grammar_ids": [
+                "finnish.legacy.a1-01:1",
+                "finnish.legacy.a1-01:2",
+                "finnish.legacy.a1-01:3",
+                "finnish.legacy.a1-02:1",
+                "finnish.legacy.a1-02:2",
+                "finnish.legacy.a1-02:3",
+                "finnish.legacy.a1-03:1",
+                "finnish.legacy.a1-03:2",
+                "finnish.legacy.a1-03:3",
+                "finnish.legacy.a1-04:1",
+                "finnish.legacy.a1-04:2",
+                "finnish.legacy.a1-04:3",
+                "finnish.legacy.a1-05:1",
+                "finnish.legacy.a1-05:2",
+                "finnish.legacy.a1-05:3"
               ]
             },
             {
@@ -1013,6 +1509,11 @@
                 "否定動詞 ei",
                 "人称",
                 "疑問詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-02:1",
+                "finnish.legacy.a1-02:2",
+                "finnish.legacy.a1-02:3"
               ]
             },
             {
@@ -1036,7 +1537,191 @@
               "target_grammar": [
                 "綴りと発音",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-01:1",
+                "finnish.legacy.a0-01:2"
               ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Olen lukenut tämän kirjan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Olen lukenut tämän kirjan."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：この本を読んだことがあります。",
+              "expected_answers": [
+                "lukenut"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": "Olen ____ tämän kirjan.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Oletko koskaan käynyt Suomessa?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Oletko koskaan käynyt Suomessa?"
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：フィンランドに行ったことがありますか。",
+              "expected_answers": [
+                "koskaan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": "Oletko ____ käynyt Suomessa?",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "En ole käynyt Suomessa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "En ole käynyt Suomessa."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：フィンランドに行ったことがありません。",
+              "expected_answers": [
+                "käynyt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "perfekti",
+                "olla＋過去分詞",
+                "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
+              ],
+              "context_text": "En ole ____ Suomessa.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1083,7 +1768,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a2-03:1",
+                "title_ja": "perfekti",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-03:2",
+                "title_ja": "olla＋過去分詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-03:3",
+                "title_ja": "koskaan",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1199,6 +1904,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1222,6 +1931,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1245,6 +1958,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1268,6 +1985,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1291,6 +2012,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1314,6 +2039,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1338,6 +2067,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -1364,6 +2098,11 @@
                 "partitiivi",
                 "全体目的語",
                 "genetiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3"
               ]
             },
             {
@@ -1388,6 +2127,11 @@
                 "inessiivi -ssa",
                 "elatiivi -sta",
                 "illatiivi"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-03:1",
+                "finnish.legacy.a1-03:2",
+                "finnish.legacy.a1-03:3"
               ]
             },
             {
@@ -1414,7 +2158,180 @@
                 "olla現在形",
                 "人称代名詞",
                 "mikä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-02:1",
+                "finnish.legacy.a0-02:2",
+                "finnish.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Haluan oppia suomea."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": null,
+              "audio_text": "Haluan oppia suomea."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：フィンランド語を学びたいです。",
+              "expected_answers": [
+                "Haluan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": "____ oppia suomea.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Voin tulla huomenna."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": null,
+              "audio_text": "Voin tulla huomenna."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：明日来られます。",
+              "expected_answers": [
+                "Voin"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": "____ tulla huomenna.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Minun täytyy mennä kotiin."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": null,
+              "audio_text": "Minun täytyy mennä kotiin."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：家へ帰らなければなりません。",
+              "expected_answers": [
+                "täytyy"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haluta/voida＋不定詞",
+                "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
+              ],
+              "context_text": "Minun ____ mennä kotiin.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1462,7 +2379,21 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a2-04:1",
+                "title_ja": "haluta/voida＋不定詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-04:2",
+                "title_ja": "täytyä",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1580,6 +2511,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1606,6 +2542,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1632,6 +2573,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1656,6 +2602,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1680,6 +2631,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1703,6 +2659,10 @@
               "target_grammar": [
                 "haluta/voida＋不定詞",
                 "täytyä"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2"
               ]
             },
             {
@@ -1731,6 +2691,11 @@
                 "imperfekti",
                 "否定過去",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3"
               ]
             },
             {
@@ -1757,6 +2722,11 @@
                 "adessiivi -lla",
                 "ablatiivi -lta",
                 "allatiivi -lle"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-04:1",
+                "finnish.legacy.a1-04:2",
+                "finnish.legacy.a1-04:3"
               ]
             },
             {
@@ -1783,7 +2753,192 @@
                 "tämä/tuo/se",
                 "単数主格",
                 "onko"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-03:1",
+                "finnish.legacy.a0-03:2",
+                "finnish.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Tämä kirja on halvempi kuin tuo."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Tämä kirja on halvempi kuin tuo."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：この本はあれより安いです。",
+              "expected_answers": [
+                "halvempi"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": "Tämä kirja on ____ kuin tuo.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Tämä on parempi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Tämä on parempi."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：こちらのほうが良いです。",
+              "expected_answers": [
+                "parempi"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": "Tämä on ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Asun pienessä talossa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Asun pienessä talossa."
+            },
+            {
+              "id": "finnish-a2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：小さな家に住んでいます。",
+              "expected_answers": [
+                "pienessä"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ],
+              "context_text": "Asun ____ talossa.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1831,7 +2986,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.legacy.a2-05:1",
+                "title_ja": "komparatiivi -mpi",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-05:2",
+                "title_ja": "kuin",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "finnish.legacy.a2-05:3",
+                "title_ja": "形容詞の一致",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1874,7 +3049,7 @@
           "exercises": [
             {
               "id": "finnish-a2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a2",
               "prompt_ja": "第1の文で昨日どこへ行きましたか。",
@@ -1907,11 +3082,28 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "context_text": "Eilen menin kirjastoon. Luin kirjaa. Tänään haluan lukea kirjan. Olen lukenut tämän kirjan. Se on hyvä. Minun täytyy opiskella huomenna.",
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3",
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3",
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3",
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2",
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
               "id": "finnish-a2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "finnish",
               "level": "a2",
               "prompt_ja": "第2の文でどこへ行った経験がありませんか。",
@@ -1944,6 +3136,23 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "context_text": "En ole käynyt Suomessa. Huomenna voin tulla kirjastoon. Tämä kirja on halvempi kuin tuo. Asun pienessä talossa. Haluan lukea kirjan tänään.",
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3",
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3",
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3",
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2",
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -1981,6 +3190,22 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-01:1",
+                "finnish.legacy.a2-01:2",
+                "finnish.legacy.a2-01:3",
+                "finnish.legacy.a2-02:1",
+                "finnish.legacy.a2-02:2",
+                "finnish.legacy.a2-02:3",
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3",
+                "finnish.legacy.a2-04:1",
+                "finnish.legacy.a2-04:2",
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -2005,6 +3230,11 @@
                 "komparatiivi -mpi",
                 "kuin",
                 "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
               ]
             },
             {
@@ -2029,6 +3259,11 @@
                 "perfekti",
                 "olla＋過去分詞",
                 "koskaan"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-03:1",
+                "finnish.legacy.a2-03:2",
+                "finnish.legacy.a2-03:3"
               ]
             },
             {
@@ -2053,6 +3288,11 @@
                 "kello",
                 "時刻",
                 "曜日のessive"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a1-05:1",
+                "finnish.legacy.a1-05:2",
+                "finnish.legacy.a1-05:3"
               ]
             },
             {
@@ -2077,6 +3317,11 @@
                 "数詞",
                 "定型注文",
                 "部分格の導入"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a0-05:1",
+                "finnish.legacy.a0-04:2",
+                "finnish.legacy.a0-04:3"
               ]
             }
           ],
@@ -2395,6 +3640,696 @@
                 ],
                 "planned_known_tokens": 21,
                 "before_prep_known_tokens": 11
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "finnish-a2-v4-lesson-07",
+          "language": "finnish",
+          "level": "a2",
+          "unit_id": "finnish-a2-v3-unit-01",
+          "title_ja": "07 複数形の格変化",
+          "goal_ja": "複数主格と複数部分格を区別できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Pöydällä on kirjoja.",
+                  "translation_ja": "机の上に本が何冊かあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Minulla on omenoita.",
+                  "translation_ja": "りんごをいくつか持っています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Kirjat ovat pöydällä.",
+                  "translation_ja": "その本（複数）は机の上にあります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "複数主格は普通-t、複数部分格は-i-/-j-などを含む。kirja→kirjat/kirjoja、talo→talot/taloja。存在文で量が定まらない場合は部分格複数（Pöydällä on kirjoja.）。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "複数主格の-tをそのまま部分格に付けない。数詞2以上の直後は原則単数部分格。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "複数形の格変化"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a2-v4-lesson-07-vocab-1",
+              "language": "finnish",
+              "level": "a2",
+              "term": "kirja",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "Pöydällä on kirjoja.",
+              "example_translation_ja": "机の上に本が何冊かあります。",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-vocab-2",
+              "language": "finnish",
+              "level": "a2",
+              "term": "talo",
+              "reading": null,
+              "meaning_ja": "家",
+              "example": "Minulla on omenoita.",
+              "example_translation_ja": "りんごをいくつか持っています。",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-vocab-3",
+              "language": "finnish",
+              "level": "a2",
+              "term": "omena",
+              "reading": null,
+              "meaning_ja": "りんご",
+              "example": "Kirjat ovat pöydällä.",
+              "example_translation_ja": "その本（複数）は机の上にあります。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "私は本を何冊か持っています。",
+              "expected_answers": [
+                "Minulla on kirjoja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "机の上にりんごがいくつかあります。",
+              "expected_answers": [
+                "Pöydällä on omenoita."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "その本（複数）は机の上にあります。",
+              "expected_answers": [
+                "Kirjat ovat pöydällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「kirja」（本）の指定された語形を書いてください：複数主格",
+              "expected_answers": [
+                "kirjat"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「kirja」（本）の指定された語形を書いてください：複数部分格",
+              "expected_answers": [
+                "kirjoja"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「talo」（家）の指定された語形を書いてください：複数主格",
+              "expected_answers": [
+                "talot"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「talo」（家）の指定された語形を書いてください：複数部分格",
+              "expected_answers": [
+                "taloja"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「omena」（りんご）の指定された語形を書いてください：複数主格",
+              "expected_answers": [
+                "omenat"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "原形「omena」（りんご）の指定された語形を書いてください：複数部分格",
+              "expected_answers": [
+                "omenoita"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "【累積復習：05 比較と形容詞】これはあれより大きいです。isompi",
+              "expected_answers": [
+                "Tämä on isompi kuin tuo."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "komparatiivi -mpi",
+                "kuin",
+                "形容詞の一致"
+              ],
+              "grammar_ids": [
+                "finnish.legacy.a2-05:1",
+                "finnish.legacy.a2-05:2",
+                "finnish.legacy.a2-05:3"
+              ]
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Pöydällä on kirjoja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": "Pöydällä on kirjoja."
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：机の上に本が何冊かあります。",
+              "expected_answers": [
+                "kirjoja"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": "Pöydällä on ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Minulla on omenoita."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": "Minulla on omenoita."
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：りんごをいくつか持っています。",
+              "expected_answers": [
+                "omenoita"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": "Minulla on ____.",
+              "audio_text": null
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kirjat ovat pöydällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": null,
+              "audio_text": "Kirjat ovat pöydällä."
+            },
+            {
+              "id": "finnish-a2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "finnish",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：その本（複数）は机の上にあります。",
+              "expected_answers": [
+                "Kirjat"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形の格変化"
+              ],
+              "grammar_ids": [
+                "finnish.plural-partitive"
+              ],
+              "context_text": "____ ovat pöydällä.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-07",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-04",
+              "finnish-a2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "kirjat",
+                "display": "kirjat",
+                "meaning_ja": "本（複数主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.kirja.book"
+                ]
+              },
+              {
+                "key": "kirjoja",
+                "display": "kirjoja",
+                "meaning_ja": "本（複数部分格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.kirja.book"
+                ]
+              },
+              {
+                "key": "talo",
+                "display": "talo",
+                "meaning_ja": "家（単数主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.talo.house"
+                ]
+              },
+              {
+                "key": "talot",
+                "display": "talot",
+                "meaning_ja": "家（複数主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.talo.house"
+                ]
+              },
+              {
+                "key": "taloja",
+                "display": "taloja",
+                "meaning_ja": "家（複数部分格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.talo.house"
+                ]
+              },
+              {
+                "key": "omena",
+                "display": "omena",
+                "meaning_ja": "りんご（単数主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.omena.apple"
+                ]
+              },
+              {
+                "key": "omenat",
+                "display": "omenat",
+                "meaning_ja": "りんご（複数主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.omena.apple"
+                ]
+              },
+              {
+                "key": "omenoita",
+                "display": "omenoita",
+                "meaning_ja": "りんご（複数部分格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "finnish.omena.apple"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "finnish.plural-partitive",
+                "title_ja": "複数形の格変化",
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-04:3",
+                  "finnish.legacy.a2-01:1",
+                  "finnish.legacy.a2-01:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "finnish.kirja.book",
+                "lemma": "kirja",
+                "part_of_speech": "noun",
+                "sense_id": "book",
+                "meaning_ja": "本",
+                "forms": [
+                  {
+                    "key": "kirja",
+                    "display": "kirja",
+                    "features": "単数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjat",
+                    "display": "kirjat",
+                    "features": "複数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjoja",
+                    "display": "kirjoja",
+                    "features": "複数部分格",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "finnish.talo.house",
+                "lemma": "talo",
+                "part_of_speech": "noun",
+                "sense_id": "house",
+                "meaning_ja": "家",
+                "forms": [
+                  {
+                    "key": "talo",
+                    "display": "talo",
+                    "features": "単数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "talot",
+                    "display": "talot",
+                    "features": "複数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "taloja",
+                    "display": "taloja",
+                    "features": "複数部分格",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "finnish.omena.apple",
+                "lemma": "omena",
+                "part_of_speech": "noun",
+                "sense_id": "apple",
+                "meaning_ja": "りんご",
+                "forms": [
+                  {
+                    "key": "omena",
+                    "display": "omena",
+                    "features": "単数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "omenat",
+                    "display": "omenat",
+                    "features": "複数主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "omenoita",
+                    "display": "omenoita",
+                    "features": "複数部分格",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

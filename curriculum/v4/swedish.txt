@@ -1,0 +1,57 @@
+@a0|母音と語の綴り|å ä ö を区別して身近な語を書ける|vowel-letters|a0-02:2|å、ä、ö は独立した文字。både（両方）、här（ここ）、öl（ビール）。長母音と短母音の対立も重要。音声を聞いて文字と対応させる。|a と å、o と ö を交換しない。名詞のen/ettもセットで覚える。
+V|bröd|noun|bread|パン|bröd=不定形;brödet=定形
+V|mjölk|noun|milk|牛乳|mjölk=不定形;mjölken=定形
+V|äpple|noun|apple|りんご|äpple=不定形;äpplet=定形;äpplen=複数
+E|Jag vill ha ett äpple.|りんごを一つ欲しいです。
+E|Mjölk, tack.|牛乳をお願いします。
+E|Jag vill ha bröd.|パンが欲しいです。
+P|りんごを一つお願いします。|Ett äpple, tack.
+P|牛乳をお願いします。|Mjölk, tack.
+P|私はパンが欲しいです。|Jag vill ha bröd.
+@a1|形容詞の定形と指示詞|特定の物を形容詞付きで指し示せる|double-definiteness|a1-02:2,a0-02:3|形容詞を伴う定形は den stora boken、det stora bordet、de stora böckerna。den här boken のように指示詞も定形名詞を伴う。|den stor bok としない。所有詞の後は min stora bok で、名詞は不定形。
+V|bok|noun|book|本|bok=不定単数;boken=定単数;böcker=不定複数;böckerna=定複数
+V|stor|adjective|large|大きな|stor=en語;stort=ett語;stora=定形・複数
+V|bord|noun|table|机|bord=不定単数;bordet=定単数
+E|Den stora boken ligger här.|その大きな本はここにあります。
+E|Det stora bordet är här.|その大きな机はここにあります。
+E|Min stora bok är här.|私の大きな本はここにあります。
+P|その大きな本はここにあります。|Den stora boken är här.
+P|その大きな机はここにありません。|Det stora bordet är inte här.
+P|私の大きな本はここにあります。|Min stora bok är här.
+@a2|再帰所有詞|主語自身の所有と他者の所有を区別できる|reflexive-possessive|a1-04:2,a1-02:2|sin/sitt/sina は3人称主語自身の所有を示す。Hon läser sin bok. は彼女自身の本。Hon läser hennes bok. は別の女性の本。名詞の性・数で形が変わる。|sin を主語の所有として使わない。Hennes bok ligger här. が自然。
+V|sin|determiner|reflexive-possessive|自分自身の|sin=en語;sitt=ett語;sina=複数
+V|hennes|determiner|her|彼女の|hennes=固定形
+V|bil|noun|car|車|bil=不定単数;bilen=定単数;bilar=不定複数
+E|Hon läser sin bok.|彼女は自分の本を読みます。
+E|Han kör sin bil.|彼は自分の車を運転します。
+E|Hon läser hennes bok.|彼女は別の女性の本を読みます。
+P|彼女は自分の本を読みます。|Hon läser sin bok.
+P|彼は自分の車を運転します。|Han kör sin bil.
+P|彼女は自分の本（複数）を読みます。|Hon läser sina böcker.
+@b1|動詞の小辞と意味|小辞による意味の変化を理解して使える|particle-verbs|a1-01:2,a1-02:3|tycka om（好き）、hålla med（同意する）、ta reda på（調べる）などはまとまりで覚える。小辞に強勢が置かれる場合が多い。否定inteは主節で定動詞の後。|単語を直訳すると意味が変わる。tycker inte om を一つのまとまりとして練習する。
+V|tycka|verb|like|好きである（tycka om）|tycka=不定詞;tycker=現在;tyckte=過去
+V|hålla|verb|agree|同意する（hålla med）|hålla=不定詞;håller=現在
+V|ta|verb|find-out|調べる（ta reda på）|ta=不定詞;tar=現在
+E|Jag tycker om att läsa.|読書が好きです。
+E|Jag håller inte med.|私は同意しません。
+E|Vi måste ta reda på det.|それを調べなければなりません。
+P|私は読書が好きではありません。|Jag tycker inte om att läsa.
+P|私は同意します。|Jag håller med.
+P|それを調べる必要があります。måste。|Vi måste ta reda på det.
+@b2|留保と根拠を述べる|結論が適用される範囲を示し、根拠と評価を分ける|qualification|b2-03:1,b2-02:3,b2-05:3|såvitt は知識の範囲、under förutsättning att は条件。däremot と dock は対比・留保。slutsats は結論。条件付き結論では限界と次に必要な情報を示す。|dock は接続副詞。文頭なら定動詞が続く。såvitt jag vet は定型で覚える。
+V|såvitt|conjunction|extent|～する限り|såvitt=固定形
+V|dock|adverb|qualification|ただし|dock=固定形
+V|slutsats|noun|conclusion|結論|slutsats=不定単数;slutsatsen=定単数;slutsatser=複数
+V|preliminär|adjective|provisional|暫定的な|preliminär=en語;preliminärt=ett語;preliminära=定形・複数
+V|veta|verb|know|知る|vet=現在;veta=不定詞
+V|resultat|noun|result|結果|resultat=不定形;resultaten=定複数
+V|underlag|noun|evidence|判断材料|underlag=不定形;underlaget=定形
+V|skriva|verb|write|書く|skriva=不定詞;skriver=現在
+V|fortsätta|verb|continue|続ける|fortsätta=不定詞;fortsätter=現在
+E|Såvitt jag vet är projektet klart.|私の知る限り、企画は完了しています。
+E|Slutsatsen är dock preliminär.|ただし結論は暫定的です。
+E|Vi kan fortsätta under förutsättning att vi har tid.|時間があるという条件で続けられます。
+P|私の知る限り、回答は明日送られます。|Såvitt jag vet skickas svaret i morgon.
+P|ただし結論は暫定的です。Dock から。|Dock är slutsatsen preliminär.
+P|時間があるという条件で続けられます。|Vi kan fortsätta under förutsättning att vi har tid.
+W|費用・時間の両面を比較し、報告に基づく暫定的な結論を3〜5文で述べる。|Enligt rapporten har kostnaderna ökat. Å ena sidan är projektet bra, å andra sidan tar det tid. Slutsatsen är dock preliminär. Vi kan fortsätta förutsatt att resultaten granskas.

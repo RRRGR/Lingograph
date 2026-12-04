@@ -2,7 +2,7 @@ import XCTest
 @testable import Lingograph
 
 final class LessonProgressTests: XCTestCase {
-    func testLessonProgressCompletesAfterAllExercisesAttempted() {
+    func testLessonProgressCompletesAfterAllExercisesCorrect() {
         let lesson = Lesson(
             id: "lesson",
             language: .german,
@@ -43,6 +43,23 @@ final class LessonProgressTests: XCTestCase {
         )
         XCTAssertTrue(second.isCompleted)
         XCTAssertEqual(second.completedExerciseIDs, ["ex1", "ex2"])
+        XCTAssertEqual(second.correctExerciseIDs, ["ex1", "ex2"])
+        var wrong = result
+        wrong.isCorrect = false
+        wrong.score = 0
+        let retry = service.recordAttempt(Attempt(lessonID: lesson.id, exerciseID: "ex2", inputMode: .keyboard, submittedAnswer: "?", gradingResult: wrong), lesson: lesson, progress: second)
+        XCTAssertFalse(retry.isCompleted)
+        XCTAssertEqual(retry.correctExerciseIDs, ["ex1"])
+        XCTAssertEqual(retry.completedExerciseIDs.count, 2)
+    }
+
+    func testLocalGradingPreservesGermanCaseAndWordBoundaries() {
+        var exercise = sampleExercise()
+        exercise.expectedAnswers = ["Ich lese ein Buch."]
+        exercise.acceptableAnswers = []
+        XCTAssertTrue(LocalAnswerGrader.grade(exercise: exercise, recognizedText: "Ich  lese ein Buch").isCorrect)
+        XCTAssertFalse(LocalAnswerGrader.grade(exercise: exercise, recognizedText: "Ich lese ein buch").isCorrect)
+        XCTAssertFalse(LocalAnswerGrader.grade(exercise: exercise, recognizedText: "Ichlese ein Buch").isCorrect)
     }
 
     func testCantoneseExerciseAddsJyutpingForGrading() {

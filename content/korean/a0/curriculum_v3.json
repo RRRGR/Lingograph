@@ -6,7 +6,7 @@
       "id": "korean-a0-v2-unit-01",
       "language": "korean",
       "level": "a0",
-      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "title_ja": "入門（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "korean-a0-v2-lesson-01",
@@ -127,6 +127,12 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
             },
             {
@@ -152,6 +158,12 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
             },
             {
@@ -177,6 +189,12 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
             },
             {
@@ -204,6 +222,12 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
             },
             {
@@ -229,7 +253,109 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "나"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "나"
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "문"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "문"
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "오이"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "오이"
             }
           ],
           "learning_plan": {
@@ -246,7 +372,10 @@
                 "key": "문",
                 "display": "문",
                 "meaning_ja": "ドア",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.문.door"
+                ]
               },
               {
                 "key": "오이",
@@ -261,7 +390,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a0-01:1",
+                "title_ja": "初声",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-01:2",
+                "title_ja": "中声",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-01:3",
+                "title_ja": "終声",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-01:4",
+                "title_ja": "無音のㅇ",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -379,6 +534,12 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
             },
             {
@@ -404,6 +565,10 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
             },
             {
@@ -431,6 +596,10 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
             },
             {
@@ -456,6 +625,10 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
             },
             {
@@ -482,7 +655,179 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "안녕하세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "안녕하세요."
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：こんにちは。",
+              "expected_answers": [
+                "안녕하세요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": "____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "감사합니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "감사합니다."
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：ありがとうございます。",
+              "expected_answers": [
+                "감사합니다"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": "____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "죄송합니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": null,
+              "audio_text": "죄송합니다."
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申し訳ありません。",
+              "expected_answers": [
+                "죄송합니다"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
+              ],
+              "context_text": "____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -516,7 +861,21 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a0-02:1",
+                "title_ja": "定型挨拶",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-02:2",
+                "title_ja": "합니다体",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -633,6 +992,10 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
             },
             {
@@ -661,6 +1024,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -688,6 +1056,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -716,6 +1089,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -742,6 +1120,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -766,6 +1149,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -790,7 +1178,162 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "저는 유나예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "저는 유나예요."
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私はユナです。",
+              "expected_answers": [
+                "유나예요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
+              ],
+              "context_text": "저는 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "저는 학생이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "저는 학생이에요."
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は学生です。",
+              "expected_answers": [
+                "학생이에요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
+              ],
+              "context_text": "저는 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "저는 일본 사람이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "저는 일본 사람이에요."
             }
           ],
           "learning_plan": {
@@ -831,7 +1374,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a0-03:1",
+                "title_ja": "저는",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-03:2",
+                "title_ja": "이에요/예요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-03:3",
+                "title_ja": "은/는",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -951,6 +1514,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -975,6 +1543,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -1001,6 +1574,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -1025,6 +1603,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -1049,6 +1632,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -1077,6 +1665,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             },
             {
@@ -1102,7 +1695,193 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "이거 얼마예요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "이거 얼마예요?"
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これはいくらですか。",
+              "expected_answers": [
+                "얼마예요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": "이거 ____?",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "두 개 주세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "두 개 주세요."
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：二つください。",
+              "expected_answers": [
+                "주세요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": "두 개 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "천 원이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "천 원이에요."
+            },
+            {
+              "id": "korean-a0-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：千ウォンです。",
+              "expected_answers": [
+                "원이에요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "固有数詞",
+                "漢数詞",
+                "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
+              ],
+              "context_text": "천 ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1155,7 +1934,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a0-04:1",
+                "title_ja": "固有数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-04:2",
+                "title_ja": "漢数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-04:3",
+                "title_ja": "얼마예요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1273,6 +2072,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1301,6 +2105,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1327,6 +2136,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1351,6 +2165,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1375,6 +2194,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1399,6 +2223,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1425,6 +2254,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             },
             {
@@ -1452,7 +2286,131 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
+            },
+            {
+              "id": "korean-a0-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "이거 뭐예요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "이거 뭐예요?"
+            },
+            {
+              "id": "korean-a0-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "제 책이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "제 책이에요."
+            },
+            {
+              "id": "korean-a0-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の本です。",
+              "expected_answers": [
+                "책이에요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
+              ],
+              "context_text": "제 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "저것은 가방이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "저것은 가방이에요."
             }
           ],
           "learning_plan": {
@@ -1499,7 +2457,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a0-05:1",
+                "title_ja": "이/그/저",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-05:2",
+                "title_ja": "뭐",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a0-05:3",
+                "title_ja": "의",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1542,7 +2520,7 @@
           "exercises": [
             {
               "id": "korean-a0-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a0",
               "prompt_ja": "第1の会話で頼んだ個数を答える。",
@@ -1574,11 +2552,29 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "context_text": "안녕하세요. 저는 유나예요. 학생이에요. 이거 얼마예요? 천 원이에요. 두 개 주세요. 감사합니다.",
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4",
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2",
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3",
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3",
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
               "id": "korean-a0-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a0",
               "prompt_ja": "第2の会話で値段を答える。",
@@ -1610,6 +2606,24 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "context_text": "안녕하세요. 저는 미나예요. 저거 얼마예요? 삼천 원이에요. 한 개 주세요. 이거 제 책이에요. 감사합니다.",
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4",
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2",
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3",
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3",
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1646,6 +2660,23 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4",
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2",
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3",
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3",
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1670,6 +2701,11 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
             },
             {
@@ -1697,6 +2733,11 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
             }
           ],
@@ -1916,6 +2957,615 @@
                 ],
                 "planned_known_tokens": 14,
                 "before_prep_known_tokens": 3
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "korean-a0-v4-lesson-07",
+          "language": "korean",
+          "level": "a0",
+          "unit_id": "korean-a0-v2-unit-01",
+          "title_ja": "07 パッチムと連音",
+          "goal_ja": "音節末子音を次の音節と区別して書ける",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "옷이 있어요.",
+                  "translation_ja": "服があります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "책이 있어요.",
+                  "translation_ja": "本があります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "문이 있어요.",
+                  "translation_ja": "ドアがあります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "終声（パッチム）の後ろに母音が来ると次の音節の初声へ移る場合がある。옷이 は音声上 [오시]、책이 は [채기] に近いが、綴りは語幹と助詞を維持する。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "聞こえた音そのままの綴りに置き換えない。複合パッチムやㅎには別の規則がある。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "パッチムと連音"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-a0-v4-lesson-07-vocab-1",
+              "language": "korean",
+              "level": "a0",
+              "term": "옷",
+              "reading": null,
+              "meaning_ja": "服",
+              "example": "옷이 있어요.",
+              "example_translation_ja": "服があります。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-vocab-2",
+              "language": "korean",
+              "level": "a0",
+              "term": "책",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "책이 있어요.",
+              "example_translation_ja": "本があります。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-vocab-3",
+              "language": "korean",
+              "level": "a0",
+              "term": "문",
+              "reading": null,
+              "meaning_ja": "ドア",
+              "example": "문이 있어요.",
+              "example_translation_ja": "ドアがあります。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a0-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「服があります。」옷 に 이 を付ける。",
+              "expected_answers": [
+                "옷이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「本があります。」책 に 이 を付ける。",
+              "expected_answers": [
+                "책이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「ドアがあります。」문 に 이 を付ける。",
+              "expected_answers": [
+                "문이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「옷」（服）の指定された語形を書いてください：主語助詞付き",
+              "expected_answers": [
+                "옷이"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「옷」（服）の指定された語形を書いてください：目的語助詞付き",
+              "expected_answers": [
+                "옷을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「책」（本）の指定された語形を書いてください：主語助詞付き",
+              "expected_answers": [
+                "책이"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「책」（本）の指定された語形を書いてください：目的語助詞付き",
+              "expected_answers": [
+                "책을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「문」（ドア）の指定された語形を書いてください：主語助詞付き",
+              "expected_answers": [
+                "문이"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "原形「문」（ドア）の指定された語形を書いてください：目的語助詞付き",
+              "expected_answers": [
+                "문을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "【累積復習：05 物を指して尋ねる】あれは何ですか。口語で。",
+              "expected_answers": [
+                "저거 뭐예요?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "이/그/저",
+                "뭐",
+                "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
+              ]
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "옷이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": "옷이 있어요."
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "책이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": "책이 있어요."
+            },
+            {
+              "id": "korean-a0-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "문이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "パッチムと連音"
+              ],
+              "grammar_ids": [
+                "korean.batchim-liaison"
+              ],
+              "context_text": null,
+              "audio_text": "문이 있어요."
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-07",
+            "prerequisite_lesson_ids": [
+              "korean-a0-v2-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "옷",
+                "display": "옷",
+                "meaning_ja": "服（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.옷.clothes"
+                ]
+              },
+              {
+                "key": "옷이",
+                "display": "옷이",
+                "meaning_ja": "服（主語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.옷.clothes"
+                ]
+              },
+              {
+                "key": "옷을",
+                "display": "옷을",
+                "meaning_ja": "服（目的語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.옷.clothes"
+                ]
+              },
+              {
+                "key": "책",
+                "display": "책",
+                "meaning_ja": "本（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.책.book"
+                ]
+              },
+              {
+                "key": "책이",
+                "display": "책이",
+                "meaning_ja": "本（主語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.책.book"
+                ]
+              },
+              {
+                "key": "책을",
+                "display": "책을",
+                "meaning_ja": "本（目的語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.책.book"
+                ]
+              },
+              {
+                "key": "문이",
+                "display": "문이",
+                "meaning_ja": "ドア（主語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.문.door"
+                ]
+              },
+              {
+                "key": "문을",
+                "display": "문을",
+                "meaning_ja": "ドア（目的語助詞付き）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.문.door"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.batchim-liaison",
+                "title_ja": "パッチムと連音",
+                "prerequisite_ids": [
+                  "korean.legacy.a0-01:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "korean.옷.clothes",
+                "lemma": "옷",
+                "part_of_speech": "noun",
+                "sense_id": "clothes",
+                "meaning_ja": "服",
+                "forms": [
+                  {
+                    "key": "옷",
+                    "display": "옷",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "옷이",
+                    "display": "옷이",
+                    "features": "主語助詞付き",
+                    "reading": null
+                  },
+                  {
+                    "key": "옷을",
+                    "display": "옷을",
+                    "features": "目的語助詞付き",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.책.book",
+                "lemma": "책",
+                "part_of_speech": "noun",
+                "sense_id": "book",
+                "meaning_ja": "本",
+                "forms": [
+                  {
+                    "key": "책",
+                    "display": "책",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "책이",
+                    "display": "책이",
+                    "features": "主語助詞付き",
+                    "reading": null
+                  },
+                  {
+                    "key": "책을",
+                    "display": "책을",
+                    "features": "目的語助詞付き",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.문.door",
+                "lemma": "문",
+                "part_of_speech": "noun",
+                "sense_id": "door",
+                "meaning_ja": "ドア",
+                "forms": [
+                  {
+                    "key": "문",
+                    "display": "문",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "문이",
+                    "display": "문이",
+                    "features": "主語助詞付き",
+                    "reading": null
+                  },
+                  {
+                    "key": "문을",
+                    "display": "문을",
+                    "features": "目的語助詞付き",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

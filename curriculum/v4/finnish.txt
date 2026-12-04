@@ -1,0 +1,58 @@
+@a0|母音調和を意識する|語の母音に合わせて疑問の接語を選べる|vowel-harmony|a0-01:1,a0-03:3|語中のa/o/uとä/ö/yは通常同じ非複合語で共存しない。e/iは中立。疑問接語-ko/-köは母音調和に従う。Onko、Oletko、Syötkö。|接語を別の単語として書かない。外来語・複合語には例外がある。
+V|syödä|verb|eat|食べる|syödä=不定詞;syön=1人称単数;syöt=2人称単数;syötkö=疑問
+V|juoda|verb|drink|飲む|juoda=不定詞;juon=1人称単数;juot=2人称単数;juotko=疑問
+V|olla|verb|be|～である|olla=不定詞;olet=2人称単数;oletko=疑問
+E|Syötkö?|食べますか。
+E|Juotko vettä?|水を飲みますか。
+E|Oletko Japanista?|日本出身ですか。
+P|食べますか。syödä。|Syötkö?
+P|水を飲みますか。|Juotko vettä?
+P|日本出身ですか。|Oletko Japanista?
+@a1|子音階程交替と語幹|内格・所有格の語幹を適切に選べる|consonant-gradation|a1-03:1,a1-04:1|k/p/t の強階程と弱階程が交替する語がある。kukka→kukan/kukassa、kauppa→kaupan/kaupassa、pöytä→pöydän/pöydällä。語ごとの基本形と属格を対で学ぶ。|語末に格語尾を足すだけでは正しい形にならない場合がある。すべての語が同じ交替をするわけではない。
+V|kukka|noun|flower|花|kukka=主格;kukan=属格;kukassa=内格
+V|kauppa|noun|shop|店|kauppa=主格;kaupan=属格;kaupassa=内格;kauppaan=入格
+V|pöytä|noun|table|机|pöytä=主格;pöydän=属格;pöydällä=外格
+E|Olen kaupassa.|店にいます。
+E|Menen kauppaan.|店へ行きます。
+E|Kukka on pöydällä.|花は机の上にあります。
+P|私は店にいます。|Olen kaupassa.
+P|私は店へ行きます。|Menen kauppaan.
+P|本は机の上にあります。|Kirja on pöydällä.
+@a2|複数形の格変化|複数主格と複数部分格を区別できる|plural-partitive|a0-04:3,a2-01:1,a2-01:3|複数主格は普通-t、複数部分格は-i-/-j-などを含む。kirja→kirjat/kirjoja、talo→talot/taloja。存在文で量が定まらない場合は部分格複数（Pöydällä on kirjoja.）。|複数主格の-tをそのまま部分格に付けない。数詞2以上の直後は原則単数部分格。
+V|kirja|noun|book|本|kirja=単数主格;kirjat=複数主格;kirjoja=複数部分格
+V|talo|noun|house|家|talo=単数主格;talot=複数主格;taloja=複数部分格
+V|omena|noun|apple|りんご|omena=単数主格;omenat=複数主格;omenoita=複数部分格
+E|Pöydällä on kirjoja.|机の上に本が何冊かあります。
+E|Minulla on omenoita.|りんごをいくつか持っています。
+E|Kirjat ovat pöydällä.|その本（複数）は机の上にあります。
+P|私は本を何冊か持っています。|Minulla on kirjoja.
+P|机の上にりんごがいくつかあります。|Pöydällä on omenoita.
+P|その本（複数）は机の上にあります。|Kirjat ovat pöydällä.
+@b1|所有接尾辞と名詞化|自分と他者の所有を明確に表現できる|possessive-suffix|a0-02:2,a2-01:3,b1-03:2|標準書き言葉の所有接尾辞は -ni、-si、-mme、-nne、3人称の-nsa/-nsäなど。kirjani は私の本、kirjasi はあなたの本。形に応じて格語尾の一部が変わる。mielestäni もこの仕組み。|所有接尾辞付き名詞に普通の属格-nを重ねない。口語のmun kirjaと標準語の(minun) kirjaniを区別する。
+V|kirja|noun|book|本|kirjani=私の本;kirjasi=あなたの本;kirjamme=私たちの本
+V|ystävä|noun|friend|友人|ystäväni=私の友人;ystäväsi=あなたの友人
+V|mieli|noun|mind|考え|mielestäni=私の考えでは;mielestäsi=あなたの考えでは
+E|Kirjani on pöydällä.|私の本は机の上にあります。
+E|Ystäväni asuu täällä.|私の友人はここに住んでいます。
+E|Mielestäni tämä on hyvä idea.|これは良い考えだと思います。
+P|あなたの本は机の上にあります。|Kirjasi on pöydällä.
+P|私の友人は日本に住んでいます。|Ystäväni asuu Japanissa.
+P|私の考えではこれはより良いです。|Mielestäni tämä on parempi.
+@b2|必要性と留保を論じる|必要条件と不確実性を明示して結論を書く|argument-necessity|b1-02:1,b2-02:2,b2-05:3|on tarpeen は必要性、on mahdollista は可能性。tarvitaan は非人称の必要を示す。johtopäätös は結論、aineisto は資料・データ。tämän perusteella はこれを根拠として。|可能性を事実と断定しない。必要性の主張には具体的根拠を添える。
+V|tarpeen|expression|necessary|必要な|tarpeen=固定表現on tarpeen
+V|mahdollinen|adjective|possible|可能な|mahdollista=部分格
+V|tarvita|verb|need|必要とする|tarvitaan=受動現在
+V|aineisto|noun|data|資料・データ|aineisto=主格;aineistoa=部分格;aineiston=属格
+V|johtopäätös|noun|conclusion|結論|johtopäätös=主格;johtopäätöksen=属格
+V|peruste|noun|basis|根拠|perusteella=外格
+V|nousta|verb|rise|上昇する|nousevat=3人称複数;nousivat=過去3人称複数
+V|tarkistaa|verb|check|確認する|tarkistaa=不定詞;tarkistetaan=受動現在
+V|hinta|noun|price|価格|hinnat=複数主格;hinta=単数主格
+V|lisää|adverb|more|さらに|lisää=副詞
+E|Tarvitaan enemmän aineistoa.|もっと資料が必要です。
+E|On mahdollista, että hinnat nousevat.|価格が上がる可能性があります。
+E|Tämän aineiston perusteella johtopäätös on mahdollinen.|この資料に基づいて結論を出すことは可能です。
+P|もっと時間が必要です。tarvitaan。|Tarvitaan enemmän aikaa.
+P|価格が上がる可能性があります。|On mahdollista, että hinnat nousevat.
+P|資料を確認する必要があります。on tarpeen、tarkistaa。|On tarpeen tarkistaa aineisto.
+W|価格上昇の報告と資料不足を挙げ、次に何をすべきか3〜5文で述べる。|Raportin mukaan hinnat nousivat. On mahdollista, että hinnat nousevat enemmän. Tarvitaan enemmän aineistoa. On tarpeen tarkistaa tiedot.

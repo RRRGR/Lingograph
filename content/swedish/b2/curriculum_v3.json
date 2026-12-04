@@ -6,7 +6,7 @@
       "id": "swedish-b2-v3-unit-01",
       "language": "swedish",
       "level": "b2",
-      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "title_ja": "情報・議論・書面（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "swedish-b2-v3-lesson-01",
@@ -125,6 +125,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -149,6 +154,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -175,6 +185,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -199,6 +214,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -223,6 +243,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -247,11 +272,16 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
               "id": "swedish-b2-v3-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 学習の体験を語る（総合読解）】第1の文の人物は講座に来る前に何を済ませていましたか。",
@@ -283,6 +313,24 @@
                 "skulle kunna",
                 "behöva",
                 "så att"
+              ],
+              "context_text": "När jag kom till kursen hade jag redan läst boken, men jag förstod inte allt. En kollega som bor här sa att hon kunde hjälpa mig. Om jag hade mer tid skulle jag läsa varje dag.",
+              "grammar_ids": [
+                "swedish.legacy.b1-01:1",
+                "swedish.legacy.b1-01:2",
+                "swedish.legacy.b1-01:3",
+                "swedish.legacy.b1-02:1",
+                "swedish.legacy.b1-02:2",
+                "swedish.legacy.b1-02:3",
+                "swedish.legacy.b1-03:1",
+                "swedish.legacy.b1-03:2",
+                "swedish.legacy.b1-03:3",
+                "swedish.legacy.b1-04:1",
+                "swedish.legacy.b1-04:2",
+                "swedish.legacy.b1-04:3",
+                "swedish.legacy.b1-05:1",
+                "swedish.legacy.b1-05:2",
+                "swedish.legacy.b1-05:3"
               ]
             },
             {
@@ -310,6 +358,11 @@
                 "som",
                 "vars",
                 "定形名詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-04:1",
+                "swedish.legacy.b1-04:2",
+                "swedish.legacy.b1-04:3"
               ]
             },
             {
@@ -346,6 +399,23 @@
                 "först/sedan",
                 "måste",
                 "för att＋不定詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3",
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3",
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3",
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3",
+                "swedish.legacy.a2-05:1",
+                "swedish.legacy.a2-05:2",
+                "swedish.legacy.a2-05:3"
               ]
             },
             {
@@ -370,7 +440,192 @@
                 "imperativ",
                 "var/hur",
                 "till"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2",
+                "swedish.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ansökan granskas i dag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ansökan granskas i dag."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請は今日審査されます。",
+              "expected_answers": [
+                "granskas"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": "Ansökan ____ i dag.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Svaret skickas i morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Svaret skickas i morgon."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：回答は明日送られます。",
+              "expected_answers": [
+                "skickas"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": "Svaret ____ i morgon.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ansökan blev godkänd."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ansökan blev godkänd."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：申請は承認されました。",
+              "expected_answers": [
+                "godkänd"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "s-passiv",
+                "bli＋particip",
+                "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
+              ],
+              "context_text": "Ansökan blev ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -418,7 +673,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.b2-01:1",
+                "title_ja": "s-passiv",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-01:2",
+                "title_ja": "bli＋particip",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-01:3",
+                "title_ja": "man",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -538,6 +813,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -564,6 +844,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -588,6 +873,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -612,6 +902,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -636,6 +931,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -660,6 +960,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -686,6 +991,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -710,6 +1020,11 @@
                 "skulle kunna",
                 "behöva",
                 "så att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-05:1",
+                "swedish.legacy.b1-05:2",
+                "swedish.legacy.b1-05:3"
               ]
             },
             {
@@ -734,11 +1049,16 @@
                 "när",
                 "medan",
                 "pluskvamperfekt"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-01:1",
+                "swedish.legacy.b1-01:2",
+                "swedish.legacy.b1-01:3"
               ]
             },
             {
               "id": "swedish-b2-v3-lesson-02-v3-review-14",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "b2",
               "prompt_ja": "【累積復習：A1 06 駅で会う（総合読解）】第1の文で姉（妹）は何時に来ますか。",
@@ -768,7 +1088,173 @@
                 "min/mitt/mina",
                 "imperativ",
                 "var/hur"
+              ],
+              "context_text": "I dag åker jag till stationen. Min syster kommer klockan åtta. Vi går rakt fram och svänger till vänster. Där ligger skolan. Sedan dricker vi kaffe.",
+              "grammar_ids": [
+                "swedish.legacy.a1-01:1",
+                "swedish.legacy.a1-01:2",
+                "swedish.legacy.a1-01:3",
+                "swedish.legacy.a1-04:3",
+                "swedish.legacy.a1-02:2",
+                "swedish.legacy.a1-02:3",
+                "swedish.legacy.a1-03:1",
+                "swedish.legacy.a1-05:3",
+                "swedish.legacy.a1-03:3",
+                "swedish.legacy.a1-04:1",
+                "swedish.legacy.a1-04:2",
+                "swedish.legacy.a1-05:1",
+                "swedish.legacy.a1-05:2"
               ]
+            },
+            {
+              "id": "swedish-b2-v3-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag fortsätter även om det är svårt."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "även om",
+                "trots att",
+                "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag fortsätter även om det är svårt."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：難しくても続けます。",
+              "expected_answers": [
+                "även"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "även om",
+                "trots att",
+                "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
+              ],
+              "context_text": "Jag fortsätter ____ om det är svårt.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Hon kom trots att hon var sjuk."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "även om",
+                "trots att",
+                "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Hon kom trots att hon var sjuk."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Å andra sidan tar det tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "även om",
+                "trots att",
+                "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Å andra sidan tar det tid."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：他方で時間がかかります。",
+              "expected_answers": [
+                "sidan"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "även om",
+                "trots att",
+                "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
+              ],
+              "context_text": "Å andra ____ tar det tid.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -804,12 +1290,6 @@
                 "reading": null
               },
               {
-                "key": "tar",
-                "display": "tar",
-                "meaning_ja": "かかる",
-                "reading": null
-              },
-              {
                 "key": "även",
                 "display": "även",
                 "meaning_ja": "～も（även om）",
@@ -819,10 +1299,33 @@
                 "key": "fortsätter",
                 "display": "fortsätter",
                 "meaning_ja": "続ける",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.fortsätta.continue"
+                ]
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.b2-02:1",
+                "title_ja": "även om",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-02:2",
+                "title_ja": "trots att",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-02:3",
+                "title_ja": "å ena sidan",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -942,6 +1445,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -969,6 +1478,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -996,6 +1511,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -1021,6 +1542,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -1046,6 +1573,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -1071,6 +1604,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -1097,11 +1636,16 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
               "id": "swedish-b2-v3-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 学習の体験を語る（総合読解）】第2の文ではいつ会えると言っていますか。",
@@ -1133,6 +1677,24 @@
                 "skulle kunna",
                 "behöva",
                 "så att"
+              ],
+              "context_text": "Medan jag väntade frågade en kollega om jag ville läsa tillsammans. Hon sa att vi kan ses i morgon. Om vi läser tillsammans förstår jag mer. Det är bra.",
+              "grammar_ids": [
+                "swedish.legacy.b1-01:1",
+                "swedish.legacy.b1-01:2",
+                "swedish.legacy.b1-01:3",
+                "swedish.legacy.b1-02:1",
+                "swedish.legacy.b1-02:2",
+                "swedish.legacy.b1-02:3",
+                "swedish.legacy.b1-03:1",
+                "swedish.legacy.b1-03:2",
+                "swedish.legacy.b1-03:3",
+                "swedish.legacy.b1-04:1",
+                "swedish.legacy.b1-04:2",
+                "swedish.legacy.b1-04:3",
+                "swedish.legacy.b1-05:1",
+                "swedish.legacy.b1-05:2",
+                "swedish.legacy.b1-05:3"
               ]
             },
             {
@@ -1157,6 +1719,11 @@
                 "om",
                 "skulle",
                 "kunde"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-02:1",
+                "swedish.legacy.b1-02:2",
+                "swedish.legacy.b1-02:3"
               ]
             },
             {
@@ -1181,7 +1748,204 @@
                 "preteritum",
                 "perfekt",
                 "har＋supinum"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-01:1",
+                "swedish.legacy.a2-01:2",
+                "swedish.legacy.a2-01:3"
               ]
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Enligt rapporten har kostnaderna ökat."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Enligt rapporten har kostnaderna ökat."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：報告によると費用が増加した。",
+              "expected_answers": [
+                "Enligt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": "____ rapporten har kostnaderna ökat.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Projektet uppges vara klart."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Projektet uppges vara klart."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：企画は完了したとされる。",
+              "expected_answers": [
+                "uppges"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": "Projektet ____ vara klart.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Det tar troligen längre tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "Det tar troligen längre tid."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：おそらくもっと時間がかかる。",
+              "expected_answers": [
+                "troligen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "enligt",
+                "uppges",
+                "troligen",
+                "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
+              ],
+              "context_text": "Det tar ____ längre tid.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1246,7 +2010,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.b2-03:1",
+                "title_ja": "enligt",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-03:2",
+                "title_ja": "uppges",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-03:3",
+                "title_ja": "troligen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-03:4",
+                "title_ja": "verkar",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1366,6 +2156,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1392,6 +2187,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1420,6 +2220,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1444,6 +2249,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1468,6 +2278,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1492,6 +2307,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1517,6 +2337,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -1541,6 +2367,11 @@
                 "s-passiv",
                 "bli＋particip",
                 "man"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3"
               ]
             },
             {
@@ -1565,6 +2396,11 @@
                 "att",
                 "omの間接疑問",
                 "bisats"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-03:1",
+                "swedish.legacy.b1-03:2",
+                "swedish.legacy.b1-03:3"
               ]
             },
             {
@@ -1592,7 +2428,192 @@
                 "för att",
                 "bisatsのinte",
                 "kan/ska"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-02:1",
+                "swedish.legacy.a2-02:2",
+                "swedish.legacy.a2-02:3"
               ]
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag skriver angående bokningen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag skriver angående bokningen."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：予約について連絡します。",
+              "expected_answers": [
+                "angående"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": "Jag skriver ____ bokningen.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag vore tacksam om du kunde svara."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag vore tacksam om du kunde svara."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：回答いただければ幸いです。",
+              "expected_answers": [
+                "vore"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": "Jag ____ tacksam om du kunde svara.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Jag har fått varken svar eller bekräftelse."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Jag har fått varken svar eller bekräftelse."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：回答も確認も受け取っていません。",
+              "expected_answers": [
+                "varken"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "angående",
+                "vore tacksam",
+                "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
+              ],
+              "context_text": "Jag har fått ____ svar eller bekräftelse.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1640,7 +2661,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.b2-04:1",
+                "title_ja": "angående",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-04:2",
+                "title_ja": "vore tacksam",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-04:3",
+                "title_ja": "varken...eller",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1758,6 +2799,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1784,6 +2830,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1810,6 +2861,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1834,6 +2890,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1858,6 +2919,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1882,6 +2948,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -1908,6 +2979,11 @@
                 "angående",
                 "vore tacksam",
                 "varken...eller"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3"
               ]
             },
             {
@@ -1934,6 +3010,11 @@
                 "även om",
                 "trots att",
                 "å ena sidan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3"
               ]
             },
             {
@@ -1962,6 +3043,11 @@
                 "som",
                 "vars",
                 "定形名詞"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-04:1",
+                "swedish.legacy.b1-04:2",
+                "swedish.legacy.b1-04:3"
               ]
             },
             {
@@ -1991,7 +3077,192 @@
                 "形容詞の一致",
                 "komparativ",
                 "än"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-03:1",
+                "swedish.legacy.a2-03:2",
+                "swedish.legacy.a2-03:3"
               ]
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ju mer jag läser, desto bättre förstår jag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ju mer jag läser, desto bättre förstår jag."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：読むほど理解が深まります。",
+              "expected_answers": [
+                "desto"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": "Ju mer jag läser, ____ bättre förstår jag.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kostnaden ökade. Tiden minskade däremot."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Kostnaden ökade. Tiden minskade däremot."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：費用は増えたが、一方時間は減った。",
+              "expected_answers": [
+                "däremot"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": "Kostnaden ökade. Tiden minskade ____.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Vi kan fortsätta förutsatt att vi har tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Vi kan fortsätta förutsatt att vi har tid."
+            },
+            {
+              "id": "swedish-b2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：時間があるという条件で続けられます。",
+              "expected_answers": [
+                "förutsatt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ],
+              "context_text": "Vi kan fortsätta ____ att vi har tid.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2019,7 +3290,10 @@
                 "key": "resultaten",
                 "display": "resultaten",
                 "meaning_ja": "結果",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.resultat.result"
+                ]
               },
               {
                 "key": "ju",
@@ -2040,7 +3314,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.legacy.b2-05:1",
+                "title_ja": "ju...desto",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-05:2",
+                "title_ja": "däremot",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "swedish.legacy.b2-05:3",
+                "title_ja": "förutsatt att",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2083,7 +3377,7 @@
           "exercises": [
             {
               "id": "swedish-b2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "b2",
               "prompt_ja": "第1の文で、報告では何が増加したと述べていますか。",
@@ -2118,11 +3412,30 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "context_text": "Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart. Å ena sidan är det billigt, å andra sidan tar det tid. Även om vi fortsätter måste resultaten granskas. Ju mer vi läser, desto bättre förstår vi resultaten.",
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3",
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3",
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4",
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3",
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
               "id": "swedish-b2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "swedish",
               "level": "b2",
               "prompt_ja": "第2の文で継続の条件を förutsatt att から書く。",
@@ -2155,6 +3468,25 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "context_text": "Svaret skickas troligen i morgon. Jag vore tacksam om du kunde svara senast fredag. Vi fortsätter förutsatt att resultaten granskas. Enligt rapporten är projektet klart, men det tar tid.",
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3",
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3",
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4",
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3",
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -2192,6 +3524,24 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-01:1",
+                "swedish.legacy.b2-01:2",
+                "swedish.legacy.b2-01:3",
+                "swedish.legacy.b2-02:1",
+                "swedish.legacy.b2-02:2",
+                "swedish.legacy.b2-02:3",
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4",
+                "swedish.legacy.b2-04:1",
+                "swedish.legacy.b2-04:2",
+                "swedish.legacy.b2-04:3",
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -2216,6 +3566,11 @@
                 "ju...desto",
                 "däremot",
                 "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
               ]
             },
             {
@@ -2243,6 +3598,12 @@
                 "uppges",
                 "troligen",
                 "verkar"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-03:1",
+                "swedish.legacy.b2-03:2",
+                "swedish.legacy.b2-03:3",
+                "swedish.legacy.b2-03:4"
               ]
             },
             {
@@ -2269,6 +3630,11 @@
                 "skulle kunna",
                 "behöva",
                 "så att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b1-05:1",
+                "swedish.legacy.b1-05:2",
+                "swedish.legacy.b1-05:3"
               ]
             },
             {
@@ -2293,6 +3659,11 @@
                 "ha ont i",
                 "bör",
                 "sedan"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.a2-04:1",
+                "swedish.legacy.a2-04:2",
+                "swedish.legacy.a2-04:3"
               ]
             }
           ],
@@ -2482,7 +3853,10 @@
                     "key": "fortsätter",
                     "display": "fortsätter",
                     "meaning_ja": "続ける",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.fortsätta.continue"
+                    ]
                   },
                   {
                     "key": "måste",
@@ -2494,7 +3868,10 @@
                     "key": "resultaten",
                     "display": "resultaten",
                     "meaning_ja": "結果",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.resultat.result"
+                    ]
                   },
                   {
                     "key": "granskas",
@@ -2673,7 +4050,10 @@
                     "key": "fortsätter",
                     "display": "fortsätter",
                     "meaning_ja": "続ける",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.fortsätta.continue"
+                    ]
                   },
                   {
                     "key": "förutsatt",
@@ -2691,7 +4071,10 @@
                     "key": "resultaten",
                     "display": "resultaten",
                     "meaning_ja": "結果",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.resultat.result"
+                    ]
                   },
                   {
                     "key": "granskas",
@@ -2757,7 +4140,1835 @@
                 "planned_known_tokens": 29,
                 "before_prep_known_tokens": 16
               }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "swedish-b2-v4-lesson-07",
+          "language": "swedish",
+          "level": "b2",
+          "unit_id": "swedish-b2-v3-unit-01",
+          "title_ja": "07 留保と根拠を述べる",
+          "goal_ja": "結論が適用される範囲を示し、根拠と評価を分ける",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Såvitt jag vet är projektet klart.",
+                  "translation_ja": "私の知る限り、企画は完了しています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Slutsatsen är dock preliminär.",
+                  "translation_ja": "ただし結論は暫定的です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Vi kan fortsätta under förutsättning att vi har tid.",
+                  "translation_ja": "時間があるという条件で続けられます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "såvitt は知識の範囲、under förutsättning att は条件。däremot と dock は対比・留保。slutsats は結論。条件付き結論では限界と次に必要な情報を示す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "dock は接続副詞。文頭なら定動詞が続く。såvitt jag vet は定型で覚える。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "留保と根拠を述べる"
+          ],
+          "target_vocab": [
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-1",
+              "language": "swedish",
+              "level": "b2",
+              "term": "såvitt",
+              "reading": null,
+              "meaning_ja": "～する限り",
+              "example": "Såvitt jag vet är projektet klart.",
+              "example_translation_ja": "私の知る限り、企画は完了しています。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-2",
+              "language": "swedish",
+              "level": "b2",
+              "term": "dock",
+              "reading": null,
+              "meaning_ja": "ただし",
+              "example": "Slutsatsen är dock preliminär.",
+              "example_translation_ja": "ただし結論は暫定的です。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-3",
+              "language": "swedish",
+              "level": "b2",
+              "term": "slutsats",
+              "reading": null,
+              "meaning_ja": "結論",
+              "example": "Vi kan fortsätta under förutsättning att vi har tid.",
+              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-4",
+              "language": "swedish",
+              "level": "b2",
+              "term": "preliminär",
+              "reading": null,
+              "meaning_ja": "暫定的な",
+              "example": "Såvitt jag vet är projektet klart.",
+              "example_translation_ja": "私の知る限り、企画は完了しています。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-5",
+              "language": "swedish",
+              "level": "b2",
+              "term": "veta",
+              "reading": null,
+              "meaning_ja": "知る",
+              "example": "Slutsatsen är dock preliminär.",
+              "example_translation_ja": "ただし結論は暫定的です。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-6",
+              "language": "swedish",
+              "level": "b2",
+              "term": "resultat",
+              "reading": null,
+              "meaning_ja": "結果",
+              "example": "Vi kan fortsätta under förutsättning att vi har tid.",
+              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-7",
+              "language": "swedish",
+              "level": "b2",
+              "term": "underlag",
+              "reading": null,
+              "meaning_ja": "判断材料",
+              "example": "Såvitt jag vet är projektet klart.",
+              "example_translation_ja": "私の知る限り、企画は完了しています。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-8",
+              "language": "swedish",
+              "level": "b2",
+              "term": "skriva",
+              "reading": null,
+              "meaning_ja": "書く",
+              "example": "Slutsatsen är dock preliminär.",
+              "example_translation_ja": "ただし結論は暫定的です。",
+              "example_reading": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-vocab-9",
+              "language": "swedish",
+              "level": "b2",
+              "term": "fortsätta",
+              "reading": null,
+              "meaning_ja": "続ける",
+              "example": "Vi kan fortsätta under förutsättning att vi har tid.",
+              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "私の知る限り、回答は明日送られます。",
+              "expected_answers": [
+                "Såvitt jag vet skickas svaret i morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "ただし結論は暫定的です。Dock から。",
+              "expected_answers": [
+                "Dock är slutsatsen preliminär."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "時間があるという条件で続けられます。",
+              "expected_answers": [
+                "Vi kan fortsätta under förutsättning att vi har tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-question-4",
+              "type": "guided_writing",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "費用・時間の両面を比較し、報告に基づく暫定的な結論を3〜5文で述べる。",
+              "expected_answers": [
+                "Enligt rapporten har kostnaderna ökat. Å ena sidan är projektet bra, å andra sidan tar det tid. Slutsatsen är dock preliminär. Vi kan fortsätta förutsatt att resultaten granskas."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「slutsats」（結論）の指定された語形を書いてください：定単数",
+              "expected_answers": [
+                "slutsatsen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「slutsats」（結論）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "slutsatser"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-4-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「preliminär」（暫定的な）の指定された語形を書いてください：ett語",
+              "expected_answers": [
+                "preliminärt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-4-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「preliminär」（暫定的な）の指定された語形を書いてください：定形・複数",
+              "expected_answers": [
+                "preliminära"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-5-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「veta」（知る）の指定された語形を書いてください：不定詞",
+              "expected_answers": [
+                "veta"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-6-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「resultat」（結果）の指定された語形を書いてください：定複数",
+              "expected_answers": [
+                "resultaten"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-7-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「underlag」（判断材料）の指定された語形を書いてください：定形",
+              "expected_answers": [
+                "underlaget"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-8-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「skriva」（書く）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "skriver"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-form-9-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "原形「fortsätta」（続ける）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "fortsätter"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "【累積復習：05 数量と比較から結論を出す】練習すればするほど、上手に話せます。övar, bättre",
+              "expected_answers": [
+                "Ju mer jag övar, desto bättre talar jag."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ju...desto",
+                "däremot",
+                "förutsatt att"
+              ],
+              "grammar_ids": [
+                "swedish.legacy.b2-05:1",
+                "swedish.legacy.b2-05:2",
+                "swedish.legacy.b2-05:3"
+              ]
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Såvitt jag vet är projektet klart."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Såvitt jag vet är projektet klart."
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私の知る限り、企画は完了しています。",
+              "expected_answers": [
+                "Såvitt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "____ jag vet är projektet klart.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Slutsatsen är dock preliminär."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Slutsatsen är dock preliminär."
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：ただし結論は暫定的です。",
+              "expected_answers": [
+                "dock"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "Slutsatsen är ____ preliminär.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Vi kan fortsätta under förutsättning att vi har tid."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": "Vi kan fortsätta under förutsättning att vi har tid."
+            },
+            {
+              "id": "swedish-b2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：時間があるという条件で続けられます。",
+              "expected_answers": [
+                "fortsätta"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "Vi kan ____ under förutsättning att vi har tid.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-07",
+            "prerequisite_lesson_ids": [
+              "swedish-b2-v3-lesson-03",
+              "swedish-b2-v3-lesson-02",
+              "swedish-b2-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "såvitt",
+                "display": "såvitt",
+                "meaning_ja": "～する限り（固定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.såvitt.extent"
+                ]
+              },
+              {
+                "key": "dock",
+                "display": "dock",
+                "meaning_ja": "ただし（固定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.dock.qualification"
+                ]
+              },
+              {
+                "key": "slutsats",
+                "display": "slutsats",
+                "meaning_ja": "結論（不定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.slutsats.conclusion"
+                ]
+              },
+              {
+                "key": "slutsatsen",
+                "display": "slutsatsen",
+                "meaning_ja": "結論（定単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.slutsats.conclusion"
+                ]
+              },
+              {
+                "key": "slutsatser",
+                "display": "slutsatser",
+                "meaning_ja": "結論（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.slutsats.conclusion"
+                ]
+              },
+              {
+                "key": "preliminär",
+                "display": "preliminär",
+                "meaning_ja": "暫定的な（en語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.preliminär.provisional"
+                ]
+              },
+              {
+                "key": "preliminärt",
+                "display": "preliminärt",
+                "meaning_ja": "暫定的な（ett語）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.preliminär.provisional"
+                ]
+              },
+              {
+                "key": "preliminära",
+                "display": "preliminära",
+                "meaning_ja": "暫定的な（定形・複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.preliminär.provisional"
+                ]
+              },
+              {
+                "key": "vet",
+                "display": "vet",
+                "meaning_ja": "知る（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.veta.know"
+                ]
+              },
+              {
+                "key": "veta",
+                "display": "veta",
+                "meaning_ja": "知る（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.veta.know"
+                ]
+              },
+              {
+                "key": "resultat",
+                "display": "resultat",
+                "meaning_ja": "結果（不定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.resultat.result"
+                ]
+              },
+              {
+                "key": "underlag",
+                "display": "underlag",
+                "meaning_ja": "判断材料（不定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.underlag.evidence"
+                ]
+              },
+              {
+                "key": "underlaget",
+                "display": "underlaget",
+                "meaning_ja": "判断材料（定形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.underlag.evidence"
+                ]
+              },
+              {
+                "key": "skriva",
+                "display": "skriva",
+                "meaning_ja": "書く（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.skriva.write"
+                ]
+              },
+              {
+                "key": "skriver",
+                "display": "skriver",
+                "meaning_ja": "書く（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.skriva.write"
+                ]
+              },
+              {
+                "key": "fortsätta",
+                "display": "fortsätta",
+                "meaning_ja": "続ける（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "swedish.fortsätta.continue"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "swedish.qualification",
+                "title_ja": "留保と根拠を述べる",
+                "prerequisite_ids": [
+                  "swedish.legacy.b2-03:1",
+                  "swedish.legacy.b2-02:3",
+                  "swedish.legacy.b2-05:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "swedish.såvitt.extent",
+                "lemma": "såvitt",
+                "part_of_speech": "conjunction",
+                "sense_id": "extent",
+                "meaning_ja": "～する限り",
+                "forms": [
+                  {
+                    "key": "såvitt",
+                    "display": "såvitt",
+                    "features": "固定形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.dock.qualification",
+                "lemma": "dock",
+                "part_of_speech": "adverb",
+                "sense_id": "qualification",
+                "meaning_ja": "ただし",
+                "forms": [
+                  {
+                    "key": "dock",
+                    "display": "dock",
+                    "features": "固定形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.slutsats.conclusion",
+                "lemma": "slutsats",
+                "part_of_speech": "noun",
+                "sense_id": "conclusion",
+                "meaning_ja": "結論",
+                "forms": [
+                  {
+                    "key": "slutsats",
+                    "display": "slutsats",
+                    "features": "不定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "slutsatsen",
+                    "display": "slutsatsen",
+                    "features": "定単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "slutsatser",
+                    "display": "slutsatser",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.preliminär.provisional",
+                "lemma": "preliminär",
+                "part_of_speech": "adjective",
+                "sense_id": "provisional",
+                "meaning_ja": "暫定的な",
+                "forms": [
+                  {
+                    "key": "preliminär",
+                    "display": "preliminär",
+                    "features": "en語",
+                    "reading": null
+                  },
+                  {
+                    "key": "preliminärt",
+                    "display": "preliminärt",
+                    "features": "ett語",
+                    "reading": null
+                  },
+                  {
+                    "key": "preliminära",
+                    "display": "preliminära",
+                    "features": "定形・複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.veta.know",
+                "lemma": "veta",
+                "part_of_speech": "verb",
+                "sense_id": "know",
+                "meaning_ja": "知る",
+                "forms": [
+                  {
+                    "key": "vet",
+                    "display": "vet",
+                    "features": "現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "veta",
+                    "display": "veta",
+                    "features": "不定詞",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.resultat.result",
+                "lemma": "resultat",
+                "part_of_speech": "noun",
+                "sense_id": "result",
+                "meaning_ja": "結果",
+                "forms": [
+                  {
+                    "key": "resultat",
+                    "display": "resultat",
+                    "features": "不定形",
+                    "reading": null
+                  },
+                  {
+                    "key": "resultaten",
+                    "display": "resultaten",
+                    "features": "定複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.underlag.evidence",
+                "lemma": "underlag",
+                "part_of_speech": "noun",
+                "sense_id": "evidence",
+                "meaning_ja": "判断材料",
+                "forms": [
+                  {
+                    "key": "underlag",
+                    "display": "underlag",
+                    "features": "不定形",
+                    "reading": null
+                  },
+                  {
+                    "key": "underlaget",
+                    "display": "underlaget",
+                    "features": "定形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.skriva.write",
+                "lemma": "skriva",
+                "part_of_speech": "verb",
+                "sense_id": "write",
+                "meaning_ja": "書く",
+                "forms": [
+                  {
+                    "key": "skriva",
+                    "display": "skriva",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "skriver",
+                    "display": "skriver",
+                    "features": "現在",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "swedish.fortsätta.continue",
+                "lemma": "fortsätta",
+                "part_of_speech": "verb",
+                "sense_id": "continue",
+                "meaning_ja": "続ける",
+                "forms": [
+                  {
+                    "key": "fortsätta",
+                    "display": "fortsätta",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "fortsätter",
+                    "display": "fortsätter",
+                    "features": "現在",
+                    "reading": null
+                  }
+                ]
+              }
             ]
+          }
+        },
+        {
+          "id": "swedish-b2-v4-lesson-08",
+          "language": "swedish",
+          "level": "b2",
+          "unit_id": "swedish-b2-v3-unit-01",
+          "title_ja": "08 情報源・留保・結論（発展読解）",
+          "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+          "lesson_sections": [
+            {
+              "id": "strategy",
+              "title_ja": "1. 読解の方略",
+              "body_ja": "訳を隠して、事実、伝聞、意見、条件に印をつけてください。",
+              "examples": []
+            },
+            {
+              "id": "listen",
+              "title_ja": "2. 音声で理解する",
+              "body_ja": "音声だけで要点を再現してから本文と比較してください。",
+              "examples": []
+            },
+            {
+              "id": "compare",
+              "title_ja": "3. 比較する",
+              "body_ja": "二つの文章の情報源、結論、判断に必要な材料を整理してください。",
+              "examples": []
+            },
+            {
+              "id": "write",
+              "title_ja": "4. 記述",
+              "body_ja": "根拠を示しながら暫定的な結論を書いてください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "根拠・留保・結論の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "swedish-b2-v4-lesson-08-v4-question-1",
+              "type": "reading_comprehension",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "第1の文で継続の条件は何ですか。",
+              "expected_answers": [
+                "Förutsatt att resultaten granskas."
+              ],
+              "acceptable_answers": [
+                "Att resultaten granskas."
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart, men resultaten granskas i morgon. Såvitt jag vet är slutsatsen preliminär. Å ena sidan är det billigt, å andra sidan tar det tid. Vi måste läsa mer. Ju mer vi läser, desto bättre förstår vi resultaten. Vi fortsätter förutsatt att resultaten granskas.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-08-v4-question-2",
+              "type": "reading_comprehension",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "第2の文の書き手はいつ回答してほしいと言っていますか。",
+              "expected_answers": [
+                "I morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "Jag skriver angående projektet. Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon och svaret skickas senast fredag. Såvitt jag vet är projektet klart. Slutsatsen är dock preliminär. Jag vore tacksam om du kunde svara i morgon. Vi kan fortsätta förutsatt att vi har tid.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-08-v4-question-3",
+              "type": "guided_writing",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "報告書の情報と暫定結論を要約し、条件付きの提案を4〜6文で述べる。",
+              "expected_answers": [
+                "Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon. Slutsatsen är dock preliminär. Vi kan fortsätta förutsatt att resultaten granskas."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": "Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart, men resultaten granskas i morgon. Såvitt jag vet är slutsatsen preliminär. Å ena sidan är det billigt, å andra sidan tar det tid. Vi måste läsa mer. Ju mer vi läser, desto bättre förstår vi resultaten. Vi fortsätter förutsatt att resultaten granskas.\n\nJag skriver angående projektet. Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon och svaret skickas senast fredag. Såvitt jag vet är projektet klart. Slutsatsen är dock preliminär. Jag vore tacksam om du kunde svara i morgon. Vi kan fortsätta förutsatt att vi har tid.",
+              "audio_text": null
+            },
+            {
+              "id": "swedish-b2-v4-lesson-08-v4-review",
+              "type": "handwriting_answer",
+              "language": "swedish",
+              "level": "b2",
+              "prompt_ja": "【累積復習：07 留保と根拠を述べる】私の知る限り、回答は明日送られます。",
+              "expected_answers": [
+                "Såvitt jag vet skickas svaret i morgon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "留保と根拠を述べる"
+              ],
+              "grammar_ids": [
+                "swedish.qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-08",
+            "prerequisite_lesson_ids": [
+              "swedish-b2-v4-lesson-07",
+              "swedish-b2-v3-lesson-06"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-1",
+                "text": "Enligt rapporten har kostnaderna ökat. Projektet uppges vara klart, men resultaten granskas i morgon. Såvitt jag vet är slutsatsen preliminär. Å ena sidan är det billigt, å andra sidan tar det tid. Vi måste läsa mer. Ju mer vi läser, desto bättre förstår vi resultaten. Vi fortsätter förutsatt att resultaten granskas.",
+                "translation_ja": "報告によると費用は増えました。企画は完了したとされていますが、結果は明日審査されます。私の知る限り、結論は暫定的です。一方では安いですが、他方では時間がかかります。もっと読まなければなりません。読むほど結果を理解できます。結果を審査することを条件に続けます。",
+                "reading": null,
+                "tokens": [
+                  "enligt",
+                  "rapporten",
+                  "har",
+                  "kostnaderna",
+                  "ökat",
+                  "projektet",
+                  "uppges",
+                  "vara",
+                  "klart",
+                  "men",
+                  "resultaten",
+                  "granskas",
+                  "i",
+                  "morgon",
+                  "såvitt",
+                  "jag",
+                  "vet",
+                  "är",
+                  "slutsatsen",
+                  "preliminär",
+                  "å",
+                  "ena",
+                  "sidan",
+                  "är",
+                  "det",
+                  "billigt",
+                  "å",
+                  "andra",
+                  "sidan",
+                  "tar",
+                  "det",
+                  "tid",
+                  "vi",
+                  "måste",
+                  "läsa",
+                  "mer",
+                  "ju",
+                  "mer",
+                  "vi",
+                  "läser",
+                  "desto",
+                  "bättre",
+                  "förstår",
+                  "vi",
+                  "resultaten",
+                  "vi",
+                  "fortsätter",
+                  "förutsatt",
+                  "att",
+                  "resultaten",
+                  "granskas"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "enligt",
+                    "display": "enligt",
+                    "meaning_ja": "～によると",
+                    "reading": null
+                  },
+                  {
+                    "key": "rapporten",
+                    "display": "rapporten",
+                    "meaning_ja": "報告",
+                    "reading": null
+                  },
+                  {
+                    "key": "har",
+                    "display": "har",
+                    "meaning_ja": "持つ・完了助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "kostnaderna",
+                    "display": "kostnaderna",
+                    "meaning_ja": "費用",
+                    "reading": null
+                  },
+                  {
+                    "key": "ökat",
+                    "display": "ökat",
+                    "meaning_ja": "増加した",
+                    "reading": null
+                  },
+                  {
+                    "key": "projektet",
+                    "display": "projektet",
+                    "meaning_ja": "企画",
+                    "reading": null
+                  },
+                  {
+                    "key": "uppges",
+                    "display": "uppges",
+                    "meaning_ja": "～とされる",
+                    "reading": null
+                  },
+                  {
+                    "key": "vara",
+                    "display": "vara",
+                    "meaning_ja": "～である",
+                    "reading": null
+                  },
+                  {
+                    "key": "klart",
+                    "display": "klart",
+                    "meaning_ja": "完了した",
+                    "reading": null
+                  },
+                  {
+                    "key": "men",
+                    "display": "men",
+                    "meaning_ja": "しかし",
+                    "reading": null
+                  },
+                  {
+                    "key": "resultaten",
+                    "display": "resultaten",
+                    "meaning_ja": "結果",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.resultat.result"
+                    ]
+                  },
+                  {
+                    "key": "granskas",
+                    "display": "granskas",
+                    "meaning_ja": "審査される",
+                    "reading": null
+                  },
+                  {
+                    "key": "i",
+                    "display": "i",
+                    "meaning_ja": "～に",
+                    "reading": null
+                  },
+                  {
+                    "key": "morgon",
+                    "display": "morgon",
+                    "meaning_ja": "朝・明日（i morgon）",
+                    "reading": null
+                  },
+                  {
+                    "key": "såvitt",
+                    "display": "såvitt",
+                    "meaning_ja": "～する限り（固定形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.såvitt.extent"
+                    ]
+                  },
+                  {
+                    "key": "jag",
+                    "display": "jag",
+                    "meaning_ja": "私",
+                    "reading": null
+                  },
+                  {
+                    "key": "vet",
+                    "display": "vet",
+                    "meaning_ja": "知る（現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.veta.know"
+                    ]
+                  },
+                  {
+                    "key": "är",
+                    "display": "är",
+                    "meaning_ja": "～である",
+                    "reading": null
+                  },
+                  {
+                    "key": "slutsatsen",
+                    "display": "slutsatsen",
+                    "meaning_ja": "結論（定単数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.slutsats.conclusion"
+                    ]
+                  },
+                  {
+                    "key": "preliminär",
+                    "display": "preliminär",
+                    "meaning_ja": "暫定的な（en語）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.preliminär.provisional"
+                    ]
+                  },
+                  {
+                    "key": "å",
+                    "display": "å",
+                    "meaning_ja": "（å ena sidan等）",
+                    "reading": null
+                  },
+                  {
+                    "key": "ena",
+                    "display": "ena",
+                    "meaning_ja": "一方の",
+                    "reading": null
+                  },
+                  {
+                    "key": "sidan",
+                    "display": "sidan",
+                    "meaning_ja": "側",
+                    "reading": null
+                  },
+                  {
+                    "key": "det",
+                    "display": "det",
+                    "meaning_ja": "それ",
+                    "reading": null
+                  },
+                  {
+                    "key": "billigt",
+                    "display": "billigt",
+                    "meaning_ja": "安い",
+                    "reading": null
+                  },
+                  {
+                    "key": "andra",
+                    "display": "andra",
+                    "meaning_ja": "他方の",
+                    "reading": null
+                  },
+                  {
+                    "key": "tar",
+                    "display": "tar",
+                    "meaning_ja": "調べる（ta reda på）（現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.ta.find-out"
+                    ]
+                  },
+                  {
+                    "key": "tid",
+                    "display": "tid",
+                    "meaning_ja": "時間",
+                    "reading": null
+                  },
+                  {
+                    "key": "vi",
+                    "display": "vi",
+                    "meaning_ja": "私たち",
+                    "reading": null
+                  },
+                  {
+                    "key": "måste",
+                    "display": "måste",
+                    "meaning_ja": "～しなければならない",
+                    "reading": null
+                  },
+                  {
+                    "key": "läsa",
+                    "display": "läsa",
+                    "meaning_ja": "読む・勉強する",
+                    "reading": null
+                  },
+                  {
+                    "key": "mer",
+                    "display": "mer",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "ju",
+                    "display": "ju",
+                    "meaning_ja": "～すればするほど",
+                    "reading": null
+                  },
+                  {
+                    "key": "läser",
+                    "display": "läser",
+                    "meaning_ja": "読む（現在）",
+                    "reading": null
+                  },
+                  {
+                    "key": "desto",
+                    "display": "desto",
+                    "meaning_ja": "～するほど",
+                    "reading": null
+                  },
+                  {
+                    "key": "bättre",
+                    "display": "bättre",
+                    "meaning_ja": "より良い",
+                    "reading": null
+                  },
+                  {
+                    "key": "förstår",
+                    "display": "förstår",
+                    "meaning_ja": "理解する",
+                    "reading": null
+                  },
+                  {
+                    "key": "fortsätter",
+                    "display": "fortsätter",
+                    "meaning_ja": "続ける",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.fortsätta.continue"
+                    ]
+                  },
+                  {
+                    "key": "förutsatt",
+                    "display": "förutsatt",
+                    "meaning_ja": "条件として",
+                    "reading": null
+                  },
+                  {
+                    "key": "att",
+                    "display": "att",
+                    "meaning_ja": "～ということ",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 51,
+                "before_prep_known_tokens": 51
+              },
+              {
+                "id": "reading-2",
+                "text": "Jag skriver angående projektet. Enligt rapporten har kostnaderna ökat. Resultaten granskas i morgon och svaret skickas senast fredag. Såvitt jag vet är projektet klart. Slutsatsen är dock preliminär. Jag vore tacksam om du kunde svara i morgon. Vi kan fortsätta förutsatt att vi har tid.",
+                "translation_ja": "企画について連絡しています。報告によると費用が増えました。結果は明日審査され、回答は遅くとも金曜に送られます。私の知る限り企画は完了しています。ただし結論は暫定的です。明日回答いただければ幸いです。時間があることを条件に続けられます。",
+                "reading": null,
+                "tokens": [
+                  "jag",
+                  "skriver",
+                  "angående",
+                  "projektet",
+                  "enligt",
+                  "rapporten",
+                  "har",
+                  "kostnaderna",
+                  "ökat",
+                  "resultaten",
+                  "granskas",
+                  "i",
+                  "morgon",
+                  "och",
+                  "svaret",
+                  "skickas",
+                  "senast",
+                  "fredag",
+                  "såvitt",
+                  "jag",
+                  "vet",
+                  "är",
+                  "projektet",
+                  "klart",
+                  "slutsatsen",
+                  "är",
+                  "dock",
+                  "preliminär",
+                  "jag",
+                  "vore",
+                  "tacksam",
+                  "om",
+                  "du",
+                  "kunde",
+                  "svara",
+                  "i",
+                  "morgon",
+                  "vi",
+                  "kan",
+                  "fortsätta",
+                  "förutsatt",
+                  "att",
+                  "vi",
+                  "har",
+                  "tid"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "jag",
+                    "display": "jag",
+                    "meaning_ja": "私",
+                    "reading": null
+                  },
+                  {
+                    "key": "skriver",
+                    "display": "skriver",
+                    "meaning_ja": "書く（現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.skriva.write"
+                    ]
+                  },
+                  {
+                    "key": "angående",
+                    "display": "angående",
+                    "meaning_ja": "～に関して",
+                    "reading": null
+                  },
+                  {
+                    "key": "projektet",
+                    "display": "projektet",
+                    "meaning_ja": "企画",
+                    "reading": null
+                  },
+                  {
+                    "key": "enligt",
+                    "display": "enligt",
+                    "meaning_ja": "～によると",
+                    "reading": null
+                  },
+                  {
+                    "key": "rapporten",
+                    "display": "rapporten",
+                    "meaning_ja": "報告",
+                    "reading": null
+                  },
+                  {
+                    "key": "har",
+                    "display": "har",
+                    "meaning_ja": "持つ・完了助動詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "kostnaderna",
+                    "display": "kostnaderna",
+                    "meaning_ja": "費用",
+                    "reading": null
+                  },
+                  {
+                    "key": "ökat",
+                    "display": "ökat",
+                    "meaning_ja": "増加した",
+                    "reading": null
+                  },
+                  {
+                    "key": "resultaten",
+                    "display": "resultaten",
+                    "meaning_ja": "結果",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.resultat.result"
+                    ]
+                  },
+                  {
+                    "key": "granskas",
+                    "display": "granskas",
+                    "meaning_ja": "審査される",
+                    "reading": null
+                  },
+                  {
+                    "key": "i",
+                    "display": "i",
+                    "meaning_ja": "～に",
+                    "reading": null
+                  },
+                  {
+                    "key": "morgon",
+                    "display": "morgon",
+                    "meaning_ja": "朝・明日（i morgon）",
+                    "reading": null
+                  },
+                  {
+                    "key": "och",
+                    "display": "och",
+                    "meaning_ja": "と",
+                    "reading": null
+                  },
+                  {
+                    "key": "svaret",
+                    "display": "svaret",
+                    "meaning_ja": "回答",
+                    "reading": null
+                  },
+                  {
+                    "key": "skickas",
+                    "display": "skickas",
+                    "meaning_ja": "送られる",
+                    "reading": null
+                  },
+                  {
+                    "key": "senast",
+                    "display": "senast",
+                    "meaning_ja": "遅くとも",
+                    "reading": null
+                  },
+                  {
+                    "key": "fredag",
+                    "display": "fredag",
+                    "meaning_ja": "金曜",
+                    "reading": null
+                  },
+                  {
+                    "key": "såvitt",
+                    "display": "såvitt",
+                    "meaning_ja": "～する限り（固定形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.såvitt.extent"
+                    ]
+                  },
+                  {
+                    "key": "vet",
+                    "display": "vet",
+                    "meaning_ja": "知る（現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.veta.know"
+                    ]
+                  },
+                  {
+                    "key": "är",
+                    "display": "är",
+                    "meaning_ja": "～である",
+                    "reading": null
+                  },
+                  {
+                    "key": "klart",
+                    "display": "klart",
+                    "meaning_ja": "完了した",
+                    "reading": null
+                  },
+                  {
+                    "key": "slutsatsen",
+                    "display": "slutsatsen",
+                    "meaning_ja": "結論（定単数）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.slutsats.conclusion"
+                    ]
+                  },
+                  {
+                    "key": "dock",
+                    "display": "dock",
+                    "meaning_ja": "ただし（固定形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.dock.qualification"
+                    ]
+                  },
+                  {
+                    "key": "preliminär",
+                    "display": "preliminär",
+                    "meaning_ja": "暫定的な（en語）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.preliminär.provisional"
+                    ]
+                  },
+                  {
+                    "key": "vore",
+                    "display": "vore",
+                    "meaning_ja": "～であれば",
+                    "reading": null
+                  },
+                  {
+                    "key": "tacksam",
+                    "display": "tacksam",
+                    "meaning_ja": "感謝して",
+                    "reading": null
+                  },
+                  {
+                    "key": "om",
+                    "display": "om",
+                    "meaning_ja": "もし",
+                    "reading": null
+                  },
+                  {
+                    "key": "du",
+                    "display": "du",
+                    "meaning_ja": "君",
+                    "reading": null
+                  },
+                  {
+                    "key": "kunde",
+                    "display": "kunde",
+                    "meaning_ja": "できた・できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "svara",
+                    "display": "svara",
+                    "meaning_ja": "回答する",
+                    "reading": null
+                  },
+                  {
+                    "key": "vi",
+                    "display": "vi",
+                    "meaning_ja": "私たち",
+                    "reading": null
+                  },
+                  {
+                    "key": "kan",
+                    "display": "kan",
+                    "meaning_ja": "～できる",
+                    "reading": null
+                  },
+                  {
+                    "key": "fortsätta",
+                    "display": "fortsätta",
+                    "meaning_ja": "続ける（不定詞）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "swedish.fortsätta.continue"
+                    ]
+                  },
+                  {
+                    "key": "förutsatt",
+                    "display": "förutsatt",
+                    "meaning_ja": "条件として",
+                    "reading": null
+                  },
+                  {
+                    "key": "att",
+                    "display": "att",
+                    "meaning_ja": "～ということ",
+                    "reading": null
+                  },
+                  {
+                    "key": "tid",
+                    "display": "tid",
+                    "meaning_ja": "時間",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 45,
+                "before_prep_known_tokens": 45
+              }
+            ],
+            "grammar_concepts": [],
+            "lexemes": []
           }
         }
       ]

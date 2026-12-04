@@ -6,7 +6,7 @@
       "id": "korean-a2-v2-unit-01",
       "language": "korean",
       "level": "a2",
-      "title_ja": "生活と経験（基礎・応用5課＋総合読解）",
+      "title_ja": "生活と経験（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "korean-a2-v2-lesson-01",
@@ -122,6 +122,11 @@
                 "았/었어요",
                 "했어요",
                 "안"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3"
               ]
             },
             {
@@ -146,6 +151,11 @@
                 "아요/어요",
                 "해요",
                 "을/를"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-01:1",
+                "korean.legacy.a1-01:2",
+                "korean.legacy.a1-01:3"
               ]
             },
             {
@@ -169,6 +179,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -194,6 +208,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -221,6 +239,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -246,6 +268,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -269,6 +295,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -292,6 +322,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -315,11 +349,15 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
               "id": "korean-a2-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 一日の約束（総合読解）】第1の文の待ち合わせ時刻は。",
@@ -351,6 +389,24 @@
                 "께서",
                 "시/분",
                 "부터/까지"
+              ],
+              "context_text": "아침에 빵을 먹어요. 저는 학교에 가요. 학교에서 한국어를 공부해요. 어머니께서 집에 계세요. 두 시 반에 만나요.",
+              "grammar_ids": [
+                "korean.legacy.a1-01:1",
+                "korean.legacy.a1-01:2",
+                "korean.legacy.a1-01:3",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-02:2",
+                "korean.legacy.a1-02:3",
+                "korean.legacy.a1-02:4",
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3",
+                "korean.legacy.a1-04:1",
+                "korean.legacy.a1-04:2",
+                "korean.legacy.a1-04:3",
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:3"
               ]
             },
             {
@@ -377,6 +433,11 @@
                 "이/가",
                 "(으)시",
                 "께서"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-04:1",
+                "korean.legacy.a1-04:2",
+                "korean.legacy.a1-04:3"
               ]
             },
             {
@@ -413,7 +474,192 @@
                 "이/그/저",
                 "뭐",
                 "의"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4",
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2",
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3",
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3",
+                "korean.legacy.a0-05:1",
+                "korean.legacy.a0-05:2",
+                "korean.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "한국에 가고 싶어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "한국에 가고 싶어요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：韓国へ行きたいです。",
+              "expected_answers": [
+                "싶어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": "한국에 가고 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "내일 도서관에 갈 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "내일 도서관에 갈 거예요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：明日図書館に行くつもりです。",
+              "expected_answers": [
+                "거예요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": "내일 도서관에 갈 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "주말에 책을 읽을 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": null,
+              "audio_text": "주말에 책을 읽을 거예요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：週末に本を読む予定です。",
+              "expected_answers": [
+                "거예요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
+              ],
+              "context_text": "주말에 책을 읽을 ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -466,7 +712,21 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a2-01:1",
+                "title_ja": "고 싶어요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-01:2",
+                "title_ja": "(으)ㄹ 거예요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -583,6 +843,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -608,6 +872,12 @@
                 "에서",
                 "가다",
                 "있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-02:2",
+                "korean.legacy.a1-02:3",
+                "korean.legacy.a1-02:4"
               ]
             },
             {
@@ -634,6 +904,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -660,6 +935,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -686,6 +966,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -712,6 +997,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -736,6 +1026,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -760,6 +1055,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -784,6 +1084,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -810,6 +1115,11 @@
                 "시/분",
                 "에",
                 "부터/까지"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-05:3"
               ]
             },
             {
@@ -834,7 +1144,192 @@
                 "아요/어요",
                 "해요",
                 "을/를"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-01:1",
+                "korean.legacy.a1-01:2",
+                "korean.legacy.a1-01:3"
               ]
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "오늘 바빠서 갈 수 없어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "오늘 바빠서 갈 수 없어요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日は忙しくて行けません。",
+              "expected_answers": [
+                "바빠서"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": "오늘 ____ 갈 수 없어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "피곤해서 집에 갈 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "피곤해서 집에 갈 거예요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：疲れたので家に帰るつもりです。",
+              "expected_answers": [
+                "피곤해서"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": "____ 집에 갈 거예요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "오늘은 안 돼요. 하지만 내일은 괜찮아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "오늘은 안 돼요. 하지만 내일은 괜찮아요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日はだめです。でも明日なら大丈夫です。",
+              "expected_answers": [
+                "하지만"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
+              ],
+              "context_text": "오늘은 안 돼요. ____ 내일은 괜찮아요.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -893,7 +1388,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a2-02:1",
+                "title_ja": "아서/어서",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-02:2",
+                "title_ja": "하지만",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-02:3",
+                "title_ja": "(으)ㄹ 수 있다/없다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1013,6 +1528,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -1037,6 +1557,11 @@
                 "았/었어요",
                 "했어요",
                 "안"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3"
               ]
             },
             {
@@ -1063,6 +1588,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1087,6 +1617,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1111,6 +1646,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1135,6 +1675,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1159,6 +1704,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1183,6 +1733,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1207,11 +1762,16 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
               "id": "korean-a2-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 一日の約束（総合読解）】第2の文で昨日どこへ行きましたか。",
@@ -1245,6 +1805,24 @@
                 "께서",
                 "시/분",
                 "부터/까지"
+              ],
+              "context_text": "어제 도서관에 갔어요. 책을 읽었어요. 오늘은 세 시에 선생님께서 학교에 오세요. 저는 학교에서 공부해요. 물을 마셔요.",
+              "grammar_ids": [
+                "korean.legacy.a1-01:1",
+                "korean.legacy.a1-01:2",
+                "korean.legacy.a1-01:3",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-02:2",
+                "korean.legacy.a1-02:3",
+                "korean.legacy.a1-02:4",
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3",
+                "korean.legacy.a1-04:1",
+                "korean.legacy.a1-04:2",
+                "korean.legacy.a1-04:3",
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:3"
               ]
             },
             {
@@ -1270,6 +1848,12 @@
                 "에서",
                 "가다",
                 "있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-02:2",
+                "korean.legacy.a1-02:3",
+                "korean.legacy.a1-02:4"
               ]
             },
             {
@@ -1297,7 +1881,103 @@
                 "中声",
                 "終声",
                 "無音のㅇ"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-01:1",
+                "korean.legacy.a0-01:2",
+                "korean.legacy.a0-01:3",
+                "korean.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "korean-a2-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "이 책을 보여 주세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "이 책을 보여 주세요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "다시 말해 주세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "다시 말해 주세요."
+            },
+            {
+              "id": "korean-a2-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "김치를 먹어 본 적이 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "김치를 먹어 본 적이 있어요."
             }
           ],
           "learning_plan": {
@@ -1344,7 +2024,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a2-03:1",
+                "title_ja": "아/어 주세요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-03:2",
+                "title_ja": "아/어 보다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-03:3",
+                "title_ja": "(으)ㄴ 적이 있다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1462,6 +2162,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1486,6 +2191,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1512,6 +2222,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1536,6 +2251,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1560,6 +2280,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1584,6 +2309,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -1610,6 +2340,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -1635,6 +2370,10 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
             },
             {
@@ -1661,6 +2400,11 @@
                 "았/었어요",
                 "했어요",
                 "안"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3"
               ]
             },
             {
@@ -1687,7 +2431,161 @@
               "target_grammar": [
                 "定型挨拶",
                 "합니다体"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-02:1",
+                "korean.legacy.a0-02:2"
               ]
+            },
+            {
+              "id": "korean-a2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "버스로 학교에 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "버스로 학교에 가요."
+            },
+            {
+              "id": "korean-a2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：バスで学校へ行きます。",
+              "expected_answers": [
+                "버스로"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
+              ],
+              "context_text": "____ 학교에 가요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "왼쪽으로 가세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "왼쪽으로 가세요."
+            },
+            {
+              "id": "korean-a2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "역에서 학교까지 걸어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "역에서 학교까지 걸어요."
+            },
+            {
+              "id": "korean-a2-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：駅から学校まで歩きます。",
+              "expected_answers": [
+                "역에서"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
+              ],
+              "context_text": "____ 학교까지 걸어요.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1741,7 +2639,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a2-04:1",
+                "title_ja": "(으)로",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-04:2",
+                "title_ja": "에서 ... 까지",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-04:3",
+                "title_ja": "-(으)세요",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1861,6 +2779,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -1886,6 +2810,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -1913,6 +2843,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -1938,6 +2874,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -1963,6 +2905,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -1988,6 +2936,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -2012,6 +2966,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             },
             {
@@ -2038,6 +2997,11 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
             },
             {
@@ -2062,6 +3026,11 @@
                 "이/가",
                 "(으)시",
                 "께서"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-04:1",
+                "korean.legacy.a1-04:2",
+                "korean.legacy.a1-04:3"
               ]
             },
             {
@@ -2088,7 +3057,172 @@
                 "저는",
                 "이에요/예요",
                 "은/는"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-03:1",
+                "korean.legacy.a0-03:2",
+                "korean.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "korean-a2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "이 책이 저 책보다 더 싸요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "이 책이 저 책보다 더 싸요."
+            },
+            {
+              "id": "korean-a2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：この本はあの本より安いです。",
+              "expected_answers": [
+                "책보다"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ],
+              "context_text": "이 책이 저 ____ 더 싸요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "큰 가방이 필요해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "큰 가방이 필요해요."
+            },
+            {
+              "id": "korean-a2-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：大きなかばんが必要です。",
+              "expected_answers": [
+                "가방이"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ],
+              "context_text": "큰 ____ 필요해요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "이게 제일 좋아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ],
+              "context_text": null,
+              "audio_text": "이게 제일 좋아요."
             }
           ],
           "learning_plan": {
@@ -2109,12 +3243,6 @@
                 "key": "제일",
                 "display": "제일",
                 "meaning_ja": "一番",
-                "reading": null
-              },
-              {
-                "key": "책이",
-                "display": "책이",
-                "meaning_ja": "本が",
                 "reading": null
               },
               {
@@ -2145,10 +3273,39 @@
                 "key": "필요해요",
                 "display": "필요해요",
                 "meaning_ja": "必要です",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.필요하다.necessary"
+                ]
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.a2-05:1",
+                "title_ja": "보다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-05:2",
+                "title_ja": "더",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-05:3",
+                "title_ja": "제일",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.a2-05:4",
+                "title_ja": "-(으)ㄴ名詞修飾",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2191,7 +3348,7 @@
           "exercises": [
             {
               "id": "korean-a2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a2",
               "prompt_ja": "第1の文で明日どうやって図書館へ行きますか。",
@@ -2225,11 +3382,29 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "context_text": "오늘은 바빠서 갈 수 없어요. 내일은 도서관에 갈 거예요. 지하철로 가요. 이 책이 저 책보다 더 싸요. 읽어 보고 싶어요.",
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2",
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3",
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3",
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3",
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
               "id": "korean-a2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "a2",
               "prompt_ja": "第2の文ではどんなかばんが必要ですか。",
@@ -2261,6 +3436,24 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "context_text": "피곤해서 집에 갈 거예요. 주말에 역에서 학교까지 걸어요. 작은 가방이 필요해요. 이 가방이 저 가방보다 더 싸요. 보여 주세요.",
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2",
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3",
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3",
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3",
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -2299,6 +3492,23 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2",
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3",
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3",
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3",
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -2324,6 +3534,12 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -2348,6 +3564,11 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
             },
             {
@@ -2374,6 +3595,11 @@
                 "시/분",
                 "에",
                 "부터/까지"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-05:3"
               ]
             },
             {
@@ -2400,6 +3626,11 @@
                 "固有数詞",
                 "漢数詞",
                 "얼마예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a0-04:1",
+                "korean.legacy.a0-04:2",
+                "korean.legacy.a0-04:3"
               ]
             }
           ],
@@ -2651,7 +3882,10 @@
                     "key": "필요해요",
                     "display": "필요해요",
                     "meaning_ja": "必要です",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.필요하다.necessary"
+                    ]
                   },
                   {
                     "key": "이",
@@ -2698,6 +3932,706 @@
                 ],
                 "planned_known_tokens": 19,
                 "before_prep_known_tokens": 3
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "korean-a2-v4-lesson-07",
+          "language": "korean",
+          "level": "a2",
+          "unit_id": "korean-a2-v2-unit-01",
+          "title_ja": "07 不規則活用を整理する",
+          "goal_ja": "ㅂ・ㄷ・르不規則の基本形を使える",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "오늘은 더워요.",
+                  "translation_ja": "今日は暑いです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "음악을 들어요.",
+                  "translation_ja": "音楽を聞きます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "잘 몰라요.",
+                  "translation_ja": "よく知りません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "덥다→더워요、듣다→들어요、모르다→몰라요。語幹と語尾の結合で形が変わる。不規則は語ごとに覚える。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "すべてのㅂやㄷ終わりの語が不規則ではない（입다→입어요、받다→받아요）。語幹を機械的に変えない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "不規則活用を整理する"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-a2-v4-lesson-07-vocab-1",
+              "language": "korean",
+              "level": "a2",
+              "term": "덥다",
+              "reading": null,
+              "meaning_ja": "暑い",
+              "example": "오늘은 더워요.",
+              "example_translation_ja": "今日は暑いです。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-vocab-2",
+              "language": "korean",
+              "level": "a2",
+              "term": "듣다",
+              "reading": null,
+              "meaning_ja": "聞く",
+              "example": "음악을 들어요.",
+              "example_translation_ja": "音楽を聞きます。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-vocab-3",
+              "language": "korean",
+              "level": "a2",
+              "term": "모르다",
+              "reading": null,
+              "meaning_ja": "知らない",
+              "example": "잘 몰라요.",
+              "example_translation_ja": "よく知りません。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "昨日は暑かったです。",
+              "expected_answers": [
+                "어제는 더웠어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "昨日音楽を聞きました。음악。",
+              "expected_answers": [
+                "어제 음악을 들었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "よく知りません。",
+              "expected_answers": [
+                "잘 몰라요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「덥다」（暑い）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "더워요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「덥다」（暑い）の指定された語形を書いてください：過去",
+              "expected_answers": [
+                "더웠어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「듣다」（聞く）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "들어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-2-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「듣다」（聞く）の指定された語形を書いてください：過去",
+              "expected_answers": [
+                "들었어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「모르다」（知らない）の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "몰라요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-form-3-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "原形「모르다」（知らない）の指定された語形を書いてください：過去",
+              "expected_answers": [
+                "몰랐어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "【累積復習：05 比較と選択】このかばんはあのかばんより大きいです。",
+              "expected_answers": [
+                "이 가방이 저 가방보다 더 커요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
+              ]
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "오늘은 더워요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": "오늘은 더워요."
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日は暑いです。",
+              "expected_answers": [
+                "더워요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": "오늘은 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "음악을 들어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": "음악을 들어요."
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：音楽を聞きます。",
+              "expected_answers": [
+                "들어요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": "음악을 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "잘 몰라요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": null,
+              "audio_text": "잘 몰라요."
+            },
+            {
+              "id": "korean-a2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：よく知りません。",
+              "expected_answers": [
+                "몰라요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "不規則活用を整理する"
+              ],
+              "grammar_ids": [
+                "korean.irregular-verbs"
+              ],
+              "context_text": "잘 ____.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-07",
+            "prerequisite_lesson_ids": [
+              "korean-a1-v2-lesson-01",
+              "korean-a1-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "덥다",
+                "display": "덥다",
+                "meaning_ja": "暑い（辞書形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.덥다.hot"
+                ]
+              },
+              {
+                "key": "더워요",
+                "display": "더워요",
+                "meaning_ja": "暑い（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.덥다.hot"
+                ]
+              },
+              {
+                "key": "더웠어요",
+                "display": "더웠어요",
+                "meaning_ja": "暑い（過去）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.덥다.hot"
+                ]
+              },
+              {
+                "key": "듣다",
+                "display": "듣다",
+                "meaning_ja": "聞く（辞書形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.듣다.listen"
+                ]
+              },
+              {
+                "key": "들어요",
+                "display": "들어요",
+                "meaning_ja": "聞く（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.듣다.listen"
+                ]
+              },
+              {
+                "key": "들었어요",
+                "display": "들었어요",
+                "meaning_ja": "聞く（過去）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.듣다.listen"
+                ]
+              },
+              {
+                "key": "모르다",
+                "display": "모르다",
+                "meaning_ja": "知らない（辞書形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.모르다.not-know"
+                ]
+              },
+              {
+                "key": "몰라요",
+                "display": "몰라요",
+                "meaning_ja": "知らない（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.모르다.not-know"
+                ]
+              },
+              {
+                "key": "몰랐어요",
+                "display": "몰랐어요",
+                "meaning_ja": "知らない（過去）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.모르다.not-know"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.irregular-verbs",
+                "title_ja": "不規則活用を整理する",
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1",
+                  "korean.legacy.a1-03:1"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "korean.덥다.hot",
+                "lemma": "덥다",
+                "part_of_speech": "adjective",
+                "sense_id": "hot",
+                "meaning_ja": "暑い",
+                "forms": [
+                  {
+                    "key": "덥다",
+                    "display": "덥다",
+                    "features": "辞書形",
+                    "reading": null
+                  },
+                  {
+                    "key": "더워요",
+                    "display": "더워요",
+                    "features": "現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "더웠어요",
+                    "display": "더웠어요",
+                    "features": "過去",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.듣다.listen",
+                "lemma": "듣다",
+                "part_of_speech": "verb",
+                "sense_id": "listen",
+                "meaning_ja": "聞く",
+                "forms": [
+                  {
+                    "key": "듣다",
+                    "display": "듣다",
+                    "features": "辞書形",
+                    "reading": null
+                  },
+                  {
+                    "key": "들어요",
+                    "display": "들어요",
+                    "features": "現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "들었어요",
+                    "display": "들었어요",
+                    "features": "過去",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.모르다.not-know",
+                "lemma": "모르다",
+                "part_of_speech": "verb",
+                "sense_id": "not-know",
+                "meaning_ja": "知らない",
+                "forms": [
+                  {
+                    "key": "모르다",
+                    "display": "모르다",
+                    "features": "辞書形",
+                    "reading": null
+                  },
+                  {
+                    "key": "몰라요",
+                    "display": "몰라요",
+                    "features": "現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "몰랐어요",
+                    "display": "몰랐어요",
+                    "features": "過去",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

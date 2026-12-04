@@ -1,0 +1,57 @@
+@a0|量詞と名詞を組み合わせる|物に合った量詞を選んで頼める|classifier-choice|a0-03:4,a0-05:2|量詞は名詞の種類により変わる。本は本、紙は張、個は人や物に広く使う。数詞の後には量詞を置く。|兩本書のように量詞の前で兩を使う。普通話の発音で読まない。
+V|書|noun|book|本|書=基本形|syu1
+V|張|classifier|flat|平たい物の量詞|張=基本形|zoeng1
+V|紙|noun|paper|紙|紙=基本形|zi2
+E|一本書。|本一冊。|jat1 bun2 syu1
+E|一張紙。|紙一枚。|jat1 zoeng1 zi2
+E|兩本書，唔該。|本を二冊お願いします。|loeng5 bun2 syu1 m4 goi1
+P|本を一冊。|一本書。|jat1 bun2 syu1
+P|紙を一枚。|一張紙。|jat1 zoeng1 zi2
+P|紙を二枚お願いします。|兩張紙，唔該。|loeng5 zoeng1 zi2 m4 goi1
+@a1|正反疑問の組み立て|動詞・形容詞の正反疑問を作れる|a-not-a|a1-01:2,a0-05:3|食唔食、去唔去、忙唔忙のように肯定形＋唔＋肯定形で質問できる。有の否定は冇なので有冇。係の質問は係咪もよく使う。|疑問詞のある質問に正反疑問を無理に付けない。唔好と好唔好の違いに注意。
+V|忙|adjective|busy|忙しい|忙=基本形|mong4
+V|食|verb|eat|食べる|食=基本形|sik6
+V|有冇|expression|whether-have|あるかどうか|有冇=正反疑問|jau5 mou5
+E|你今日忙唔忙呀？|今日は忙しいですか。|nei5 gam1 jat6 mong4 m4 mong4 aa3
+E|你去唔去呀？|行きますか。|nei5 heoi3 m4 heoi3 aa3
+E|呢度有冇水呀？|ここに水はありますか。|ni1 dou6 jau5 mou5 seoi2 aa3
+P|お茶を飲みますか。正反疑問。|你飲唔飲茶呀？|nei5 jam2 m4 jam2 caa4 aa3
+P|今日は忙しいですか。|你今日忙唔忙呀？|nei5 gam1 jat6 mong4 m4 mong4 aa3
+P|ここに本はありますか。|呢度有冇書呀？|ni1 dou6 jau5 mou5 syu1 aa3
+@a2|授受と二つの目的語|誰に何を渡すか伝えられる|double-object|a1-01:1,a1-04:1|畀 bei2 は与える。畀本書我（私に本を一冊渡す）のように、物の後に受け手を置く表現が口語でよく使われる。畀我睇は私に見せる。|普通話の給の構文をそのまま当てはめない。畀は許可や受動にも使われるが、ここでは授受。
+V|畀|verb|give|与える|畀=基本形|bei2
+V|禮物|noun|gift|贈り物|禮物=基本形|lai5 mat6
+V|朋友|noun|friend|友人|朋友=基本形|pang4 jau5
+E|畀本書我，唔該。|本を一冊私にください。|bei2 bun2 syu1 ngo5 m4 goi1
+E|我畀份禮物佢。|私は彼に贈り物を渡します。|ngo5 bei2 fan6 lai5 mat6 keoi5
+E|畀我睇，唔該。|見せてください。|bei2 ngo5 tai2 m4 goi1
+P|水を一杯私にください。|畀杯水我，唔該。|bei2 bui1 seoi2 ngo5 m4 goi1
+P|私は彼に本を渡します。|我畀本書佢。|ngo5 bei2 bun2 syu1 keoi5
+P|見せてください。|畀我睇，唔該。|bei2 ngo5 tai2 m4 goi1
+@b1|方向・結果の補語|動作の方向と結果を表せる|result-direction|b1-03:2,b1-03:3,a2-05:1|入去・出嚟などの方向補語は話者や基準点との関係を表す。睇完は読み終わる、做完はやり終える。未睇完はまだ読み終わっていない。|去と嚟を基準点に応じて選ぶ。完と咗は同じ意味ではない。
+V|入去|verb|enter-away|中へ入っていく|入去=方向補語|jap6 heoi3
+V|出嚟|verb|come-out|出てくる|出嚟=方向補語|ceot1 lai4
+V|完|complement|finish|完了する|完=結果補語|jyun4
+E|我未睇完本書。|まだ本を読み終えていません。|ngo5 mei6 tai2 jyun4 bun2 syu1
+E|你可唔可以入去呀？|中へ入れますか。|nei5 ho2 m4 ho2 ji5 jap6 heoi3 aa3
+E|佢出咗嚟。|彼は出てきました。|keoi5 ceot1 zo2 lai4
+P|まだ本を読み終えていません。|我未睇完本書。|ngo5 mei6 tai2 jyun4 bun2 syu1
+P|中に入ってもいいですか。|可唔可以入去呀？|ho2 m4 ho2 ji5 jap6 heoi3 aa3
+P|彼は出てきました。|佢出咗嚟。|keoi5 ceot1 zo2 lai4
+@b2|情報の限界と判断|資料不足を明示し暫定的な結論を述べられる|evidence-limits|b2-02:1,b2-02:3,b2-05:1|暫時 zaam6 si4 は現時点、資料 zi1 liu2 は情報・資料。證據 zing3 geoi3 は証拠。結論 git3 leon6 は結論。未有足夠資料は十分な資料がないという意味。|未有資料と結論が誤りであることを混同しない。論拠と意見を明示する。
+V|暫時|adverb|currently|現時点では|暫時=基本形|zaam6 si4
+V|資料|noun|data|資料|資料=基本形|zi1 liu2
+V|證據|noun|evidence|証拠|證據=基本形|zing3 geoi3
+V|足夠|adjective|sufficient|十分な|足夠=基本形|zuk1 gau3
+V|結論|noun|conclusion|結論|結論=基本形|git3 leon6
+V|啱|adjective|correct|正しい|啱=基本形|ngaam1
+V|再|adverb|again|再び・さらに|再=基本形|zoi3
+V|確認|verb|confirm|確認する|確認=基本形|kok3 jing6
+V|結果|noun|result|結果|結果=基本形|git3 gwo2
+E|暫時未有足夠資料。|現時点ではまだ十分な資料がありません。|zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2
+E|我哋未有足夠證據。|私たちにはまだ十分な証拠がありません。|ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3
+E|呢個結論未必啱。|この結論は正しいとは限りません。|ni1 go3 git3 leon6 mei6 bit1 ngaam1
+P|現時点では十分な資料がありません。|暫時未有足夠資料。|zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2
+P|私たちには十分な証拠がまだありません。|我哋未有足夠證據。|ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3
+P|この結論は正しいとは限りません。|呢個結論未必啱。|ni1 go3 git3 leon6 mei6 bit1 ngaam1
+W|伝聞と自分の意見を区別して、資料不足について3〜5文で書く。|聽講人數增加咗。據我所知，暫時未有足夠資料。我覺得呢個結論未必啱。|teng1 gong2 jan4 sou3 zang1 gaa1 zo2 geoi3 ngo5 so2 zi1 zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2 ngo5 gok3 dak1 ni1 go3 git3 leon6 mei6 bit1 ngaam1

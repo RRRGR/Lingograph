@@ -6,7 +6,7 @@
       "id": "cantonese-a1-v2-unit-01",
       "language": "cantonese",
       "level": "a1",
-      "title_ja": "日常の基礎（基礎・応用5課＋総合読解）",
+      "title_ja": "日常の基礎（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "cantonese-a1-v2-lesson-01",
@@ -127,6 +127,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -154,6 +160,11 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
             },
             {
@@ -183,6 +194,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -212,6 +228,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -243,6 +264,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -273,6 +299,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -300,6 +331,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -327,11 +363,16 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
               "id": "cantonese-a1-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 茶餐廳：注文と会計（総合読解）】第1の会話でお茶の値段は？",
@@ -367,6 +408,25 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "context_text": "你好！我叫阿明。我係日本人。一杯茶，唔該。呢杯幾多錢呀？十蚊。唔該！",
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3",
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4",
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3",
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -396,7 +456,102 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我食飯。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "主語＋動詞＋目的語",
+                "唔",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "我食飯。"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我唔飲咖啡。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "主語＋動詞＋目的語",
+                "唔",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "我唔飲咖啡。"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我今日返工。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "主語＋動詞＋目的語",
+                "唔",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "我今日返工。"
             }
           ],
           "learning_plan": {
@@ -410,7 +565,10 @@
                 "key": "食",
                 "display": "食",
                 "meaning_ja": "食べる",
-                "reading": "sik6"
+                "reading": "sik6",
+                "lexeme_ids": [
+                  "cantonese.食.eat"
+                ]
               },
               {
                 "key": "飲",
@@ -443,7 +601,27 @@
                 "reading": "jat1 cai4"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a1-01:1",
+                "title_ja": "主語＋動詞＋目的語",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-01:2",
+                "title_ja": "唔",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-01:3",
+                "title_ja": "時間語",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -565,6 +743,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -593,6 +776,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -626,6 +815,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -654,6 +849,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -682,6 +883,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -713,6 +920,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -741,6 +954,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -769,6 +988,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -797,6 +1022,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -827,6 +1058,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -856,7 +1092,108 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我喺學校。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "喺",
+                "去",
+                "邊度",
+                "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "我喺學校。"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你去邊度呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "喺",
+                "去",
+                "邊度",
+                "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "你去邊度呀？"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢度有水。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "喺",
+                "去",
+                "邊度",
+                "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "呢度有水。"
             }
           ],
           "learning_plan": {
@@ -902,7 +1239,33 @@
                 "reading": "ni1 dou6"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a1-02:1",
+                "title_ja": "喺",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-02:2",
+                "title_ja": "去",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-02:3",
+                "title_ja": "邊度",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-02:4",
+                "title_ja": "有/冇",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1027,6 +1390,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-02:4"
               ]
             },
             {
@@ -1055,6 +1424,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1088,6 +1463,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1118,6 +1499,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1151,6 +1538,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1182,6 +1575,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1210,6 +1609,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1238,6 +1643,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1266,11 +1677,17 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
               "id": "cantonese-a1-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 茶餐廳：注文と会計（総合読解）】第2の会話でコーヒーを何杯頼みましたか。",
@@ -1306,6 +1723,25 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "context_text": "你好！我想要兩杯咖啡。一杯水，唔該。兩杯咖啡幾多錢呀？二十蚊。唔該。",
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3",
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4",
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3",
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1338,7 +1774,109 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我尋日返咗工。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "咗",
+                "未",
+                "尋日",
+                "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我尋日返咗工。"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我飲咗水。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "咗",
+                "未",
+                "尋日",
+                "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我飲咗水。"
+            },
+            {
+              "id": "cantonese-a1-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我未食飯。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "咗",
+                "未",
+                "尋日",
+                "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我未食飯。"
             }
           ],
           "learning_plan": {
@@ -1370,15 +1908,35 @@
                 "display": "返",
                 "meaning_ja": "戻る・通う",
                 "reading": "faan1"
-              },
-              {
-                "key": "書",
-                "display": "書",
-                "meaning_ja": "本",
-                "reading": "syu1"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a1-03:1",
+                "title_ja": "咗",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-03:2",
+                "title_ja": "未",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-03:3",
+                "title_ja": "尋日",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-03:4",
+                "title_ja": "未呀",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1501,6 +2059,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1531,6 +2094,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1558,6 +2126,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1585,6 +2158,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1612,6 +2190,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1639,6 +2222,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -1672,6 +2260,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -1701,6 +2295,11 @@
                 "主語＋動詞＋目的語",
                 "唔",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-01:3"
               ]
             },
             {
@@ -1732,7 +2331,103 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我阿媽喺香港。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "嘅",
+                "有/冇",
+                "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "我阿媽喺香港。"
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我喺屋企。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "嘅",
+                "有/冇",
+                "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "我喺屋企。"
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我有兩個細佬。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "嘅",
+                "有/冇",
+                "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "我有兩個細佬。"
             }
           ],
           "learning_plan": {
@@ -1773,7 +2468,27 @@
                 "reading": "mou5"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a1-04:1",
+                "title_ja": "嘅",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-04:2",
+                "title_ja": "有/冇",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-04:3",
+                "title_ja": "人の量詞個",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1896,6 +2611,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -1923,6 +2643,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -1952,6 +2677,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -1979,6 +2709,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -2006,6 +2741,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -2033,6 +2773,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -2062,6 +2807,11 @@
                 "嘅",
                 "有/冇",
                 "人の量詞個"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-04:3"
               ]
             },
             {
@@ -2090,6 +2840,12 @@
                 "去",
                 "邊度",
                 "有/冇"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-04:2"
               ]
             },
             {
@@ -2117,7 +2873,102 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你幾點嚟呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾點",
+                "點鐘",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "你幾點嚟呀？"
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我三點半嚟。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾點",
+                "點鐘",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "我三點半嚟。"
+            },
+            {
+              "id": "cantonese-a1-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "而家五點。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾點",
+                "點鐘",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "而家五點。"
             }
           ],
           "learning_plan": {
@@ -2158,7 +3009,27 @@
                 "reading": "nei5"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a1-05:1",
+                "title_ja": "幾點",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-05:2",
+                "title_ja": "點鐘",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a1-05:3",
+                "title_ja": "時間語",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2201,7 +3072,7 @@
           "exercises": [
             {
               "id": "cantonese-a1-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a1",
               "prompt_ja": "第1の文の母はどこにいますか。",
@@ -2236,11 +3107,29 @@
                 "人の量詞個",
                 "幾點",
                 "點鐘"
+              ],
+              "context_text": "今日我去學校。我阿媽喺屋企食飯。我飲水。我三點半嚟。你幾點嚟呀？",
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-05:3",
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4",
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:3",
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2"
               ]
             },
             {
               "id": "cantonese-a1-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a1",
               "prompt_ja": "第2の文では何時に学校に行きますか。",
@@ -2275,6 +3164,24 @@
                 "人の量詞個",
                 "幾點",
                 "點鐘"
+              ],
+              "context_text": "尋日我返咗工。今日我喺屋企，未食飯。我四點去學校。呢度有書，冇水。",
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-05:3",
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4",
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:3",
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2"
               ]
             },
             {
@@ -2314,6 +3221,23 @@
                 "人の量詞個",
                 "幾點",
                 "點鐘"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-01:1",
+                "cantonese.legacy.a1-01:2",
+                "cantonese.legacy.a1-05:3",
+                "cantonese.legacy.a1-02:1",
+                "cantonese.legacy.a1-02:2",
+                "cantonese.legacy.a1-02:3",
+                "cantonese.legacy.a1-04:2",
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4",
+                "cantonese.legacy.a1-04:1",
+                "cantonese.legacy.a1-04:3",
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2"
               ]
             },
             {
@@ -2343,6 +3267,11 @@
                 "幾點",
                 "點鐘",
                 "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
               ]
             },
             {
@@ -2373,6 +3302,12 @@
                 "未",
                 "尋日",
                 "未呀"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-03:1",
+                "cantonese.legacy.a1-03:2",
+                "cantonese.legacy.a1-03:3",
+                "cantonese.legacy.a1-03:4"
               ]
             },
             {
@@ -2402,6 +3337,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             }
           ],
@@ -2676,6 +3616,382 @@
                 ],
                 "planned_known_tokens": 20,
                 "before_prep_known_tokens": 11
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "cantonese-a1-v4-lesson-07",
+          "language": "cantonese",
+          "level": "a1",
+          "unit_id": "cantonese-a1-v2-unit-01",
+          "title_ja": "07 正反疑問の組み立て",
+          "goal_ja": "動詞・形容詞の正反疑問を作れる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "你今日忙唔忙呀？",
+                  "translation_ja": "今日は忙しいですか。",
+                  "reading": "nei5 gam1 jat6 mong4 m4 mong4 aa3"
+                },
+                {
+                  "id": "example-2",
+                  "text": "你去唔去呀？",
+                  "translation_ja": "行きますか。",
+                  "reading": "nei5 heoi3 m4 heoi3 aa3"
+                },
+                {
+                  "id": "example-3",
+                  "text": "呢度有冇水呀？",
+                  "translation_ja": "ここに水はありますか。",
+                  "reading": "ni1 dou6 jau5 mou5 seoi2 aa3"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "食唔食、去唔去、忙唔忙のように肯定形＋唔＋肯定形で質問できる。有の否定は冇なので有冇。係の質問は係咪もよく使う。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "疑問詞のある質問に正反疑問を無理に付けない。唔好と好唔好の違いに注意。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "正反疑問の組み立て"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a1-v4-lesson-07-vocab-1",
+              "language": "cantonese",
+              "level": "a1",
+              "term": "忙",
+              "reading": "mong4",
+              "meaning_ja": "忙しい",
+              "example": "你今日忙唔忙呀？",
+              "example_translation_ja": "今日は忙しいですか。",
+              "example_reading": "nei5 gam1 jat6 mong4 m4 mong4 aa3"
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-vocab-2",
+              "language": "cantonese",
+              "level": "a1",
+              "term": "食",
+              "reading": "sik6",
+              "meaning_ja": "食べる",
+              "example": "你去唔去呀？",
+              "example_translation_ja": "行きますか。",
+              "example_reading": "nei5 heoi3 m4 heoi3 aa3"
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-vocab-3",
+              "language": "cantonese",
+              "level": "a1",
+              "term": "有冇",
+              "reading": "jau5 mou5",
+              "meaning_ja": "あるかどうか",
+              "example": "呢度有冇水呀？",
+              "example_translation_ja": "ここに水はありますか。",
+              "example_reading": "ni1 dou6 jau5 mou5 seoi2 aa3"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "お茶を飲みますか。正反疑問。",
+              "expected_answers": [
+                "你飲唔飲茶呀？"
+              ],
+              "acceptable_answers": [
+                "nei5 jam2 m4 jam2 caa4 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "今日は忙しいですか。",
+              "expected_answers": [
+                "你今日忙唔忙呀？"
+              ],
+              "acceptable_answers": [
+                "nei5 gam1 jat6 mong4 m4 mong4 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "ここに本はありますか。",
+              "expected_answers": [
+                "呢度有冇書呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 dou6 jau5 mou5 syu1 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "【累積復習：05 時間と待ち合わせ】今は8時です。",
+              "expected_answers": [
+                "而家八點。"
+              ],
+              "acceptable_answers": [
+                "ji4 gaa1 baat3 dim2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "而家"
+              ],
+              "target_grammar": [
+                "幾點",
+                "點鐘",
+                "時間語"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a1-05:1",
+                "cantonese.legacy.a1-05:2",
+                "cantonese.legacy.a1-05:3"
+              ]
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你今日忙唔忙呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": "你今日忙唔忙呀？"
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你去唔去呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": "你去唔去呀？"
+            },
+            {
+              "id": "cantonese-a1-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢度有冇水呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "正反疑問の組み立て"
+              ],
+              "grammar_ids": [
+                "cantonese.a-not-a"
+              ],
+              "context_text": null,
+              "audio_text": "呢度有冇水呀？"
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-07",
+            "prerequisite_lesson_ids": [
+              "cantonese-a1-v2-lesson-01",
+              "cantonese-a0-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "忙",
+                "display": "忙",
+                "meaning_ja": "忙しい（基本形）",
+                "reading": "mong4",
+                "lexeme_ids": [
+                  "cantonese.忙.busy"
+                ]
+              },
+              {
+                "key": "有冇",
+                "display": "有冇",
+                "meaning_ja": "あるかどうか（正反疑問）",
+                "reading": "jau5 mou5",
+                "lexeme_ids": [
+                  "cantonese.有冇.whether-have"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.a-not-a",
+                "title_ja": "正反疑問の組み立て",
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:2",
+                  "cantonese.legacy.a0-05:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "cantonese.忙.busy",
+                "lemma": "忙",
+                "part_of_speech": "adjective",
+                "sense_id": "busy",
+                "meaning_ja": "忙しい",
+                "forms": [
+                  {
+                    "key": "忙",
+                    "display": "忙",
+                    "features": "基本形",
+                    "reading": "mong4"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.食.eat",
+                "lemma": "食",
+                "part_of_speech": "verb",
+                "sense_id": "eat",
+                "meaning_ja": "食べる",
+                "forms": [
+                  {
+                    "key": "食",
+                    "display": "食",
+                    "features": "基本形",
+                    "reading": "sik6"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.有冇.whether-have",
+                "lemma": "有冇",
+                "part_of_speech": "expression",
+                "sense_id": "whether-have",
+                "meaning_ja": "あるかどうか",
+                "forms": [
+                  {
+                    "key": "有冇",
+                    "display": "有冇",
+                    "features": "正反疑問",
+                    "reading": "jau5 mou5"
+                  }
+                ]
               }
             ]
           }

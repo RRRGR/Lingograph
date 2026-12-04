@@ -6,7 +6,7 @@
       "id": "german-a2-v2-unit-01",
       "language": "german",
       "level": "a2",
-      "title_ja": "生活と経験（基礎・応用5課＋総合読解）",
+      "title_ja": "生活と経験（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "german-a2-v2-lesson-01",
@@ -123,6 +123,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -147,6 +152,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -173,6 +183,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -197,6 +212,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -223,6 +243,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -251,6 +276,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -275,6 +305,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -299,6 +334,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -323,11 +363,16 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
               "id": "german-a2-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 駅で待ち合わせ（総合読解）】第1の文で兄（弟）は何時に到着しますか。",
@@ -360,6 +405,25 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "context_text": "Heute fahre ich zum Bahnhof. Mein Bruder kommt um acht Uhr an. Wir gehen zur Apotheke. Die Apotheke ist links. Dann trinken wir Kaffee.",
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -384,6 +448,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -420,7 +489,172 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
+            },
+            {
+              "id": "german-a2-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Gestern habe ich Deutsch gelernt."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Perfekt",
+                "haben/sein",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Gestern habe ich Deutsch gelernt."
+            },
+            {
+              "id": "german-a2-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日ドイツ語を勉強しました。",
+              "expected_answers": [
+                "Gestern"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Perfekt",
+                "haben/sein",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
+              ],
+              "context_text": "____ habe ich Deutsch gelernt.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich bin zum Bahnhof gegangen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Perfekt",
+                "haben/sein",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich bin zum Bahnhof gegangen."
+            },
+            {
+              "id": "german-a2-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wir haben gestern eingekauft."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Perfekt",
+                "haben/sein",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Wir haben gestern eingekauft."
+            },
+            {
+              "id": "german-a2-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日私たちは買い物をしました。",
+              "expected_answers": [
+                "gestern"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Perfekt",
+                "haben/sein",
+                "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
+              ],
+              "context_text": "Wir haben ____ eingekauft.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -473,7 +707,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a2-01:1",
+                "title_ja": "Perfekt",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-01:2",
+                "title_ja": "haben/sein",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-01:3",
+                "title_ja": "過去分詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -592,6 +846,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -617,6 +876,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -644,6 +909,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -671,6 +942,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -698,6 +975,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -726,6 +1009,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -751,6 +1040,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -776,6 +1071,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -801,6 +1102,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -825,6 +1132,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -851,7 +1163,172 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
+            },
+            {
+              "id": "german-a2-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich komme nicht, weil ich arbeiten muss."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "weil",
+                "従属節の動詞末尾",
+                "können",
+                "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich komme nicht, weil ich arbeiten muss."
+            },
+            {
+              "id": "german-a2-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：仕事をしなければならないので行けません。",
+              "expected_answers": [
+                "weil"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "weil",
+                "従属節の動詞末尾",
+                "können",
+                "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
+              ],
+              "context_text": "Ich komme nicht, ____ ich arbeiten muss.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Morgen kann ich kommen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "weil",
+                "従属節の動詞末尾",
+                "können",
+                "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Morgen kann ich kommen."
+            },
+            {
+              "id": "german-a2-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：明日なら行けます。",
+              "expected_answers": [
+                "kann"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "weil",
+                "従属節の動詞末尾",
+                "können",
+                "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
+              ],
+              "context_text": "Morgen ____ ich kommen.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Hast du morgen Zeit?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "weil",
+                "従属節の動詞末尾",
+                "können",
+                "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Hast du morgen Zeit?"
             }
           ],
           "learning_plan": {
@@ -904,7 +1381,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a2-02:1",
+                "title_ja": "weil",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-02:2",
+                "title_ja": "従属節の動詞末尾",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-02:3",
+                "title_ja": "können",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-02:4",
+                "title_ja": "müssen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1023,6 +1526,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -1047,6 +1556,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1071,6 +1585,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1097,6 +1616,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1121,6 +1645,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1145,6 +1674,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1169,6 +1703,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1193,6 +1732,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1217,11 +1761,16 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
               "id": "german-a2-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a2",
               "prompt_ja": "【累積復習：A1 06 駅で待ち合わせ（総合読解）】第2の文で薬局はどちらにありますか。",
@@ -1254,6 +1803,25 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "context_text": "Morgen kommt meine Schwester um neun Uhr an. Die Apotheke ist rechts. Wir gehen zusammen nach Hause. Am Morgen arbeitet sie.",
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1279,6 +1847,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -1306,7 +1880,103 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "german-a2-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das Buch liegt auf dem Tisch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Wechselpräpositionen",
+                "wo/wohin",
+                "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Das Buch liegt auf dem Tisch."
+            },
+            {
+              "id": "german-a2-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich lege das Buch auf den Tisch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Wechselpräpositionen",
+                "wo/wohin",
+                "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich lege das Buch auf den Tisch."
+            },
+            {
+              "id": "german-a2-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Stift ist in der Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Wechselpräpositionen",
+                "wo/wohin",
+                "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Der Stift ist in der Tasche."
             }
           ],
           "learning_plan": {
@@ -1359,7 +2029,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a2-03:1",
+                "title_ja": "Wechselpräpositionen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-03:2",
+                "title_ja": "wo/wohin",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-03:3",
+                "title_ja": "in/auf",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1477,6 +2167,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1503,6 +2198,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1529,6 +2229,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1553,6 +2258,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1577,6 +2287,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1601,6 +2316,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -1625,6 +2345,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -1649,6 +2374,11 @@
                 "Perfekt",
                 "haben/sein",
                 "過去分詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3"
               ]
             },
             {
@@ -1673,6 +2403,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1697,7 +2432,102 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "german-a2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Mantel ist teurer als die Jacke."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Komparativ",
+                "als",
+                "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Der Mantel ist teurer als die Jacke."
+            },
+            {
+              "id": "german-a2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Die Jacke passt mir."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Komparativ",
+                "als",
+                "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Die Jacke passt mir."
+            },
+            {
+              "id": "german-a2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich suche einen roten Mantel."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Komparativ",
+                "als",
+                "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich suche einen roten Mantel."
             }
           ],
           "learning_plan": {
@@ -1750,7 +2580,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a2-04:1",
+                "title_ja": "Komparativ",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-04:2",
+                "title_ja": "als",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-04:3",
+                "title_ja": "Adjektivdeklination入門",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1868,6 +2718,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1892,6 +2747,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1916,6 +2776,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1940,6 +2805,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1964,6 +2834,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -1988,6 +2863,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -2012,6 +2892,11 @@
                 "Komparativ",
                 "als",
                 "Adjektivdeklination入門"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3"
               ]
             },
             {
@@ -2039,6 +2924,12 @@
                 "従属節の動詞末尾",
                 "können",
                 "müssen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4"
               ]
             },
             {
@@ -2063,6 +2954,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -2089,7 +2985,192 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Mir tut der Bauch weh."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Mir tut der Bauch weh."
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：お腹が痛いです。",
+              "expected_answers": [
+                "Mir"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": "____ tut der Bauch weh.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Seit gestern bin ich krank."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Seit gestern bin ich krank."
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：昨日から具合が悪いです。",
+              "expected_answers": [
+                "krank"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": "Seit gestern bin ich ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Du sollst dich ausruhen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Du sollst dich ausruhen."
+            },
+            {
+              "id": "german-a2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：休んだほうがいいよ。",
+              "expected_answers": [
+                "sollst"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ],
+              "context_text": "Du ____ dich ausruhen.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2160,7 +3241,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a2-05:1",
+                "title_ja": "Dativ mir/dir",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-05:2",
+                "title_ja": "sollen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a2-05:3",
+                "title_ja": "seit",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2203,7 +3304,7 @@
           "exercises": [
             {
               "id": "german-a2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a2",
               "prompt_ja": "第1の文の不調の部位はどこですか。",
@@ -2238,11 +3339,30 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "context_text": "Gestern habe ich gearbeitet. Heute bin ich krank, mir tut der Kopf weh. Ich kann nicht kommen, weil ich zu Hause bleiben muss. Morgen kann ich vielleicht kommen. Du sollst Wasser trinken und dich ausruhen.",
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
               "id": "german-a2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a2",
               "prompt_ja": "第2の文の人物は今日どこへ行きますか。",
@@ -2275,6 +3395,25 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "context_text": "Seit gestern ist es besser, aber ich bin noch müde. Heute gehe ich zum Arzt. Ich kann morgen wieder arbeiten, weil es mir besser geht.",
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -2312,6 +3451,24 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-01:1",
+                "german.legacy.a2-01:2",
+                "german.legacy.a2-01:3",
+                "german.legacy.a2-02:1",
+                "german.legacy.a2-02:2",
+                "german.legacy.a2-02:3",
+                "german.legacy.a2-02:4",
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3",
+                "german.legacy.a2-04:1",
+                "german.legacy.a2-04:2",
+                "german.legacy.a2-04:3",
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -2336,6 +3493,11 @@
                 "Dativ mir/dir",
                 "sollen",
                 "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
               ]
             },
             {
@@ -2362,6 +3524,11 @@
                 "Wechselpräpositionen",
                 "wo/wohin",
                 "in/auf"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-03:1",
+                "german.legacy.a2-03:2",
+                "german.legacy.a2-03:3"
               ]
             },
             {
@@ -2389,6 +3556,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -2413,6 +3585,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             }
           ],
@@ -2810,6 +3987,624 @@
                 ],
                 "planned_known_tokens": 25,
                 "before_prep_known_tokens": 11
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "german-a2-v4-lesson-07",
+          "language": "german",
+          "level": "a2",
+          "unit_id": "german-a2-v2-unit-01",
+          "title_ja": "07 再帰動詞と前置詞",
+          "goal_ja": "楽しみや関心の対象を適切な前置詞で述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Ich freue mich auf morgen.",
+                  "translation_ja": "明日が楽しみです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Ich freue mich über das Geschenk.",
+                  "translation_ja": "贈り物がうれしいです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Sie interessiert sich für Deutsch.",
+                  "translation_ja": "彼女はドイツ語に関心があります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "sich freuen auf は未来の楽しみ、sich freuen über は既にある喜び。sich interessieren für は関心。再帰代名詞は ich→mich、du→dich、er/sie→sich。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "日本語の「に」を同じ前置詞に訳さない。Ich freue mich auf morgen. と Ich freue mich über das Geschenk. を対比する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "再帰動詞と前置詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "german-a2-v4-lesson-07-vocab-1",
+              "language": "german",
+              "level": "a2",
+              "term": "freuen",
+              "reading": null,
+              "meaning_ja": "喜ぶ・楽しみにする",
+              "example": "Ich freue mich auf morgen.",
+              "example_translation_ja": "明日が楽しみです。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-vocab-2",
+              "language": "german",
+              "level": "a2",
+              "term": "interessieren",
+              "reading": null,
+              "meaning_ja": "関心がある（再帰）",
+              "example": "Ich freue mich über das Geschenk.",
+              "example_translation_ja": "贈り物がうれしいです。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-vocab-3",
+              "language": "german",
+              "level": "a2",
+              "term": "Geschenk",
+              "reading": null,
+              "meaning_ja": "贈り物",
+              "example": "Sie interessiert sich für Deutsch.",
+              "example_translation_ja": "彼女はドイツ語に関心があります。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "週末が楽しみです。das Wochenende。",
+              "expected_answers": [
+                "Ich freue mich auf das Wochenende."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "私はその本がうれしいです（贈られた本）。",
+              "expected_answers": [
+                "Ich freue mich über das Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "私はドイツ語に関心があります。",
+              "expected_answers": [
+                "Ich interessiere mich für Deutsch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "原形「freuen」（喜ぶ・楽しみにする）の指定された語形を書いてください：2人称単数",
+              "expected_answers": [
+                "freust"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "原形「freuen」（喜ぶ・楽しみにする）の指定された語形を書いてください：3人称単数",
+              "expected_answers": [
+                "freut"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "原形「interessieren」（関心がある（再帰））の指定された語形を書いてください：3人称単数",
+              "expected_answers": [
+                "interessiert"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "原形「Geschenk」（贈り物）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Geschenke"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "【累積復習：05 体調と助言】「頭が痛いです。」",
+              "expected_answers": [
+                "Mir tut der Kopf weh."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Dativ mir/dir",
+                "sollen",
+                "seit"
+              ],
+              "grammar_ids": [
+                "german.legacy.a2-05:1",
+                "german.legacy.a2-05:2",
+                "german.legacy.a2-05:3"
+              ]
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich freue mich auf morgen."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": "Ich freue mich auf morgen."
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：明日が楽しみです。",
+              "expected_answers": [
+                "freue"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": "Ich ____ mich auf morgen.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich freue mich über das Geschenk."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": "Ich freue mich über das Geschenk."
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：贈り物がうれしいです。",
+              "expected_answers": [
+                "freue"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": "Ich ____ mich über das Geschenk.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Sie interessiert sich für Deutsch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": null,
+              "audio_text": "Sie interessiert sich für Deutsch."
+            },
+            {
+              "id": "german-a2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：彼女はドイツ語に関心があります。",
+              "expected_answers": [
+                "interessiert"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "再帰動詞と前置詞"
+              ],
+              "grammar_ids": [
+                "german.reflexive-preposition"
+              ],
+              "context_text": "Sie ____ sich für Deutsch.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a2-07",
+            "prerequisite_lesson_ids": [
+              "german-a1-v2-lesson-01",
+              "german-a1-v2-lesson-02",
+              "german-a2-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "freue",
+                "display": "freue",
+                "meaning_ja": "喜ぶ・楽しみにする（1人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.freuen.look-forward"
+                ]
+              },
+              {
+                "key": "freust",
+                "display": "freust",
+                "meaning_ja": "喜ぶ・楽しみにする（2人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.freuen.look-forward"
+                ]
+              },
+              {
+                "key": "freut",
+                "display": "freut",
+                "meaning_ja": "喜ぶ・楽しみにする（3人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.freuen.look-forward"
+                ]
+              },
+              {
+                "key": "interessiere",
+                "display": "interessiere",
+                "meaning_ja": "関心がある（再帰）（1人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.interessieren.interest"
+                ]
+              },
+              {
+                "key": "interessiert",
+                "display": "interessiert",
+                "meaning_ja": "関心がある（再帰）（3人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.interessieren.interest"
+                ]
+              },
+              {
+                "key": "geschenk",
+                "display": "Geschenk",
+                "meaning_ja": "贈り物（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geschenk.gift"
+                ]
+              },
+              {
+                "key": "geschenke",
+                "display": "Geschenke",
+                "meaning_ja": "贈り物（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geschenk.gift"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.reflexive-preposition",
+                "title_ja": "再帰動詞と前置詞",
+                "prerequisite_ids": [
+                  "german.legacy.a1-01:1",
+                  "german.legacy.a1-02:3",
+                  "german.legacy.a2-02:1"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "german.freuen.look-forward",
+                "lemma": "freuen",
+                "part_of_speech": "verb",
+                "sense_id": "look-forward",
+                "meaning_ja": "喜ぶ・楽しみにする",
+                "forms": [
+                  {
+                    "key": "freue",
+                    "display": "freue",
+                    "features": "1人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "freust",
+                    "display": "freust",
+                    "features": "2人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "freut",
+                    "display": "freut",
+                    "features": "3人称単数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.interessieren.interest",
+                "lemma": "interessieren",
+                "part_of_speech": "verb",
+                "sense_id": "interest",
+                "meaning_ja": "関心がある（再帰）",
+                "forms": [
+                  {
+                    "key": "interessiere",
+                    "display": "interessiere",
+                    "features": "1人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "interessiert",
+                    "display": "interessiert",
+                    "features": "3人称単数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.geschenk.gift",
+                "lemma": "Geschenk",
+                "part_of_speech": "noun",
+                "sense_id": "gift",
+                "meaning_ja": "贈り物",
+                "forms": [
+                  {
+                    "key": "geschenk",
+                    "display": "Geschenk",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "geschenke",
+                    "display": "Geschenke",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

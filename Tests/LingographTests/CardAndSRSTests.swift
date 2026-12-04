@@ -112,6 +112,16 @@ final class CardAndSRSTests: XCTestCase {
         XCTAssertEqual(userDataStore.savedData?.cards, [secondCard])
     }
 
+    func testDailyNewLimitCountsFirstReviewAfterCardStateChanges() {
+        let now = Date(timeIntervalSince1970: 10000)
+        let first = Card(language: .german, front: "Buch", back: "本", source: .manual, createdAt: now, dueAt: now)
+        let second = Card(language: .german, front: "Tisch", back: "机", source: .manual, createdAt: now, dueAt: now)
+        let service = SRSService()
+        let reviewed = service.review(card: first, rating: .good, reviewedAt: now)
+        XCTAssertTrue(service.dueCards(from: [reviewed.card, second], reviewLogs: [reviewed.log],
+            options: StudyOptions(dailyNewLimit: 1), at: now).isEmpty)
+    }
+
     func testNewCardGoodReviewSchedulesNextDayAndCreatesLog() {
         let now = Date(timeIntervalSince1970: 1_000)
         let card = Card(language: .german, front: "Hallo", back: "こんにちは", source: .manual, createdAt: now, dueAt: now)

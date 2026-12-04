@@ -23,6 +23,7 @@ DEFAULT_SNAPSHOT = {
         "updated_at": "1970-01-01T00:00:00Z",
     },
     "tombstones": [],
+    "word_knowledge": {},
 }
 
 ENV_KEY_PATTERN = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")

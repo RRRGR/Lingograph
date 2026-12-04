@@ -26,6 +26,10 @@ public final class AppStore: ObservableObject {
     @Published public var progressByLessonID: [String: LessonProgress] {
         didSet { persistUserData() }
     }
+    @Published public var wordKnowledge: WordKnowledge {
+        didSet { persistUserData() }
+    }
+    @Published public var contentLoadError: String?
     @Published public var studyOptions: StudyOptions {
         didSet {
             if !isUpdatingStudyOptionsTimestamp, studyOptions.updatedAt == oldValue.updatedAt {
@@ -68,6 +72,7 @@ public final class AppStore: ObservableObject {
         reviewLogs: [ReviewLog] = [],
         attempts: [Attempt] = [],
         progressByLessonID: [String: LessonProgress] = [:],
+        wordKnowledge: WordKnowledge = [:],
         studyOptions: StudyOptions = StudyOptions(),
         syncMetadata: SyncMetadata = SyncMetadata(),
         geminiAPIKey: String = "",
@@ -88,7 +93,8 @@ public final class AppStore: ObservableObject {
         self.cards = cards
         self.reviewLogs = reviewLogs
         self.attempts = attempts
-        self.progressByLessonID = progressByLessonID
+        self.progressByLessonID = progressService.rebuild(courses: courses, attempts: attempts, existing: progressByLessonID)
+        self.wordKnowledge = wordKnowledge
         self.studyOptions = studyOptions
         self.syncMetadata = syncMetadata
         self.geminiAPIKey = geminiAPIKey
@@ -109,6 +115,15 @@ public final class AppStore: ObservableObject {
         self.progressService = progressService
         self.ocrGradingService = ocrGradingService
         self.isInitializing = false
+    }
+
+    public func knownForms(for language: Language) -> Set<String> {
+        Set((wordKnowledge[language.rawValue] ?? [:]).filter { $0.value.isKnown }.keys)
+    }
+
+    public func toggleKnownForm(_ key: String, language: Language) {
+        let known = knownForms(for: language).contains(key)
+        wordKnowledge[language.rawValue, default: [:]][key] = WordKnowledgeDecision(isKnown: !known)
     }
 
     public var dueCards: [Card] {
@@ -143,16 +158,34 @@ public final class AppStore: ObservableObject {
     public static func live(bundle: Bundle = .main) -> AppStore {
         let apiKeyStore = KeychainAPIKeyStore()
         let userDataStore = JSONUserDataStore()
-        let loadedUserData = (try? userDataStore.load()) ?? PersistedUserData()
-        let courses = Self.loadBundledCourses(bundle: bundle)
+        var loadedUserData = (try? userDataStore.load()) ?? PersistedUserData()
+        // Preserve v3 local decisions, only where no newer persisted decision exists.
+        if let json = UserDefaults.standard.string(forKey: "lingograph.knownWordForms.v3"),
+           let bytes = json.data(using: .utf8),
+           let legacy = try? JSONDecoder().decode([String: Set<String>].self, from: bytes) {
+            let old = legacy.mapValues { words in
+                Dictionary(uniqueKeysWithValues: words.map {
+                    ($0, WordKnowledgeDecision(isKnown: true, updatedAt: Date(timeIntervalSince1970: 0)))
+                })
+            }
+            loadedUserData.wordKnowledge = WordKnowledgeService.merge(old, loadedUserData.wordKnowledge)
+            if (try? userDataStore.save(loadedUserData)) != nil {
+                UserDefaults.standard.removeObject(forKey: "lingograph.knownWordForms.v3")
+            }
+        }
+        let courses: [Course]
+        var loadError: String?
+        do { courses = try Self.loadBundledCourses(bundle: bundle) }
+        catch { courses = []; loadError = String(describing: error) }
 
-        return AppStore(
+        let store = AppStore(
             courses: courses,
             decks: loadedUserData.decks,
             cards: loadedUserData.cards,
             reviewLogs: loadedUserData.reviewLogs,
             attempts: loadedUserData.attempts,
             progressByLessonID: loadedUserData.progressByLessonID,
+            wordKnowledge: loadedUserData.wordKnowledge,
             studyOptions: loadedUserData.studyOptions,
             syncMetadata: loadedUserData.syncMetadata,
             geminiAPIKey: apiKeyStore.loadGeminiAPIKey(),
@@ -160,6 +193,8 @@ public final class AppStore: ObservableObject {
             apiKeyStore: apiKeyStore,
             userDataStore: userDataStore
         )
+        store.contentLoadError = loadError
+        return store
     }
 
     public func saveGeminiAPIKey() {
@@ -473,7 +508,8 @@ public final class AppStore: ObservableObject {
             progressByLessonID: progressByLessonID,
             studyOptions: studyOptions,
             syncMetadata: syncMetadata,
-            syncTombstones: (try? userDataStore.load())?.syncTombstones ?? []
+            syncTombstones: (try? userDataStore.load())?.syncTombstones ?? [],
+            wordKnowledge: wordKnowledge
         )
     }
 
@@ -497,33 +533,34 @@ public final class AppStore: ObservableObject {
         cards = data.cards
         reviewLogs = data.reviewLogs
         attempts = data.attempts
-        progressByLessonID = data.progressByLessonID
+        progressByLessonID = progressService.rebuild(courses: courses, attempts: data.attempts, existing: data.progressByLessonID)
+        wordKnowledge = WordKnowledgeService.merge(wordKnowledge, data.wordKnowledge)
         studyOptions = data.studyOptions
         syncMetadata = data.syncMetadata
         isInitializing = false
         persistUserData()
     }
 
-    private static func loadBundledCourses(bundle: Bundle) -> [Course] {
+    private static func loadBundledCourses(bundle: Bundle) throws -> [Course] {
         let loader = ContentLoader()
-        if let contentURL = bundle.url(forResource: "content", withExtension: nil),
-           let courses = try? loader.loadContent(rootURL: contentURL),
-           courses.contains(where: { !$0.units.isEmpty }) {
+        if let contentURL = bundle.url(forResource: "content", withExtension: nil) {
+            let courses = try loader.loadContent(rootURL: contentURL)
+            guard courses.allSatisfy({ !$0.units.isEmpty }) else {
+                throw ContentLoaderError.missingContentDirectory(contentURL)
+            }
             return courses
         }
-
         let sourceRoot = URL(fileURLWithPath: #filePath)
             .deletingLastPathComponent()
             .deletingLastPathComponent()
             .deletingLastPathComponent()
             .deletingLastPathComponent()
-        let fallbackURL = sourceRoot.appendingPathComponent("content")
-        if let courses = try? loader.loadContent(rootURL: fallbackURL),
-           courses.contains(where: { !$0.units.isEmpty }) {
-            return courses
+        let url = sourceRoot.appendingPathComponent("content")
+        let courses = try loader.loadContent(rootURL: url)
+        guard courses.allSatisfy({ !$0.units.isEmpty }) else {
+            throw ContentLoaderError.missingContentDirectory(url)
         }
-
-        return preview.courses
+        return courses
     }
 }
 

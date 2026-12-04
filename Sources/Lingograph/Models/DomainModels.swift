@@ -145,6 +145,7 @@ public struct LearningWordForm: Identifiable, Codable, Equatable, Sendable {
     public var display: String
     public var meaningJa: String
     public var reading: String?
+    public var lexemeIds: [String]? = nil
     public var id: String { key }
 }
 
@@ -168,11 +169,37 @@ public struct ControlledReading: Identifiable, Codable, Equatable, Sendable {
     }
 }
 
+public struct GrammarConcept: Identifiable, Codable, Equatable, Sendable {
+    public var id: String
+    public var titleJa: String
+    public var prerequisiteIds: [String]
+    public var dependencyStatus: String
+}
+
+public struct LexicalForm: Identifiable, Codable, Equatable, Sendable {
+    public var key: String
+    public var display: String
+    public var features: String
+    public var reading: String?
+    public var id: String { key }
+}
+
+public struct Lexeme: Identifiable, Codable, Equatable, Sendable {
+    public var id: String
+    public var lemma: String
+    public var partOfSpeech: String
+    public var senseId: String
+    public var meaningJa: String
+    public var forms: [LexicalForm]
+}
+
 public struct LessonLearningPlan: Codable, Equatable, Sendable {
     public var grammarKey: String
     public var prerequisiteLessonIds: [String]
     public var introducedForms: [LearningWordForm]
     public var readings: [ControlledReading]
+    public var grammarConcepts: [GrammarConcept]? = nil
+    public var lexemes: [Lexeme]? = nil
 }
 
 public struct LessonSection: Identifiable, Codable, Equatable, Sendable {
@@ -205,6 +232,11 @@ public struct ExampleSentence: Identifiable, Codable, Equatable, Sendable {
 
 public enum ExerciseType: String, Codable, Sendable {
     case handwritingAnswer = "handwriting_answer"
+    case dictation
+    case cloze
+    case correction
+    case readingComprehension = "reading_comprehension"
+    case guidedWriting = "guided_writing"
 }
 
 public enum AnswerInputMode: String, CaseIterable, Identifiable, Codable, Sendable {
@@ -246,6 +278,15 @@ public struct Exercise: Identifiable, Codable, Equatable, Sendable {
     public var grading: GradingSpec
     public var targetVocab: [String]
     public var targetGrammar: [String]
+    public var contextText: String?
+    public var audioText: String?
+    public var grammarIDs: [String]?
+
+    private enum CodingKeys: String, CodingKey {
+        case id, type, language, level, promptJa, expectedAnswers, acceptableAnswers
+        case grading, targetVocab, targetGrammar, contextText, audioText
+        case grammarIDs = "grammarIds"
+    }
 
     public init(
         id: String,
@@ -257,7 +298,10 @@ public struct Exercise: Identifiable, Codable, Equatable, Sendable {
         acceptableAnswers: [String],
         grading: GradingSpec,
         targetVocab: [String],
-        targetGrammar: [String]
+        targetGrammar: [String],
+        contextText: String? = nil,
+        audioText: String? = nil,
+        grammarIDs: [String]? = nil
     ) {
         self.id = id
         self.type = type
@@ -269,6 +313,9 @@ public struct Exercise: Identifiable, Codable, Equatable, Sendable {
         self.grading = grading
         self.targetVocab = targetVocab
         self.targetGrammar = targetGrammar
+        self.contextText = contextText
+        self.audioText = audioText
+        self.grammarIDs = grammarIDs
     }
 }
 

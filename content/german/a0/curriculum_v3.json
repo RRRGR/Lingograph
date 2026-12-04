@@ -6,7 +6,7 @@
       "id": "german-a0-v2-unit-01",
       "language": "german",
       "level": "a0",
-      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "title_ja": "入門（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "german-a0-v2-lesson-01",
@@ -125,6 +125,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -153,6 +159,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -180,6 +192,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -207,6 +225,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -232,6 +256,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -257,7 +287,205 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich heiße Yui."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich heiße Yui."
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私はユイといいます。",
+              "expected_answers": [
+                "heiße"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": "Ich ____ Yui.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wie heißen Sie?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "Wie heißen Sie?"
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：お名前は何とおっしゃいますか。",
+              "expected_answers": [
+                "heißen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": "Wie ____ Sie?",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich komme aus Japan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich komme aus Japan."
+            },
+            {
+              "id": "german-a0-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は日本出身です。",
+              "expected_answers": [
+                "aus"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich heiße",
+                "Sie heißen",
+                "wie",
+                "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
+              ],
+              "context_text": "Ich komme ____ Japan.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -301,7 +529,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a0-01:1",
+                "title_ja": "ich heiße",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-01:2",
+                "title_ja": "Sie heißen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-01:3",
+                "title_ja": "wie",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-01:4",
+                "title_ja": "aus",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -420,6 +674,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -444,6 +704,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -468,6 +733,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -492,6 +762,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -516,6 +791,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -540,7 +820,192 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist ein Tisch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist ein Tisch."
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これは机です。",
+              "expected_answers": [
+                "Das"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": "____ ist ein Tisch.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist eine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist eine Tasche."
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これはかばんです。",
+              "expected_answers": [
+                "Das"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": "____ ist eine Tasche.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist ein Buch."
+            },
+            {
+              "id": "german-a0-v2-lesson-02-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これは本です。",
+              "expected_answers": [
+                "Das"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Das ist",
+                "ein/eine",
+                "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
+              ],
+              "context_text": "____ ist ein Buch.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -586,7 +1051,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a0-02:1",
+                "title_ja": "Das ist",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-02:2",
+                "title_ja": "ein/eine",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-02:3",
+                "title_ja": "名詞の性",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -704,6 +1189,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -730,6 +1220,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -754,6 +1249,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -780,6 +1280,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -806,6 +1311,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -830,6 +1340,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -854,6 +1369,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -878,7 +1398,192 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich möchte einen Kaffee."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich möchte einen Kaffee."
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：コーヒーを一杯お願いします。",
+              "expected_answers": [
+                "Ich"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": "____ möchte einen Kaffee.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Einen Tee, bitte."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Einen Tee, bitte."
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：紅茶を一杯お願いします。",
+              "expected_answers": [
+                "Einen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": "____ Tee, bitte.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich möchte ein Wasser, bitte."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich möchte ein Wasser, bitte."
+            },
+            {
+              "id": "german-a0-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：水を一杯お願いします。",
+              "expected_answers": [
+                "Ich"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "ich möchte",
+                "対格の ein/einen/eine",
+                "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
+              ],
+              "context_text": "____ möchte ein Wasser, bitte.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -924,7 +1629,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a0-03:1",
+                "title_ja": "ich möchte",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-03:2",
+                "title_ja": "対格の ein/einen/eine",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-03:3",
+                "title_ja": "bitte",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1042,6 +1767,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1066,6 +1796,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1092,6 +1827,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1116,6 +1856,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1140,6 +1885,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1164,6 +1914,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1190,6 +1945,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -1218,7 +1978,193 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Zwei Kaffee, bitte."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Zwei Kaffee, bitte."
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：コーヒーを二杯お願いします。",
+              "expected_answers": [
+                "Zwei"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": "____ Kaffee, bitte.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das kostet fünf Euro."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Das kostet fünf Euro."
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：それは5ユーロです。",
+              "expected_answers": [
+                "kostet"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": "Das ____ fünf Euro.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wie viel kostet der Tee?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Wie viel kostet der Tee?"
+            },
+            {
+              "id": "german-a0-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：紅茶はいくらですか。",
+              "expected_answers": [
+                "Tee"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "wie viel",
+                "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
+              ],
+              "context_text": "Wie viel kostet der ____?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1271,7 +2217,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a0-04:1",
+                "title_ja": "数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-04:2",
+                "title_ja": "wie viel",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-04:3",
+                "title_ja": "kosten",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1389,6 +2355,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1415,6 +2386,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1441,6 +2417,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1465,6 +2446,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1489,6 +2475,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1513,6 +2504,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1537,6 +2533,11 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
             },
             {
@@ -1561,7 +2562,162 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "german-a0-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich bin Studentin."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich bin Studentin."
+            },
+            {
+              "id": "german-a0-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は女子学生です。",
+              "expected_answers": [
+                "Studentin"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ],
+              "context_text": "Ich bin ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Kommen Sie aus Deutschland?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Kommen Sie aus Deutschland?"
+            },
+            {
+              "id": "german-a0-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wir sind hier."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Wir sind hier."
+            },
+            {
+              "id": "german-a0-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私たちはここにいます。",
+              "expected_answers": [
+                "hier"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ],
+              "context_text": "Wir sind ____.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1602,7 +2758,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a0-05:1",
+                "title_ja": "seinの現在形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-05:2",
+                "title_ja": "du/Sie",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a0-05:3",
+                "title_ja": "ja/nein",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1645,7 +2821,7 @@
           "exercises": [
             {
               "id": "german-a0-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a0",
               "prompt_ja": "第1の会話で注文したものは何ですか。冠詞なしで。",
@@ -1675,11 +2851,27 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "context_text": "Hallo, ich heiße Anna. Ich bin hier. Einen Kaffee, bitte. Was kostet das? Fünf Euro. Danke!",
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
               "id": "german-a0-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a0",
               "prompt_ja": "第2の会話の合計金額を答えてください。",
@@ -1711,6 +2903,22 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "context_text": "Guten Tag! Ich möchte einen Tee und ein Wasser. Was kostet das? Acht Euro, bitte. Zwei Euro? Nein, acht Euro. Danke!",
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1747,6 +2955,21 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1771,6 +2994,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1795,6 +3023,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             }
           ],
@@ -2066,6 +3299,579 @@
                 ],
                 "planned_known_tokens": 21,
                 "before_prep_known_tokens": 1
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "german-a0-v4-lesson-07",
+          "language": "german",
+          "level": "a0",
+          "unit_id": "german-a0-v2-unit-01",
+          "title_ja": "07 文字と綴りの区別",
+          "goal_ja": "名前や物の綴りを正確に書ける",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Das ist ein Buch.",
+                  "translation_ja": "これは本です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Das ist eine Tasche.",
+                  "translation_ja": "これはかばんです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Das ist ein Tisch.",
+                  "translation_ja": "これは机です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "ドイツ語の名詞は文中でも大文字。ä ö ü は別の母音字で、ß は標準的に無声のsを表す。名詞の性・複数形を一緒に覚えよう。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "冠詞は文頭以外小文字。schreiben と Schreiben は動詞・名詞で異なる。スイスではßを用いない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "文字と綴りの区別"
+          ],
+          "target_vocab": [
+            {
+              "id": "german-a0-v4-lesson-07-vocab-1",
+              "language": "german",
+              "level": "a0",
+              "term": "Buch",
+              "reading": null,
+              "meaning_ja": "本",
+              "example": "Das ist ein Buch.",
+              "example_translation_ja": "これは本です。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-vocab-2",
+              "language": "german",
+              "level": "a0",
+              "term": "Tisch",
+              "reading": null,
+              "meaning_ja": "机",
+              "example": "Das ist eine Tasche.",
+              "example_translation_ja": "これはかばんです。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-vocab-3",
+              "language": "german",
+              "level": "a0",
+              "term": "Tasche",
+              "reading": null,
+              "meaning_ja": "かばん",
+              "example": "Das ist ein Tisch.",
+              "example_translation_ja": "これは机です。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a0-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "「これは本です。」名詞の大文字に注意。",
+              "expected_answers": [
+                "Das ist ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "「これは机です。」",
+              "expected_answers": [
+                "Das ist ein Tisch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "「これはかばんです。」",
+              "expected_answers": [
+                "Das ist eine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "原形「Buch」（本）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Bücher"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "原形「Tisch」（机）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Tische"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "原形「Tasche」（かばん）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Taschen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "【累積復習：05 身元を伝え、確認する】「あなたは学生ですか。」男性の相手に Sie で。",
+              "expected_answers": [
+                "Sind Sie Student?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "seinの現在形",
+                "du/Sie",
+                "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
+              ]
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist ein Buch."
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これは本です。",
+              "expected_answers": [
+                "Buch"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": "Das ist ein ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist eine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist eine Tasche."
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これはかばんです。",
+              "expected_answers": [
+                "Tasche"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": "Das ist eine ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Das ist ein Tisch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": null,
+              "audio_text": "Das ist ein Tisch."
+            },
+            {
+              "id": "german-a0-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a0",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：これは机です。",
+              "expected_answers": [
+                "Tisch"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "文字と綴りの区別"
+              ],
+              "grammar_ids": [
+                "german.orthography-nouns"
+              ],
+              "context_text": "Das ist ein ____.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-07",
+            "prerequisite_lesson_ids": [
+              "german-a0-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "buch",
+                "display": "Buch",
+                "meaning_ja": "本（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.buch.book"
+                ]
+              },
+              {
+                "key": "bücher",
+                "display": "Bücher",
+                "meaning_ja": "本（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.buch.book"
+                ]
+              },
+              {
+                "key": "tisch",
+                "display": "Tisch",
+                "meaning_ja": "机（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.tisch.table"
+                ]
+              },
+              {
+                "key": "tische",
+                "display": "Tische",
+                "meaning_ja": "机（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.tisch.table"
+                ]
+              },
+              {
+                "key": "tasche",
+                "display": "Tasche",
+                "meaning_ja": "かばん（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.tasche.bag"
+                ]
+              },
+              {
+                "key": "taschen",
+                "display": "Taschen",
+                "meaning_ja": "かばん（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.tasche.bag"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.orthography-nouns",
+                "title_ja": "文字と綴りの区別",
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:3"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "german.buch.book",
+                "lemma": "Buch",
+                "part_of_speech": "noun",
+                "sense_id": "book",
+                "meaning_ja": "本",
+                "forms": [
+                  {
+                    "key": "buch",
+                    "display": "Buch",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "bücher",
+                    "display": "Bücher",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.tisch.table",
+                "lemma": "Tisch",
+                "part_of_speech": "noun",
+                "sense_id": "table",
+                "meaning_ja": "机",
+                "forms": [
+                  {
+                    "key": "tisch",
+                    "display": "Tisch",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "tische",
+                    "display": "Tische",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.tasche.bag",
+                "lemma": "Tasche",
+                "part_of_speech": "noun",
+                "sense_id": "bag",
+                "meaning_ja": "かばん",
+                "forms": [
+                  {
+                    "key": "tasche",
+                    "display": "Tasche",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "taschen",
+                    "display": "Taschen",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

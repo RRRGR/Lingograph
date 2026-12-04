@@ -1,0 +1,5 @@
+R|Raportin mukaan hinnat nousivat. On mahdollista, että hinnat nousevat enemmän. Tarvitaan lisää aineistoa. On tarpeen tarkistaa tiedot. Tämän aineiston perusteella johtopäätös on hyvä, mutta tarvitaan enemmän aineistoa. Näyttää siltä, että tiedot tarkistetaan huomenna. Toisaalta se säästää aikaa, toisaalta se maksaa. Siitä huolimatta jatkan.|報告によると価格が上昇しました。さらに上がる可能性があります。追加の資料が必要です。情報を確認する必要があります。この資料に基づく結論は良いですが、さらに資料が必要です。明日情報が確認されるようです。時間を節約する一方で費用がかかります。それでも続けます。
+P|第1の文でさらに必要とされているものは何ですか。|Lisää aineistoa.|Enemmän aineistoa.
+R|Hakemus käsitellään tänään ja vastaus lähetetään huomenna. Näyttää siltä, että hakemus hyväksytään. On mahdollista, että se saattaa kestää kauan. Pyydän teitä tarkistamaan tiedot. Tarvitaan enemmän aineistoa. Olisin kiitollinen, jos vastaisitte perjantaihin mennessä. Mielestäni on tarpeen tarkistaa tiedot.|申請は今日処理され、回答は明日送られます。申請は承認されるようです。長くかかる可能性があります。情報の確認をお願いします。追加の資料が必要です。金曜までに回答していただければ幸いです。情報の確認が必要だと思います。
+P|第2の文で返答の期限はいつですか。|Perjantaihin mennessä.
+W|報告された価格上昇・不確実性・必要な対応を4〜6文で述べる。|Raportin mukaan hinnat nousivat. On mahdollista, että hinnat nousevat enemmän. Tarvitaan lisää aineistoa. On tarpeen tarkistaa tiedot.

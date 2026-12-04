@@ -1,5 +1,34 @@
 import Foundation
 
+/// An explicit per-form decision. Unknown is retained to propagate unmarking to another device.
+public struct WordKnowledgeDecision: Codable, Equatable, Sendable {
+    public var isKnown: Bool
+    public var updatedAt: Date
+    public init(isKnown: Bool, updatedAt: Date = Date()) {
+        self.isKnown = isKnown
+        self.updatedAt = updatedAt
+    }
+}
+
+public typealias WordKnowledge = [String: [String: WordKnowledgeDecision]]
+
+public enum WordKnowledgeService {
+    public static func merge(_ lhs: WordKnowledge, _ rhs: WordKnowledge) -> WordKnowledge {
+        var result = lhs
+        for (language, words) in rhs {
+            for (key, decision) in words {
+                if let prior = result[language]?[key] {
+                    // Equal timestamps deterministically favor the more cautious unknown decision.
+                    if prior.updatedAt > decision.updatedAt ||
+                        (prior.updatedAt == decision.updatedAt && !prior.isKnown) { continue }
+                }
+                result[language, default: [:]][key] = decision
+            }
+        }
+        return result
+    }
+}
+
 public struct PersistedUserData: Codable, Equatable, Sendable {
     public var decks: [Deck]
     public var cards: [Card]
@@ -9,6 +38,7 @@ public struct PersistedUserData: Codable, Equatable, Sendable {
     public var studyOptions: StudyOptions
     public var syncMetadata: SyncMetadata
     public var syncTombstones: [SyncTombstone]
+    public var wordKnowledge: WordKnowledge
 
     public init(
         decks: [Deck] = [],
@@ -18,7 +48,8 @@ public struct PersistedUserData: Codable, Equatable, Sendable {
         progressByLessonID: [String: LessonProgress] = [:],
         studyOptions: StudyOptions = StudyOptions(),
         syncMetadata: SyncMetadata = SyncMetadata(),
-        syncTombstones: [SyncTombstone] = []
+        syncTombstones: [SyncTombstone] = [],
+        wordKnowledge: WordKnowledge = [:]
     ) {
         self.decks = decks
         self.cards = cards
@@ -28,6 +59,7 @@ public struct PersistedUserData: Codable, Equatable, Sendable {
         self.studyOptions = studyOptions
         self.syncMetadata = syncMetadata
         self.syncTombstones = syncTombstones
+        self.wordKnowledge = wordKnowledge
     }
 
     private enum CodingKeys: String, CodingKey {
@@ -39,6 +71,7 @@ public struct PersistedUserData: Codable, Equatable, Sendable {
         case studyOptions
         case syncMetadata
         case syncTombstones
+        case wordKnowledge
     }
 
     public init(from decoder: Decoder) throws {
@@ -50,6 +83,7 @@ public struct PersistedUserData: Codable, Equatable, Sendable {
         self.progressByLessonID = try container.decodeIfPresent([String: LessonProgress].self, forKey: .progressByLessonID) ?? [:]
         self.studyOptions = try container.decodeIfPresent(StudyOptions.self, forKey: .studyOptions) ?? StudyOptions()
         self.syncMetadata = try container.decodeIfPresent(SyncMetadata.self, forKey: .syncMetadata) ?? SyncMetadata()
+        self.wordKnowledge = try container.decodeIfPresent(WordKnowledge.self, forKey: .wordKnowledge) ?? [:]
         self.syncTombstones = try container.decodeIfPresent([SyncTombstone].self, forKey: .syncTombstones) ?? []
     }
 }

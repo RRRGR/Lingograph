@@ -1,0 +1,145 @@
+{
+  "version": 4,
+  "languages": [
+    {
+      "language": "cantonese",
+      "lessons": 36,
+      "authoredNewLessons": 6,
+      "readers": 12,
+      "exercises": 399,
+      "dictations": 90,
+      "cloze": 0,
+      "guidedWriting": 2,
+      "grammarConcepts": 95,
+      "explicitNewGrammarEdges": 12,
+      "lexemes": 21,
+      "lexicalForms": 157,
+      "readerCoverage": [
+        {
+          "tokens": 46,
+          "known": 46,
+          "ratio": 1,
+          "unknown": []
+        },
+        {
+          "tokens": 38,
+          "known": 38,
+          "ratio": 1,
+          "unknown": []
+        }
+      ]
+    },
+    {
+      "language": "german",
+      "lessons": 36,
+      "authoredNewLessons": 6,
+      "readers": 12,
+      "exercises": 493,
+      "dictations": 90,
+      "cloze": 92,
+      "guidedWriting": 2,
+      "grammarConcepts": 84,
+      "explicitNewGrammarEdges": 11,
+      "lexemes": 20,
+      "lexicalForms": 228,
+      "readerCoverage": [
+        {
+          "tokens": 54,
+          "known": 54,
+          "ratio": 1,
+          "unknown": []
+        },
+        {
+          "tokens": 49,
+          "known": 49,
+          "ratio": 1,
+          "unknown": []
+        }
+      ]
+    },
+    {
+      "language": "korean",
+      "lessons": 36,
+      "authoredNewLessons": 6,
+      "readers": 12,
+      "exercises": 479,
+      "dictations": 90,
+      "cloze": 94,
+      "guidedWriting": 2,
+      "grammarConcepts": 80,
+      "explicitNewGrammarEdges": 11,
+      "lexemes": 23,
+      "lexicalForms": 246,
+      "readerCoverage": [
+        {
+          "tokens": 36,
+          "known": 36,
+          "ratio": 1,
+          "unknown": []
+        },
+        {
+          "tokens": 33,
+          "known": 33,
+          "ratio": 1,
+          "unknown": []
+        }
+      ]
+    },
+    {
+      "language": "swedish",
+      "lessons": 36,
+      "authoredNewLessons": 6,
+      "readers": 12,
+      "exercises": 488,
+      "dictations": 90,
+      "cloze": 101,
+      "guidedWriting": 2,
+      "grammarConcepts": 81,
+      "explicitNewGrammarEdges": 10,
+      "lexemes": 21,
+      "lexicalForms": 199,
+      "readerCoverage": [
+        {
+          "tokens": 51,
+          "known": 51,
+          "ratio": 1,
+          "unknown": []
+        },
+        {
+          "tokens": 45,
+          "known": 45,
+          "ratio": 1,
+          "unknown": []
+        }
+      ]
+    },
+    {
+      "language": "finnish",
+      "lessons": 36,
+      "authoredNewLessons": 6,
+      "readers": 12,
+      "exercises": 466,
+      "dictations": 90,
+      "cloze": 112,
+      "guidedWriting": 2,
+      "grammarConcepts": 78,
+      "explicitNewGrammarEdges": 13,
+      "lexemes": 21,
+      "lexicalForms": 196,
+      "readerCoverage": [
+        {
+          "tokens": 43,
+          "known": 43,
+          "ratio": 1,
+          "unknown": []
+        },
+        {
+          "tokens": 37,
+          "known": 37,
+          "ratio": 1,
+          "unknown": []
+        }
+      ]
+    }
+  ]
+}

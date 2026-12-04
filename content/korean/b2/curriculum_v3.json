@@ -6,7 +6,7 @@
       "id": "korean-b2-v3-unit-01",
       "language": "korean",
       "level": "b2",
-      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "title_ja": "情報・議論・書面（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "korean-b2-v3-lesson-01",
@@ -125,6 +125,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -151,6 +156,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -177,6 +187,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -201,6 +216,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -225,6 +245,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -249,11 +274,16 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
               "id": "korean-b2-v3-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 友人との学習計画（総合読解）】第1の文で友人が韓国へ行く目的を答える。",
@@ -284,6 +314,23 @@
                 "(으)려고",
                 "기로 하다",
                 "도록"
+              ],
+              "context_text": "어제 일을 끝내고 나서 친구를 만났어요. 친구가 한국어를 배우려고 한국에 간다고 했어요. 시간이 있으면 같이 공부하는 게 어때요? 매일 공부하기로 했어요. 잊지 않도록 메모했어요.",
+              "grammar_ids": [
+                "korean.legacy.b1-01:1",
+                "korean.legacy.b1-01:2",
+                "korean.legacy.b1-01:3",
+                "korean.legacy.b1-02:1",
+                "korean.legacy.b1-02:2",
+                "korean.legacy.b1-02:3",
+                "korean.legacy.b1-03:1",
+                "korean.legacy.b1-03:2",
+                "korean.legacy.b1-04:1",
+                "korean.legacy.b1-04:2",
+                "korean.legacy.b1-04:3",
+                "korean.legacy.b1-05:1",
+                "korean.legacy.b1-05:2",
+                "korean.legacy.b1-05:3"
               ]
             },
             {
@@ -310,6 +357,11 @@
                 "는데/은데",
                 "지만",
                 "는 동안"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-04:1",
+                "korean.legacy.b1-04:2",
+                "korean.legacy.b1-04:3"
               ]
             },
             {
@@ -348,6 +400,23 @@
                 "더",
                 "제일",
                 "-(으)ㄴ名詞修飾"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2",
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3",
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3",
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3",
+                "korean.legacy.a2-05:1",
+                "korean.legacy.a2-05:2",
+                "korean.legacy.a2-05:3",
+                "korean.legacy.a2-05:4"
               ]
             },
             {
@@ -372,7 +441,192 @@
                 "시/분",
                 "에",
                 "부터/까지"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "보고서에 따르면 비용이 늘었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "보고서에 따르면 비용이 늘었어요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：報告書によると費用が増えました。",
+              "expected_answers": [
+                "보고서에"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": "____ 따르면 비용이 늘었어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "어렵더라도 계속할 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "어렵더라도 계속할 거예요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：たとえ難しくても続けます。",
+              "expected_answers": [
+                "어렵더라도"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": "____ 계속할 거예요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "편리한 반면에 비용이 많이 들어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "편리한 반면에 비용이 많이 들어요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：便利な一方で費用がかかります。",
+              "expected_answers": [
+                "반면에"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
+              ],
+              "context_text": "편리한 ____ 비용이 많이 들어요.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -456,7 +710,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.b2-01:1",
+                "title_ja": "에 따르면",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-01:2",
+                "title_ja": "더라도",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-01:3",
+                "title_ja": "반면에",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -576,6 +850,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -602,6 +881,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -628,6 +912,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -652,6 +941,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -676,6 +970,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -700,6 +999,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -726,6 +1030,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -750,6 +1059,11 @@
                 "(으)려고",
                 "기로 하다",
                 "도록"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-05:1",
+                "korean.legacy.b1-05:2",
+                "korean.legacy.b1-05:3"
               ]
             },
             {
@@ -776,11 +1090,16 @@
                 "고 나서",
                 "기 전에",
                 "-(으)ㄹ 때"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-01:1",
+                "korean.legacy.b1-01:2",
+                "korean.legacy.b1-01:3"
               ]
             },
             {
               "id": "korean-b2-v3-lesson-02-v3-review-14",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "b2",
               "prompt_ja": "【累積復習：A1 06 一日の約束（総合読解）】第1の文の待ち合わせ時刻は。",
@@ -812,7 +1131,175 @@
                 "께서",
                 "시/분",
                 "부터/까지"
+              ],
+              "context_text": "아침에 빵을 먹어요. 저는 학교에 가요. 학교에서 한국어를 공부해요. 어머니께서 집에 계세요. 두 시 반에 만나요.",
+              "grammar_ids": [
+                "korean.legacy.a1-01:1",
+                "korean.legacy.a1-01:2",
+                "korean.legacy.a1-01:3",
+                "korean.legacy.a1-05:2",
+                "korean.legacy.a1-02:2",
+                "korean.legacy.a1-02:3",
+                "korean.legacy.a1-02:4",
+                "korean.legacy.a1-03:1",
+                "korean.legacy.a1-03:2",
+                "korean.legacy.a1-03:3",
+                "korean.legacy.a1-04:1",
+                "korean.legacy.a1-04:2",
+                "korean.legacy.a1-04:3",
+                "korean.legacy.a1-05:1",
+                "korean.legacy.a1-05:3"
               ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "버스를 놓치는 바람에 늦었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "버스를 놓치는 바람에 늦었어요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：バスに乗り遅れて遅刻しました。",
+              "expected_answers": [
+                "놓치는"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
+              ],
+              "context_text": "버스를 ____ 바람에 늦었어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "친구 덕분에 해결했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "친구 덕분에 해결했어요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：友人のおかげで解決しました。",
+              "expected_answers": [
+                "덕분에"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
+              ],
+              "context_text": "친구 ____ 해결했어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "비 탓에 일정이 바뀌었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
+              ],
+              "context_text": null,
+              "audio_text": "비 탓에 일정이 바뀌었어요."
             }
           ],
           "learning_plan": {
@@ -833,12 +1320,6 @@
                 "key": "탓에",
                 "display": "탓에",
                 "meaning_ja": "～のせいで",
-                "reading": null
-              },
-              {
-                "key": "친구",
-                "display": "친구",
-                "meaning_ja": "友人",
                 "reading": null
               },
               {
@@ -881,7 +1362,10 @@
                 "key": "어려울",
                 "display": "어려울",
                 "meaning_ja": "難しい（推測）",
-                "reading": null
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.어렵다.difficult"
+                ]
               },
               {
                 "key": "가능한",
@@ -896,7 +1380,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.b2-02:1",
+                "title_ja": "는 바람에",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-02:2",
+                "title_ja": "덕분에",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-02:3",
+                "title_ja": "탓에",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1014,6 +1518,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1038,6 +1547,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1062,6 +1576,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1086,6 +1605,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1110,6 +1634,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1134,6 +1663,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1160,11 +1694,16 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
               "id": "korean-b2-v3-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "b2",
               "prompt_ja": "【累積復習：B1 06 友人との学習計画（総合読解）】第2の文で待つ間に何をしましたか。",
@@ -1195,6 +1734,23 @@
                 "(으)려고",
                 "기로 하다",
                 "도록"
+              ],
+              "context_text": "친구를 기다리는 동안 책을 읽었어요. 친구는 오늘 바쁘다고 했어요. 내일 만나는 게 좋겠어요. 잊지 않도록 메모했어요. 시간이 있으면 같이 공부하기로 했어요. 매일 한국어를 공부하기로 했어요.",
+              "grammar_ids": [
+                "korean.legacy.b1-01:1",
+                "korean.legacy.b1-01:2",
+                "korean.legacy.b1-01:3",
+                "korean.legacy.b1-02:1",
+                "korean.legacy.b1-02:2",
+                "korean.legacy.b1-02:3",
+                "korean.legacy.b1-03:1",
+                "korean.legacy.b1-03:2",
+                "korean.legacy.b1-04:1",
+                "korean.legacy.b1-04:2",
+                "korean.legacy.b1-04:3",
+                "korean.legacy.b1-05:1",
+                "korean.legacy.b1-05:2",
+                "korean.legacy.b1-05:3"
               ]
             },
             {
@@ -1221,6 +1777,11 @@
                 "(으)면",
                 "는 게 어때요",
                 "-(으)ㅂ시다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-02:1",
+                "korean.legacy.b1-02:2",
+                "korean.legacy.b1-02:3"
               ]
             },
             {
@@ -1246,7 +1807,131 @@
               "target_grammar": [
                 "고 싶어요",
                 "(으)ㄹ 거예요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-01:1",
+                "korean.legacy.a2-01:2"
               ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "비가 올 것 같아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "비가 올 것 같아요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：雨が降りそうです。",
+              "expected_answers": [
+                "같아요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
+              ],
+              "context_text": "비가 올 것 ____.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "지금 자나 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "지금 자나 봐요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "그럴 리가 없어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "그럴 리가 없어요."
             }
           ],
           "learning_plan": {
@@ -1324,7 +2009,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.b2-03:1",
+                "title_ja": "는 것 같다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-03:2",
+                "title_ja": "나 보다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-03:3",
+                "title_ja": "-(으)ㄹ 리가 없다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1442,6 +2147,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1468,6 +2178,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1492,6 +2207,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1516,6 +2236,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1540,6 +2265,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1564,6 +2294,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -1588,6 +2323,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -1614,6 +2354,11 @@
                 "에 따르면",
                 "더라도",
                 "반면에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3"
               ]
             },
             {
@@ -1641,6 +2386,10 @@
               "target_grammar": [
                 "다고/라고 하다",
                 "냐고 하다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-03:1",
+                "korean.legacy.b1-03:2"
               ]
             },
             {
@@ -1667,7 +2416,192 @@
                 "아서/어서",
                 "하지만",
                 "(으)ㄹ 수 있다/없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-02:1",
+                "korean.legacy.a2-02:2",
+                "korean.legacy.a2-02:3"
               ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "일정에 대해 문의드립니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "일정에 대해 문의드립니다."
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：日程について問い合わせます。",
+              "expected_answers": [
+                "일정에"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": "____ 대해 문의드립니다.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "내용을 확인해 주시기 바랍니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "내용을 확인해 주시기 바랍니다."
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：内容をご確認ください。",
+              "expected_answers": [
+                "확인해"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": "내용을 ____ 주시기 바랍니다.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "금요일까지 답변해 주시면 감사하겠습니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "금요일까지 답변해 주시면 감사하겠습니다."
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：金曜までにご回答いただければ幸いです。",
+              "expected_answers": [
+                "금요일까지"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
+              ],
+              "context_text": "____ 답변해 주시면 감사하겠습니다.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1763,7 +2697,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.b2-04:1",
+                "title_ja": "습니다体",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-04:2",
+                "title_ja": "기 바랍니다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-04:3",
+                "title_ja": "주시면 감사하겠습니다",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1883,6 +2837,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -1909,6 +2868,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -1935,6 +2899,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -1959,6 +2928,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -1983,6 +2957,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -2007,6 +2986,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -2031,6 +3015,11 @@
                 "습니다体",
                 "기 바랍니다",
                 "주시면 감사하겠습니다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3"
               ]
             },
             {
@@ -2057,6 +3046,11 @@
                 "는 바람에",
                 "덕분에",
                 "탓에"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3"
               ]
             },
             {
@@ -2081,6 +3075,11 @@
                 "는데/은데",
                 "지만",
                 "는 동안"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-04:1",
+                "korean.legacy.b1-04:2",
+                "korean.legacy.b1-04:3"
               ]
             },
             {
@@ -2105,7 +3104,162 @@
                 "아/어 주세요",
                 "아/어 보다",
                 "(으)ㄴ 적이 있다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-03:1",
+                "korean.legacy.a2-03:2",
+                "korean.legacy.a2-03:3"
               ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "시간을 절약할 뿐만 아니라 비용도 줄여요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "시간을 절약할 뿐만 아니라 비용도 줄여요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：時間を節約するだけでなく費用も減らします。",
+              "expected_answers": [
+                "시간을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ],
+              "context_text": "____ 절약할 뿐만 아니라 비용도 줄여요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "쉽게 쓸 수 있다는 점에서 유용해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "쉽게 쓸 수 있다는 점에서 유용해요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "결국 선택은 상황에 달려 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "결국 선택은 상황에 달려 있어요."
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：結局選択は状況次第です。",
+              "expected_answers": [
+                "선택은"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ],
+              "context_text": "결국 ____ 상황에 달려 있어요.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2183,7 +3337,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.legacy.b2-05:1",
+                "title_ja": "뿐만 아니라",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-05:2",
+                "title_ja": "다는 점에서",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "korean.legacy.b2-05:3",
+                "title_ja": "결국",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2226,7 +3400,7 @@
           "exercises": [
             {
               "id": "korean-b2-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "b2",
               "prompt_ja": "第1の文で報告書によると何が増えましたか。",
@@ -2260,11 +3434,29 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "context_text": "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 편리한 반면에 시간이 많이 걸리는 경우도 있는 것 같아요. 어렵더라도 계속할 거예요. 결국 선택은 상황에 달려 있어요.",
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3",
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3",
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3",
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3",
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
               "id": "korean-b2-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "korean",
               "level": "b2",
               "prompt_ja": "第2の文で遅れた原因を答える。",
@@ -2299,6 +3491,24 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "context_text": "일정에 대해 문의드립니다. 기차를 놓치는 바람에 늦었습니다. 내일은 바쁠 것 같아 참석이 어려울 수 있습니다. 일정을 확인해 주시기 바랍니다. 변경 가능한 시간도 함께 알려 주시면 감사하겠습니다. 금요일까지 답변 부탁드립니다.",
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3",
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3",
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3",
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3",
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -2335,6 +3545,23 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-01:1",
+                "korean.legacy.b2-01:2",
+                "korean.legacy.b2-01:3",
+                "korean.legacy.b2-02:1",
+                "korean.legacy.b2-02:2",
+                "korean.legacy.b2-02:3",
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3",
+                "korean.legacy.b2-04:1",
+                "korean.legacy.b2-04:2",
+                "korean.legacy.b2-04:3",
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -2361,6 +3588,11 @@
                 "뿐만 아니라",
                 "다는 점에서",
                 "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
               ]
             },
             {
@@ -2385,6 +3617,11 @@
                 "는 것 같다",
                 "나 보다",
                 "-(으)ㄹ 리가 없다"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-03:1",
+                "korean.legacy.b2-03:2",
+                "korean.legacy.b2-03:3"
               ]
             },
             {
@@ -2411,6 +3648,11 @@
                 "(으)려고",
                 "기로 하다",
                 "도록"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b1-05:1",
+                "korean.legacy.b1-05:2",
+                "korean.legacy.b1-05:3"
               ]
             },
             {
@@ -2435,6 +3677,11 @@
                 "(으)로",
                 "에서 ... 까지",
                 "-(으)세요"
+              ],
+              "grammar_ids": [
+                "korean.legacy.a2-04:1",
+                "korean.legacy.a2-04:2",
+                "korean.legacy.a2-04:3"
               ]
             }
           ],
@@ -2763,7 +4010,10 @@
                     "key": "어려울",
                     "display": "어려울",
                     "meaning_ja": "難しい（推測）",
-                    "reading": null
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.어렵다.difficult"
+                    ]
                   },
                   {
                     "key": "수",
@@ -2865,7 +4115,1981 @@
                 "planned_known_tokens": 29,
                 "before_prep_known_tokens": 4
               }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "korean-b2-v4-lesson-07",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "07 判断の根拠と限定",
+          "goal_ja": "推測と観察された事実を区別して結論を書く",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "현재로서는 근거가 부족해요.",
+                  "translation_ja": "現時点では根拠が不足しています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "자료가 있는 한 확인할 수 있어요.",
+                  "translation_ja": "資料がある限り確認できます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "아직 결론을 내리기 어려워요.",
+                  "translation_ja": "まだ結論を出すことは難しいです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "-(으)ㄴ/는 한 は範囲・条件、-다는 근거는 없다 は根拠不足を示す。현재로서는 は現時点の限定。결론을 내리다 は結論を出す。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "証拠がないことと反証があることを区別する。書き言葉では文体を統一する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "判断の根拠と限定"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-1",
+              "language": "korean",
+              "level": "b2",
+              "term": "근거",
+              "reading": null,
+              "meaning_ja": "根拠",
+              "example": "현재로서는 근거가 부족해요.",
+              "example_translation_ja": "現時点では根拠が不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-2",
+              "language": "korean",
+              "level": "b2",
+              "term": "결론",
+              "reading": null,
+              "meaning_ja": "結論",
+              "example": "자료가 있는 한 확인할 수 있어요.",
+              "example_translation_ja": "資料がある限り確認できます。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-3",
+              "language": "korean",
+              "level": "b2",
+              "term": "현재",
+              "reading": null,
+              "meaning_ja": "現在",
+              "example": "아직 결론을 내리기 어려워요.",
+              "example_translation_ja": "まだ結論を出すことは難しいです。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-4",
+              "language": "korean",
+              "level": "b2",
+              "term": "자료",
+              "reading": null,
+              "meaning_ja": "資料",
+              "example": "현재로서는 근거가 부족해요.",
+              "example_translation_ja": "現時点では根拠が不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-5",
+              "language": "korean",
+              "level": "b2",
+              "term": "부족하다",
+              "reading": null,
+              "meaning_ja": "不足する",
+              "example": "자료가 있는 한 확인할 수 있어요.",
+              "example_translation_ja": "資料がある限り確認できます。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-6",
+              "language": "korean",
+              "level": "b2",
+              "term": "필요하다",
+              "reading": null,
+              "meaning_ja": "必要である",
+              "example": "아직 결론을 내리기 어려워요.",
+              "example_translation_ja": "まだ結論を出すことは難しいです。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-7",
+              "language": "korean",
+              "level": "b2",
+              "term": "내리다",
+              "reading": null,
+              "meaning_ja": "下す（結論）",
+              "example": "현재로서는 근거가 부족해요.",
+              "example_translation_ja": "現時点では根拠が不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-8",
+              "language": "korean",
+              "level": "b2",
+              "term": "아직",
+              "reading": null,
+              "meaning_ja": "まだ",
+              "example": "자료가 있는 한 확인할 수 있어요.",
+              "example_translation_ja": "資料がある限り確認できます。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-9",
+              "language": "korean",
+              "level": "b2",
+              "term": "확인하다",
+              "reading": null,
+              "meaning_ja": "確認する",
+              "example": "아직 결론을 내리기 어려워요.",
+              "example_translation_ja": "まだ結論を出すことは難しいです。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-10",
+              "language": "korean",
+              "level": "b2",
+              "term": "어렵다",
+              "reading": null,
+              "meaning_ja": "難しい",
+              "example": "현재로서는 근거가 부족해요.",
+              "example_translation_ja": "現時点では根拠が不足しています。",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-vocab-11",
+              "language": "korean",
+              "level": "b2",
+              "term": "필요",
+              "reading": null,
+              "meaning_ja": "必要性",
+              "example": "자료가 있는 한 확인할 수 있어요.",
+              "example_translation_ja": "資料がある限り確認できます。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "現時点では資料が不足しています。",
+              "expected_answers": [
+                "현재로서는 자료가 부족해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "資料がある限り確認できます。",
+              "expected_answers": [
+                "자료가 있는 한 확인할 수 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "まだ結論を出すことは難しいです。",
+              "expected_answers": [
+                "아직 결론을 내리기 어려워요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-question-4",
+              "type": "guided_writing",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "報告書の内容と資料不足を述べ、暫定的な判断を3〜5文で書く。",
+              "expected_answers": [
+                "보고서에 따르면 이용자가 늘었어요. 하지만 현재로서는 자료가 부족해요. 아직 결론을 내리기 어려워요. 자료를 더 확인할 필요가 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「근거」（根拠）の指定された語形を書いてください：主格",
+              "expected_answers": [
+                "근거가"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「근거」（根拠）の指定された語形を書いてください：主題",
+              "expected_answers": [
+                "근거는"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「결론」（結論）の指定された語形を書いてください：目的格",
+              "expected_answers": [
+                "결론을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「현재」（現在）の指定された語形を書いてください：現時点では",
+              "expected_answers": [
+                "현재로서는"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-4-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「자료」（資料）の指定された語形を書いてください：主格",
+              "expected_answers": [
+                "자료가"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-4-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「자료」（資料）の指定された語形を書いてください：目的格",
+              "expected_answers": [
+                "자료를"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-5-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「부족하다」（不足する）の指定された語形を書いてください：正式現在",
+              "expected_answers": [
+                "부족합니다"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-6-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「필요하다」（必要である）の指定された語形を書いてください：正式現在",
+              "expected_answers": [
+                "필요합니다"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-7-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「내리다」（下す（結論））の指定された語形を書いてください：名詞化",
+              "expected_answers": [
+                "내리기"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-7-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「내리다」（下す（結論））の指定された語形を書いてください：現在",
+              "expected_answers": [
+                "내려요"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-9-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「확인하다」（確認する）の指定された語形を書いてください：確認しなければ",
+              "expected_answers": [
+                "확인해야"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-10-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「어렵다」（難しい）の指定された語形を書いてください：未来連体形",
+              "expected_answers": [
+                "어려울"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-form-11-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "原形「필요」（必要性）の指定された語形を書いてください：主格",
+              "expected_answers": [
+                "필요가"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：05 主張を構成し結論を出す】安いだけでなく便利です。",
+              "expected_answers": [
+                "쌀 뿐만 아니라 편리해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "뿐만 아니라"
+              ],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ],
+              "grammar_ids": [
+                "korean.legacy.b2-05:1",
+                "korean.legacy.b2-05:2",
+                "korean.legacy.b2-05:3"
+              ]
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "현재로서는 근거가 부족해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": "현재로서는 근거가 부족해요."
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：現時点では根拠が不足しています。",
+              "expected_answers": [
+                "근거가"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "현재로서는 ____ 부족해요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "자료가 있는 한 확인할 수 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": "자료가 있는 한 확인할 수 있어요."
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：資料がある限り確認できます。",
+              "expected_answers": [
+                "자료가"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "____ 있는 한 확인할 수 있어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "아직 결론을 내리기 어려워요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": "아직 결론을 내리기 어려워요."
+            },
+            {
+              "id": "korean-b2-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：まだ結論を出すことは難しいです。",
+              "expected_answers": [
+                "결론을"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "아직 ____ 내리기 어려워요.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-07",
+            "prerequisite_lesson_ids": [
+              "korean-b1-v3-lesson-03",
+              "korean-b2-v3-lesson-01",
+              "korean-b2-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "근거",
+                "display": "근거",
+                "meaning_ja": "根拠（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.근거.evidence"
+                ]
+              },
+              {
+                "key": "근거가",
+                "display": "근거가",
+                "meaning_ja": "根拠（主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.근거.evidence"
+                ]
+              },
+              {
+                "key": "근거는",
+                "display": "근거는",
+                "meaning_ja": "根拠（主題）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.근거.evidence"
+                ]
+              },
+              {
+                "key": "결론",
+                "display": "결론",
+                "meaning_ja": "結論（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.결론.conclusion"
+                ]
+              },
+              {
+                "key": "결론을",
+                "display": "결론을",
+                "meaning_ja": "結論（目的格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.결론.conclusion"
+                ]
+              },
+              {
+                "key": "현재",
+                "display": "현재",
+                "meaning_ja": "現在（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.현재.present"
+                ]
+              },
+              {
+                "key": "현재로서는",
+                "display": "현재로서는",
+                "meaning_ja": "現在（現時点では）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.현재.present"
+                ]
+              },
+              {
+                "key": "자료",
+                "display": "자료",
+                "meaning_ja": "資料（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.자료.data"
+                ]
+              },
+              {
+                "key": "자료가",
+                "display": "자료가",
+                "meaning_ja": "資料（主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.자료.data"
+                ]
+              },
+              {
+                "key": "자료를",
+                "display": "자료를",
+                "meaning_ja": "資料（目的格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.자료.data"
+                ]
+              },
+              {
+                "key": "부족해요",
+                "display": "부족해요",
+                "meaning_ja": "不足する（丁寧現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.부족하다.insufficient"
+                ]
+              },
+              {
+                "key": "부족합니다",
+                "display": "부족합니다",
+                "meaning_ja": "不足する（正式現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.부족하다.insufficient"
+                ]
+              },
+              {
+                "key": "필요합니다",
+                "display": "필요합니다",
+                "meaning_ja": "必要である（正式現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.필요하다.necessary"
+                ]
+              },
+              {
+                "key": "내리다",
+                "display": "내리다",
+                "meaning_ja": "下す（結論）（辞書形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.내리다.conclude"
+                ]
+              },
+              {
+                "key": "내리기",
+                "display": "내리기",
+                "meaning_ja": "下す（結論）（名詞化）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.내리다.conclude"
+                ]
+              },
+              {
+                "key": "내려요",
+                "display": "내려요",
+                "meaning_ja": "下す（結論）（現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.내리다.conclude"
+                ]
+              },
+              {
+                "key": "아직",
+                "display": "아직",
+                "meaning_ja": "まだ（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.아직.still"
+                ]
+              },
+              {
+                "key": "확인할",
+                "display": "확인할",
+                "meaning_ja": "確認する（未来連体形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.확인하다.confirm"
+                ]
+              },
+              {
+                "key": "확인해야",
+                "display": "확인해야",
+                "meaning_ja": "確認する（確認しなければ）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.확인하다.confirm"
+                ]
+              },
+              {
+                "key": "어려워요",
+                "display": "어려워요",
+                "meaning_ja": "難しい（丁寧現在）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.어렵다.difficult"
+                ]
+              },
+              {
+                "key": "필요",
+                "display": "필요",
+                "meaning_ja": "必要性（基本形）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.필요.need"
+                ]
+              },
+              {
+                "key": "필요가",
+                "display": "필요가",
+                "meaning_ja": "必要性（主格）",
+                "reading": null,
+                "lexeme_ids": [
+                  "korean.필요.need"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "korean.argument-qualification",
+                "title_ja": "判断の根拠と限定",
+                "prerequisite_ids": [
+                  "korean.legacy.b1-03:1",
+                  "korean.legacy.b2-01:1",
+                  "korean.legacy.b2-03:1"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "korean.근거.evidence",
+                "lemma": "근거",
+                "part_of_speech": "noun",
+                "sense_id": "evidence",
+                "meaning_ja": "根拠",
+                "forms": [
+                  {
+                    "key": "근거",
+                    "display": "근거",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "근거가",
+                    "display": "근거가",
+                    "features": "主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "근거는",
+                    "display": "근거는",
+                    "features": "主題",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.결론.conclusion",
+                "lemma": "결론",
+                "part_of_speech": "noun",
+                "sense_id": "conclusion",
+                "meaning_ja": "結論",
+                "forms": [
+                  {
+                    "key": "결론",
+                    "display": "결론",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "결론을",
+                    "display": "결론을",
+                    "features": "目的格",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.현재.present",
+                "lemma": "현재",
+                "part_of_speech": "noun",
+                "sense_id": "present",
+                "meaning_ja": "現在",
+                "forms": [
+                  {
+                    "key": "현재",
+                    "display": "현재",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "현재로서는",
+                    "display": "현재로서는",
+                    "features": "現時点では",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.자료.data",
+                "lemma": "자료",
+                "part_of_speech": "noun",
+                "sense_id": "data",
+                "meaning_ja": "資料",
+                "forms": [
+                  {
+                    "key": "자료",
+                    "display": "자료",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "자료가",
+                    "display": "자료가",
+                    "features": "主格",
+                    "reading": null
+                  },
+                  {
+                    "key": "자료를",
+                    "display": "자료를",
+                    "features": "目的格",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.부족하다.insufficient",
+                "lemma": "부족하다",
+                "part_of_speech": "adjective",
+                "sense_id": "insufficient",
+                "meaning_ja": "不足する",
+                "forms": [
+                  {
+                    "key": "부족해요",
+                    "display": "부족해요",
+                    "features": "丁寧現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "부족합니다",
+                    "display": "부족합니다",
+                    "features": "正式現在",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.필요하다.necessary",
+                "lemma": "필요하다",
+                "part_of_speech": "adjective",
+                "sense_id": "necessary",
+                "meaning_ja": "必要である",
+                "forms": [
+                  {
+                    "key": "필요해요",
+                    "display": "필요해요",
+                    "features": "丁寧現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "필요합니다",
+                    "display": "필요합니다",
+                    "features": "正式現在",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.내리다.conclude",
+                "lemma": "내리다",
+                "part_of_speech": "verb",
+                "sense_id": "conclude",
+                "meaning_ja": "下す（結論）",
+                "forms": [
+                  {
+                    "key": "내리다",
+                    "display": "내리다",
+                    "features": "辞書形",
+                    "reading": null
+                  },
+                  {
+                    "key": "내리기",
+                    "display": "내리기",
+                    "features": "名詞化",
+                    "reading": null
+                  },
+                  {
+                    "key": "내려요",
+                    "display": "내려요",
+                    "features": "現在",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.아직.still",
+                "lemma": "아직",
+                "part_of_speech": "adverb",
+                "sense_id": "still",
+                "meaning_ja": "まだ",
+                "forms": [
+                  {
+                    "key": "아직",
+                    "display": "아직",
+                    "features": "基本形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.확인하다.confirm",
+                "lemma": "확인하다",
+                "part_of_speech": "verb",
+                "sense_id": "confirm",
+                "meaning_ja": "確認する",
+                "forms": [
+                  {
+                    "key": "확인할",
+                    "display": "확인할",
+                    "features": "未来連体形",
+                    "reading": null
+                  },
+                  {
+                    "key": "확인해야",
+                    "display": "확인해야",
+                    "features": "確認しなければ",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.어렵다.difficult",
+                "lemma": "어렵다",
+                "part_of_speech": "adjective",
+                "sense_id": "difficult",
+                "meaning_ja": "難しい",
+                "forms": [
+                  {
+                    "key": "어려워요",
+                    "display": "어려워요",
+                    "features": "丁寧現在",
+                    "reading": null
+                  },
+                  {
+                    "key": "어려울",
+                    "display": "어려울",
+                    "features": "未来連体形",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "korean.필요.need",
+                "lemma": "필요",
+                "part_of_speech": "noun",
+                "sense_id": "need",
+                "meaning_ja": "必要性",
+                "forms": [
+                  {
+                    "key": "필요",
+                    "display": "필요",
+                    "features": "基本形",
+                    "reading": null
+                  },
+                  {
+                    "key": "필요가",
+                    "display": "필요가",
+                    "features": "主格",
+                    "reading": null
+                  }
+                ]
+              }
             ]
+          }
+        },
+        {
+          "id": "korean-b2-v4-lesson-08",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "08 情報源・留保・結論（発展読解）",
+          "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+          "lesson_sections": [
+            {
+              "id": "strategy",
+              "title_ja": "1. 読解の方略",
+              "body_ja": "訳を隠して、事実、伝聞、意見、条件に印をつけてください。",
+              "examples": []
+            },
+            {
+              "id": "listen",
+              "title_ja": "2. 音声で理解する",
+              "body_ja": "音声だけで要点を再現してから本文と比較してください。",
+              "examples": []
+            },
+            {
+              "id": "compare",
+              "title_ja": "3. 比較する",
+              "body_ja": "二つの文章の情報源、結論、判断に必要な材料を整理してください。",
+              "examples": []
+            },
+            {
+              "id": "write",
+              "title_ja": "4. 記述",
+              "body_ja": "根拠を示しながら暫定的な結論を書いてください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "根拠・留保・結論の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "korean-b2-v4-lesson-08-v4-question-1",
+              "type": "reading_comprehension",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "第1の文でまだ結論を出しにくい理由は何ですか。",
+              "expected_answers": [
+                "자료가 부족해요."
+              ],
+              "acceptable_answers": [
+                "현재로서는 자료가 부족해요."
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 하지만 현재로서는 자료가 부족해요. 편리한 반면에 시간이 많이 걸리는 경우도 있는 것 같아요. 아직 결론을 내리기 어려워요. 자료가 있는 한 확인할 수 있어요. 어렵더라도 계속할 거예요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-08-v4-question-2",
+              "type": "reading_comprehension",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "第2の文で希望する回答期限はいつですか。",
+              "expected_answers": [
+                "금요일까지"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "일정에 대해 문의드립니다. 현재로서는 자료가 부족합니다. 확인해 주시기 바랍니다. 변경 가능한 시간도 함께 알려 주시면 감사하겠습니다. 금요일까지 답변 부탁드립니다. 보고서에 따르면 이용자가 늘었어요. 하지만 아직 자료가 부족해요. 결국 자료를 더 확인할 필요가 있어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-08-v4-question-3",
+              "type": "guided_writing",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "第1の文章の利点と留保をまとめ、結論を出すために必要な対応を4〜6文で書く。",
+              "expected_answers": [
+                "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 하지만 현재로서는 자료가 부족해요. 아직 결론을 내리기 어려워요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "課題達成・論理の一貫性・文法・語彙・文体",
+                  "模範解答と異なる妥当な表現も許容"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "根拠・留保・結論の総合運用"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 하지만 현재로서는 자료가 부족해요. 편리한 반면에 시간이 많이 걸리는 경우도 있는 것 같아요. 아직 결론을 내리기 어려워요. 자료가 있는 한 확인할 수 있어요. 어렵더라도 계속할 거예요.\n\n일정에 대해 문의드립니다. 현재로서는 자료가 부족합니다. 확인해 주시기 바랍니다. 변경 가능한 시간도 함께 알려 주시면 감사하겠습니다. 금요일까지 답변 부탁드립니다. 보고서에 따르면 이용자가 늘었어요. 하지만 아직 자료가 부족해요. 결국 자료를 더 확인할 필요가 있어요.",
+              "audio_text": null
+            },
+            {
+              "id": "korean-b2-v4-lesson-08-v4-review",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：07 判断の根拠と限定】現時点では資料が不足しています。",
+              "expected_answers": [
+                "현재로서는 자료가 부족해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "判断の根拠と限定"
+              ],
+              "grammar_ids": [
+                "korean.argument-qualification"
+              ],
+              "context_text": null,
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-08",
+            "prerequisite_lesson_ids": [
+              "korean-b2-v4-lesson-07",
+              "korean-b2-v3-lesson-06"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-1",
+                "text": "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 하지만 현재로서는 자료가 부족해요. 편리한 반면에 시간이 많이 걸리는 경우도 있는 것 같아요. 아직 결론을 내리기 어려워요. 자료가 있는 한 확인할 수 있어요. 어렵더라도 계속할 거예요.",
+                "translation_ja": "報告書によると利用者が増えました。時間を節約するだけでなく費用も減らします。しかし現時点では資料が不足しています。便利な一方、時間がかかる場合もあるようです。まだ結論を出すことは難しいです。資料があれば確認できます。難しくても続けるつもりです。",
+                "reading": null,
+                "tokens": [
+                  "보고서에",
+                  "따르면",
+                  "이용자가",
+                  "늘었어요",
+                  "시간을",
+                  "절약할",
+                  "뿐만",
+                  "아니라",
+                  "비용도",
+                  "줄여요",
+                  "하지만",
+                  "현재로서는",
+                  "자료가",
+                  "부족해요",
+                  "편리한",
+                  "반면에",
+                  "시간이",
+                  "많이",
+                  "걸리는",
+                  "경우도",
+                  "있는",
+                  "것",
+                  "같아요",
+                  "아직",
+                  "결론을",
+                  "내리기",
+                  "어려워요",
+                  "자료가",
+                  "있는",
+                  "한",
+                  "확인할",
+                  "수",
+                  "있어요",
+                  "어렵더라도",
+                  "계속할",
+                  "거예요"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "보고서에",
+                    "display": "보고서에",
+                    "meaning_ja": "報告書に",
+                    "reading": null
+                  },
+                  {
+                    "key": "따르면",
+                    "display": "따르면",
+                    "meaning_ja": "よると",
+                    "reading": null
+                  },
+                  {
+                    "key": "이용자가",
+                    "display": "이용자가",
+                    "meaning_ja": "利用者が",
+                    "reading": null
+                  },
+                  {
+                    "key": "늘었어요",
+                    "display": "늘었어요",
+                    "meaning_ja": "増えました",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간을",
+                    "display": "시간을",
+                    "meaning_ja": "時間を",
+                    "reading": null
+                  },
+                  {
+                    "key": "절약할",
+                    "display": "절약할",
+                    "meaning_ja": "節約する",
+                    "reading": null
+                  },
+                  {
+                    "key": "뿐만",
+                    "display": "뿐만",
+                    "meaning_ja": "だけで",
+                    "reading": null
+                  },
+                  {
+                    "key": "아니라",
+                    "display": "아니라",
+                    "meaning_ja": "なく",
+                    "reading": null
+                  },
+                  {
+                    "key": "비용도",
+                    "display": "비용도",
+                    "meaning_ja": "費用も",
+                    "reading": null
+                  },
+                  {
+                    "key": "줄여요",
+                    "display": "줄여요",
+                    "meaning_ja": "減らします",
+                    "reading": null
+                  },
+                  {
+                    "key": "하지만",
+                    "display": "하지만",
+                    "meaning_ja": "しかし",
+                    "reading": null
+                  },
+                  {
+                    "key": "현재로서는",
+                    "display": "현재로서는",
+                    "meaning_ja": "現在（現時点では）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.현재.present"
+                    ]
+                  },
+                  {
+                    "key": "자료가",
+                    "display": "자료가",
+                    "meaning_ja": "資料（主格）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.자료.data"
+                    ]
+                  },
+                  {
+                    "key": "부족해요",
+                    "display": "부족해요",
+                    "meaning_ja": "不足する（丁寧現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.부족하다.insufficient"
+                    ]
+                  },
+                  {
+                    "key": "편리한",
+                    "display": "편리한",
+                    "meaning_ja": "便利な",
+                    "reading": null
+                  },
+                  {
+                    "key": "반면에",
+                    "display": "반면에",
+                    "meaning_ja": "一方で",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간이",
+                    "display": "시간이",
+                    "meaning_ja": "時間が",
+                    "reading": null
+                  },
+                  {
+                    "key": "많이",
+                    "display": "많이",
+                    "meaning_ja": "多く",
+                    "reading": null
+                  },
+                  {
+                    "key": "걸리는",
+                    "display": "걸리는",
+                    "meaning_ja": "かかる",
+                    "reading": null
+                  },
+                  {
+                    "key": "경우도",
+                    "display": "경우도",
+                    "meaning_ja": "場合も",
+                    "reading": null
+                  },
+                  {
+                    "key": "있는",
+                    "display": "있는",
+                    "meaning_ja": "ある",
+                    "reading": null
+                  },
+                  {
+                    "key": "것",
+                    "display": "것",
+                    "meaning_ja": "こと",
+                    "reading": null
+                  },
+                  {
+                    "key": "같아요",
+                    "display": "같아요",
+                    "meaning_ja": "ようです",
+                    "reading": null
+                  },
+                  {
+                    "key": "아직",
+                    "display": "아직",
+                    "meaning_ja": "まだ（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.아직.still"
+                    ]
+                  },
+                  {
+                    "key": "결론을",
+                    "display": "결론을",
+                    "meaning_ja": "結論（目的格）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.결론.conclusion"
+                    ]
+                  },
+                  {
+                    "key": "내리기",
+                    "display": "내리기",
+                    "meaning_ja": "下す（結論）（名詞化）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.내리다.conclude"
+                    ]
+                  },
+                  {
+                    "key": "어려워요",
+                    "display": "어려워요",
+                    "meaning_ja": "難しい（丁寧現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.어렵다.difficult"
+                    ]
+                  },
+                  {
+                    "key": "한",
+                    "display": "한",
+                    "meaning_ja": "一",
+                    "reading": null
+                  },
+                  {
+                    "key": "확인할",
+                    "display": "확인할",
+                    "meaning_ja": "確認する（未来連体形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.확인하다.confirm"
+                    ]
+                  },
+                  {
+                    "key": "수",
+                    "display": "수",
+                    "meaning_ja": "可能を表す名詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "있어요",
+                    "display": "있어요",
+                    "meaning_ja": "います",
+                    "reading": null
+                  },
+                  {
+                    "key": "어렵더라도",
+                    "display": "어렵더라도",
+                    "meaning_ja": "難しくても",
+                    "reading": null
+                  },
+                  {
+                    "key": "계속할",
+                    "display": "계속할",
+                    "meaning_ja": "続ける",
+                    "reading": null
+                  },
+                  {
+                    "key": "거예요",
+                    "display": "거예요",
+                    "meaning_ja": "予定です",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 36,
+                "before_prep_known_tokens": 36
+              },
+              {
+                "id": "reading-2",
+                "text": "일정에 대해 문의드립니다. 현재로서는 자료가 부족합니다. 확인해 주시기 바랍니다. 변경 가능한 시간도 함께 알려 주시면 감사하겠습니다. 금요일까지 답변 부탁드립니다. 보고서에 따르면 이용자가 늘었어요. 하지만 아직 자료가 부족해요. 결국 자료를 더 확인할 필요가 있어요.",
+                "translation_ja": "日程について問い合わせます。現時点では資料が不足しています。確認をお願いします。変更できる時間も併せて知らせていただければ幸いです。金曜までに回答をお願いします。報告書によると利用者が増えました。しかしまだ資料が不足しています。結局、資料をさらに確認する必要があります。",
+                "reading": null,
+                "tokens": [
+                  "일정에",
+                  "대해",
+                  "문의드립니다",
+                  "현재로서는",
+                  "자료가",
+                  "부족합니다",
+                  "확인해",
+                  "주시기",
+                  "바랍니다",
+                  "변경",
+                  "가능한",
+                  "시간도",
+                  "함께",
+                  "알려",
+                  "주시면",
+                  "감사하겠습니다",
+                  "금요일까지",
+                  "답변",
+                  "부탁드립니다",
+                  "보고서에",
+                  "따르면",
+                  "이용자가",
+                  "늘었어요",
+                  "하지만",
+                  "아직",
+                  "자료가",
+                  "부족해요",
+                  "결국",
+                  "자료를",
+                  "더",
+                  "확인할",
+                  "필요가",
+                  "있어요"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "일정에",
+                    "display": "일정에",
+                    "meaning_ja": "日程に",
+                    "reading": null
+                  },
+                  {
+                    "key": "대해",
+                    "display": "대해",
+                    "meaning_ja": "ついて",
+                    "reading": null
+                  },
+                  {
+                    "key": "문의드립니다",
+                    "display": "문의드립니다",
+                    "meaning_ja": "問い合わせます",
+                    "reading": null
+                  },
+                  {
+                    "key": "현재로서는",
+                    "display": "현재로서는",
+                    "meaning_ja": "現在（現時点では）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.현재.present"
+                    ]
+                  },
+                  {
+                    "key": "자료가",
+                    "display": "자료가",
+                    "meaning_ja": "資料（主格）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.자료.data"
+                    ]
+                  },
+                  {
+                    "key": "부족합니다",
+                    "display": "부족합니다",
+                    "meaning_ja": "不足する（正式現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.부족하다.insufficient"
+                    ]
+                  },
+                  {
+                    "key": "확인해",
+                    "display": "확인해",
+                    "meaning_ja": "確認して",
+                    "reading": null
+                  },
+                  {
+                    "key": "주시기",
+                    "display": "주시기",
+                    "meaning_ja": "くださることを",
+                    "reading": null
+                  },
+                  {
+                    "key": "바랍니다",
+                    "display": "바랍니다",
+                    "meaning_ja": "願います",
+                    "reading": null
+                  },
+                  {
+                    "key": "변경",
+                    "display": "변경",
+                    "meaning_ja": "変更",
+                    "reading": null
+                  },
+                  {
+                    "key": "가능한",
+                    "display": "가능한",
+                    "meaning_ja": "可能な",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간도",
+                    "display": "시간도",
+                    "meaning_ja": "時間も",
+                    "reading": null
+                  },
+                  {
+                    "key": "함께",
+                    "display": "함께",
+                    "meaning_ja": "一緒に",
+                    "reading": null
+                  },
+                  {
+                    "key": "알려",
+                    "display": "알려",
+                    "meaning_ja": "知らせて",
+                    "reading": null
+                  },
+                  {
+                    "key": "주시면",
+                    "display": "주시면",
+                    "meaning_ja": "くだされば",
+                    "reading": null
+                  },
+                  {
+                    "key": "감사하겠습니다",
+                    "display": "감사하겠습니다",
+                    "meaning_ja": "幸いです",
+                    "reading": null
+                  },
+                  {
+                    "key": "금요일까지",
+                    "display": "금요일까지",
+                    "meaning_ja": "金曜まで",
+                    "reading": null
+                  },
+                  {
+                    "key": "답변",
+                    "display": "답변",
+                    "meaning_ja": "回答",
+                    "reading": null
+                  },
+                  {
+                    "key": "부탁드립니다",
+                    "display": "부탁드립니다",
+                    "meaning_ja": "お願いいたします",
+                    "reading": null
+                  },
+                  {
+                    "key": "보고서에",
+                    "display": "보고서에",
+                    "meaning_ja": "報告書に",
+                    "reading": null
+                  },
+                  {
+                    "key": "따르면",
+                    "display": "따르면",
+                    "meaning_ja": "よると",
+                    "reading": null
+                  },
+                  {
+                    "key": "이용자가",
+                    "display": "이용자가",
+                    "meaning_ja": "利用者が",
+                    "reading": null
+                  },
+                  {
+                    "key": "늘었어요",
+                    "display": "늘었어요",
+                    "meaning_ja": "増えました",
+                    "reading": null
+                  },
+                  {
+                    "key": "하지만",
+                    "display": "하지만",
+                    "meaning_ja": "しかし",
+                    "reading": null
+                  },
+                  {
+                    "key": "아직",
+                    "display": "아직",
+                    "meaning_ja": "まだ（基本形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.아직.still"
+                    ]
+                  },
+                  {
+                    "key": "부족해요",
+                    "display": "부족해요",
+                    "meaning_ja": "不足する（丁寧現在）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.부족하다.insufficient"
+                    ]
+                  },
+                  {
+                    "key": "결국",
+                    "display": "결국",
+                    "meaning_ja": "結局",
+                    "reading": null
+                  },
+                  {
+                    "key": "자료를",
+                    "display": "자료를",
+                    "meaning_ja": "資料（目的格）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.자료.data"
+                    ]
+                  },
+                  {
+                    "key": "더",
+                    "display": "더",
+                    "meaning_ja": "もっと",
+                    "reading": null
+                  },
+                  {
+                    "key": "확인할",
+                    "display": "확인할",
+                    "meaning_ja": "確認する（未来連体形）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.확인하다.confirm"
+                    ]
+                  },
+                  {
+                    "key": "필요가",
+                    "display": "필요가",
+                    "meaning_ja": "必要性（主格）",
+                    "reading": null,
+                    "lexeme_ids": [
+                      "korean.필요.need"
+                    ]
+                  },
+                  {
+                    "key": "있어요",
+                    "display": "있어요",
+                    "meaning_ja": "います",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 33,
+                "before_prep_known_tokens": 33
+              }
+            ],
+            "grammar_concepts": [],
+            "lexemes": []
           }
         }
       ]

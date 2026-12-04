@@ -6,7 +6,7 @@
       "id": "cantonese-a0-v2-unit-01",
       "language": "cantonese",
       "level": "a0",
-      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "title_ja": "入門（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "cantonese-a0-v2-lesson-01",
@@ -128,6 +128,11 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
             },
             {
@@ -157,6 +162,11 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
             },
             {
@@ -186,6 +196,11 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
             },
             {
@@ -216,7 +231,102 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你好！"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "你好！"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "早晨！"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "早晨！"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "唔該！"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "唔該！"
             }
           ],
           "learning_plan": {
@@ -248,7 +358,27 @@
                 "reading": "ji6 sap6"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a0-01:1",
+                "title_ja": "Jyutping",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-01:2",
+                "title_ja": "6声調",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-01:3",
+                "title_ja": "定型挨拶",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -370,6 +500,11 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
             },
             {
@@ -400,6 +535,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -431,6 +572,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -463,6 +610,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -494,6 +647,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -522,6 +681,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -550,7 +715,109 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我叫阿明。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "我叫阿明。"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我係日本人。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "我係日本人。"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "你叫咩名呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "你叫咩名呀？"
             }
           ],
           "learning_plan": {
@@ -596,7 +863,33 @@
                 "reading": "jat6 bun2 jan4"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a0-02:1",
+                "title_ja": "我/你",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-02:2",
+                "title_ja": "係",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-02:3",
+                "title_ja": "叫",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-02:4",
+                "title_ja": "咩",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -719,6 +1012,12 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
             },
             {
@@ -749,6 +1048,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -780,6 +1085,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -811,6 +1122,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -841,6 +1158,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -869,6 +1192,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -897,6 +1226,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
             },
             {
@@ -925,7 +1260,109 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
               ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我想要一杯茶。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我想要一杯茶。"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "一杯咖啡，唔該。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "一杯咖啡，唔該。"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "我想要一杯水。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-03:4"
+              ],
+              "context_text": null,
+              "audio_text": "我想要一杯水。"
             }
           ],
           "learning_plan": {
@@ -966,7 +1403,33 @@
                 "reading": "soeng2 jiu3"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a0-03:1",
+                "title_ja": "要",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-03:2",
+                "title_ja": "一杯",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-03:3",
+                "title_ja": "唔該",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-03:4",
+                "title_ja": "量詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1089,6 +1552,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1118,6 +1586,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1145,6 +1618,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1172,6 +1650,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1199,6 +1682,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1226,6 +1714,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1256,6 +1749,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1285,7 +1784,102 @@
                 "Jyutping",
                 "6声調",
                 "定型挨拶"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3"
               ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢杯茶幾多錢呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "呢杯茶幾多錢呀？"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "十蚊。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "十蚊。"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "兩杯水，唔該。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "兩杯水，唔該。"
             }
           ],
           "learning_plan": {
@@ -1325,7 +1919,27 @@
                 "reading": "sap6"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a0-04:1",
+                "title_ja": "幾多錢",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-04:2",
+                "title_ja": "数詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-04:3",
+                "title_ja": "量詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1448,6 +2062,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1478,6 +2097,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1507,6 +2131,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1534,6 +2163,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1561,6 +2195,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1590,6 +2229,11 @@
                 "幾多錢",
                 "数詞",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-04:3"
               ]
             },
             {
@@ -1621,7 +2265,103 @@
                 "係",
                 "叫",
                 "咩"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4"
               ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢本書係我嘅。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "呢本書係我嘅。"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "嗰個係咩呀？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "嗰個係咩呀？"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "呢個係咪你嘅？"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "呢個係咪你嘅？"
             }
           ],
           "learning_plan": {
@@ -1656,7 +2396,27 @@
                 "reading": "aa3"
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.legacy.a0-05:1",
+                "title_ja": "呢/嗰",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-05:2",
+                "title_ja": "個/本",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "cantonese.legacy.a0-05:3",
+                "title_ja": "係咪",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1699,7 +2459,7 @@
           "exercises": [
             {
               "id": "cantonese-a0-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a0",
               "prompt_ja": "第1の会話でお茶の値段は？",
@@ -1735,11 +2495,30 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "context_text": "你好！我叫阿明。我係日本人。一杯茶，唔該。呢杯幾多錢呀？十蚊。唔該！",
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3",
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4",
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3",
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
               "id": "cantonese-a0-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "cantonese",
               "level": "a0",
               "prompt_ja": "第2の会話でコーヒーを何杯頼みましたか。",
@@ -1775,6 +2554,25 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "context_text": "你好！我想要兩杯咖啡。一杯水，唔該。兩杯咖啡幾多錢呀？二十蚊。唔該。",
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3",
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4",
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3",
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1815,6 +2613,24 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-01:1",
+                "cantonese.legacy.a0-01:2",
+                "cantonese.legacy.a0-01:3",
+                "cantonese.legacy.a0-02:1",
+                "cantonese.legacy.a0-02:2",
+                "cantonese.legacy.a0-02:3",
+                "cantonese.legacy.a0-02:4",
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3",
+                "cantonese.legacy.a0-04:1",
+                "cantonese.legacy.a0-04:2",
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1844,6 +2660,11 @@
                 "呢/嗰",
                 "個/本",
                 "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
               ]
             },
             {
@@ -1875,6 +2696,12 @@
                 "一杯",
                 "唔該",
                 "量詞"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-03:1",
+                "cantonese.legacy.a0-03:2",
+                "cantonese.legacy.a0-03:3",
+                "cantonese.legacy.a0-04:3"
               ]
             }
           ],
@@ -2099,6 +2926,391 @@
                 ],
                 "planned_known_tokens": 15,
                 "before_prep_known_tokens": 12
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v4-lesson-07",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "07 量詞と名詞を組み合わせる",
+          "goal_ja": "物に合った量詞を選んで頼める",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "一本書。",
+                  "translation_ja": "本一冊。",
+                  "reading": "jat1 bun2 syu1"
+                },
+                {
+                  "id": "example-2",
+                  "text": "一張紙。",
+                  "translation_ja": "紙一枚。",
+                  "reading": "jat1 zoeng1 zi2"
+                },
+                {
+                  "id": "example-3",
+                  "text": "兩本書，唔該。",
+                  "translation_ja": "本を二冊お願いします。",
+                  "reading": "loeng5 bun2 syu1 m4 goi1"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "量詞は名詞の種類により変わる。本は本、紙は張、個は人や物に広く使う。数詞の後には量詞を置く。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "兩本書のように量詞の前で兩を使う。普通話の発音で読まない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "量詞と名詞を組み合わせる"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v4-lesson-07-vocab-1",
+              "language": "cantonese",
+              "level": "a0",
+              "term": "書",
+              "reading": "syu1",
+              "meaning_ja": "本",
+              "example": "一本書。",
+              "example_translation_ja": "本一冊。",
+              "example_reading": "jat1 bun2 syu1"
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-vocab-2",
+              "language": "cantonese",
+              "level": "a0",
+              "term": "張",
+              "reading": "zoeng1",
+              "meaning_ja": "平たい物の量詞",
+              "example": "一張紙。",
+              "example_translation_ja": "紙一枚。",
+              "example_reading": "jat1 zoeng1 zi2"
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-vocab-3",
+              "language": "cantonese",
+              "level": "a0",
+              "term": "紙",
+              "reading": "zi2",
+              "meaning_ja": "紙",
+              "example": "兩本書，唔該。",
+              "example_translation_ja": "本を二冊お願いします。",
+              "example_reading": "loeng5 bun2 syu1 m4 goi1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "本を一冊。",
+              "expected_answers": [
+                "一本書。"
+              ],
+              "acceptable_answers": [
+                "jat1 bun2 syu1"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "紙を一枚。",
+              "expected_answers": [
+                "一張紙。"
+              ],
+              "acceptable_answers": [
+                "jat1 zoeng1 zi2"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "紙を二枚お願いします。",
+              "expected_answers": [
+                "兩張紙，唔該。"
+              ],
+              "acceptable_answers": [
+                "loeng5 zoeng1 zi2 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：05 指し示して確認する】この本は何ですか。",
+              "expected_answers": [
+                "呢本書係咩呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bun2 syu1 hai6 me1 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "呢本書"
+              ],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ],
+              "grammar_ids": [
+                "cantonese.legacy.a0-05:1",
+                "cantonese.legacy.a0-05:2",
+                "cantonese.legacy.a0-05:3"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "一本書。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": "一本書。"
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "一張紙。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": "一張紙。"
+            },
+            {
+              "id": "cantonese-a0-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "兩本書，唔該。"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "量詞と名詞を組み合わせる"
+              ],
+              "grammar_ids": [
+                "cantonese.classifier-choice"
+              ],
+              "context_text": null,
+              "audio_text": "兩本書，唔該。"
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-07",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-03",
+              "cantonese-a0-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "書",
+                "display": "書",
+                "meaning_ja": "本（基本形）",
+                "reading": "syu1",
+                "lexeme_ids": [
+                  "cantonese.書.book"
+                ]
+              },
+              {
+                "key": "張",
+                "display": "張",
+                "meaning_ja": "平たい物の量詞（基本形）",
+                "reading": "zoeng1",
+                "lexeme_ids": [
+                  "cantonese.張.flat"
+                ]
+              },
+              {
+                "key": "紙",
+                "display": "紙",
+                "meaning_ja": "紙（基本形）",
+                "reading": "zi2",
+                "lexeme_ids": [
+                  "cantonese.紙.paper"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "cantonese.classifier-choice",
+                "title_ja": "量詞と名詞を組み合わせる",
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-03:4",
+                  "cantonese.legacy.a0-05:2"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "cantonese.書.book",
+                "lemma": "書",
+                "part_of_speech": "noun",
+                "sense_id": "book",
+                "meaning_ja": "本",
+                "forms": [
+                  {
+                    "key": "書",
+                    "display": "書",
+                    "features": "基本形",
+                    "reading": "syu1"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.張.flat",
+                "lemma": "張",
+                "part_of_speech": "classifier",
+                "sense_id": "flat",
+                "meaning_ja": "平たい物の量詞",
+                "forms": [
+                  {
+                    "key": "張",
+                    "display": "張",
+                    "features": "基本形",
+                    "reading": "zoeng1"
+                  }
+                ]
+              },
+              {
+                "id": "cantonese.紙.paper",
+                "lemma": "紙",
+                "part_of_speech": "noun",
+                "sense_id": "paper",
+                "meaning_ja": "紙",
+                "forms": [
+                  {
+                    "key": "紙",
+                    "display": "紙",
+                    "features": "基本形",
+                    "reading": "zi2"
+                  }
+                ]
               }
             ]
           }

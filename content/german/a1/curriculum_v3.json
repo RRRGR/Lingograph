@@ -6,7 +6,7 @@
       "id": "german-a1-v2-unit-01",
       "language": "german",
       "level": "a1",
-      "title_ja": "日常の基礎（基礎・応用5課＋総合読解）",
+      "title_ja": "日常の基礎（基礎・応用・総合読解）",
       "lessons": [
         {
           "id": "german-a1-v2-lesson-01",
@@ -125,6 +125,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -150,6 +155,12 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
             },
             {
@@ -176,6 +187,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -200,6 +216,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -226,6 +247,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -254,6 +280,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -278,6 +309,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -302,6 +338,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -326,11 +367,16 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
               "id": "german-a1-v2-lesson-01-v3-review-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 カフェの二人（総合読解）】第1の会話で注文したものは何ですか。冠詞なしで。",
@@ -360,6 +406,22 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "context_text": "Hallo, ich heiße Anna. Ich bin hier. Einen Kaffee, bitte. Was kostet das? Fünf Euro. Danke!",
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -384,7 +446,162 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "german-a1-v2-lesson-01-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich lerne Deutsch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "規則動詞の現在形",
+                "定動詞第2位",
+                "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich lerne Deutsch."
+            },
+            {
+              "id": "german-a1-v2-lesson-01-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Am Morgen arbeite ich."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "規則動詞の現在形",
+                "定動詞第2位",
+                "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Am Morgen arbeite ich."
+            },
+            {
+              "id": "german-a1-v2-lesson-01-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：朝、私は働きます。",
+              "expected_answers": [
+                "Morgen"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "規則動詞の現在形",
+                "定動詞第2位",
+                "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
+              ],
+              "context_text": "Am ____ arbeite ich.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v2-lesson-01-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Lernst du heute Deutsch?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "規則動詞の現在形",
+                "定動詞第2位",
+                "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
+              ],
+              "context_text": null,
+              "audio_text": "Lernst du heute Deutsch?"
+            },
+            {
+              "id": "german-a1-v2-lesson-01-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日はドイツ語を勉強する？",
+              "expected_answers": [
+                "heute"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "規則動詞の現在形",
+                "定動詞第2位",
+                "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
+              ],
+              "context_text": "Lernst du ____ Deutsch?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -443,7 +660,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a1-01:1",
+                "title_ja": "規則動詞の現在形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-01:2",
+                "title_ja": "定動詞第2位",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-01:3",
+                "title_ja": "疑問文",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -562,6 +799,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -586,6 +828,11 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
             },
             {
@@ -613,6 +860,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -640,6 +893,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -665,6 +924,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -694,6 +959,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -719,6 +990,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -744,6 +1021,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -769,6 +1052,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -795,6 +1084,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -822,7 +1116,109 @@
                 "Sie heißen",
                 "wie",
                 "aus"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4"
               ]
+            },
+            {
+              "id": "german-a1-v2-lesson-02-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich habe ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haben",
+                "brauchen",
+                "対格",
+                "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich habe ein Buch."
+            },
+            {
+              "id": "german-a1-v2-lesson-02-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich brauche einen Stift."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haben",
+                "brauchen",
+                "対格",
+                "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich brauche einen Stift."
+            },
+            {
+              "id": "german-a1-v2-lesson-02-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich habe keine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "haben",
+                "brauchen",
+                "対格",
+                "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
+              ],
+              "context_text": null,
+              "audio_text": "Ich habe keine Tasche."
             }
           ],
           "learning_plan": {
@@ -876,7 +1272,33 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a1-02:1",
+                "title_ja": "haben",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-02:2",
+                "title_ja": "brauchen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-02:3",
+                "title_ja": "対格",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-02:4",
+                "title_ja": "kein",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -995,6 +1417,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -1019,6 +1447,11 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
             },
             {
@@ -1043,6 +1476,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1067,6 +1505,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1091,6 +1534,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1115,6 +1563,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1139,6 +1592,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1163,6 +1621,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1187,11 +1650,16 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
               "id": "german-a1-v2-lesson-03-v3-review-03",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a1",
               "prompt_ja": "【累積復習：A0 06 カフェの二人（総合読解）】第2の会話の合計金額を答えてください。",
@@ -1223,6 +1691,22 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "context_text": "Guten Tag! Ich möchte einen Tee und ein Wasser. Was kostet das? Acht Euro, bitte. Zwei Euro? Nein, acht Euro. Danke!",
+              "grammar_ids": [
+                "german.legacy.a0-01:1",
+                "german.legacy.a0-01:2",
+                "german.legacy.a0-01:3",
+                "german.legacy.a0-01:4",
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3",
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3",
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             },
             {
@@ -1247,7 +1731,192 @@
                 "Das ist",
                 "ein/eine",
                 "名詞の性"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-02:1",
+                "german.legacy.a0-02:2",
+                "german.legacy.a0-02:3"
               ]
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich gehe zum Bahnhof."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich gehe zum Bahnhof."
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は駅へ行きます。",
+              "expected_answers": [
+                "zum"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": "Ich gehe ____ Bahnhof.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich komme um acht Uhr an."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich komme um acht Uhr an."
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：私は8時に到着します。",
+              "expected_answers": [
+                "Uhr"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": "Ich komme um acht ____ an.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Heute gehe ich zur Schule."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": null,
+              "audio_text": "Heute gehe ich zur Schule."
+            },
+            {
+              "id": "german-a1-v2-lesson-03-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：今日は学校へ行きます。",
+              "expected_answers": [
+                "zur"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "um＋時刻",
+                "zum/zur",
+                "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
+              ],
+              "context_text": "Heute gehe ich ____ Schule.",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -1300,7 +1969,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a1-03:1",
+                "title_ja": "um＋時刻",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-03:2",
+                "title_ja": "zum/zur",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-03:3",
+                "title_ja": "分離動詞 ankommen",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1418,6 +2107,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1442,6 +2136,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1466,6 +2165,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1490,6 +2194,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1514,6 +2223,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1538,6 +2252,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -1562,6 +2281,11 @@
                 "規則動詞の現在形",
                 "定動詞第2位",
                 "疑問文"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3"
               ]
             },
             {
@@ -1588,7 +2312,162 @@
                 "ich möchte",
                 "対格の ein/einen/eine",
                 "bitte"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-03:1",
+                "german.legacy.a0-03:2",
+                "german.legacy.a0-03:3"
               ]
+            },
+            {
+              "id": "german-a1-v3-lesson-04-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Meine Eltern wohnen in Japan."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "mein/dein",
+                "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Meine Eltern wohnen in Japan."
+            },
+            {
+              "id": "german-a1-v3-lesson-04-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：両親は日本に住んでいます。",
+              "expected_answers": [
+                "Meine"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "mein/dein",
+                "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
+              ],
+              "context_text": "____ Eltern wohnen in Japan.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v3-lesson-04-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich habe eine Schwester."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "mein/dein",
+                "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Ich habe eine Schwester."
+            },
+            {
+              "id": "german-a1-v3-lesson-04-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：姉妹が一人います。",
+              "expected_answers": [
+                "Schwester"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "mein/dein",
+                "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
+              ],
+              "context_text": "Ich habe eine ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v3-lesson-04-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Er hat zwei Kinder."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "複数形",
+                "mein/dein",
+                "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
+              ],
+              "context_text": null,
+              "audio_text": "Er hat zwei Kinder."
             }
           ],
           "learning_plan": {
@@ -1635,7 +2514,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a1-04:1",
+                "title_ja": "複数形",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-04:2",
+                "title_ja": "mein/dein",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-04:3",
+                "title_ja": "主語の代名詞",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -1753,6 +2652,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1777,6 +2681,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1804,6 +2713,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1828,6 +2742,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1852,6 +2771,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1876,6 +2800,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -1900,6 +2829,11 @@
                 "複数形",
                 "mein/dein",
                 "主語の代名詞"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3"
               ]
             },
             {
@@ -1927,6 +2861,12 @@
                 "brauchen",
                 "対格",
                 "kein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4"
               ]
             },
             {
@@ -1953,7 +2893,192 @@
                 "数詞",
                 "wie viel",
                 "kosten"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-04:1",
+                "german.legacy.a0-04:2",
+                "german.legacy.a0-04:3"
               ]
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Gehen Sie geradeaus."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Gehen Sie geradeaus."
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：まっすぐ進んでください。",
+              "expected_answers": [
+                "geradeaus"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": "Gehen Sie ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Der Bahnhof ist links."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Der Bahnhof ist links."
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：駅は左側です。",
+              "expected_answers": [
+                "links"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": "Der Bahnhof ist ____.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Wo ist die Apotheke?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": null,
+              "audio_text": "Wo ist die Apotheke?"
+            },
+            {
+              "id": "german-a1-v3-lesson-05-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：薬局はどこですか。",
+              "expected_answers": [
+                "Apotheke"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ],
+              "context_text": "Wo ist die ____?",
+              "audio_text": null
             }
           ],
           "learning_plan": {
@@ -2013,7 +3138,27 @@
                 "reading": null
               }
             ],
-            "readings": []
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.legacy.a1-05:1",
+                "title_ja": "wo",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-05:2",
+                "title_ja": "Imperativ Sie",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              },
+              {
+                "id": "german.legacy.a1-05:3",
+                "title_ja": "nach links/rechts",
+                "prerequisite_ids": [],
+                "dependency_status": "legacy_cluster"
+              }
+            ]
           }
         },
         {
@@ -2056,7 +3201,7 @@
           "exercises": [
             {
               "id": "german-a1-v3-lesson-06-v3-question-01",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a1",
               "prompt_ja": "第1の文で兄（弟）は何時に到着しますか。",
@@ -2089,11 +3234,30 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "context_text": "Heute fahre ich zum Bahnhof. Mein Bruder kommt um acht Uhr an. Wir gehen zur Apotheke. Die Apotheke ist links. Dann trinken wir Kaffee.",
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
               "id": "german-a1-v3-lesson-06-v3-question-02",
-              "type": "handwriting_answer",
+              "type": "reading_comprehension",
               "language": "german",
               "level": "a1",
               "prompt_ja": "第2の文で薬局はどちらにありますか。",
@@ -2126,6 +3290,25 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "context_text": "Morgen kommt meine Schwester um neun Uhr an. Die Apotheke ist rechts. Wir gehen zusammen nach Hause. Am Morgen arbeitet sie.",
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -2163,6 +3346,24 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-01:1",
+                "german.legacy.a1-01:2",
+                "german.legacy.a1-01:3",
+                "german.legacy.a1-02:1",
+                "german.legacy.a1-02:2",
+                "german.legacy.a1-02:3",
+                "german.legacy.a1-02:4",
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3",
+                "german.legacy.a1-04:1",
+                "german.legacy.a1-04:2",
+                "german.legacy.a1-04:3",
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -2187,6 +3388,11 @@
                 "wo",
                 "Imperativ Sie",
                 "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
               ]
             },
             {
@@ -2211,6 +3417,11 @@
                 "um＋時刻",
                 "zum/zur",
                 "分離動詞 ankommen"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-03:1",
+                "german.legacy.a1-03:2",
+                "german.legacy.a1-03:3"
               ]
             },
             {
@@ -2237,6 +3448,11 @@
                 "seinの現在形",
                 "du/Sie",
                 "ja/nein"
+              ],
+              "grammar_ids": [
+                "german.legacy.a0-05:1",
+                "german.legacy.a0-05:2",
+                "german.legacy.a0-05:3"
               ]
             }
           ],
@@ -2571,6 +3787,663 @@
                 ],
                 "planned_known_tokens": 21,
                 "before_prep_known_tokens": 0
+              }
+            ],
+            "grammar_concepts": []
+          }
+        },
+        {
+          "id": "german-a1-v4-lesson-07",
+          "language": "german",
+          "level": "a1",
+          "unit_id": "german-a1-v2-unit-01",
+          "title_ja": "07 与格と受け手",
+          "goal_ja": "人に物を渡す場面で与格を使える",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 例文と音声",
+              "body_ja": "例文を読み、読み上げを聞き、意味を説明してください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "Ich gebe dem Kind ein Buch.",
+                  "translation_ja": "子どもに本を一冊渡します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "Sie gibt mir eine Tasche.",
+                  "translation_ja": "彼女は私にかばんを渡します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "Ich gebe meinem Freund einen Stift.",
+                  "translation_ja": "友人にペンを一本渡します。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い分け",
+              "body_ja": "geben は与え手が主語、受け手が与格、物が対格。定冠詞は男性・中性 dem、女性 der、複数 den。Ich gebe dem Kind ein Buch. のように区別する。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. よくある間違い",
+              "body_ja": "ein Kind が受け手なら einem Kind。代名詞 mir/dir/ihm/ihr は与格。名詞の格と語順だけを機械的に対応させない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 応用と再想起",
+              "body_ja": "例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "与格と受け手"
+          ],
+          "target_vocab": [
+            {
+              "id": "german-a1-v4-lesson-07-vocab-1",
+              "language": "german",
+              "level": "a1",
+              "term": "geben",
+              "reading": null,
+              "meaning_ja": "渡す",
+              "example": "Ich gebe dem Kind ein Buch.",
+              "example_translation_ja": "子どもに本を一冊渡します。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-vocab-2",
+              "language": "german",
+              "level": "a1",
+              "term": "Kind",
+              "reading": null,
+              "meaning_ja": "子ども",
+              "example": "Sie gibt mir eine Tasche.",
+              "example_translation_ja": "彼女は私にかばんを渡します。",
+              "example_reading": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-vocab-3",
+              "language": "german",
+              "level": "a1",
+              "term": "Freund",
+              "reading": null,
+              "meaning_ja": "友人（男性）",
+              "example": "Ich gebe meinem Freund einen Stift.",
+              "example_translation_ja": "友人にペンを一本渡します。",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "german-a1-v4-lesson-07-v4-question-1",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "子どもにペンを一本渡します。dem Kindを使う。",
+              "expected_answers": [
+                "Ich gebe dem Kind einen Stift."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-question-2",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "彼女は私に本を渡します。",
+              "expected_answers": [
+                "Sie gibt mir ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-question-3",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "友人にかばんを渡します。meinem Freund。",
+              "expected_answers": [
+                "Ich gebe meinem Freund eine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-form-1-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "原形「geben」（渡す）の指定された語形を書いてください：1人称単数",
+              "expected_answers": [
+                "gebe"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-form-1-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "原形「geben」（渡す）の指定された語形を書いてください：3人称単数",
+              "expected_answers": [
+                "gibt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-form-1-4",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "原形「geben」（渡す）の指定された語形を書いてください：過去分詞",
+              "expected_answers": [
+                "gegeben"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-form-2-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "原形「Kind」（子ども）の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Kinder"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-form-3-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "原形「Freund」（友人（男性））の指定された語形を書いてください：複数",
+              "expected_answers": [
+                "Freunde"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-review",
+              "type": "handwriting_answer",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "【累積復習：05 道を尋ねる】「すみません、駅はどこですか。」",
+              "expected_answers": [
+                "Entschuldigung, wo ist der Bahnhof?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "wo",
+                "Imperativ Sie",
+                "nach links/rechts"
+              ],
+              "grammar_ids": [
+                "german.legacy.a1-05:1",
+                "german.legacy.a1-05:2",
+                "german.legacy.a1-05:3"
+              ]
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-dictation-1",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich gebe dem Kind ein Buch."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": "Ich gebe dem Kind ein Buch."
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-cloze-1",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：子どもに本を一冊渡します。",
+              "expected_answers": [
+                "gebe"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": "Ich ____ dem Kind ein Buch.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-dictation-2",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Sie gibt mir eine Tasche."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": "Sie gibt mir eine Tasche."
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-cloze-2",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：彼女は私にかばんを渡します。",
+              "expected_answers": [
+                "gibt"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": "Sie ____ mir eine Tasche.",
+              "audio_text": null
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-dictation-3",
+              "type": "dictation",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "音声を聞いて、聞こえた文を正確に書いてください。",
+              "expected_answers": [
+                "Ich gebe meinem Freund einen Stift."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "音声の語句・語順・綴りを正確に再現"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": null,
+              "audio_text": "Ich gebe meinem Freund einen Stift."
+            },
+            {
+              "id": "german-a1-v4-lesson-07-v4-cloze-3",
+              "type": "cloze",
+              "language": "german",
+              "level": "a1",
+              "prompt_ja": "空欄に入る語形を1語だけ書いてください。意味：友人にペンを一本渡します。",
+              "expected_answers": [
+                "gebe"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "指定された表現・文法・綴り・意味"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "与格と受け手"
+              ],
+              "grammar_ids": [
+                "german.dative-recipient"
+              ],
+              "context_text": "Ich ____ meinem Freund einen Stift.",
+              "audio_text": null
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-07",
+            "prerequisite_lesson_ids": [
+              "german-a1-v2-lesson-02",
+              "german-a1-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "geben",
+                "display": "geben",
+                "meaning_ja": "渡す（不定詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geben.give"
+                ]
+              },
+              {
+                "key": "gebe",
+                "display": "gebe",
+                "meaning_ja": "渡す（1人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geben.give"
+                ]
+              },
+              {
+                "key": "gibt",
+                "display": "gibt",
+                "meaning_ja": "渡す（3人称単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geben.give"
+                ]
+              },
+              {
+                "key": "gegeben",
+                "display": "gegeben",
+                "meaning_ja": "渡す（過去分詞）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.geben.give"
+                ]
+              },
+              {
+                "key": "kind",
+                "display": "Kind",
+                "meaning_ja": "子ども（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.kind.child"
+                ]
+              },
+              {
+                "key": "kinder",
+                "display": "Kinder",
+                "meaning_ja": "子ども（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.kind.child"
+                ]
+              },
+              {
+                "key": "freund",
+                "display": "Freund",
+                "meaning_ja": "友人（男性）（単数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.freund.friend"
+                ]
+              },
+              {
+                "key": "freunde",
+                "display": "Freunde",
+                "meaning_ja": "友人（男性）（複数）",
+                "reading": null,
+                "lexeme_ids": [
+                  "german.freund.friend"
+                ]
+              }
+            ],
+            "readings": [],
+            "grammar_concepts": [
+              {
+                "id": "german.dative-recipient",
+                "title_ja": "与格と受け手",
+                "prerequisite_ids": [
+                  "german.legacy.a1-02:3",
+                  "german.legacy.a1-03:2"
+                ],
+                "dependency_status": "explicit"
+              }
+            ],
+            "lexemes": [
+              {
+                "id": "german.geben.give",
+                "lemma": "geben",
+                "part_of_speech": "verb",
+                "sense_id": "give",
+                "meaning_ja": "渡す",
+                "forms": [
+                  {
+                    "key": "geben",
+                    "display": "geben",
+                    "features": "不定詞",
+                    "reading": null
+                  },
+                  {
+                    "key": "gebe",
+                    "display": "gebe",
+                    "features": "1人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "gibt",
+                    "display": "gibt",
+                    "features": "3人称単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "gegeben",
+                    "display": "gegeben",
+                    "features": "過去分詞",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.kind.child",
+                "lemma": "Kind",
+                "part_of_speech": "noun",
+                "sense_id": "child",
+                "meaning_ja": "子ども",
+                "forms": [
+                  {
+                    "key": "kind",
+                    "display": "Kind",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "kinder",
+                    "display": "Kinder",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
+              },
+              {
+                "id": "german.freund.friend",
+                "lemma": "Freund",
+                "part_of_speech": "noun",
+                "sense_id": "friend",
+                "meaning_ja": "友人（男性）",
+                "forms": [
+                  {
+                    "key": "freund",
+                    "display": "Freund",
+                    "features": "単数",
+                    "reading": null
+                  },
+                  {
+                    "key": "freunde",
+                    "display": "Freunde",
+                    "features": "複数",
+                    "reading": null
+                  }
+                ]
               }
             ]
           }

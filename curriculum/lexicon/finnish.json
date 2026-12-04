@@ -1,0 +1,509 @@
+[
+  {
+    "id": "finnish.syödä.eat",
+    "lemma": "syödä",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "key": "syödä",
+        "display": "syödä",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "syön",
+        "display": "syön",
+        "features": "1人称単数",
+        "reading": null
+      },
+      {
+        "key": "syöt",
+        "display": "syöt",
+        "features": "2人称単数",
+        "reading": null
+      },
+      {
+        "key": "syötkö",
+        "display": "syötkö",
+        "features": "疑問",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.juoda.drink",
+    "lemma": "juoda",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [
+      {
+        "key": "juoda",
+        "display": "juoda",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "juon",
+        "display": "juon",
+        "features": "1人称単数",
+        "reading": null
+      },
+      {
+        "key": "juot",
+        "display": "juot",
+        "features": "2人称単数",
+        "reading": null
+      },
+      {
+        "key": "juotko",
+        "display": "juotko",
+        "features": "疑問",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.olla.be",
+    "lemma": "olla",
+    "part_of_speech": "verb",
+    "sense_id": "be",
+    "meaning_ja": "～である",
+    "forms": [
+      {
+        "key": "olla",
+        "display": "olla",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "olet",
+        "display": "olet",
+        "features": "2人称単数",
+        "reading": null
+      },
+      {
+        "key": "oletko",
+        "display": "oletko",
+        "features": "疑問",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.kukka.flower",
+    "lemma": "kukka",
+    "part_of_speech": "noun",
+    "sense_id": "flower",
+    "meaning_ja": "花",
+    "forms": [
+      {
+        "key": "kukka",
+        "display": "kukka",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "kukan",
+        "display": "kukan",
+        "features": "属格",
+        "reading": null
+      },
+      {
+        "key": "kukassa",
+        "display": "kukassa",
+        "features": "内格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.kauppa.shop",
+    "lemma": "kauppa",
+    "part_of_speech": "noun",
+    "sense_id": "shop",
+    "meaning_ja": "店",
+    "forms": [
+      {
+        "key": "kauppa",
+        "display": "kauppa",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "kaupan",
+        "display": "kaupan",
+        "features": "属格",
+        "reading": null
+      },
+      {
+        "key": "kaupassa",
+        "display": "kaupassa",
+        "features": "内格",
+        "reading": null
+      },
+      {
+        "key": "kauppaan",
+        "display": "kauppaan",
+        "features": "入格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.pöytä.table",
+    "lemma": "pöytä",
+    "part_of_speech": "noun",
+    "sense_id": "table",
+    "meaning_ja": "机",
+    "forms": [
+      {
+        "key": "pöytä",
+        "display": "pöytä",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "pöydän",
+        "display": "pöydän",
+        "features": "属格",
+        "reading": null
+      },
+      {
+        "key": "pöydällä",
+        "display": "pöydällä",
+        "features": "外格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.kirja.book",
+    "lemma": "kirja",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "key": "kirja",
+        "display": "kirja",
+        "features": "単数主格",
+        "reading": null
+      },
+      {
+        "key": "kirjat",
+        "display": "kirjat",
+        "features": "複数主格",
+        "reading": null
+      },
+      {
+        "key": "kirjoja",
+        "display": "kirjoja",
+        "features": "複数部分格",
+        "reading": null
+      },
+      {
+        "key": "kirjani",
+        "display": "kirjani",
+        "features": "私の本",
+        "reading": null
+      },
+      {
+        "key": "kirjasi",
+        "display": "kirjasi",
+        "features": "あなたの本",
+        "reading": null
+      },
+      {
+        "key": "kirjamme",
+        "display": "kirjamme",
+        "features": "私たちの本",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.talo.house",
+    "lemma": "talo",
+    "part_of_speech": "noun",
+    "sense_id": "house",
+    "meaning_ja": "家",
+    "forms": [
+      {
+        "key": "talo",
+        "display": "talo",
+        "features": "単数主格",
+        "reading": null
+      },
+      {
+        "key": "talot",
+        "display": "talot",
+        "features": "複数主格",
+        "reading": null
+      },
+      {
+        "key": "taloja",
+        "display": "taloja",
+        "features": "複数部分格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.omena.apple",
+    "lemma": "omena",
+    "part_of_speech": "noun",
+    "sense_id": "apple",
+    "meaning_ja": "りんご",
+    "forms": [
+      {
+        "key": "omena",
+        "display": "omena",
+        "features": "単数主格",
+        "reading": null
+      },
+      {
+        "key": "omenat",
+        "display": "omenat",
+        "features": "複数主格",
+        "reading": null
+      },
+      {
+        "key": "omenoita",
+        "display": "omenoita",
+        "features": "複数部分格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.ystävä.friend",
+    "lemma": "ystävä",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人",
+    "forms": [
+      {
+        "key": "ystäväni",
+        "display": "ystäväni",
+        "features": "私の友人",
+        "reading": null
+      },
+      {
+        "key": "ystäväsi",
+        "display": "ystäväsi",
+        "features": "あなたの友人",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.mieli.mind",
+    "lemma": "mieli",
+    "part_of_speech": "noun",
+    "sense_id": "mind",
+    "meaning_ja": "考え",
+    "forms": [
+      {
+        "key": "mielestäni",
+        "display": "mielestäni",
+        "features": "私の考えでは",
+        "reading": null
+      },
+      {
+        "key": "mielestäsi",
+        "display": "mielestäsi",
+        "features": "あなたの考えでは",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.tarpeen.necessary",
+    "lemma": "tarpeen",
+    "part_of_speech": "expression",
+    "sense_id": "necessary",
+    "meaning_ja": "必要な",
+    "forms": [
+      {
+        "key": "tarpeen",
+        "display": "tarpeen",
+        "features": "固定表現on tarpeen",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.mahdollinen.possible",
+    "lemma": "mahdollinen",
+    "part_of_speech": "adjective",
+    "sense_id": "possible",
+    "meaning_ja": "可能な",
+    "forms": [
+      {
+        "key": "mahdollista",
+        "display": "mahdollista",
+        "features": "部分格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.tarvita.need",
+    "lemma": "tarvita",
+    "part_of_speech": "verb",
+    "sense_id": "need",
+    "meaning_ja": "必要とする",
+    "forms": [
+      {
+        "key": "tarvitaan",
+        "display": "tarvitaan",
+        "features": "受動現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.aineisto.data",
+    "lemma": "aineisto",
+    "part_of_speech": "noun",
+    "sense_id": "data",
+    "meaning_ja": "資料・データ",
+    "forms": [
+      {
+        "key": "aineisto",
+        "display": "aineisto",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "aineistoa",
+        "display": "aineistoa",
+        "features": "部分格",
+        "reading": null
+      },
+      {
+        "key": "aineiston",
+        "display": "aineiston",
+        "features": "属格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.johtopäätös.conclusion",
+    "lemma": "johtopäätös",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "key": "johtopäätös",
+        "display": "johtopäätös",
+        "features": "主格",
+        "reading": null
+      },
+      {
+        "key": "johtopäätöksen",
+        "display": "johtopäätöksen",
+        "features": "属格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.peruste.basis",
+    "lemma": "peruste",
+    "part_of_speech": "noun",
+    "sense_id": "basis",
+    "meaning_ja": "根拠",
+    "forms": [
+      {
+        "key": "perusteella",
+        "display": "perusteella",
+        "features": "外格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.nousta.rise",
+    "lemma": "nousta",
+    "part_of_speech": "verb",
+    "sense_id": "rise",
+    "meaning_ja": "上昇する",
+    "forms": [
+      {
+        "key": "nousevat",
+        "display": "nousevat",
+        "features": "3人称複数",
+        "reading": null
+      },
+      {
+        "key": "nousivat",
+        "display": "nousivat",
+        "features": "過去3人称複数",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.tarkistaa.check",
+    "lemma": "tarkistaa",
+    "part_of_speech": "verb",
+    "sense_id": "check",
+    "meaning_ja": "確認する",
+    "forms": [
+      {
+        "key": "tarkistaa",
+        "display": "tarkistaa",
+        "features": "不定詞",
+        "reading": null
+      },
+      {
+        "key": "tarkistetaan",
+        "display": "tarkistetaan",
+        "features": "受動現在",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.hinta.price",
+    "lemma": "hinta",
+    "part_of_speech": "noun",
+    "sense_id": "price",
+    "meaning_ja": "価格",
+    "forms": [
+      {
+        "key": "hinnat",
+        "display": "hinnat",
+        "features": "複数主格",
+        "reading": null
+      },
+      {
+        "key": "hinta",
+        "display": "hinta",
+        "features": "単数主格",
+        "reading": null
+      }
+    ]
+  },
+  {
+    "id": "finnish.lisää.more",
+    "lemma": "lisää",
+    "part_of_speech": "adverb",
+    "sense_id": "more",
+    "meaning_ja": "さらに",
+    "forms": [
+      {
+        "key": "lisää",
+        "display": "lisää",
+        "features": "副詞",
+        "reading": null
+      }
+    ]
+  }
+]
