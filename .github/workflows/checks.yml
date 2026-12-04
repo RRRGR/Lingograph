@@ -18,6 +18,8 @@ jobs:
           node-version: '22'
       - run: node curriculum/build.mjs --check
       - run: node --test curriculum/compiler.test.mjs
+      - run: node vocabulary/build.mjs --check
+      - run: node --test vocabulary/compiler.test.mjs
       - run: python3 -m unittest discover -s server
   swift:
     runs-on: macos-15

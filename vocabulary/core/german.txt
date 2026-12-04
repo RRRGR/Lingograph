@@ -1,0 +1,50 @@
+a0|ich|pronoun|i|私|mich=対格;mir=与格|主語の ich は文中小文字。|Ich bin hier.|私はここにいます。
+a0|du|pronoun|you|君、あなた|dich=対格;dir=与格|親しい相手に。初対面では Sie が一般的。|Wo wohnst du?|君はどこに住んでいるの？
+a0|sein|verb|be|～である、いる|bin=ich;bist=du;ist=er/sie/es;sind=wir/Sie;war=過去;gewesen=過去分詞|sein + 名詞・形容詞・場所。|Ich bin müde.|私は疲れています。
+a0|haben|verb|have|持っている|habe=ich;hat=er/sie/es;hatte=過去;gehabt=過去分詞|haben + 対格。|Ich habe ein Buch.|私は本を持っています。
+a0|nicht|adverb|negation|～ない||動詞・形容詞などを否定。名詞の不定数量には kein。|Ich komme nicht.|私は来ません。
+a0|ja|particle|yes|はい||肯定の返答。|Ja, ich komme.|はい、行きます。
+a0|nein|particle|no|いいえ||否定の返答。|Nein, danke.|いいえ、結構です。
+a0|bitte|particle|please|お願いします||注文・依頼や感謝への返答。|Ein Wasser, bitte.|水を一杯お願いします。
+a0|danke|particle|thanks|ありがとう||Danke schön. も使う。|Danke für die Hilfe.|助けてくれてありがとう。
+a0|kommen|verb|come|来る|kommt=現在3人称;kam=過去;gekommen=過去分詞|aus + 地域で出身。|Ich komme aus Japan.|日本出身です。
+a1|gehen|verb|go|行く|geht=現在3人称;ging=過去;gegangen=過去分詞|zu Fuß gehen は徒歩で行く。|Ich gehe zur Schule.|学校へ行きます。
+a1|machen|verb|do|する、作る|macht=現在3人称;machte=過去;gemacht=過去分詞|Hausaufgaben machen。|Was machst du heute?|今日は何をするの？
+a1|wohnen|verb|reside|住む|wohnt=現在3人称;wohnte=過去;gewohnt=過去分詞|wohnen in + 与格。|Ich wohne in Berlin.|ベルリンに住んでいます。
+a1|brauchen|verb|need|必要とする|braucht=現在3人称;brauchte=過去;gebraucht=過去分詞|brauchen + 対格。|Ich brauche Hilfe.|助けが必要です。
+a1|können|verb|can|～できる|kann=単数1・3人称;kannst=du;konnte=過去|助動詞＋原形。|Kannst du mir helfen?|手伝ってくれる？
+a1|müssen|verb|must|～しなければならない|muss=単数1・3人称;musst=du;musste=過去|nicht müssen は必要がない。|Ich muss arbeiten.|働かなければなりません。
+a1|Zeit|noun|time|時間|Zeiten=複数|die Zeit; Zeit haben。|Hast du Zeit?|時間はある？
+a1|Buch|noun|book|本|Bücher=複数|das Buch; ein Buch lesen。|Ich lese ein Buch.|本を読んでいます。
+a1|Wasser|noun|water|水||das Wasser; 通常不可算。|Ich trinke Wasser.|水を飲みます。
+a1|heute|adverb|today|今日||heute Morgen は今朝。|Heute lerne ich Deutsch.|今日はドイツ語を勉強します。
+a2|erzählen|verb|tell|話して聞かせる|erzählt=現在3人称;erzählte=過去;erzählt=過去分詞|jemandem etwas erzählen。|Sie erzählt mir eine Geschichte.|彼女は私に話を聞かせます。
+a2|verstehen|verb|understand|理解する|versteht=現在3人称;verstand=過去;verstanden=過去分詞|nicht verstehen。|Ich verstehe die Frage nicht.|質問が分かりません。
+a2|vergessen|verb|forget|忘れる|vergisst=現在3人称;vergaß=過去;vergessen=過去分詞|etwas vergessen。|Ich habe den Schlüssel vergessen.|鍵を忘れました。
+a2|Termin|noun|appointment|予約、約束の日時|Termine=複数|der Termin; einen Termin vereinbaren。|Ich habe morgen einen Termin.|明日予定があります。
+a2|Erfahrung|noun|experience|経験|Erfahrungen=複数|die Erfahrung; Erfahrung sammeln。|Ich habe damit Erfahrung.|それについて経験があります。
+a2|wichtig|adjective|important|重要な|wichtiger=比較級|wichtig für + 対格。|Das ist mir wichtig.|それは私にとって大切です。
+a2|eigentlich|adverb|actually|実は、本来||質問を和らげる用法もある。|Was willst du eigentlich?|本当は何がしたいの？
+a2|weil|conjunction|because|～なので||従属節の定動詞は末尾。|Ich bleibe hier, weil es regnet.|雨なのでここにいます。
+a2|trotzdem|adverb|nevertheless|それでも||文頭では定動詞が直後に来る。|Es regnet. Trotzdem gehe ich raus.|雨です。それでも外に出ます。
+a2|besser|adjective|better|より良い||gut の比較級。|Heute geht es mir besser.|今日は体調が良くなりました。
+b1|entscheiden|verb|decide|決める|entscheidet=現在3人称;entschied=過去;entschieden=過去分詞|sich für etwas entscheiden。|Ich habe mich für den Kurs entschieden.|その講座に決めました。
+b1|Entscheidung|noun|decision|決定|Entscheidungen=複数|die Entscheidung; eine Entscheidung treffen。|Wir müssen eine Entscheidung treffen.|決断を下さなければなりません。
+b1|erreichen|verb|reach|到達する、達成する|erreicht=現在3人称;erreichte=過去;erreicht=過去分詞|ein Ziel erreichen。|Sie hat ihr Ziel erreicht.|彼女は目標を達成しました。
+b1|Vorschlag|noun|proposal|提案|Vorschläge=複数|der Vorschlag; einen Vorschlag machen。|Ich habe einen Vorschlag.|提案があります。
+b1|Meinung|noun|opinion|意見|Meinungen=複数|die Meinung; meiner Meinung nach。|Was ist deine Meinung dazu?|それについてどう思う？
+b1|vergleichen|verb|compare|比較する|vergleicht=現在3人称;verglich=過去;verglichen=過去分詞|A mit B vergleichen。|Wir vergleichen die Preise.|値段を比較します。
+b1|obwohl|conjunction|although|～にもかかわらず||従属節を導く。|Obwohl ich müde bin, lerne ich.|疲れていますが勉強します。
+b1|abhängen|verb|depend|～次第である|hängt ab=現在3人称;hing ab=過去;abgehangen=過去分詞|von + 与格 abhängen。|Das hängt vom Wetter ab.|天気次第です。
+b1|vermeiden|verb|avoid|避ける|vermeidet=現在3人称;vermied=過去;vermieden=過去分詞|Fehler vermeiden。|Ich möchte Fehler vermeiden.|誤りを避けたいです。
+b1|möglich|adjective|possible|可能な||wenn möglich は可能なら。|Ist das möglich?|それは可能ですか？
+b2|Voraussetzung|noun|prerequisite|前提条件|Voraussetzungen=複数|die Voraussetzung; unter der Voraussetzung, dass ...。|Zeit ist eine wichtige Voraussetzung.|時間は重要な前提条件です。
+b2|Auswirkung|noun|effect|影響|Auswirkungen=複数|die Auswirkung; Auswirkungen auf + 対格。|Das hat Auswirkungen auf die Umwelt.|それは環境に影響します。
+b2|berücksichtigen|verb|consider|考慮に入れる|berücksichtigt=現在3人称;berücksichtigte=過去;berücksichtigt=過去分詞|die Kosten berücksichtigen。|Wir müssen die Kosten berücksichtigen.|費用を考慮する必要があります。
+b2|nachweisen|verb|demonstrate|証明する|weist nach=現在3人称;wies nach=過去;nachgewiesen=過去分詞|einen Zusammenhang nachweisen。|Der Zusammenhang wurde nicht nachgewiesen.|その関連は証明されませんでした。
+b2|Umfang|noun|extent|範囲、規模|Umfänge=複数|der Umfang; in großem Umfang。|Der Umfang der Studie ist begrenzt.|研究の範囲は限られています。
+b2|allerdings|adverb|however|ただし||留保を加える接続副詞。|Das ist möglich, allerdings sehr teuer.|可能ですが、非常に高価です。
+b2|gewährleisten|verb|ensure|保証する、確保する|gewährleistet=現在3人称;gewährleistete=過去;gewährleistet=過去分詞|Sicherheit gewährleisten。|Wir wollen die Sicherheit gewährleisten.|安全を確保したいです。
+b2|Schlussfolgerung|noun|conclusion|結論|Schlussfolgerungen=複数|die Schlussfolgerung; eine Schlussfolgerung ziehen。|Diese Schlussfolgerung ist vorläufig.|この結論は暫定的です。
+b2|überzeugen|verb|convince|納得させる|überzeugt=現在3人称;überzeugte=過去;überzeugt=過去分詞|jemanden von etwas überzeugen。|Das Argument hat mich überzeugt.|その論拠に納得しました。
+b2|Zusammenhang|noun|connection|関連、文脈|Zusammenhänge=複数|der Zusammenhang; im Zusammenhang mit。|Es gibt einen Zusammenhang zwischen beiden Faktoren.|二つの要因には関連があります。

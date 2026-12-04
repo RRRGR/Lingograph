@@ -80,24 +80,63 @@ private enum ReviewViewMode: String, CaseIterable, Identifiable {
     }
 }
 
-private struct DueReviewPanel: View {
+struct DueReviewPanel: View {
     @EnvironmentObject private var store: AppStore
     @Binding var showingBack: Bool
+    var language: Language? = nil
+    var vocabularyOnly = false
+    @State private var typed = ""
+
+    init(showingBack: Binding<Bool>, language: Language? = nil, vocabularyOnly: Bool = false) {
+        _showingBack = showingBack
+        self.language = language
+        self.vocabularyOnly = vocabularyOnly
+    }
+
+    private var current: Card? {
+        store.dueCards.first { card in
+            (language == nil || card.language == language) &&
+            (!vocabularyOnly || store.vocabularyService.mode(of: card) != nil)
+        }
+    }
 
     var body: some View {
-        if let card = store.dueCards.first {
+        if let card = current {
             VStack(spacing: 16) {
                 VStack(spacing: 8) {
                     Text(store.deckName(for: card.deckID))
                         .font(.caption)
                         .foregroundStyle(.secondary)
-                    Text(showingBack ? card.back : card.front)
-                        .font(.title2.bold())
-                        .multilineTextAlignment(.center)
+                    let mode = store.vocabularyService.mode(of: card)
+                    if mode == .listening && !showingBack {
+                        VStack(spacing: 12) {
+                            Text("音声を聞いて意味を思い出す")
+                            SpeechButton(text: card.front, language: card.language)
+                        }
                         .frame(maxWidth: .infinity, minHeight: 180)
-                        .padding()
-                        .background(.regularMaterial)
-                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                    } else {
+                        Text(showingBack ? card.back : card.front)
+                            .font(.title2.bold())
+                            .multilineTextAlignment(.center)
+                            .frame(maxWidth: .infinity, minHeight: 180)
+                            .padding()
+                            .background(.regularMaterial)
+                            .clipShape(RoundedRectangle(cornerRadius: 8))
+                    }
+                    if mode == .production || mode == .inflection {
+                        TextField("自力で記述（任意）", text: $typed)
+                            .textFieldStyle(.roundedBorder)
+                            .disabled(showingBack)
+                        if showingBack && !typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                            let same = typed.precomposedStringWithCanonicalMapping.trimmingCharacters(in: .whitespacesAndNewlines) ==
+                                card.back.precomposedStringWithCanonicalMapping.trimmingCharacters(in: .whitespacesAndNewlines)
+                            Text(same ? "登録解答と一致" : "登録解答と異なります。別解も考慮して自己評価してください。")
+                                .font(.caption)
+                        }
+                    }
+                    if showingBack && (mode == .recognition || mode == .listening) {
+                        SpeechButton(text: card.front, language: card.language)
+                    }
                     if !card.tags.isEmpty {
                         Text(card.tags.joined(separator: "  #"))
                             .font(.caption)
@@ -111,6 +150,7 @@ private struct DueReviewPanel: View {
                             Button(rating.rawValue.capitalized) {
                                 store.review(card: card, rating: rating)
                                 showingBack = false
+                                typed = ""
                             }
                             .buttonStyle(.bordered)
                         }
@@ -125,6 +165,10 @@ private struct DueReviewPanel: View {
                 }
             }
             .padding()
+            .onChange(of: card.id) { _, _ in
+                showingBack = false
+                typed = ""
+            }
         } else {
             ContentUnavailableView(
                 "復習はありません",

@@ -1,0 +1,50 @@
+a0|jag|pronoun|i|私|mig=目的格|主語は jag。|Jag är här.|私はここにいます。
+a0|du|pronoun|you|あなた|dig=目的格|一般に du で話しかける。|Var bor du?|どこに住んでいますか。
+a0|vara|verb|be|～である、いる|är=現在;var=過去;varit=完了分詞|人称で変化しない。|Jag är trött.|疲れています。
+a0|ha|verb|have|持つ|har=現在;hade=過去;haft=完了分詞|har + 名詞。|Jag har en bok.|本を持っています。
+a0|inte|adverb|negation|～ない||主節では通常定動詞の後。|Jag kommer inte.|来ません。
+a0|ja|particle|yes|はい||肯定の返事。|Ja, gärna.|はい、ぜひ。
+a0|nej|particle|no|いいえ||否定の返事。|Nej, tack.|いいえ、結構です。
+a0|tack|particle|thanks|ありがとう、お願いします||注文の最後にも付ける。|En kaffe, tack.|コーヒー一杯お願いします。
+a0|hej|interjection|hello|こんにちは||日常の挨拶。|Hej, hur mår du?|こんにちは、元気？
+a0|komma|verb|come|来る|kommer=現在;kom=過去;kommit=完了分詞|komma från は出身。|Jag kommer från Japan.|日本出身です。
+a1|gå|verb|go|歩いて行く|går=現在;gick=過去;gått=完了分詞|乗り物では åka がよく使われる。|Jag går till skolan.|歩いて学校へ行きます。
+a1|göra|verb|do|する、作る|gör=現在;gjorde=過去;gjort=完了分詞|Vad gör du? は何をしていますか。|Jag gör läxan.|宿題をします。
+a1|bo|verb|reside|住む|bor=現在;bodde=過去;bott=完了分詞|bo i + 場所。|Jag bor i Stockholm.|ストックホルムに住んでいます。
+a1|behöva|verb|need|必要とする|behöver=現在;behövde=過去;behövt=完了分詞|behöver + 名詞・不定詞。|Jag behöver hjälp.|助けが必要です。
+a1|kunna|verb|can|～できる|kan=現在;kunde=過去;kunnat=完了分詞|kan + 動詞原形。|Kan du hjälpa mig?|手伝ってくれますか。
+a1|måste|verb|must|～しなければならない||måste + 原形。|Jag måste jobba.|働かなければなりません。
+a1|tid|noun|time|時間|tiden=定形;tider=複数|en tid; ha tid。|Har du tid?|時間はありますか。
+a1|bok|noun|book|本|boken=定形;böcker=複数|en bok; läsa en bok。|Jag läser en bok.|本を読んでいます。
+a1|vatten|noun|water|水|vattnet=定形|ett vatten（通常不可算）。|Jag dricker vatten.|水を飲みます。
+a1|idag|adverb|today|今日|i dag=別表記|i dag とも書く。|I dag läser jag svenska.|今日はスウェーデン語を勉強します。
+a2|berätta|verb|tell|話して聞かせる|berättar=現在;berättade=過去;berättat=完了分詞|berätta om något。|Berätta om din resa.|旅行について話してください。
+a2|förstå|verb|understand|理解する|förstår=現在;förstod=過去;förstått=完了分詞|förstå frågan。|Jag förstår inte frågan.|質問が分かりません。
+a2|glömma|verb|forget|忘れる|glömmer=現在;glömde=過去;glömt=完了分詞|glömma att + 原形。|Jag har glömt nyckeln.|鍵を忘れました。
+a2|boka|verb|book|予約する|bokar=現在;bokade=過去;bokat=完了分詞|boka en tid。|Jag vill boka en tid.|予約したいです。
+a2|erfarenhet|noun|experience|経験|erfarenheten=定形;erfarenheter=複数|en erfarenhet; ha erfarenhet av。|Hon har erfarenhet av det.|彼女にはその経験があります。
+a2|viktig|adjective|important|重要な|viktigt=ett語;viktiga=複数・定形|viktig för。|Det är viktigt för mig.|私にとって大切です。
+a2|egentligen|adverb|actually|実は、本当は||本来の意図を明らかにする。|Vad vill du egentligen?|本当は何がしたいの？
+a2|eftersom|conjunction|because|～なので||原因を示す従属節。|Jag stannar hemma eftersom det regnar.|雨なので家にいます。
+a2|ändå|adverb|nevertheless|それでも||予想に反する結果。|Det regnar, men jag går ändå.|雨ですがそれでも行きます。
+a2|bättre|adjective|better|より良い||bra の比較級。|Jag mår bättre i dag.|今日は体調が良いです。
+b1|bestämma|verb|decide|決める|bestämmer=現在;bestämde=過去;bestämt=完了分詞|bestämma sig för。|Jag har bestämt mig för att gå.|行くことに決めました。
+b1|beslut|noun|decision|決定|beslutet=定形;besluten=定複数|ett beslut; fatta ett beslut。|Vi måste fatta ett beslut.|決定を下す必要があります。
+b1|uppnå|verb|achieve|達成する|uppnår=現在;uppnådde=過去;uppnått=完了分詞|uppnå ett mål。|Hon har uppnått sitt mål.|彼女は目標を達成しました。
+b1|förslag|noun|proposal|提案|förslaget=定形;förslagen=定複数|ett förslag; lägga fram ett förslag。|Jag har ett förslag.|提案があります。
+b1|åsikt|noun|opinion|意見|åsikten=定形;åsikter=複数|en åsikt; ha en åsikt om。|Vad är din åsikt?|あなたの意見は？
+b1|jämföra|verb|compare|比較する|jämför=現在;jämförde=過去;jämfört=完了分詞|jämföra A med B。|Vi jämför priserna.|値段を比較します。
+b1|trots att|conjunction|although|～にもかかわらず||事実に反する結果。|Hon kom trots att hon var sjuk.|具合が悪いのに彼女は来ました。
+b1|bero på|verb|depend|～次第である|beror på=現在;berodde på=過去|bero på + 名詞。|Det beror på vädret.|天気次第です。
+b1|undvika|verb|avoid|避ける|undviker=現在;undvek=過去;undvikit=完了分詞|undvika misstag。|Jag vill undvika misstag.|誤りを避けたいです。
+b1|möjlig|adjective|possible|可能な|möjligt=ett語;möjliga=複数・定形|om möjligt は可能なら。|Är det möjligt?|可能ですか。
+b2|förutsättning|noun|prerequisite|前提条件|förutsättningen=定形;förutsättningar=複数|en förutsättning; under förutsättning att。|Tid är en viktig förutsättning.|時間は重要な前提条件です。
+b2|konsekvens|noun|consequence|結果、影響|konsekvensen=定形;konsekvenser=複数|en konsekvens; få konsekvenser。|Beslutet får konsekvenser.|決定は影響を及ぼします。
+b2|beakta|verb|consider|考慮する|beaktar=現在;beaktade=過去;beaktat=完了分詞|beakta riskerna。|Vi måste beakta riskerna.|リスクを考慮する必要があります。
+b2|påvisa|verb|demonstrate|実証する|påvisar=現在;påvisade=過去;påvisat=完了分詞|påvisa ett samband。|Studien påvisar ett samband.|研究は関連を実証しています。
+b2|omfattning|noun|extent|範囲、規模|omfattningen=定形|en omfattning; i stor omfattning。|Studiens omfattning är begränsad.|研究の範囲は限られています。
+b2|dock|adverb|however|ただし||書き言葉にも使う留保。|Slutsatsen är dock preliminär.|ただし結論は暫定的です。
+b2|säkerställa|verb|ensure|確保する|säkerställer=現在;säkerställde=過去;säkerställt=完了分詞|säkerställa kvaliteten。|Vi måste säkerställa kvaliteten.|品質を確保しなければなりません。
+b2|slutsats|noun|conclusion|結論|slutsatsen=定形;slutsatser=複数|en slutsats; dra en slutsats。|Det är svårt att dra en slutsats.|結論を出すのは難しいです。
+b2|övertyga|verb|convince|納得させる|övertygar=現在;övertygade=過去;övertygat=完了分詞|övertyga någon om något。|Argumentet övertygade mig.|その論拠に納得しました。
+b2|samband|noun|connection|関連|sambandet=定形;sambanden=定複数|ett samband; samband mellan。|Det finns ett samband mellan faktorerna.|要因間には関連があります。

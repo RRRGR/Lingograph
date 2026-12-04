@@ -11,6 +11,9 @@ private enum SyncSettingsPersistenceError: LocalizedError {
 @MainActor
 public final class AppStore: ObservableObject {
     @Published public var courses: [Course]
+    @Published public var vocabularyCatalog: VocabularyCatalog
+    @Published public var vocabularyLoadError: String?
+    public let vocabularyService = VocabularyService()
     @Published public var decks: [Deck] {
         didSet { persistUserData() }
     }
@@ -67,6 +70,7 @@ public final class AppStore: ObservableObject {
 
     public init(
         courses: [Course] = [],
+        vocabularyCatalog: VocabularyCatalog = VocabularyCatalog(),
         decks: [Deck] = [],
         cards: [Card] = [],
         reviewLogs: [ReviewLog] = [],
@@ -89,6 +93,7 @@ public final class AppStore: ObservableObject {
         ocrGradingService: OCRGradingService = OCRGradingService()
     ) {
         self.courses = courses
+        self.vocabularyCatalog = vocabularyCatalog
         self.decks = decks.isEmpty ? [Deck(name: "Default")] : decks
         self.cards = cards
         self.reviewLogs = reviewLogs
@@ -124,6 +129,64 @@ public final class AppStore: ObservableObject {
     public func toggleKnownForm(_ key: String, language: Language) {
         let known = knownForms(for: language).contains(key)
         wordKnowledge[language.rawValue, default: [:]][key] = WordKnowledgeDecision(isKnown: !known)
+    }
+
+    public func nextVocabularyLesson(language: Language) -> Lesson? {
+        courses.first { $0.language == language }?.units.flatMap(\.lessons).first {
+            progressService.correctCount(lesson: $0, progress: progressByLessonID[$0.id]) < $0.exercises.count
+        }
+    }
+
+    public func vocabularySuggestions(language: Language, level: CEFRLevel) -> [CoreWord] {
+        vocabularyService.suggestedWords(language: language, level: level, catalog: vocabularyCatalog,
+            lesson: nextVocabularyLesson(language: language), cards: cards, logs: reviewLogs, options: studyOptions)
+    }
+
+    /// Link existing cards without changing their ID, text, due date or review history.
+    public func linkExistingVocabularyCards() {
+        var updated = cards
+        for i in updated.indices {
+            guard let word = vocabularyService.legacyRecognition(updated[i], entries: vocabularyCatalog.entries) else { continue }
+            // Ambiguous duplicate personal cards are kept independent.
+            let candidates = updated.filter {
+                vocabularyService.legacyRecognition($0, entries: vocabularyCatalog.entries)?.id == word.id
+            }
+            guard candidates.count == 1, !updated.contains(where: {
+                $0.tags.contains(vocabularyService.tag(word)) && vocabularyService.mode(of: $0) == .recognition
+            }) else { continue }
+            updated[i].tags = Array(Set(updated[i].tags + [vocabularyService.tag(word), "vocab-mode:recognition", "vocabulary", word.level.rawValue])).sorted()
+            updated[i].updatedAt = Date()
+        }
+        if updated != cards { cards = updated }
+    }
+
+    @discardableResult
+    public func enrollVocabulary(_ words: [CoreWord], mode: VocabularyMode = .recognition) -> Int {
+        var added = 0
+        var updated = cards
+        for word in words {
+            if mode == .recognition {
+                if updated.contains(where: { $0.tags.contains(vocabularyService.tag(word)) && vocabularyService.mode(of: $0) == .recognition }) { continue }
+                let candidates = word.origin == "lesson" ? vocabularyCatalog.entries + [word] : vocabularyCatalog.entries
+                let existing = updated.indices.filter { index in
+                    vocabularyService.legacyRecognition(updated[index], entries: candidates)?.id == word.id
+                }
+                if existing.count == 1 {
+                    let index = existing[0]
+                    updated[index].tags = Array(Set(updated[index].tags + [vocabularyService.tag(word), "vocab-mode:recognition", "vocabulary", word.level.rawValue])).sorted()
+                    updated[index].updatedAt = Date()
+                    continue
+                }
+            }
+            for candidate in vocabularyService.makeCards(word, mode: mode, deckID: defaultDeckID) {
+                // Different retrieval directions deliberately coexist; same deterministic ID never duplicates.
+                guard !updated.contains(where: { $0.id == candidate.id || ($0.tags.contains(vocabularyService.tag(word)) && vocabularyService.mode(of: $0) == mode && $0.front == candidate.front) }) else { continue }
+                updated.append(candidate)
+                added += 1
+            }
+        }
+        if updated != cards { cards = updated }
+        return added
     }
 
     public var dueCards: [Card] {
@@ -194,6 +257,16 @@ public final class AppStore: ObservableObject {
             userDataStore: userDataStore
         )
         store.contentLoadError = loadError
+        let sourceRoot = URL(fileURLWithPath: #filePath)
+            .deletingLastPathComponent().deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent()
+            .appendingPathComponent("content")
+        do {
+            store.vocabularyCatalog = try VocabularyCatalog.load(root: bundle.url(forResource: "content", withExtension: nil) ?? sourceRoot)
+            store.linkExistingVocabularyCards()
+        } catch {
+            store.vocabularyLoadError = String(describing: error)
+        }
         return store
     }
 
@@ -375,8 +448,25 @@ public final class AppStore: ObservableObject {
 
     @discardableResult
     public func appendUniqueCards(_ newCards: [Card]) -> [Card] {
-        let unique = newCards.filter { cardFactory.duplicateCards(for: $0, in: cards).isEmpty }
-        cards.append(contentsOf: unique)
+        var updated = cards
+        var unique: [Card] = []
+        for var candidate in newCards {
+            // Chat/manual cards retain their original contents; attach the standard ID only
+            // on an unambiguous lemma and meaning match.
+            if let word = vocabularyService.legacyRecognition(candidate, entries: vocabularyCatalog.entries) {
+                let linked = vocabularyService.cards(for: word, in: updated)
+                if !linked.isEmpty { continue }
+                candidate.tags = Array(Set(candidate.tags + [vocabularyService.tag(word), "vocab-mode:recognition", "vocabulary", word.level.rawValue])).sorted()
+                if let canonical = vocabularyService.makeCards(word, mode: .recognition, deckID: candidate.deckID).first {
+                    candidate.id = canonical.id
+                }
+            }
+            guard !updated.contains(where: { $0.id == candidate.id }),
+                  cardFactory.duplicateCards(for: candidate, in: updated).isEmpty else { continue }
+            updated.append(candidate)
+            unique.append(candidate)
+        }
+        if updated != cards { cards = updated }
         return unique
     }
 
@@ -535,6 +625,7 @@ public final class AppStore: ObservableObject {
         attempts = data.attempts
         progressByLessonID = progressService.rebuild(courses: courses, attempts: data.attempts, existing: data.progressByLessonID)
         wordKnowledge = WordKnowledgeService.merge(wordKnowledge, data.wordKnowledge)
+        linkExistingVocabularyCards()
         studyOptions = data.studyOptions
         syncMetadata = data.syncMetadata
         isInitializing = false

@@ -37,6 +37,8 @@
 		10000000000000000000001B /* OCRGradingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000000000000000011C /* OCRGradingService.swift */; };
 		10000000000000000000001C /* CardLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000000000000000011D /* CardLibraryService.swift */; };
 		10000000000000000000001D /* RemoteSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000000000000000011E /* RemoteSyncService.swift */; };
+		10000000000000000000001F /* VocabularyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000121; };
+		100000000000000000000020 /* VocabularyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100000000000000000000122; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,6 +85,8 @@
 		10000000000000000000011D /* CardLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardLibraryService.swift; sourceTree = "<group>"; };
 		10000000000000000000011E /* RemoteSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteSyncService.swift; sourceTree = "<group>"; };
 		100000000000000000000120 /* RemoteSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteSyncTests.swift; sourceTree = "<group>"; };
+		100000000000000000000121 /* VocabularyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyService.swift; sourceTree = "<group>"; };
+		100000000000000000000122 /* VocabularyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -180,6 +184,7 @@
 				100000000000000000000107 /* AIService.swift */,
 				100000000000000000000118 /* APIKeyStore.swift */,
 				100000000000000000000108 /* CardFactory.swift */,
+				100000000000000000000121 /* VocabularyService.swift */,
 				10000000000000000000011D /* CardLibraryService.swift */,
 				10000000000000000000011B /* CantoneseReadingSupport.swift */,
 				10000000000000000000011E /* RemoteSyncService.swift */,
@@ -199,6 +204,7 @@
 				10000000000000000000010D /* ExerciseView.swift */,
 				10000000000000000000010E /* HandwritingAnswerView.swift */,
 				10000000000000000000010F /* LessonsView.swift */,
+				100000000000000000000122 /* VocabularyView.swift */,
 				100000000000000000000110 /* ReviewView.swift */,
 				10000000000000000000011A /* SettingsView.swift */,
 				100000000000000000000111 /* TodayView.swift */,
@@ -313,6 +319,8 @@
 				100000000000000000000006 /* AIModels.swift in Sources */,
 				100000000000000000000007 /* AIService.swift in Sources */,
 				100000000000000000000008 /* CardFactory.swift in Sources */,
+				10000000000000000000001F /* VocabularyService.swift in Sources */,
+				100000000000000000000020 /* VocabularyView.swift in Sources */,
 				10000000000000000000001C /* CardLibraryService.swift in Sources */,
 				100000000000000000000009 /* ContentLoader.swift in Sources */,
 				10000000000000000000001A /* CantoneseReadingSupport.swift in Sources */,
