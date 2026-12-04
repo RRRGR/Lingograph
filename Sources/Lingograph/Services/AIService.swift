@@ -156,7 +156,7 @@ public struct GeminiAIClient: AIGradingClient, ChatLookupClient {
         If the target translation language is cantonese, use Traditional Chinese and include accurate Jyutping with tone numbers for every Cantonese expression in translation, example, meaning, nuance, and every card candidate back. Format card backs as the Cantonese expression followed by its Jyutping on a new line. Do not put the Cantonese answer on the card front unless the original input itself is Cantonese. Use Jyutping, never Mandarin Pinyin.
         Keep detected_language as the actual input language, not the target translation language.
         If the input language is japanese, treat the input as "I want to say this in another language".
-        For Japanese input with an automatic target, set detected_language to "japanese", explain natural ways to say it in the learner target languages (cantonese, german, korean, swedish), and create card_candidates for the useful target-language expressions rather than Japanese cards.
+        For Japanese input with an automatic target, set detected_language to "japanese", explain natural ways to say it in the learner target languages (cantonese, german, korean, swedish, finnish), and create card_candidates for the useful target-language expressions rather than Japanese cards.
         For non-Japanese input with an automatic target, explain the input itself and create card_candidates in the detected input language.
         Input: \(text)
         """

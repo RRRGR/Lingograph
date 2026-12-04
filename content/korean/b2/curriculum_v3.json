@@ -1,0 +1,2874 @@
+{
+  "language": "korean",
+  "level": "b2",
+  "units": [
+    {
+      "id": "korean-b2-v3-unit-01",
+      "language": "korean",
+      "level": "b2",
+      "title_ja": "情報・議論・書面（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "korean-b2-v3-lesson-01",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "01 論拠と譲歩",
+          "goal_ja": "根拠に基づいて意見を述べ、反対意見を認められる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "보고서에 따르면 비용이 늘었어요.",
+                  "translation_ja": "報告書によると費用が増えました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "어렵더라도 계속할 거예요.",
+                  "translation_ja": "たとえ難しくても続けます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "편리한 반면에 비용이 많이 들어요.",
+                  "translation_ja": "便利な一方で費用がかかります。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "에 따르면 は情報源。더라도 は仮定的譲歩。반면에 は二つの側面を対比する。意見と根拠を分けて述べる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "더라도 は単なる事実の逆接より仮定性が強い。情報源がないのに調査結果と称さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "에 따르면",
+            "더라도",
+            "반면에"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v3-lesson-01-vocab-01",
+              "language": "korean",
+              "term": "에 따르면",
+              "reading": null,
+              "meaning_ja": "～によると",
+              "example": "보고서에 따르면 비용이 늘었어요.",
+              "example_translation_ja": "報告書によると費用が増えました。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-vocab-02",
+              "language": "korean",
+              "term": "더라도",
+              "reading": null,
+              "meaning_ja": "たとえ～でも",
+              "example": "어렵더라도 계속할 거예요.",
+              "example_translation_ja": "たとえ難しくても続けます。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-vocab-03",
+              "language": "korean",
+              "term": "반면에",
+              "reading": null,
+              "meaning_ja": "一方で",
+              "example": "편리한 반면에 비용이 많이 들어요.",
+              "example_translation_ja": "便利な一方で費用がかかります。",
+              "level": "b2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "調査によると利用者が増えました。조사, 이용자",
+              "expected_answers": [
+                "조사에 따르면 이용자가 늘었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "에 따르면"
+              ],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "忙しくても練習するつもりです。더라도",
+              "expected_answers": [
+                "바쁘더라도 연습할 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "더라도"
+              ],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "安い一方で、時間がたくさんかかります。",
+              "expected_answers": [
+                "싼 반면에 시간이 많이 걸려요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "반면에"
+              ],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「報告書によると費用が増えました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "보고서에 따르면 비용이 늘었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「たとえ難しくても続けます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "어렵더라도 계속할 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「便利な一方で費用がかかります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "편리한 반면에 비용이 많이 들어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 06 友人との学習計画（総合読解）】第1の文で友人が韓国へ行く目的を答える。",
+              "expected_answers": [
+                "한국어를 배우려고"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때",
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다",
+                "다고/라고 하다",
+                "냐고 하다",
+                "는데/은데",
+                "지만",
+                "는 동안",
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 04 対比と背景説明】電車を待つ間、本を読みました。기차",
+              "expected_answers": [
+                "기차를 기다리는 동안 책을 읽었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "동안"
+              ],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 06 週末の予定変更（総合読解）】「忙しいので今日は行けません。明日は行く予定です。」",
+              "expected_answers": [
+                "바빠서 오늘은 갈 수 없어요. 내일은 갈 거예요."
+              ],
+              "acceptable_answers": [
+                "오늘은 바빠서 갈 수 없어요. 내일은 갈 거예요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요",
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다",
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다",
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요",
+                "보다",
+                "더",
+                "제일",
+                "-(으)ㄴ名詞修飾"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-01-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A1 05 時間と約束】3時に会います。",
+              "expected_answers": [
+                "세 시에 만나요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "시/분",
+                "에",
+                "부터/까지"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-01",
+            "prerequisite_lesson_ids": [
+              "korean-b1-v3-lesson-02",
+              "korean-b1-v3-lesson-03",
+              "korean-b1-v3-lesson-04"
+            ],
+            "introduced_forms": [
+              {
+                "key": "더라도",
+                "display": "더라도",
+                "meaning_ja": "たとえ～でも",
+                "reading": null
+              },
+              {
+                "key": "반면에",
+                "display": "반면에",
+                "meaning_ja": "一方で",
+                "reading": null
+              },
+              {
+                "key": "보고서에",
+                "display": "보고서에",
+                "meaning_ja": "報告書に",
+                "reading": null
+              },
+              {
+                "key": "따르면",
+                "display": "따르면",
+                "meaning_ja": "よると",
+                "reading": null
+              },
+              {
+                "key": "늘었어요",
+                "display": "늘었어요",
+                "meaning_ja": "増えました",
+                "reading": null
+              },
+              {
+                "key": "편리한",
+                "display": "편리한",
+                "meaning_ja": "便利な",
+                "reading": null
+              },
+              {
+                "key": "많이",
+                "display": "많이",
+                "meaning_ja": "多く",
+                "reading": null
+              },
+              {
+                "key": "어렵더라도",
+                "display": "어렵더라도",
+                "meaning_ja": "難しくても",
+                "reading": null
+              },
+              {
+                "key": "계속할",
+                "display": "계속할",
+                "meaning_ja": "続ける",
+                "reading": null
+              },
+              {
+                "key": "참석이",
+                "display": "참석이",
+                "meaning_ja": "出席が",
+                "reading": null
+              },
+              {
+                "key": "변경",
+                "display": "변경",
+                "meaning_ja": "変更",
+                "reading": null
+              },
+              {
+                "key": "알려",
+                "display": "알려",
+                "meaning_ja": "知らせて",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b2-v3-lesson-02",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "02 原因と責任を精密に表す",
+          "goal_ja": "意図しない結果と原因を説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "버스를 놓치는 바람에 늦었어요.",
+                  "translation_ja": "バスに乗り遅れて遅刻しました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "친구 덕분에 해결했어요.",
+                  "translation_ja": "友人のおかげで解決しました。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "비 탓에 일정이 바뀌었어요.",
+                  "translation_ja": "雨のせいで予定が変わりました。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "는 바람에 は意図しない原因と多くの場合不都合な結果。덕분에 は好ましい恩恵、탓에 は責任や悪い原因。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "同じ因果でも感情評価が違う。相手の責任と断定する 탓 は慎重に。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "는 바람에",
+            "덕분에",
+            "탓에"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v3-lesson-02-vocab-01",
+              "language": "korean",
+              "term": "는 바람에",
+              "reading": null,
+              "meaning_ja": "～してしまったため",
+              "example": "버스를 놓치는 바람에 늦었어요.",
+              "example_translation_ja": "バスに乗り遅れて遅刻しました。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-vocab-02",
+              "language": "korean",
+              "term": "덕분에",
+              "reading": null,
+              "meaning_ja": "～のおかげで",
+              "example": "친구 덕분에 해결했어요.",
+              "example_translation_ja": "友人のおかげで解決しました。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-vocab-03",
+              "language": "korean",
+              "term": "탓에",
+              "reading": null,
+              "meaning_ja": "～のせいで",
+              "example": "비 탓에 일정이 바뀌었어요.",
+              "example_translation_ja": "雨のせいで予定が変わりました。",
+              "level": "b2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "電車に乗り遅れたため遅刻しました。기차",
+              "expected_answers": [
+                "기차를 놓치는 바람에 늦었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "는 바람에"
+              ],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "先生のおかげで理解できました。",
+              "expected_answers": [
+                "선생님 덕분에 이해할 수 있었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "덕분에"
+              ],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "雨のせいで試合が中止されました。경기, 취소되다",
+              "expected_answers": [
+                "비 탓에 경기가 취소됐어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "탓에"
+              ],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「バスに乗り遅れて遅刻しました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "버스를 놓치는 바람에 늦었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「友人のおかげで解決しました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "친구 덕분에 해결했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「雨のせいで予定が変わりました。」を学習言語で書いてください。",
+              "expected_answers": [
+                "비 탓에 일정이 바뀌었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 01 論拠と譲歩】調査によると利用者が増えました。조사, 이용자",
+              "expected_answers": [
+                "조사에 따르면 이용자가 늘었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "에 따르면"
+              ],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 05 目的と決意】明日会うことにしました。",
+              "expected_answers": [
+                "내일 만나기로 했어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 01 出来事の順序と背景】図書館へ行くとき本を持っていきます。가져가다",
+              "expected_answers": [
+                "도서관에 갈 때 책을 가져가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "때"
+              ],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-02-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A1 06 一日の約束（総合読解）】第1の文の待ち合わせ時刻は。",
+              "expected_answers": [
+                "두 시 반"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아요/어요",
+                "해요",
+                "을/를",
+                "에",
+                "에서",
+                "가다",
+                "있다/없다",
+                "았/었어요",
+                "했어요",
+                "안",
+                "이/가",
+                "(으)시",
+                "께서",
+                "시/분",
+                "부터/까지"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-02",
+            "prerequisite_lesson_ids": [
+              "korean-a2-v2-lesson-02",
+              "korean-b1-v3-lesson-04",
+              "korean-b2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "덕분에",
+                "display": "덕분에",
+                "meaning_ja": "～のおかげで",
+                "reading": null
+              },
+              {
+                "key": "탓에",
+                "display": "탓에",
+                "meaning_ja": "～のせいで",
+                "reading": null
+              },
+              {
+                "key": "친구",
+                "display": "친구",
+                "meaning_ja": "友人",
+                "reading": null
+              },
+              {
+                "key": "이해할",
+                "display": "이해할",
+                "meaning_ja": "理解する",
+                "reading": null
+              },
+              {
+                "key": "일정을",
+                "display": "일정을",
+                "meaning_ja": "日程を",
+                "reading": null
+              },
+              {
+                "key": "기차를",
+                "display": "기차를",
+                "meaning_ja": "電車を",
+                "reading": null
+              },
+              {
+                "key": "놓치는",
+                "display": "놓치는",
+                "meaning_ja": "乗り遅れる",
+                "reading": null
+              },
+              {
+                "key": "바람에",
+                "display": "바람에",
+                "meaning_ja": "せいで",
+                "reading": null
+              },
+              {
+                "key": "늦었어요",
+                "display": "늦었어요",
+                "meaning_ja": "遅刻しました",
+                "reading": null
+              },
+              {
+                "key": "어려울",
+                "display": "어려울",
+                "meaning_ja": "難しい（推測）",
+                "reading": null
+              },
+              {
+                "key": "가능한",
+                "display": "가능한",
+                "meaning_ja": "可能な",
+                "reading": null
+              },
+              {
+                "key": "부탁드립니다",
+                "display": "부탁드립니다",
+                "meaning_ja": "お願いいたします",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b2-v3-lesson-03",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "03 推測と確実性",
+          "goal_ja": "判断の確実さを調整して報告できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "비가 올 것 같아요.",
+                  "translation_ja": "雨が降りそうです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "지금 자나 봐요.",
+                  "translation_ja": "今寝ているらしいです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "그럴 리가 없어요.",
+                  "translation_ja": "そんなはずがありません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "것 같다 は幅広い推測、나 보다 は観察に基づく推量、리 없다 は強い不可能判断。現在動作は 하는 것 같다、形容詞は 좋은 것 같다。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "推測を事実として断定しない。리 없다 は根拠が強い場合に限る。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "는 것 같다",
+            "나 보다",
+            "-(으)ㄹ 리가 없다"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v3-lesson-03-vocab-01",
+              "language": "korean",
+              "term": "것 같다",
+              "reading": null,
+              "meaning_ja": "～のようだ",
+              "example": "비가 올 것 같아요.",
+              "example_translation_ja": "雨が降りそうです。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-vocab-02",
+              "language": "korean",
+              "term": "나 보다",
+              "reading": null,
+              "meaning_ja": "～らしい",
+              "example": "지금 자나 봐요.",
+              "example_translation_ja": "今寝ているらしいです。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-vocab-03",
+              "language": "korean",
+              "term": "리가 없다",
+              "reading": null,
+              "meaning_ja": "～はずがない",
+              "example": "그럴 리가 없어요.",
+              "example_translation_ja": "そんなはずがありません。",
+              "level": "b2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "明日は忙しそうです。",
+              "expected_answers": [
+                "내일은 바쁠 것 같아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "友人はまだ働いているらしいです。나 보다",
+              "expected_answers": [
+                "친구가 아직 일하나 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "彼が知らないはずがありません。모르다",
+              "expected_answers": [
+                "그가 모를 리가 없어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「雨が降りそうです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "비가 올 것 같아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「今寝ているらしいです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "지금 자나 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「そんなはずがありません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "그럴 리가 없어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 02 原因と責任を精密に表す】電車に乗り遅れたため遅刻しました。기차",
+              "expected_answers": [
+                "기차를 놓치는 바람에 늦었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "는 바람에"
+              ],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 06 友人との学習計画（総合読解）】第2の文で待つ間に何をしましたか。",
+              "expected_answers": [
+                "책을 읽었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "고 나서",
+                "기 전에",
+                "-(으)ㄹ 때",
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다",
+                "다고/라고 하다",
+                "냐고 하다",
+                "는데/은데",
+                "지만",
+                "는 동안",
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 02 条件と提案】時間があれば一緒に映画を見ましょう。",
+              "expected_answers": [
+                "시간이 있으면 같이 영화를 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "시간이 있으면"
+              ],
+              "target_grammar": [
+                "(으)면",
+                "는 게 어때요",
+                "-(으)ㅂ시다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-03-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 01 希望と予定を話す】「本を読みたいです。明日図書館に行くつもりです。」2文で書く。",
+              "expected_answers": [
+                "책을 읽고 싶어요. 내일 도서관에 갈 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "내일"
+              ],
+              "target_grammar": [
+                "고 싶어요",
+                "(으)ㄹ 거예요"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-03",
+            "prerequisite_lesson_ids": [
+              "korean-b1-v3-lesson-03",
+              "korean-b1-v3-lesson-04",
+              "korean-b2-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "이용자가",
+                "display": "이용자가",
+                "meaning_ja": "利用者が",
+                "reading": null
+              },
+              {
+                "key": "걸리는",
+                "display": "걸리는",
+                "meaning_ja": "かかる",
+                "reading": null
+              },
+              {
+                "key": "것",
+                "display": "것",
+                "meaning_ja": "こと",
+                "reading": null
+              },
+              {
+                "key": "같아요",
+                "display": "같아요",
+                "meaning_ja": "ようです",
+                "reading": null
+              },
+              {
+                "key": "바쁠",
+                "display": "바쁠",
+                "meaning_ja": "忙しい",
+                "reading": null
+              },
+              {
+                "key": "경우도",
+                "display": "경우도",
+                "meaning_ja": "場合も",
+                "reading": null
+              },
+              {
+                "key": "있는",
+                "display": "있는",
+                "meaning_ja": "ある",
+                "reading": null
+              },
+              {
+                "key": "늦었습니다",
+                "display": "늦었습니다",
+                "meaning_ja": "遅刻しました（正式）",
+                "reading": null
+              },
+              {
+                "key": "같아",
+                "display": "같아",
+                "meaning_ja": "～のようなので",
+                "reading": null
+              },
+              {
+                "key": "있습니다",
+                "display": "있습니다",
+                "meaning_ja": "あります（正式）",
+                "reading": null
+              },
+              {
+                "key": "시간도",
+                "display": "시간도",
+                "meaning_ja": "時間も",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b2-v3-lesson-04",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "04 正式な連絡と要望",
+          "goal_ja": "事情と希望する対応を丁寧な書面で述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "일정에 대해 문의드립니다.",
+                  "translation_ja": "日程について問い合わせます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "내용을 확인해 주시기 바랍니다.",
+                  "translation_ja": "内容をご確認ください。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "금요일까지 답변해 주시면 감사하겠습니다.",
+                  "translation_ja": "金曜までにご回答いただければ幸いです。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "正式なメールでは 합니다体を統一。문의드립니다 は問い合わせ、기 바랍니다 は要望、주시면 감사하겠습니다 は控えめな依頼。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "하겠습니다 は自分の意志・丁寧な定型、相手への命令ではない。依頼は期限と対象を明確にする。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "습니다体",
+            "기 바랍니다",
+            "주시면 감사하겠습니다"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v3-lesson-04-vocab-01",
+              "language": "korean",
+              "term": "문의하다",
+              "reading": null,
+              "meaning_ja": "問い合わせる",
+              "example": "일정에 대해 문의드립니다.",
+              "example_translation_ja": "日程について問い合わせます。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-vocab-02",
+              "language": "korean",
+              "term": "확인",
+              "reading": null,
+              "meaning_ja": "確認",
+              "example": "내용을 확인해 주시기 바랍니다.",
+              "example_translation_ja": "内容をご確認ください。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-vocab-03",
+              "language": "korean",
+              "term": "답변",
+              "reading": null,
+              "meaning_ja": "回答",
+              "example": "금요일까지 답변해 주시면 감사하겠습니다.",
+              "example_translation_ja": "金曜までにご回答いただければ幸いです。",
+              "level": "b2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "注文について問い合わせます。주문",
+              "expected_answers": [
+                "주문에 대해 문의드립니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "日程をご確認ください。",
+              "expected_answers": [
+                "일정을 확인해 주시기 바랍니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "확인"
+              ],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "明日までに返信いただければ幸いです。회신",
+              "expected_answers": [
+                "내일까지 회신해 주시면 감사하겠습니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「日程について問い合わせます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "일정에 대해 문의드립니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「内容をご確認ください。」を学習言語で書いてください。",
+              "expected_answers": [
+                "내용을 확인해 주시기 바랍니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「金曜までにご回答いただければ幸いです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "금요일까지 답변해 주시면 감사하겠습니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 03 推測と確実性】明日は忙しそうです。",
+              "expected_answers": [
+                "내일은 바쁠 것 같아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 01 論拠と譲歩】忙しくても練習するつもりです。더라도",
+              "expected_answers": [
+                "바쁘더라도 연습할 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "더라도"
+              ],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 03 伝聞を伝える】先生は何をするのかと尋ねました。뭐 하다",
+              "expected_answers": [
+                "선생님께서 뭐 하냐고 물으셨어요."
+              ],
+              "acceptable_answers": [
+                "선생님이 뭐 하냐고 물어보셨어요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "냐고"
+              ],
+              "target_grammar": [
+                "다고/라고 하다",
+                "냐고 하다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-04-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 02 理由と対比を説明する】「疲れているので家に帰るつもりです。でも明日は勉強するつもりです。」",
+              "expected_answers": [
+                "피곤해서 집에 갈 거예요. 하지만 내일은 공부할 거예요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "하지만"
+              ],
+              "target_grammar": [
+                "아서/어서",
+                "하지만",
+                "(으)ㄹ 수 있다/없다"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-04",
+            "prerequisite_lesson_ids": [
+              "korean-a1-v3-lesson-04",
+              "korean-b1-v3-lesson-02",
+              "korean-b1-v3-lesson-05"
+            ],
+            "introduced_forms": [
+              {
+                "key": "문의하다",
+                "display": "문의하다",
+                "meaning_ja": "問い合わせる",
+                "reading": null
+              },
+              {
+                "key": "확인",
+                "display": "확인",
+                "meaning_ja": "確認",
+                "reading": null
+              },
+              {
+                "key": "답변",
+                "display": "답변",
+                "meaning_ja": "回答",
+                "reading": null
+              },
+              {
+                "key": "있었어요",
+                "display": "있었어요",
+                "meaning_ja": "できました",
+                "reading": null
+              },
+              {
+                "key": "일정에",
+                "display": "일정에",
+                "meaning_ja": "日程に",
+                "reading": null
+              },
+              {
+                "key": "대해",
+                "display": "대해",
+                "meaning_ja": "ついて",
+                "reading": null
+              },
+              {
+                "key": "문의드립니다",
+                "display": "문의드립니다",
+                "meaning_ja": "問い合わせます",
+                "reading": null
+              },
+              {
+                "key": "확인해",
+                "display": "확인해",
+                "meaning_ja": "確認して",
+                "reading": null
+              },
+              {
+                "key": "주시기",
+                "display": "주시기",
+                "meaning_ja": "くださることを",
+                "reading": null
+              },
+              {
+                "key": "바랍니다",
+                "display": "바랍니다",
+                "meaning_ja": "願います",
+                "reading": null
+              },
+              {
+                "key": "금요일까지",
+                "display": "금요일까지",
+                "meaning_ja": "金曜まで",
+                "reading": null
+              },
+              {
+                "key": "답변해",
+                "display": "답변해",
+                "meaning_ja": "回答して",
+                "reading": null
+              },
+              {
+                "key": "주시면",
+                "display": "주시면",
+                "meaning_ja": "くだされば",
+                "reading": null
+              },
+              {
+                "key": "감사하겠습니다",
+                "display": "감사하겠습니다",
+                "meaning_ja": "幸いです",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b2-v3-lesson-05",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "05 主張を構成し結論を出す",
+          "goal_ja": "長所と短所、条件付きの結論を組み立てられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "시간을 절약할 뿐만 아니라 비용도 줄여요.",
+                  "translation_ja": "時間を節約するだけでなく費用も減らします。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "쉽게 쓸 수 있다는 점에서 유용해요.",
+                  "translation_ja": "簡単に使える点で有用です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "결국 선택은 상황에 달려 있어요.",
+                  "translation_ja": "結局選択は状況次第です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "뿐만 아니라 は追加、다는 점에서 は評価の観点、결국 は結果や結論。まず主張、次に理由と例、最後に条件付き結論を置く。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "뿐만 아니라 の前後の文法構造を平行にする。結論で新しい根拠を突然出さない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "뿐만 아니라",
+            "다는 점에서",
+            "결국"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-b2-v3-lesson-05-vocab-01",
+              "language": "korean",
+              "term": "뿐만 아니라",
+              "reading": null,
+              "meaning_ja": "～だけでなく",
+              "example": "시간을 절약할 뿐만 아니라 비용도 줄여요.",
+              "example_translation_ja": "時間を節約するだけでなく費用も減らします。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-vocab-02",
+              "language": "korean",
+              "term": "다는 점에서",
+              "reading": null,
+              "meaning_ja": "～という点で",
+              "example": "쉽게 쓸 수 있다는 점에서 유용해요.",
+              "example_translation_ja": "簡単に使える点で有用です。",
+              "level": "b2",
+              "example_reading": null
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-vocab-03",
+              "language": "korean",
+              "term": "결국",
+              "reading": null,
+              "meaning_ja": "結局",
+              "example": "결국 선택은 상황에 달려 있어요.",
+              "example_translation_ja": "結局選択は状況次第です。",
+              "level": "b2",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "安いだけでなく便利です。",
+              "expected_answers": [
+                "쌀 뿐만 아니라 편리해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "뿐만 아니라"
+              ],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "時間を節約できる点で有用です。",
+              "expected_answers": [
+                "시간을 절약할 수 있다는 점에서 유용해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "다는 점에서"
+              ],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "結局、決定は費用にかかっています。결정, 비용",
+              "expected_answers": [
+                "결국 결정은 비용에 달려 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "결국"
+              ],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「時間を節約するだけでなく費用も減らします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "시간을 절약할 뿐만 아니라 비용도 줄여요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「簡単に使える点で有用です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "쉽게 쓸 수 있다는 점에서 유용해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【再想起】例文を見ずに「結局選択は状況次第です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "결국 선택은 상황에 달려 있어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 04 正式な連絡と要望】注文について問い合わせます。주문",
+              "expected_answers": [
+                "주문에 대해 문의드립니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 02 原因と責任を精密に表す】先生のおかげで理解できました。",
+              "expected_answers": [
+                "선생님 덕분에 이해할 수 있었어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "덕분에"
+              ],
+              "target_grammar": [
+                "는 바람에",
+                "덕분에",
+                "탓에"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 04 対比と背景説明】今忙しいのですが、明日は大丈夫です。는데",
+              "expected_answers": [
+                "지금 바쁜데 내일은 괜찮아요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는데/은데",
+                "지만",
+                "는 동안"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-05-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 03 丁寧に頼む・経験を尋ねる】「この本を見せてください。読んでみたいです。」2文で。",
+              "expected_answers": [
+                "이 책을 보여 주세요. 읽어 보고 싶어요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "아/어 주세요",
+                "아/어 보다",
+                "(으)ㄴ 적이 있다"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-05",
+            "prerequisite_lesson_ids": [
+              "korean-b1-v3-lesson-03",
+              "korean-b2-v3-lesson-01",
+              "korean-b2-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "결국",
+                "display": "결국",
+                "meaning_ja": "結局",
+                "reading": null
+              },
+              {
+                "key": "시간을",
+                "display": "시간을",
+                "meaning_ja": "時間を",
+                "reading": null
+              },
+              {
+                "key": "절약할",
+                "display": "절약할",
+                "meaning_ja": "節約する",
+                "reading": null
+              },
+              {
+                "key": "뿐만",
+                "display": "뿐만",
+                "meaning_ja": "だけで",
+                "reading": null
+              },
+              {
+                "key": "아니라",
+                "display": "아니라",
+                "meaning_ja": "なく",
+                "reading": null
+              },
+              {
+                "key": "비용도",
+                "display": "비용도",
+                "meaning_ja": "費用も",
+                "reading": null
+              },
+              {
+                "key": "줄여요",
+                "display": "줄여요",
+                "meaning_ja": "減らします",
+                "reading": null
+              },
+              {
+                "key": "선택은",
+                "display": "선택은",
+                "meaning_ja": "選択は",
+                "reading": null
+              },
+              {
+                "key": "상황에",
+                "display": "상황에",
+                "meaning_ja": "状況に",
+                "reading": null
+              },
+              {
+                "key": "달려",
+                "display": "달려",
+                "meaning_ja": "かかって",
+                "reading": null
+              },
+              {
+                "key": "있어요",
+                "display": "있어요",
+                "meaning_ja": "います",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "korean-b2-v3-lesson-06",
+          "language": "korean",
+          "level": "b2",
+          "unit_id": "korean-b2-v3-unit-01",
+          "title_ja": "06 講座の評価と問い合わせ（総合読解）",
+          "goal_ja": "論拠・推測・条件付き評価を理解できる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "korean-b2-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "第1の文で報告書によると何が増えましたか。",
+              "expected_answers": [
+                "이용자가 늘었어요."
+              ],
+              "acceptable_answers": [
+                "이용자"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에",
+                "는 바람에",
+                "덕분에",
+                "탓에",
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다",
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다",
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "第2の文で遅れた原因を答える。",
+              "expected_answers": [
+                "기차를 놓치는 바람에 늦었습니다."
+              ],
+              "acceptable_answers": [
+                "기차를 놓쳤어요.",
+                "기차를 놓치는 바람에 늦었어요."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에",
+                "는 바람에",
+                "덕분에",
+                "탓에",
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다",
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다",
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "「日程について問い合わせます。明日までに回答いただければ幸いです。」正式な文面で。",
+              "expected_answers": [
+                "일정에 대해 문의드립니다. 내일까지 답변해 주시면 감사하겠습니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "에 따르면",
+                "더라도",
+                "반면에",
+                "는 바람에",
+                "덕분에",
+                "탓에",
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다",
+                "습니다体",
+                "기 바랍니다",
+                "주시면 감사하겠습니다",
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 05 主張を構成し結論を出す】安いだけでなく便利です。",
+              "expected_answers": [
+                "쌀 뿐만 아니라 편리해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "뿐만 아니라"
+              ],
+              "target_grammar": [
+                "뿐만 아니라",
+                "다는 점에서",
+                "결국"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B2 03 推測と確実性】友人はまだ働いているらしいです。나 보다",
+              "expected_answers": [
+                "친구가 아직 일하나 봐요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "는 것 같다",
+                "나 보다",
+                "-(으)ㄹ 리가 없다"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：B1 05 目的と決意】忘れないようメモします。메모하다",
+              "expected_answers": [
+                "잊지 않도록 메모해요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "잊지 않도록"
+              ],
+              "target_grammar": [
+                "(으)려고",
+                "기로 하다",
+                "도록"
+              ]
+            },
+            {
+              "id": "korean-b2-v3-lesson-06-v3-review-14",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "b2",
+              "prompt_ja": "【累積復習：A2 04 道案内と移動】地下鉄で行きます。지하철",
+              "expected_answers": [
+                "지하철로 가요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "(으)로",
+                "에서 ... 까지",
+                "-(으)세요"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "b2-06",
+            "prerequisite_lesson_ids": [
+              "korean-b2-v3-lesson-01",
+              "korean-b2-v3-lesson-02",
+              "korean-b2-v3-lesson-03",
+              "korean-b2-v3-lesson-04",
+              "korean-b2-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "보고서에 따르면 이용자가 늘었어요. 시간을 절약할 뿐만 아니라 비용도 줄여요. 편리한 반면에 시간이 많이 걸리는 경우도 있는 것 같아요. 어렵더라도 계속할 거예요. 결국 선택은 상황에 달려 있어요.",
+                "translation_ja": "報告書によると利用者が増えました。時間を節約するだけでなく費用も減らします。便利な一方、時間がかかる場合もあるようです。難しくても続けるつもりです。結局選択は状況次第です。",
+                "reading": null,
+                "tokens": [
+                  "보고서에",
+                  "따르면",
+                  "이용자가",
+                  "늘었어요",
+                  "시간을",
+                  "절약할",
+                  "뿐만",
+                  "아니라",
+                  "비용도",
+                  "줄여요",
+                  "편리한",
+                  "반면에",
+                  "시간이",
+                  "많이",
+                  "걸리는",
+                  "경우도",
+                  "있는",
+                  "것",
+                  "같아요",
+                  "어렵더라도",
+                  "계속할",
+                  "거예요",
+                  "결국",
+                  "선택은",
+                  "상황에",
+                  "달려",
+                  "있어요"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "보고서에",
+                    "display": "보고서에",
+                    "meaning_ja": "報告書に",
+                    "reading": null
+                  },
+                  {
+                    "key": "따르면",
+                    "display": "따르면",
+                    "meaning_ja": "よると",
+                    "reading": null
+                  },
+                  {
+                    "key": "이용자가",
+                    "display": "이용자가",
+                    "meaning_ja": "利用者が",
+                    "reading": null
+                  },
+                  {
+                    "key": "늘었어요",
+                    "display": "늘었어요",
+                    "meaning_ja": "増えました",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간을",
+                    "display": "시간을",
+                    "meaning_ja": "時間を",
+                    "reading": null
+                  },
+                  {
+                    "key": "절약할",
+                    "display": "절약할",
+                    "meaning_ja": "節約する",
+                    "reading": null
+                  },
+                  {
+                    "key": "뿐만",
+                    "display": "뿐만",
+                    "meaning_ja": "だけで",
+                    "reading": null
+                  },
+                  {
+                    "key": "아니라",
+                    "display": "아니라",
+                    "meaning_ja": "なく",
+                    "reading": null
+                  },
+                  {
+                    "key": "비용도",
+                    "display": "비용도",
+                    "meaning_ja": "費用も",
+                    "reading": null
+                  },
+                  {
+                    "key": "줄여요",
+                    "display": "줄여요",
+                    "meaning_ja": "減らします",
+                    "reading": null
+                  },
+                  {
+                    "key": "편리한",
+                    "display": "편리한",
+                    "meaning_ja": "便利な",
+                    "reading": null
+                  },
+                  {
+                    "key": "반면에",
+                    "display": "반면에",
+                    "meaning_ja": "一方で",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간이",
+                    "display": "시간이",
+                    "meaning_ja": "時間が",
+                    "reading": null
+                  },
+                  {
+                    "key": "많이",
+                    "display": "많이",
+                    "meaning_ja": "多く",
+                    "reading": null
+                  },
+                  {
+                    "key": "걸리는",
+                    "display": "걸리는",
+                    "meaning_ja": "かかる",
+                    "reading": null
+                  },
+                  {
+                    "key": "경우도",
+                    "display": "경우도",
+                    "meaning_ja": "場合も",
+                    "reading": null
+                  },
+                  {
+                    "key": "있는",
+                    "display": "있는",
+                    "meaning_ja": "ある",
+                    "reading": null
+                  },
+                  {
+                    "key": "것",
+                    "display": "것",
+                    "meaning_ja": "こと",
+                    "reading": null
+                  },
+                  {
+                    "key": "같아요",
+                    "display": "같아요",
+                    "meaning_ja": "ようです",
+                    "reading": null
+                  },
+                  {
+                    "key": "어렵더라도",
+                    "display": "어렵더라도",
+                    "meaning_ja": "難しくても",
+                    "reading": null
+                  },
+                  {
+                    "key": "계속할",
+                    "display": "계속할",
+                    "meaning_ja": "続ける",
+                    "reading": null
+                  },
+                  {
+                    "key": "거예요",
+                    "display": "거예요",
+                    "meaning_ja": "つもりです",
+                    "reading": null
+                  },
+                  {
+                    "key": "결국",
+                    "display": "결국",
+                    "meaning_ja": "結局",
+                    "reading": null
+                  },
+                  {
+                    "key": "선택은",
+                    "display": "선택은",
+                    "meaning_ja": "選択は",
+                    "reading": null
+                  },
+                  {
+                    "key": "상황에",
+                    "display": "상황에",
+                    "meaning_ja": "状況に",
+                    "reading": null
+                  },
+                  {
+                    "key": "달려",
+                    "display": "달려",
+                    "meaning_ja": "かかって",
+                    "reading": null
+                  },
+                  {
+                    "key": "있어요",
+                    "display": "있어요",
+                    "meaning_ja": "います",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 27,
+                "before_prep_known_tokens": 4
+              },
+              {
+                "id": "reading-02",
+                "text": "일정에 대해 문의드립니다. 기차를 놓치는 바람에 늦었습니다. 내일은 바쁠 것 같아 참석이 어려울 수 있습니다. 일정을 확인해 주시기 바랍니다. 변경 가능한 시간도 함께 알려 주시면 감사하겠습니다. 금요일까지 답변 부탁드립니다.",
+                "translation_ja": "日程について問い合わせます。電車に乗り遅れて遅刻しました。明日は忙しそうなので出席が難しいかもしれません。日程をご確認ください。変更可能な時間も併せてお知らせいただければ幸いです。金曜までに回答をお願いいたします。",
+                "reading": null,
+                "tokens": [
+                  "일정에",
+                  "대해",
+                  "문의드립니다",
+                  "기차를",
+                  "놓치는",
+                  "바람에",
+                  "늦었습니다",
+                  "내일은",
+                  "바쁠",
+                  "것",
+                  "같아",
+                  "참석이",
+                  "어려울",
+                  "수",
+                  "있습니다",
+                  "일정을",
+                  "확인해",
+                  "주시기",
+                  "바랍니다",
+                  "변경",
+                  "가능한",
+                  "시간도",
+                  "함께",
+                  "알려",
+                  "주시면",
+                  "감사하겠습니다",
+                  "금요일까지",
+                  "답변",
+                  "부탁드립니다"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "일정에",
+                    "display": "일정에",
+                    "meaning_ja": "日程に",
+                    "reading": null
+                  },
+                  {
+                    "key": "대해",
+                    "display": "대해",
+                    "meaning_ja": "ついて",
+                    "reading": null
+                  },
+                  {
+                    "key": "문의드립니다",
+                    "display": "문의드립니다",
+                    "meaning_ja": "問い合わせます",
+                    "reading": null
+                  },
+                  {
+                    "key": "기차를",
+                    "display": "기차를",
+                    "meaning_ja": "電車を",
+                    "reading": null
+                  },
+                  {
+                    "key": "놓치는",
+                    "display": "놓치는",
+                    "meaning_ja": "乗り遅れる",
+                    "reading": null
+                  },
+                  {
+                    "key": "바람에",
+                    "display": "바람에",
+                    "meaning_ja": "せいで",
+                    "reading": null
+                  },
+                  {
+                    "key": "늦었습니다",
+                    "display": "늦었습니다",
+                    "meaning_ja": "遅刻しました（正式）",
+                    "reading": null
+                  },
+                  {
+                    "key": "내일은",
+                    "display": "내일은",
+                    "meaning_ja": "明日は",
+                    "reading": null
+                  },
+                  {
+                    "key": "바쁠",
+                    "display": "바쁠",
+                    "meaning_ja": "忙しい",
+                    "reading": null
+                  },
+                  {
+                    "key": "것",
+                    "display": "것",
+                    "meaning_ja": "こと",
+                    "reading": null
+                  },
+                  {
+                    "key": "같아",
+                    "display": "같아",
+                    "meaning_ja": "～のようなので",
+                    "reading": null
+                  },
+                  {
+                    "key": "참석이",
+                    "display": "참석이",
+                    "meaning_ja": "出席が",
+                    "reading": null
+                  },
+                  {
+                    "key": "어려울",
+                    "display": "어려울",
+                    "meaning_ja": "難しい（推測）",
+                    "reading": null
+                  },
+                  {
+                    "key": "수",
+                    "display": "수",
+                    "meaning_ja": "可能",
+                    "reading": null
+                  },
+                  {
+                    "key": "있습니다",
+                    "display": "있습니다",
+                    "meaning_ja": "あります（正式）",
+                    "reading": null
+                  },
+                  {
+                    "key": "일정을",
+                    "display": "일정을",
+                    "meaning_ja": "日程を",
+                    "reading": null
+                  },
+                  {
+                    "key": "확인해",
+                    "display": "확인해",
+                    "meaning_ja": "確認して",
+                    "reading": null
+                  },
+                  {
+                    "key": "주시기",
+                    "display": "주시기",
+                    "meaning_ja": "くださることを",
+                    "reading": null
+                  },
+                  {
+                    "key": "바랍니다",
+                    "display": "바랍니다",
+                    "meaning_ja": "願います",
+                    "reading": null
+                  },
+                  {
+                    "key": "변경",
+                    "display": "변경",
+                    "meaning_ja": "変更",
+                    "reading": null
+                  },
+                  {
+                    "key": "가능한",
+                    "display": "가능한",
+                    "meaning_ja": "可能な",
+                    "reading": null
+                  },
+                  {
+                    "key": "시간도",
+                    "display": "시간도",
+                    "meaning_ja": "時間も",
+                    "reading": null
+                  },
+                  {
+                    "key": "함께",
+                    "display": "함께",
+                    "meaning_ja": "一緒に・併せて",
+                    "reading": null
+                  },
+                  {
+                    "key": "알려",
+                    "display": "알려",
+                    "meaning_ja": "知らせて",
+                    "reading": null
+                  },
+                  {
+                    "key": "주시면",
+                    "display": "주시면",
+                    "meaning_ja": "くだされば",
+                    "reading": null
+                  },
+                  {
+                    "key": "감사하겠습니다",
+                    "display": "감사하겠습니다",
+                    "meaning_ja": "幸いです",
+                    "reading": null
+                  },
+                  {
+                    "key": "금요일까지",
+                    "display": "금요일까지",
+                    "meaning_ja": "金曜まで",
+                    "reading": null
+                  },
+                  {
+                    "key": "답변",
+                    "display": "답변",
+                    "meaning_ja": "回答",
+                    "reading": null
+                  },
+                  {
+                    "key": "부탁드립니다",
+                    "display": "부탁드립니다",
+                    "meaning_ja": "お願いいたします",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 29,
+                "before_prep_known_tokens": 4
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

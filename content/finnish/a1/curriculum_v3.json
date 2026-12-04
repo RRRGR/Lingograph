@@ -1,0 +1,2261 @@
+{
+  "language": "finnish",
+  "level": "a1",
+  "units": [
+    {
+      "id": "finnish-a1-v3-unit-01",
+      "language": "finnish",
+      "level": "a1",
+      "title_ja": "日常の基礎（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "finnish-a1-v3-lesson-01",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "01 日課と動詞の現在形",
+          "goal_ja": "毎日の行動を人称に合わせて述べられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Puhun japania.",
+                  "translation_ja": "私は日本語を話します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Asun Helsingissä.",
+                  "translation_ja": "ヘルシンキに住んでいます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Opiskelen suomea.",
+                  "translation_ja": "フィンランド語を勉強しています。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "puhua（話す）は puhun, puhut, puhuu, puhumme, puhutte, puhuvat。asua（住む）も同じ型。動詞はタイプごとに語幹形成が異なる。opiskella→opiskelen（別タイプ）。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "puhutko の -ko は定形動詞に付ける。hän puhuu の母音の長さを落とさない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "動詞タイプ1",
+            "人称語尾",
+            "疑問接語"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a1-v3-lesson-01-vocab-01",
+              "language": "finnish",
+              "term": "puhua",
+              "reading": null,
+              "meaning_ja": "話す",
+              "example": "Puhun japania.",
+              "example_translation_ja": "私は日本語を話します。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-vocab-02",
+              "language": "finnish",
+              "term": "asua",
+              "reading": null,
+              "meaning_ja": "住む",
+              "example": "Asun Helsingissä.",
+              "example_translation_ja": "ヘルシンキに住んでいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-vocab-03",
+              "language": "finnish",
+              "term": "opiskella",
+              "reading": null,
+              "meaning_ja": "勉強する",
+              "example": "Opiskelen suomea.",
+              "example_translation_ja": "フィンランド語を勉強しています。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "あなたは日本語を話しますか。",
+              "expected_answers": [
+                "Puhutko japania?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私は日本に住んでいます。",
+              "expected_answers": [
+                "Asun Japanissa."
+              ],
+              "acceptable_answers": [
+                "Minä asun Japanissa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私たちはフィンランド語を勉強します。",
+              "expected_answers": [
+                "Opiskelemme suomea."
+              ],
+              "acceptable_answers": [
+                "Me opiskelemme suomea."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「私は日本語を話します。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Puhun japania."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「ヘルシンキに住んでいます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Asun Helsingissä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「フィンランド語を勉強しています。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Opiskelen suomea."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 06 カフェでの短い会話（総合読解）】第1の会話の値段を答える。",
+              "expected_answers": [
+                "Viisi euroa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-01-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 04 カフェで注文する】コーヒーを三杯お願いします。kolme。",
+              "expected_answers": [
+                "Kolme kahvia, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kahvi"
+              ],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-01",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-02",
+              "finnish-a0-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "puhua",
+                "display": "puhua",
+                "meaning_ja": "話す",
+                "reading": null
+              },
+              {
+                "key": "asua",
+                "display": "asua",
+                "meaning_ja": "住む",
+                "reading": null
+              },
+              {
+                "key": "opiskella",
+                "display": "opiskella",
+                "meaning_ja": "勉強する",
+                "reading": null
+              },
+              {
+                "key": "opiskelen",
+                "display": "opiskelen",
+                "meaning_ja": "勉強します",
+                "reading": null
+              },
+              {
+                "key": "suomea",
+                "display": "suomea",
+                "meaning_ja": "フィンランド語を",
+                "reading": null
+              },
+              {
+                "key": "asun",
+                "display": "asun",
+                "meaning_ja": "住みます",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a1-v3-lesson-02",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "02 否定と質問",
+          "goal_ja": "日常の行動を否定し、相手に尋ねられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "En puhu ruotsia.",
+                  "translation_ja": "私はスウェーデン語を話しません。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Missä asut?",
+                  "translation_ja": "どこに住んでいますか。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Hän ei asu täällä.",
+                  "translation_ja": "あの人はここに住んでいません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "否定は en, et, ei, emme, ette, eivät を人称に合わせ、主動詞は人称語尾なしの形（puhu, asu, opiskele）。En puhu suomea.、Et asu täällä.。どこは missä。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "en puhun ではなく en puhu。否定動詞を変化させる。ei は3人称単数で全人称共通ではない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "否定動詞 ei",
+            "人称",
+            "疑問詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a1-v3-lesson-02-vocab-01",
+              "language": "finnish",
+              "term": "en",
+              "reading": null,
+              "meaning_ja": "私は～しない",
+              "example": "En puhu ruotsia.",
+              "example_translation_ja": "私はスウェーデン語を話しません。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-vocab-02",
+              "language": "finnish",
+              "term": "missä",
+              "reading": null,
+              "meaning_ja": "どこに",
+              "example": "Missä asut?",
+              "example_translation_ja": "どこに住んでいますか。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-vocab-03",
+              "language": "finnish",
+              "term": "täällä",
+              "reading": null,
+              "meaning_ja": "ここに",
+              "example": "Hän ei asu täällä.",
+              "example_translation_ja": "あの人はここに住んでいません。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私はフィンランド語を話しません。",
+              "expected_answers": [
+                "En puhu suomea."
+              ],
+              "acceptable_answers": [
+                "Minä en puhu suomea."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "どこに住んでいますか。",
+              "expected_answers": [
+                "Missä asut?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私たちはスウェーデン語を勉強しません。",
+              "expected_answers": [
+                "Emme opiskele ruotsia."
+              ],
+              "acceptable_answers": [
+                "Me emme opiskele ruotsia."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「私はスウェーデン語を話しません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "En puhu ruotsia."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「あの人はここに住んでいません。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Hän ei asu täällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 01 日課と動詞の現在形】あなたは日本語を話しますか。",
+              "expected_answers": [
+                "Puhutko japania?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 05 数字と値段】8ユーロです。",
+              "expected_answers": [
+                "Se maksaa kahdeksan euroa."
+              ],
+              "acceptable_answers": [
+                "Kahdeksan euroa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-02-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 01 挨拶と音の長さ】「風」（火 tuli との長さの違いに注意）",
+              "expected_answers": [
+                "tuuli"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-02",
+            "prerequisite_lesson_ids": [
+              "finnish-a1-v3-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "en",
+                "display": "en",
+                "meaning_ja": "私は～しない",
+                "reading": null
+              },
+              {
+                "key": "missä",
+                "display": "missä",
+                "meaning_ja": "どこに",
+                "reading": null
+              },
+              {
+                "key": "täällä",
+                "display": "täällä",
+                "meaning_ja": "ここに",
+                "reading": null
+              },
+              {
+                "key": "asu",
+                "display": "asu",
+                "meaning_ja": "住む",
+                "reading": null
+              },
+              {
+                "key": "kirjastoon",
+                "display": "kirjastoon",
+                "meaning_ja": "図書館へ",
+                "reading": null
+              },
+              {
+                "key": "ei",
+                "display": "ei",
+                "meaning_ja": "～ない",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a1-v3-lesson-03",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "03 場所・移動と内格",
+          "goal_ja": "どこに・どこから・どこへを区別できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Olen koulussa.",
+                  "translation_ja": "学校にいます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Tulen koulusta.",
+                  "translation_ja": "学校から来ます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Menen kouluun.",
+                  "translation_ja": "学校へ行きます。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "内側の位置は talossa、起点は talosta、到着点は taloon。学校は koulussa / koulusta / kouluun。母音調和と語幹の子音交替に注意。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "illatiivi は常に -Vn ではなく形が複数ある。辞書で語幹を確認。Missä?（どこに）、Mistä?（どこから）、Mihin?（どこへ）。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "inessiivi -ssa",
+            "elatiivi -sta",
+            "illatiivi"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a1-v3-lesson-03-vocab-01",
+              "language": "finnish",
+              "term": "koulussa",
+              "reading": null,
+              "meaning_ja": "学校に",
+              "example": "Olen koulussa.",
+              "example_translation_ja": "学校にいます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-vocab-02",
+              "language": "finnish",
+              "term": "koulusta",
+              "reading": null,
+              "meaning_ja": "学校から",
+              "example": "Tulen koulusta.",
+              "example_translation_ja": "学校から来ます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-vocab-03",
+              "language": "finnish",
+              "term": "kouluun",
+              "reading": null,
+              "meaning_ja": "学校へ",
+              "example": "Menen kouluun.",
+              "example_translation_ja": "学校へ行きます。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私は学校にいます。",
+              "expected_answers": [
+                "Olen koulussa."
+              ],
+              "acceptable_answers": [
+                "Minä olen koulussa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "koulussa"
+              ],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "あなたはどこへ行きますか。",
+              "expected_answers": [
+                "Mihin menet?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "図書館へ行きます。kirjasto→kirjastoon。",
+              "expected_answers": [
+                "Menen kirjastoon."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「学校から来ます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Tulen koulusta."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「学校へ行きます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Menen kouluun."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 02 否定と質問】私はフィンランド語を話しません。",
+              "expected_answers": [
+                "En puhu suomea."
+              ],
+              "acceptable_answers": [
+                "Minä en puhu suomea."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 06 カフェでの短い会話（総合読解）】第2の会話のコーヒーは何杯ですか。",
+              "expected_answers": [
+                "Kaksi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "綴りと発音",
+                "定型挨拶",
+                "olla現在形",
+                "人称代名詞",
+                "mikä",
+                "tämä/tuo/se",
+                "単数主格",
+                "onko",
+                "数詞",
+                "定型注文",
+                "部分格の導入",
+                "paljonko",
+                "maksaa"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-03-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 02 名前と出身】あなたの名前は何ですか。",
+              "expected_answers": [
+                "Mikä sinun nimesi on?"
+              ],
+              "acceptable_answers": [
+                "Mikä nimesi on?"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "olla現在形",
+                "人称代名詞",
+                "mikä"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-03",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-02",
+              "finnish-a1-v3-lesson-01",
+              "finnish-a1-v3-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "koulussa",
+                "display": "koulussa",
+                "meaning_ja": "学校に",
+                "reading": null
+              },
+              {
+                "key": "koulusta",
+                "display": "koulusta",
+                "meaning_ja": "学校から",
+                "reading": null
+              },
+              {
+                "key": "kouluun",
+                "display": "kouluun",
+                "meaning_ja": "学校へ",
+                "reading": null
+              },
+              {
+                "key": "japanissa",
+                "display": "japanissa",
+                "meaning_ja": "日本に",
+                "reading": null
+              },
+              {
+                "key": "ole",
+                "display": "ole",
+                "meaning_ja": "ある（否定形）",
+                "reading": null
+              },
+              {
+                "key": "tulen",
+                "display": "tulen",
+                "meaning_ja": "来ます",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a1-v3-lesson-04",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "04 所有と外格",
+          "goal_ja": "所有を表し、物の位置を説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Minulla on kirja.",
+                  "translation_ja": "本を持っています。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Kirja on pöydällä.",
+                  "translation_ja": "本は机の上にあります。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Onko sinulla kirja?",
+                  "translation_ja": "本を持っていますか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "フィンランド語の所有文は Minulla on kirja.（私のところに本がある）。否定は Minulla ei ole kirjaa.。外格は pöydällä（机の上に）、pöydältä（机の上から）、pöydälle（机の上へ）。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "Minulla olen としない。存在・所有文の olla は通常3人称単数。pöytä→pöydällä では t が d に変わる。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "adessiivi -lla",
+            "ablatiivi -lta",
+            "allatiivi -lle"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a1-v3-lesson-04-vocab-01",
+              "language": "finnish",
+              "term": "minulla on",
+              "reading": null,
+              "meaning_ja": "私は～を持っている",
+              "example": "Minulla on kirja.",
+              "example_translation_ja": "本を持っています。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-vocab-02",
+              "language": "finnish",
+              "term": "pöydällä",
+              "reading": null,
+              "meaning_ja": "机の上に",
+              "example": "Kirja on pöydällä.",
+              "example_translation_ja": "本は机の上にあります。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-vocab-03",
+              "language": "finnish",
+              "term": "sinulla",
+              "reading": null,
+              "meaning_ja": "あなたのところに",
+              "example": "Onko sinulla kirja?",
+              "example_translation_ja": "本を持っていますか。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私はかばんを持っています。",
+              "expected_answers": [
+                "Minulla on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "私は本を持っていません。",
+              "expected_answers": [
+                "Minulla ei ole kirjaa."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "そのかばんは机の上にあります。",
+              "expected_answers": [
+                "Laukku on pöydällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "pöydällä"
+              ],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「本を持っています。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Minulla on kirja."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「本は机の上にあります。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Kirja on pöydällä."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「本を持っていますか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Onko sinulla kirja?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 03 場所・移動と内格】私は学校にいます。",
+              "expected_answers": [
+                "Olen koulussa."
+              ],
+              "acceptable_answers": [
+                "Minä olen koulussa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "koulussa"
+              ],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 01 日課と動詞の現在形】私は日本に住んでいます。",
+              "expected_answers": [
+                "Asun Japanissa."
+              ],
+              "acceptable_answers": [
+                "Minä asun Japanissa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-04-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 03 物を指し示す】これは本ですか。",
+              "expected_answers": [
+                "Onko tämä kirja?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "kirja"
+              ],
+              "target_grammar": [
+                "tämä/tuo/se",
+                "単数主格",
+                "onko"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-04",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-03",
+              "finnish-a1-v3-lesson-02",
+              "finnish-a1-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "pöydällä",
+                "display": "pöydällä",
+                "meaning_ja": "机の上に",
+                "reading": null
+              },
+              {
+                "key": "sinulla",
+                "display": "sinulla",
+                "meaning_ja": "あなたのところに",
+                "reading": null
+              },
+              {
+                "key": "minulla",
+                "display": "minulla",
+                "meaning_ja": "私には",
+                "reading": null
+              },
+              {
+                "key": "tiistaina",
+                "display": "tiistaina",
+                "meaning_ja": "火曜日に",
+                "reading": null
+              },
+              {
+                "key": "laukkua",
+                "display": "laukkua",
+                "meaning_ja": "かばん（部分格）",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a1-v3-lesson-05",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "05 時刻と日課",
+          "goal_ja": "何時に行動するか説明できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "Menen kouluun kello kolme.",
+                  "translation_ja": "3時に学校へ行きます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-02",
+                  "text": "Opiskelen maanantaina.",
+                  "translation_ja": "月曜日に勉強します。",
+                  "reading": null
+                },
+                {
+                  "id": "example-03",
+                  "text": "Mihin aikaan tulet?",
+                  "translation_ja": "何時に来ますか。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "Kello on kolme. は3時。kello kolme で「3時に」。maanantaina は月曜日に、tiistaina は火曜日に。時刻や曜日を文頭に置けるが主語と動詞の関係は変わらない。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "時刻を表す kello と時計の kello を文脈で区別。maanantai と maanantaina の格形を区別する。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "kello",
+            "時刻",
+            "曜日のessive"
+          ],
+          "target_vocab": [
+            {
+              "id": "finnish-a1-v3-lesson-05-vocab-01",
+              "language": "finnish",
+              "term": "kello kolme",
+              "reading": null,
+              "meaning_ja": "3時に",
+              "example": "Menen kouluun kello kolme.",
+              "example_translation_ja": "3時に学校へ行きます。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-vocab-02",
+              "language": "finnish",
+              "term": "maanantaina",
+              "reading": null,
+              "meaning_ja": "月曜日に",
+              "example": "Opiskelen maanantaina.",
+              "example_translation_ja": "月曜日に勉強します。",
+              "level": "a1",
+              "example_reading": null
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-vocab-03",
+              "language": "finnish",
+              "term": "mihin aikaan",
+              "reading": null,
+              "meaning_ja": "何時に",
+              "example": "Mihin aikaan tulet?",
+              "example_translation_ja": "何時に来ますか。",
+              "level": "a1",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "5時に来ます。",
+              "expected_answers": [
+                "Tulen kello viisi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "月曜日に学校へ行きます。",
+              "expected_answers": [
+                "Menen kouluun maanantaina."
+              ],
+              "acceptable_answers": [
+                "Maanantaina menen kouluun."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "maanantaina"
+              ],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "何時に学校へ行きますか。",
+              "expected_answers": [
+                "Mihin aikaan menet kouluun?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「3時に学校へ行きます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Menen kouluun kello kolme."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「月曜日に勉強します。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Opiskelen maanantaina."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【再想起】例文を見ずに「何時に来ますか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "Mihin aikaan tulet?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 04 所有と外格】私はかばんを持っています。",
+              "expected_answers": [
+                "Minulla on laukku."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 02 否定と質問】どこに住んでいますか。",
+              "expected_answers": [
+                "Missä asut?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "否定動詞 ei",
+                "人称",
+                "疑問詞"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-05-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 04 カフェで注文する】水をお願いします。vettä。",
+              "expected_answers": [
+                "Vettä, kiitos."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "定型注文",
+                "部分格の導入"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-05",
+            "prerequisite_lesson_ids": [
+              "finnish-a0-v3-lesson-05",
+              "finnish-a1-v3-lesson-01",
+              "finnish-a1-v3-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "maanantaina",
+                "display": "maanantaina",
+                "meaning_ja": "月曜日に",
+                "reading": null
+              },
+              {
+                "key": "menen",
+                "display": "menen",
+                "meaning_ja": "行きます",
+                "reading": null
+              },
+              {
+                "key": "kello",
+                "display": "kello",
+                "meaning_ja": "時刻",
+                "reading": null
+              },
+              {
+                "key": "kolme",
+                "display": "kolme",
+                "meaning_ja": "3",
+                "reading": null
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "finnish-a1-v3-lesson-06",
+          "language": "finnish",
+          "level": "a1",
+          "unit_id": "finnish-a1-v3-unit-01",
+          "title_ja": "06 学校と日課（総合読解）",
+          "goal_ja": "場所・所有・時刻を読み取れる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "第1の文で何時に学校へ行きますか。",
+              "expected_answers": [
+                "Kello kolme."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語",
+                "否定動詞 ei",
+                "人称",
+                "疑問詞",
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi",
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle",
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "第2の文で持っていないものを答える。",
+              "expected_answers": [
+                "Laukkua."
+              ],
+              "acceptable_answers": [
+                "Laukku."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語",
+                "否定動詞 ei",
+                "人称",
+                "疑問詞",
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi",
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle",
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "「月曜日に5時に図書館へ行きます。」",
+              "expected_answers": [
+                "Maanantaina menen kirjastoon kello viisi."
+              ],
+              "acceptable_answers": [
+                "Menen kirjastoon maanantaina kello viisi."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "動詞タイプ1",
+                "人称語尾",
+                "疑問接語",
+                "否定動詞 ei",
+                "人称",
+                "疑問詞",
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi",
+                "adessiivi -lla",
+                "ablatiivi -lta",
+                "allatiivi -lle",
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 05 時刻と日課】5時に来ます。",
+              "expected_answers": [
+                "Tulen kello viisi."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "kello",
+                "時刻",
+                "曜日のessive"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A1 03 場所・移動と内格】あなたはどこへ行きますか。",
+              "expected_answers": [
+                "Mihin menet?"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "inessiivi -ssa",
+                "elatiivi -sta",
+                "illatiivi"
+              ]
+            },
+            {
+              "id": "finnish-a1-v3-lesson-06-v3-review-07",
+              "type": "handwriting_answer",
+              "language": "finnish",
+              "level": "a1",
+              "prompt_ja": "【累積復習：A0 05 数字と値段】2ユーロです。",
+              "expected_answers": [
+                "Se maksaa kaksi euroa."
+              ],
+              "acceptable_answers": [
+                "Kaksi euroa."
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "数詞",
+                "paljonko",
+                "maksaa"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a1-06",
+            "prerequisite_lesson_ids": [
+              "finnish-a1-v3-lesson-01",
+              "finnish-a1-v3-lesson-02",
+              "finnish-a1-v3-lesson-03",
+              "finnish-a1-v3-lesson-04",
+              "finnish-a1-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "Maanantaina menen kouluun kello kolme. Koulussa opiskelen suomea. Minulla on kirja. Kirja on pöydällä. En asu täällä, asun Japanissa.",
+                "translation_ja": "月曜3時に学校へ行きます。学校でフィンランド語を学びます。本を持っています。本は机の上です。ここには住んでいません、日本に住んでいます。",
+                "reading": null,
+                "tokens": [
+                  "maanantaina",
+                  "menen",
+                  "kouluun",
+                  "kello",
+                  "kolme",
+                  "koulussa",
+                  "opiskelen",
+                  "suomea",
+                  "minulla",
+                  "on",
+                  "kirja",
+                  "kirja",
+                  "on",
+                  "pöydällä",
+                  "en",
+                  "asu",
+                  "täällä",
+                  "asun",
+                  "japanissa"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "maanantaina",
+                    "display": "maanantaina",
+                    "meaning_ja": "月曜日に",
+                    "reading": null
+                  },
+                  {
+                    "key": "menen",
+                    "display": "menen",
+                    "meaning_ja": "行きます",
+                    "reading": null
+                  },
+                  {
+                    "key": "kouluun",
+                    "display": "kouluun",
+                    "meaning_ja": "学校へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "kello",
+                    "display": "kello",
+                    "meaning_ja": "時刻",
+                    "reading": null
+                  },
+                  {
+                    "key": "kolme",
+                    "display": "kolme",
+                    "meaning_ja": "3",
+                    "reading": null
+                  },
+                  {
+                    "key": "koulussa",
+                    "display": "koulussa",
+                    "meaning_ja": "学校に",
+                    "reading": null
+                  },
+                  {
+                    "key": "opiskelen",
+                    "display": "opiskelen",
+                    "meaning_ja": "勉強します",
+                    "reading": null
+                  },
+                  {
+                    "key": "suomea",
+                    "display": "suomea",
+                    "meaning_ja": "フィンランド語を",
+                    "reading": null
+                  },
+                  {
+                    "key": "minulla",
+                    "display": "minulla",
+                    "meaning_ja": "私には",
+                    "reading": null
+                  },
+                  {
+                    "key": "on",
+                    "display": "on",
+                    "meaning_ja": "ある",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirja",
+                    "display": "kirja",
+                    "meaning_ja": "本",
+                    "reading": null
+                  },
+                  {
+                    "key": "pöydällä",
+                    "display": "pöydällä",
+                    "meaning_ja": "机の上に",
+                    "reading": null
+                  },
+                  {
+                    "key": "en",
+                    "display": "en",
+                    "meaning_ja": "私は～ない",
+                    "reading": null
+                  },
+                  {
+                    "key": "asu",
+                    "display": "asu",
+                    "meaning_ja": "住む",
+                    "reading": null
+                  },
+                  {
+                    "key": "täällä",
+                    "display": "täällä",
+                    "meaning_ja": "ここに",
+                    "reading": null
+                  },
+                  {
+                    "key": "asun",
+                    "display": "asun",
+                    "meaning_ja": "住みます",
+                    "reading": null
+                  },
+                  {
+                    "key": "japanissa",
+                    "display": "japanissa",
+                    "meaning_ja": "日本に",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 19,
+                "before_prep_known_tokens": 10
+              },
+              {
+                "id": "reading-02",
+                "text": "Tiistaina menen kirjastoon kello viisi. Onko sinulla laukku? Minulla ei ole laukkua. Minulla on kirja. Tulen koulusta.",
+                "translation_ja": "火曜5時に図書館へ行きます。かばんを持っていますか。私はかばんを持っていません。本を持っています。学校から来ます。",
+                "reading": null,
+                "tokens": [
+                  "tiistaina",
+                  "menen",
+                  "kirjastoon",
+                  "kello",
+                  "viisi",
+                  "onko",
+                  "sinulla",
+                  "laukku",
+                  "minulla",
+                  "ei",
+                  "ole",
+                  "laukkua",
+                  "minulla",
+                  "on",
+                  "kirja",
+                  "tulen",
+                  "koulusta"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "tiistaina",
+                    "display": "tiistaina",
+                    "meaning_ja": "火曜日に",
+                    "reading": null
+                  },
+                  {
+                    "key": "menen",
+                    "display": "menen",
+                    "meaning_ja": "行きます",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirjastoon",
+                    "display": "kirjastoon",
+                    "meaning_ja": "図書館へ",
+                    "reading": null
+                  },
+                  {
+                    "key": "kello",
+                    "display": "kello",
+                    "meaning_ja": "時刻",
+                    "reading": null
+                  },
+                  {
+                    "key": "viisi",
+                    "display": "viisi",
+                    "meaning_ja": "5",
+                    "reading": null
+                  },
+                  {
+                    "key": "onko",
+                    "display": "onko",
+                    "meaning_ja": "ありますか",
+                    "reading": null
+                  },
+                  {
+                    "key": "sinulla",
+                    "display": "sinulla",
+                    "meaning_ja": "あなたには",
+                    "reading": null
+                  },
+                  {
+                    "key": "laukku",
+                    "display": "laukku",
+                    "meaning_ja": "かばん",
+                    "reading": null
+                  },
+                  {
+                    "key": "minulla",
+                    "display": "minulla",
+                    "meaning_ja": "私には",
+                    "reading": null
+                  },
+                  {
+                    "key": "ei",
+                    "display": "ei",
+                    "meaning_ja": "～ない",
+                    "reading": null
+                  },
+                  {
+                    "key": "ole",
+                    "display": "ole",
+                    "meaning_ja": "ある（否定形）",
+                    "reading": null
+                  },
+                  {
+                    "key": "laukkua",
+                    "display": "laukkua",
+                    "meaning_ja": "かばん（部分格）",
+                    "reading": null
+                  },
+                  {
+                    "key": "on",
+                    "display": "on",
+                    "meaning_ja": "ある",
+                    "reading": null
+                  },
+                  {
+                    "key": "kirja",
+                    "display": "kirja",
+                    "meaning_ja": "本",
+                    "reading": null
+                  },
+                  {
+                    "key": "tulen",
+                    "display": "tulen",
+                    "meaning_ja": "来ます",
+                    "reading": null
+                  },
+                  {
+                    "key": "koulusta",
+                    "display": "koulusta",
+                    "meaning_ja": "学校から",
+                    "reading": null
+                  }
+                ],
+                "planned_known_tokens": 17,
+                "before_prep_known_tokens": 7
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+@a0|カフェでの短い会話|挨拶と注文、値段を読み取れる|a0-01,a0-02,a0-03,a0-04,a0-05
+V|hei~こんにちは;minun~私の;nimeni~私の名前;on~～です;anna~アンナ;olen~私は～です;japanista~日本出身;kahvi~コーヒー;kiitos~ありがとう・お願いします;paljonko~いくら;tämä~これ;maksaa~値段が～する;viisi~5;euroa~ユーロ（部分格）;kaksi~2;kahvia~コーヒー（部分格）;ja~と;vettä~水（部分格）;se~それ;kymmenen~10;paljon~たくさん
+R|Hei! Minun nimeni on Anna. Olen Japanista. Kahvi, kiitos. Paljonko tämä maksaa? Viisi euroa. Kiitos paljon!|こんにちは。アンナです。日本出身です。コーヒーをお願いします。これはいくらですか。5ユーロです。どうもありがとう。
+R|Hei! Kaksi kahvia ja vettä, kiitos. Paljonko tämä maksaa? Se maksaa kymmenen euroa. Kiitos paljon!|こんにちは。コーヒー二杯と水をお願いします。いくらですか。10ユーロです。どうもありがとう。
+P|第1の会話の値段を答える。|Viisi euroa.
+P|第2の会話のコーヒーは何杯ですか。|Kaksi.
+P|「こんにちは。私は日本出身です。」|Hei! Olen Japanista.|Hei! Minä olen Japanista.
+@a1|学校と日課|場所・所有・時刻を読み取れる|a1-01,a1-02,a1-03,a1-04,a1-05
+V|maanantaina~月曜日に;menen~行きます;kouluun~学校へ;kello~時刻;kolme~3;koulussa~学校に;opiskelen~勉強します;suomea~フィンランド語を;minulla~私には;on~ある;kirja~本;kirja~本;pöydällä~机の上に;en~私は～ない;asu~住む;täällä~ここに;asun~住みます;japanissa~日本に;tiistaina~火曜日に;kirjastoon~図書館へ;viisi~5;sinulla~あなたには;laukku~かばん;ei~～ない;ole~ある（否定形）;laukkua~かばん（部分格）;tulen~来ます;koulusta~学校から
+R|Maanantaina menen kouluun kello kolme. Koulussa opiskelen suomea. Minulla on kirja. Kirja on pöydällä. En asu täällä, asun Japanissa.|月曜3時に学校へ行きます。学校でフィンランド語を学びます。本を持っています。本は机の上です。ここには住んでいません、日本に住んでいます。
+R|Tiistaina menen kirjastoon kello viisi. Onko sinulla laukku? Minulla ei ole laukkua. Minulla on kirja. Tulen koulusta.|火曜5時に図書館へ行きます。かばんを持っていますか。私はかばんを持っていません。本を持っています。学校から来ます。
+V|onko~ありますか
+P|第1の文で何時に学校へ行きますか。|Kello kolme.
+P|第2の文で持っていないものを答える。|Laukkua.|Laukku.
+P|「月曜日に5時に図書館へ行きます。」|Maanantaina menen kirjastoon kello viisi.|Menen kirjastoon maanantaina kello viisi.
+@a2|読書と経験|過去と完了、希望、比較を読み取れる|a2-01,a2-02,a2-03,a2-04,a2-05
+V|eilen~昨日;menin~行きました;kirjastoon~図書館へ;luin~読みました;kirjaa~本を（部分格）;tänään~今日;haluan~～したい;lukea~読む;kirjan~本を（全体）;olen~～です・完了助動詞;lukenut~読んだ;tämän~この;se~それ;on~～です;hyvä~良い;minun~私の;täytyy~～しなければならない;opiskella~勉強する;huomenna~明日;en~私は～ない;ole~ある（否定形）;käynyt~行ったことがある;suomessa~フィンランドに;voin~できる;tulla~来る;tämä~これ;halvempi~より安い;kuin~～より;tuo~あれ;asun~住みます;pienessä~小さい（内格）;talossa~家に
+R|Eilen menin kirjastoon. Luin kirjaa. Tänään haluan lukea kirjan. Olen lukenut tämän kirjan. Se on hyvä. Minun täytyy opiskella huomenna.|昨日図書館へ行きました。本を読んでいました。今日は本を読み切りたいです。この本は読んだことがあります。良い本です。明日は勉強しなければなりません。
+R|En ole käynyt Suomessa. Huomenna voin tulla kirjastoon. Tämä kirja on halvempi kuin tuo. Asun pienessä talossa. Haluan lukea kirjan tänään.|フィンランドへ行ったことがありません。明日は図書館へ来られます。この本はあれより安いです。小さな家に住んでいます。今日は本を読み切りたいです。
+V|kirja~本
+P|第1の文で昨日どこへ行きましたか。|Kirjastoon.|Menin kirjastoon.
+P|第2の文でどこへ行った経験がありませんか。|Suomessa.|En ole käynyt Suomessa.
+P|「昨日本を読みました。明日勉強しなければなりません。」一冊読み切った意味で。|Luin kirjan eilen. Minun täytyy opiskella huomenna.|Eilen luin kirjan. Huomenna minun täytyy opiskella.
+@b1|読書を続ける理由|関係節、仮定、過去の前後関係を読み取れる|b1-01,b1-02,b1-03,b1-04,b1-05
+V|kun~～したとき;tulin~来た;kotiin~家へ;olin~～だった;väsynyt~疲れた;mutta~しかし;jo~すでに;lukenut~読んだ;kirjan~本を;kirja~本;jonka~～を（関係詞）;luin~読んだ;oli~～だった;hyvä~良い;mielestäni~私の考えでは;lukeminen~読書;on~～です;tärkeää~大切;koska~～なので;opin~学ぶ;suomea~フィンランド語を;jos~もし;minulla~私には;olisi~（仮に）ある;aikaa~時間を;lukisin~読むのに;enemmän~もっと;vaikka~～だけれど;olen~～です;kiireinen~忙しい;opiskelen~勉強する;joka~～する（関係詞）;päivä~日;ystäväni~私の友人;asuu~住む;täällä~ここに;auttaa~助ける;minua~私を;luulen~思う;että~～ということ;hän~その人;tulee~来る;huomenna~明日;siksi~だから;voin~できる;opiskella~勉強する
+R|Kun tulin kotiin, olin väsynyt, mutta olin jo lukenut kirjan. Kirja, jonka luin, oli hyvä. Mielestäni lukeminen on tärkeää, koska opin suomea. Jos minulla olisi aikaa, lukisin enemmän.|家に帰ったとき疲れていましたが、すでに本を読み終えていました。読んだ本は良かったです。フィンランド語を学べるので読書は大切だと思います。時間があればもっと読むのに。
+R|Vaikka olen kiireinen, opiskelen joka päivä. Ystäväni, joka asuu täällä, auttaa minua. Luulen, että hän tulee huomenna. Siksi voin opiskella enemmän. Jos minulla olisi aikaa, lukisin enemmän.|忙しいですが毎日勉強します。ここに住む友人が助けてくれます。明日来ると思います。そのためもっと勉強できます。時間があればもっと読むのに。
+P|第1の文で帰宅前に何を済ませていましたか。|Olin jo lukenut kirjan.
+P|第2の文で友人はどこに住んでいますか。|Täällä.|Hän asuu täällä.
+P|「忙しいですが勉強します。時間があればもっと読むのに。」|Vaikka olen kiireinen, opiskelen. Jos minulla olisi aikaa, lukisin enemmän.
+@b2|報告書と正式な連絡|情報源・留保・条件を区別して読み、要望を書ける|b2-01,b2-02,b2-03,b2-04,b2-05
+V|raportin~報告書の;mukaan~～によると;hinnat~価格;nousivat~上昇した;hakemus~申請;käsitellään~処理される;tänään~今日;vastaus~回答;lähetetään~送られる;huomenna~明日;näyttää~見える;siltä~～のように;että~～ということ;hyväksytään~承認される;toisaalta~一方では;se~それ;säästää~節約する;aikaa~時間;toisaalta~他方では;maksaa~費用がかかる;siitä~それに;huolimatta~もかかわらず;jatkan~続ける;mitä~～すればするほど;enemmän~もっと;luen~読む;sitä~～するほど;paremmin~より良く;ymmärrän~理解する;pyydän~お願いする;teitä~あなた方を・貴方を;tarkistamaan~確認するよう;tiedot~情報;olisin~～であれば;kiitollinen~感謝して;jos~もし;vastaisitte~回答していただければ;perjantaihin~金曜日へ;mennessä~までに;saattaa~～かもしれない;kestää~かかる;kauan~長く
+R|Raportin mukaan hinnat nousivat. Hakemus käsitellään tänään, vastaus lähetetään huomenna. Näyttää siltä, että hakemus hyväksytään. Toisaalta se säästää aikaa, toisaalta se maksaa. Siitä huolimatta jatkan.|報告書によると価格が上がりました。申請は今日処理され、回答は明日送られます。申請は承認されるようです。時間を節約する一方で費用がかかります。それでも続けます。
+R|Pyydän teitä tarkistamaan tiedot. Olisin kiitollinen, jos vastaisitte perjantaihin mennessä. Hakemus käsitellään tänään, mutta se saattaa kestää kauan. Mitä enemmän luen, sitä paremmin ymmärrän.|情報をご確認ください。金曜までに回答いただければ幸いです。申請は今日処理されますが、時間がかかるかもしれません。読めば読むほどよく理解できます。
+V|mutta~しかし
+P|第1の文で報告書によると何が上昇しましたか。|Hinnat nousivat.|Hinnat.
+P|第2の文で希望する回答期限はいつですか。|Perjantaihin mennessä.
+P|「報告によると価格が上昇しました。情報をご確認ください。」|Raportin mukaan hinnat nousivat. Pyydän teitä tarkistamaan tiedot.

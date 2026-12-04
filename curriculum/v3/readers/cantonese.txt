@@ -1,0 +1,36 @@
+@a0|茶餐廳：注文と会計|挨拶、出身、注文、金額を読み取れる|a0-01,a0-02,a0-03,a0-04,a0-05
+V|你好~nei5 hou2~こんにちは;我~ngo5~私;叫~giu3~～という名前;阿明~aa3 ming4~アーミン（名前）;係~hai6~～である;日本人~jat6 bun2 jan4~日本人;一杯~jat1 bui1~一杯;茶~caa4~お茶;唔該~m4 goi1~お願いします・ありがとう;呢杯~ni1 bui1~この一杯;幾多錢~gei2 do1 cin2~いくら;呀~aa3~疑問の語気;十~sap6~10;蚊~man1~ドル;想要~soeng2 jiu3~欲しい;兩杯~loeng5 bui1~二杯;咖啡~gaa3 fe1~コーヒー;水~seoi2~水;二十~ji6 sap6~20
+R|你好！ 我 叫 阿明。 我 係 日本人。 一杯 茶， 唔該。 呢杯 幾多錢 呀？ 十 蚊。 唔該！|こんにちは。アーミンです。日本人です。お茶を一杯お願いします。この一杯はいくらですか。10ドルです。ありがとう。|nei5 hou2 ngo5 giu3 aa3 ming4 ngo5 hai6 jat6 bun2 jan4 jat1 bui1 caa4 m4 goi1 ni1 bui1 gei2 do1 cin2 aa3 sap6 man1 m4 goi1
+R|你好！ 我 想要 兩杯 咖啡。 一杯 水， 唔該。 兩杯 咖啡 幾多錢 呀？ 二十 蚊。 唔該。|こんにちは。コーヒーを二杯ください。水一杯お願いします。コーヒー二杯はいくらですか。20ドルです。ありがとう。|nei5 hou2 ngo5 soeng2 jiu3 loeng5 bui1 gaa3 fe1 jat1 bui1 seoi2 m4 goi1 loeng5 bui1 gaa3 fe1 gei2 do1 cin2 aa3 ji6 sap6 man1 m4 goi1
+P|第1の会話でお茶の値段は？|十蚊。|sap6 man1
+P|第2の会話でコーヒーを何杯頼みましたか。|兩杯。|loeng5 bui1
+P|水を二杯お願いします。|兩杯水，唔該。|loeng5 bui1 seoi2 m4 goi1
+@a1|家族と学校|場所、日課、時刻を読み取れる|a1-01,a1-02,a1-03,a1-04,a1-05
+V|今日~gam1 jat6~今日;我~ngo5~私;去~heoi3~行く;學校~hok6 haau6~学校;阿媽~aa3 maa1~母;喺~hai2~～にいる;屋企~uk1 kei2~家;食飯~sik6 faan6~食事する;飲~jam2~飲む;水~seoi2~水;三點半~saam1 dim2 bun3~3時半;嚟~lai4~来る;你~nei5~あなた;幾點~gei2 dim2~何時;呀~aa3~疑問の語気;尋日~cam4 jat6~昨日;返~faan1~戻る・通う;咗~zo2~完了;工~gung1~仕事;未~mei6~まだ～ない;四點~sei3 dim2~4時;有~jau5~ある;書~syu1~本;呢度~ni1 dou6~ここ;冇~mou5~ない;一齊~jat1 cai4~一緒に
+R|今日 我 去 學校。 我 阿媽 喺 屋企 食飯。 我 飲 水。 我 三點半 嚟。 你 幾點 嚟 呀？|今日は学校へ行きます。母は家で食事します。私は水を飲みます。3時半に来ます。あなたは何時に来ますか。|gam1 jat6 ngo5 heoi3 hok6 haau6 ngo5 aa3 maa1 hai2 uk1 kei2 sik6 faan6 ngo5 jam2 seoi2 ngo5 saam1 dim2 bun3 lai4 nei5 gei2 dim2 lai4 aa3
+R|尋日 我 返 咗 工。 今日 我 喺 屋企， 未 食飯。 我 四點 去 學校。 呢度 有 書， 冇 水。|昨日仕事に行きました。今日は家にいてまだ食事していません。4時に学校へ行きます。ここには本があり、水はありません。|cam4 jat6 ngo5 faan1 zo2 gung1 gam1 jat6 ngo5 hai2 uk1 kei2 mei6 sik6 faan6 ngo5 sei3 dim2 heoi3 hok6 haau6 ni1 dou6 jau5 syu1 mou5 seoi2
+P|第1の文の母はどこにいますか。|喺屋企。|hai2 uk1 kei2
+P|第2の文では何時に学校に行きますか。|四點。|sei3 dim2
+P|今日は家にいます。まだご飯を食べていません。|今日我喺屋企，未食飯。|gam1 jat6 ngo5 hai2 uk1 kei2 mei6 sik6 faan6
+@a2|予定の変更と交通手段|理由、比較、移動手段を読み取れる|a2-01,a2-02,a2-03,a2-04,a2-05
+V|因為~jan1 wai6~～なので;我~ngo5~私;今日~gam1 jat6~今日;要~jiu3~必要・～する;返工~faan1 gung1~仕事に行く;所以~so2 ji5~だから;唔可以~m4 ho2 ji5~できない;去~heoi3~行く;聽日~ting1 jat6~明日;得閒~dak1 haan4~時間がある;會~wui5~～する予定;搭~daap3~乗る;巴士~baa1 si2~バス;學校~hok6 haau6~学校;呢杯~ni1 bui1~この一杯;茶~caa4~お茶;比~bei2~～より;嗰杯~go2 bui1~あの一杯;咖啡~gaa3 fe1~コーヒー;平~peng4~安い;要~jiu3~欲しい;唔該~m4 goi1~お願いします;但係~daan6 hai6~しかし;唔得閒~m4 dak1 haan4~忙しい;可以~ho2 ji5~できる;行路~haang4 lou6~歩く;車站~ce1 zaam6~駅;可唔可以~ho2 m4 ho2 ji5~～してもいいですか;講~gong2~話す;慢啲~maan6 di1~もっとゆっくり;呀~aa3~疑問の語気
+R|因為 我 今日 要 返工， 所以 唔可以 去。 聽日 我 得閒， 會 搭 巴士 去 學校。 呢杯 茶 比 嗰杯 咖啡 平。 要 呢杯 茶， 唔該。|今日は仕事があるので行けません。明日は時間がありバスで学校へ行きます。このお茶はあのコーヒーより安い。このお茶をお願いします。|jan1 wai6 ngo5 gam1 jat6 jiu3 faan1 gung1 so2 ji5 m4 ho2 ji5 heoi3 ting1 jat6 ngo5 dak1 haan4 wui5 daap3 baa1 si2 heoi3 hok6 haau6 ni1 bui1 caa4 bei2 go2 bui1 gaa3 fe1 peng4 jiu3 ni1 bui1 caa4 m4 goi1
+R|聽日 我 唔得閒， 但係 今日 可以 去。 我 行路 去 車站。 呢杯 咖啡 比 嗰杯 茶 貴。 可唔可以 講 慢啲 呀？|明日は時間がありませんが今日は行けます。歩いて駅へ行きます。このコーヒーはあのお茶より高い。ゆっくり話していただけますか。|ting1 jat6 ngo5 m4 dak1 haan4 daan6 hai6 gam1 jat6 ho2 ji5 heoi3 ngo5 haang4 lou6 heoi3 ce1 zaam6 ni1 bui1 gaa3 fe1 bei2 go2 bui1 caa4 gwai3 ho2 m4 ho2 ji5 gong2 maan6 di1 aa3
+V|貴~gwai3~高い
+P|第1の文で学校へ行く交通手段は？|搭巴士。|daap3 baa1 si2
+P|第2の文でどちらの飲み物が高いですか。|呢杯咖啡。|ni1 bui1 gaa3 fe1
+P|今日は時間がありません。でも明日は時間があります。|今日唔得閒，但係聽日得閒。|gam1 jat6 m4 dak1 haan4 daan6 hai6 ting1 jat6 dak1 haan4
+@b1|學習經驗：学習の経験|経験・進行・変化・条件付き提案を読み取れる|b1-01,b1-02,b1-03,b1-04,b1-05
+V|我~ngo5~私;以前~ji5 cin4~以前;唔識~m4 sik1~（習得した能力が）できない;講~gong2~話す;廣東話~gwong2 dung1 waa2~広東語;而家~ji4 gaa1~今;越嚟越~jyut6 lai4 jyut6~ますます;識~sik1~できる;嗰陣~go2 zan6~その時;一邊~jat1 bin1~～しながら;飲~jam2~飲む;茶~caa4~お茶;睇~tai2~読む・見る;書~syu1~本;如果~jyu4 gwo2~もし;你~nei5~あなた;得閒~dak1 haan4~時間がある;我哋~ngo5 dei6~私たち;就~zau6~なら;一齊~jat1 cai4~一緒に;不如~bat1 jyu4~～しよう;聽日~ting1 jat6~明日;去~heoi3~行く;啦~laa1~勧誘の助詞;過~gwo3~経験;香港~hoeng1 gong2~香港;緊~gan2~進行;突然~dat6 jin4~突然;落雨~lok6 jyu5~雨が降る;未~mei6~まだ～ない;食飯~sik6 faan6~食事;今日~gam1 jat6~今日;唔切~m4 cit3~間に合わない;呢本~ni1 bun2~この一冊;佢~keoi5~彼・彼女;講得~gong2 dak1~話す程度;好好~hou2 hou2~とても上手
+R|我 以前 唔識 講 廣東話。 而家 越嚟越 識 講。 嗰陣 我 一邊 飲 茶， 一邊 睇 書。 如果 你 得閒， 我哋 就 一齊 睇 書。 不如 聽日 去 啦。|以前は広東語を話せませんでした。今はだんだん話せるようになっています。その時はお茶を飲みながら本を読んでいました。時間があれば一緒に本を読もう。明日行こうよ。|ngo5 ji5 cin4 m4 sik1 gong2 gwong2 dung1 waa2 ji4 gaa1 jyut6 lai4 jyut6 sik1 gong2 go2 zan6 ngo5 jat1 bin1 jam2 caa4 jat1 bin1 tai2 syu1 jyu4 gwo2 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 tai2 syu1 bat1 jyu4 ting1 jat6 heoi3 laa1
+R|我 去 過 香港。 嗰陣 我 睇 緊 書， 突然 落雨。 我 未 食飯， 今日 睇 唔切 呢本 書。 佢 廣東話 講得 好好。 不如 我哋 一齊 睇 書 啦。|香港へ行ったことがあります。その時本を読んでいたら突然雨が降りました。まだ食事していなくて今日はこの本を読み切れません。あの人は広東語がとても上手です。一緒に本を読もうよ。|ngo5 heoi3 gwo3 hoeng1 gong2 go2 zan6 ngo5 tai2 gan2 syu1 dat6 jin4 lok6 jyu5 ngo5 mei6 sik6 faan6 gam1 jat6 tai2 m4 cit3 ni1 bun2 syu1 keoi5 gwong2 dung1 waa2 gong2 dak1 hou2 hou2 bat1 jyu4 ngo5 dei6 jat1 cai4 tai2 syu1 laa1
+P|第1の文で以前話せなかった言語は？|廣東話。|gwong2 dung1 waa2
+P|第2の文で行ったことがある場所は？|香港。|hoeng1 gong2
+P|明日時間があれば一緒にお茶を飲もう。|如果你聽日得閒，我哋就一齊飲茶。|jyu4 gwo2 nei5 ting1 jat6 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 jam2 caa4
+@b2|意見と情報源|伝聞と自分の判断、条件を読み分けられる|b2-01,b2-02,b2-03,b2-04,b2-05
+V|聽講~teng1 gong2~～と聞く;聽日~ting1 jat6~明日;會~wui5~～するだろう;落雨~lok6 jyu5~雨が降る;但係~daan6 hai6~しかし;未必~mei6 bit1~必ずしも～ない;落~lok6~降る;據我所知~geoi3 ngo5 so2 zi1~私の知る限り;人數~jan4 sou3~人数;增加~zang1 gaa1~増える;咗~zo2~完了;大約~daai6 joek3~およそ;有~jau5~ある;二十~ji6 sap6~20;個~go3~人などの量詞;人~jan4~人;雖然~seoi1 jin4~～だけれども;呢個~ni1 go3~この;方法~fong1 faat3~方法;好~hou2~とても・良い;難~naan4~難しい;我~ngo5~私;覺得~gok3 dak1~思う;有用~jau5 jung6~役立つ;其實~kei4 sat6~実は;唔係~m4 hai6~～ではない;唔想~m4 soeng2~したくない;去~heoi3~行く;而係~ji4 hai6~むしろ～である;冇~mou5~ない;時間~si4 gaan3~時間;與其~jyu5 kei4~～するより;今日~gam1 jat6~今日;不如~bat1 jyu4~～しよう;只要~zi2 jiu3~～さえすれば;你~nei5~あなた;得閒~dak1 haan4~時間がある;我哋~ngo5 dei6~私たち;就~zau6~なら;一齊~jat1 cai4~一緒に;除非~ceoi4 fei1~～でない限り;否則~fau2 zak1~さもなければ
+R|聽講 聽日 會 落雨， 但係 未必 會 落。 據我所知， 人數 增加 咗， 大約 有 二十 個 人。 雖然 呢個 方法 好 難， 但係 我 覺得 好 有用。|明日は雨が降ると聞きましたが必ず降るとは限りません。私の知る限り人数は増え、およそ20人います。この方法は難しいですがとても役立つと思います。|teng1 gong2 ting1 jat6 wui5 lok6 jyu5 daan6 hai6 mei6 bit1 wui5 lok6 geoi3 ngo5 so2 zi1 jan4 sou3 zang1 gaa1 zo2 daai6 joek3 jau5 ji6 sap6 go3 jan4 seoi1 jin4 ni1 go3 fong1 faat3 hou2 naan4 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6
+R|其實 我 唔係 唔想 去， 而係 冇 時間。 與其 今日 去， 不如 聽日 去。 只要 你 得閒， 我哋 就 一齊 去。 除非 落雨， 否則 我 會 去。|実は行きたくないのではなく時間がないのです。今日行くより明日行こう。あなたに時間があれば一緒に行こう。雨が降らなければ行きます。|kei4 sat6 ngo5 m4 hai6 m4 soeng2 heoi3 ji4 hai6 mou5 si4 gaan3 jyu5 kei4 gam1 jat6 heoi3 bat1 jyu4 ting1 jat6 heoi3 zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3 ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3
+P|第1の文でおよそ何人いると述べていますか。|大約有二十個人。|daai6 joek3 jau5 ji6 sap6 go3 jan4
+P|第2の文で今日行けない理由は？|冇時間。|mou5 si4 gaan3
+P|難しいですが役に立つと思います。雖然 と 但係。|雖然好難，但係我覺得好有用。|seoi1 jin4 hou2 naan4 daan6 hai6 ngo5 gok3 dak1 hou2 jau5 jung6

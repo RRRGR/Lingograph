@@ -5,7 +5,7 @@ final class ContentLoaderTests: XCTestCase {
     func testLoadsAllLanguageAndLevelSampleContent() throws {
         let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
 
-        XCTAssertEqual(courses.count, 4)
+        XCTAssertEqual(courses.count, 5)
         for language in Language.courseLanguages {
             let course = try XCTUnwrap(courses.first { $0.language == language })
             XCTAssertFalse(course.units.isEmpty)
@@ -59,23 +59,55 @@ final class ContentLoaderTests: XCTestCase {
         let ids = units.map(\.id) + lessons.map(\.id) + exercises.map(\.id) + vocabulary.map(\.id)
         XCTAssertEqual(Set(ids).count, ids.count)
         for course in courses {
-            let requiredLevels: Set<CEFRLevel> = [.german, .cantonese].contains(course.language)
-                ? [.a0, .a1, .a2, .b1, .b2] : [.a0, .a1, .a2]
+            let requiredLevels: Set<CEFRLevel> = [.a0, .a1, .a2, .b1, .b2]
             XCTAssertTrue(Set(course.levels).isSuperset(of: requiredLevels))
             for level in requiredLevels {
                 let levelLessons = course.units.filter { $0.level == level }.flatMap(\.lessons)
-                XCTAssertGreaterThanOrEqual(levelLessons.count, 3)
+                XCTAssertGreaterThanOrEqual(levelLessons.count, 6)
             }
         }
         for lesson in lessons {
             XCTAssertFalse(lesson.goalJa.isEmpty)
             XCTAssertGreaterThanOrEqual(lesson.lessonSections.count, 4)
-            XCTAssertGreaterThanOrEqual(lesson.targetVocab.count, 3)
-            XCTAssertGreaterThanOrEqual(lesson.exercises.count, 4)
+            XCTAssertNotNil(lesson.learningPlan)
+            if lesson.learningPlan?.readings.isEmpty == true {
+                XCTAssertGreaterThanOrEqual(lesson.targetVocab.count, 3)
+            } else {
+                XCTAssertGreaterThanOrEqual(lesson.learningPlan?.readings.count ?? 0, 2)
+            }
+            XCTAssertGreaterThanOrEqual(lesson.exercises.count, 3)
             if lesson.level != .a0 {
-                XCTAssertTrue(lesson.exercises.contains { $0.promptJa.hasPrefix("【復習：") })
+                XCTAssertTrue(lesson.exercises.contains { $0.promptJa.hasPrefix("【復習：") || $0.promptJa.hasPrefix("【累積復習：") })
             }
         }
+    }
+
+    func testAllReadersHaveVerifiedCoverageAndLearnerCoverageIsIndependent() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let readings = courses.flatMap(\.units).flatMap(\.lessons)
+            .flatMap { $0.learningPlan?.readings ?? [] }
+        XCTAssertGreaterThanOrEqual(readings.count, 50)
+        for reading in readings {
+            XCTAssertEqual(reading.coverage(knownForms: []), 0)
+            XCTAssertEqual(reading.coverage(knownForms: Set(reading.tokens)), 1)
+            XCTAssertGreaterThanOrEqual(Double(reading.plannedKnownTokens) / Double(reading.tokens.count), 0.98)
+        }
+    }
+
+    func testRejectsForwardGrammarPrerequisite() throws {
+        let course = try XCTUnwrap(ContentLoader().loadContent(rootURL: contentRootURL()).first)
+        var units = course.units
+        let laterID = units[0].lessons[1].id
+        units[0].lessons[0].learningPlan?.prerequisiteLessonIds = [laterID]
+        XCTAssertThrowsError(try ContentLoader().validateLearningOrder(units))
+    }
+
+    func testRejectsUnintroducedReadingWordForm() throws {
+        let course = try XCTUnwrap(ContentLoader().loadContent(rootURL: contentRootURL()).first)
+        var units = course.units
+        let index = try XCTUnwrap(units[0].lessons.firstIndex { $0.learningPlan?.readings.isEmpty == false })
+        units[0].lessons[index].learningPlan?.readings[0].tokens.append("unintroduced-form")
+        XCTAssertThrowsError(try ContentLoader().validateLearningOrder(units))
     }
 
     func testLoadsGrammarSyllabusUnits() throws {

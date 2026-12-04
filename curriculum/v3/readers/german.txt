@@ -1,0 +1,39 @@
+@a0|カフェの二人|値段と注文内容を短い会話から読み取れる|a0-01,a0-03,a0-04,a0-05
+V|hallo~こんにちは;ich~私;heiße~～といいます;anna~アンナ;bin~～です;hier~ここ;ein~一つの;kaffee~コーヒー;einen~一つの（男性対格）;tee~紅茶;bitte~お願いします;was~何;kostet~値段が～する;das~それ;fünf~5;euro~ユーロ;danke~ありがとう;guten~良い（挨拶）;tag~日（Guten Tag:こんにちは）;möchte~～したい;wasser~水;und~と;zwei~2;acht~8
+R|Hallo, ich heiße Anna. Ich bin hier. Einen Kaffee, bitte. Was kostet das? Fünf Euro. Danke!|こんにちは、アンナです。ここにいます。コーヒーを一杯お願いします。それはいくらですか。5ユーロです。ありがとう。
+R|Guten Tag! Ich möchte einen Tee und ein Wasser. Was kostet das? Acht Euro, bitte. Zwei Euro? Nein, acht Euro. Danke!|こんにちは。紅茶一杯と水一杯をお願いします。いくらですか。8ユーロです。2ユーロ？ いいえ、8ユーロです。ありがとう。
+V|nein~いいえ
+P|第1の会話で注文したものは何ですか。冠詞なしで。|Kaffee
+P|第2の会話の合計金額を答えてください。|Acht Euro.|acht Euro
+P|自分の注文として「紅茶と水をお願いします。」を Ich möchte で書く。|Ich möchte einen Tee und ein Wasser, bitte.|Ich möchte einen Tee und ein Wasser.
+@a1|駅で待ち合わせ|時刻と行き先を読み取り、道順を伝えられる|a1-01,a1-02,a1-03,a1-04,a1-05
+V|heute~今日;ich~私;fahre~乗り物で行く;zum~～へ（zu dem）;bahnhof~駅;mein~私の;bruder~兄・弟;kommt~来る;um~時刻に;acht~8;uhr~時;an~到着する（ankommenの接頭辞）;wir~私たち;gehen~歩いて行く;zur~～へ（zu der）;apotheke~薬局;die~その（女性定冠詞）;ist~～である;links~左;dann~それから;trinken~飲む;kaffee~コーヒー;morgen~明日;meine~私の（女性）;schwester~姉・妹;neun~9;rechts~右;zusammen~一緒に;nach~～へ;hause~家（nach Hause）;am~～に（an dem）;morgen~朝（am Morgen）;arbeitet~働く;sie~彼女
+R|Heute fahre ich zum Bahnhof. Mein Bruder kommt um acht Uhr an. Wir gehen zur Apotheke. Die Apotheke ist links. Dann trinken wir Kaffee.|今日駅へ向かいます。兄（弟）が8時に着きます。薬局へ行きます。薬局は左です。それからコーヒーを飲みます。
+R|Morgen kommt meine Schwester um neun Uhr an. Die Apotheke ist rechts. Wir gehen zusammen nach Hause. Am Morgen arbeitet sie.|明日姉（妹）が9時に着きます。薬局は右です。一緒に家へ帰ります。朝は彼女は働きます。
+P|第1の文で兄（弟）は何時に到着しますか。|Um acht Uhr.
+P|第2の文で薬局はどちらにありますか。|Rechts.
+P|「明日私は9時に到着します。」Morgenから。|Morgen komme ich um neun Uhr an.
+@a2|体調と予定の変更|過去の出来事と変更理由を読み取れる|a2-01,a2-02,a2-03,a2-04,a2-05
+V|gestern~昨日;habe~持つ・完了助動詞;ich~私;gearbeitet~働いた;heute~今日;bin~～です;krank~具合が悪い;mir~私に;tut~する（wehtun）;der~その（男性）;kopf~頭;weh~痛む（wehtun）;kann~できる;nicht~～ない;kommen~来る;weil~～なので;zu~～へ・不定詞標識;hause~家（zu Hause）;bleiben~留まる;muss~しなければならない;morgen~明日;vielleicht~もしかしたら;du~君;sollst~～すべき;wasser~水;trinken~飲む;und~と;dich~君自身;ausruhen~休む;seit~～以来;ist~～である;es~それ;besser~より良い;aber~しかし;noch~まだ;müde~疲れている;gehe~行く;zum~～へ;arzt~医師;wieder~再び
+R|Gestern habe ich gearbeitet. Heute bin ich krank, mir tut der Kopf weh. Ich kann nicht kommen, weil ich zu Hause bleiben muss. Morgen kann ich vielleicht kommen. Du sollst Wasser trinken und dich ausruhen.|昨日働きました。今日は具合が悪く頭が痛いです。家にいなければならないので行けません。明日なら行けるかもしれません。水を飲んで休んだほうがいいよ。
+R|Seit gestern ist es besser, aber ich bin noch müde. Heute gehe ich zum Arzt. Ich kann morgen wieder arbeiten, weil es mir besser geht.|昨日から良くなっていますがまだ疲れています。今日は医師のところへ行きます。良くなっているので明日はまた働けます。
+V|arbeiten~働く;geht~（体調が）～である
+P|第1の文の不調の部位はどこですか。|Der Kopf.|Kopf
+P|第2の文の人物は今日どこへ行きますか。|Zum Arzt.
+P|「今日は疲れているので家にいます。明日なら来られます。」weil と können を使う。|Heute bleibe ich zu Hause, weil ich müde bin. Morgen kann ich kommen.
+@b1|講座を選ぶ|経験と希望をつなげて選択理由を述べられる|b1-01,b1-02,b1-03,b1-04,b1-05
+V|als~～したとき;ich~私;mit~～と・～で;dem~その（与格）;kurs~講座;begann~始めた;hatte~持っていた;wenig~少ない;zeit~時間;obwohl~～にもかかわらず;war~～だった;übte~練習した;jeden~毎～;tag~日;mein~私の;kollege~同僚;der~その・関係代名詞;hier~ここ;arbeitet~働く;half~助けた;mir~私に;die~その;aufgaben~課題;zu~不定詞標識;verstehen~理解する;wenn~もし;mehr~もっと;hätte~（仮に）持てば;würde~～するのに;lesen~読む;nachdem~～した後;prüfung~試験;bestanden~合格した;habe~完了助動詞;möchte~～したい;weiter~続けて;lernen~学ぶ;damit~～するよう;auch~～も;schwierige~難しい;texte~文章;kann~できる;denke~思う;dass~～ということ;erfahrung~経験;wichtig~大切な;ist~～である
+R|Als ich mit dem Kurs begann, hatte ich wenig Zeit. Obwohl ich wenig Zeit hatte, übte ich jeden Tag. Mein Kollege, der hier arbeitet, half mir, die Aufgaben zu verstehen. Wenn ich mehr Zeit hätte, würde ich mehr lesen.|講座を始めたときは時間があまりありませんでした。時間が少ないにもかかわらず毎日練習しました。ここで働く同僚が課題の理解を助けてくれました。もっと時間があればもっと読むのですが。
+R|Nachdem ich die Prüfung bestanden habe, möchte ich weiter lernen, damit ich auch schwierige Texte verstehen kann. Ich denke, dass Erfahrung wichtig ist. Wenn ich mehr Zeit hätte, würde ich jeden Tag üben.|試験に合格した後、難しい文章も理解できるよう勉強を続けたいです。経験は大切だと思います。もっと時間があれば毎日練習するのですが。
+V|üben~練習する
+P|第1の文で誰が課題の理解を助けたか答える。|Mein Kollege.|Der Kollege.
+P|第2の文で勉強を続ける目的は何ですか。damit で答える。|Damit ich auch schwierige Texte verstehen kann.
+P|もっと時間があれば毎日読書するのに、と書く。|Wenn ich mehr Zeit hätte, würde ich jeden Tag lesen.
+@b2|講座評価と根拠|相反する論点と情報源を区別して結論を述べられる|b2-01,b2-02,b2-03,b2-04,b2-05
+V|laut~～によると;der~その;studie~研究;wird~受動助動詞;kurs~講座;häufig~頻繁に;genutzt~利用された;die~その;zeitung~新聞;berichtet~報じる;er~彼・それ;sei~～であると（接続法I）;zwar~確かに;teuer~高価;aber~しかし;nützlich~役立つ;einerseits~一方では;sparen~節約する;teilnehmer~参加者;zeit~時間;andererseits~他方では;steigen~増加する;kosten~費用;meiner~私の;ansicht~見解;nach~～によれば;fehlen~欠けている;noch~まだ;daten~データ;deshalb~そのため;sollte~～すべき;projekt~企画;weiter~継続して;geprüft~検討された;werden~受動不定詞;trotz~～にもかかわらず;schwierigkeiten~困難;lohnen~価値がある;sich~再帰代名詞;ein~一つの;vergleich~比較;je~～すればするほど;mehr~もっと;wir~私たち;wissen~知る;desto~～するほど;genauer~より正確に;können~できる;entscheiden~決定する;ich~私;wäre~～であれば;ihnen~貴方に;dankbar~感謝する;wenn~もし;sie~貴方;uns~私たちに;bis~～までに;freitag~金曜日;antworten~返答する;könnten~～できれば;lohnt~価値がある
+R|Laut der Studie wird der Kurs häufig genutzt. Die Zeitung berichtet, er sei zwar teuer, aber nützlich. Einerseits sparen die Teilnehmer Zeit, andererseits steigen die Kosten. Meiner Ansicht nach fehlen noch Daten. Deshalb sollte das Projekt weiter geprüft werden.|研究によると講座は頻繁に利用されています。新聞は高価だが役立つと報じています。参加者は時間を節約する一方、費用は増えます。私の見解ではまだデータが不足しています。そのため企画は引き続き検討されるべきです。
+V|das~その（中性）
+R|Trotz der Schwierigkeiten lohnt sich ein Vergleich. Je mehr wir wissen, desto genauer können wir entscheiden. Meiner Ansicht nach fehlen noch Daten. Ich wäre Ihnen dankbar, wenn Sie uns bis Freitag antworten könnten.|困難にもかかわらず比較する価値があります。知れば知るほどより正確に判断できます。私の見解ではデータがまだ不足しています。金曜までにご回答いただければ幸いです。
+P|第1の文で、新聞の報道内容を接続法Iで再現してください。|Die Zeitung berichtet, er sei zwar teuer, aber nützlich.
+P|筆者は何が不足していると判断していますか。|Daten.|Es fehlen noch Daten.
+P|「費用は増える。それでも講座は役立つ。私の見解ではもっとデータが必要だ。」dennoch と Meiner Ansicht nach を使う。|Die Kosten steigen. Dennoch ist der Kurs nützlich. Meiner Ansicht nach brauchen wir mehr Daten.

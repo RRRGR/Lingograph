@@ -1,0 +1,2109 @@
+{
+  "language": "cantonese",
+  "level": "a0",
+  "units": [
+    {
+      "id": "cantonese-a0-v2-unit-01",
+      "language": "cantonese",
+      "level": "a0",
+      "title_ja": "入門（基礎・応用5課＋総合読解）",
+      "lessons": [
+        {
+          "id": "cantonese-a0-v2-lesson-01",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "01 声調とあいさつ",
+          "goal_ja": "声調番号を意識して香港広東語の挨拶を書き、発音を練習できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "你好！",
+                  "translation_ja": "こんにちは。",
+                  "reading": "nei5 hou2"
+                },
+                {
+                  "id": "example-2",
+                  "text": "早晨！",
+                  "translation_ja": "おはようございます。",
+                  "reading": "zou2 san4"
+                },
+                {
+                  "id": "example-3",
+                  "text": "唔該！",
+                  "translation_ja": "ありがとうございます（サービスへのお礼）。",
+                  "reading": "m4 goi1"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "香港の日常会話を繁体字とJyutpingで学ぶ。Jyutpingの数字1〜6は音節の声調（高平・上昇・中平・低降・低上昇・低平）を区別する。例：詩 si1、史 si2、試 si3、時 si4、市 si5、事 si6。你好 nei5 hou2 のように各音節に数字を付け、音声をまねる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "普通話の拼音（nǐ hǎo）ではなく nei5 hou2 を使う。数字は音の長さや強さではない。日本語のカナだけでは音と声調を正確に再現できない。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "Jyutping",
+            "6声調",
+            "定型挨拶"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v2-lesson-01-vocab-1",
+              "language": "cantonese",
+              "term": "你好",
+              "reading": "nei5 hou2",
+              "meaning_ja": "こんにちは",
+              "example": "你好！",
+              "example_translation_ja": "こんにちは。",
+              "level": "a0",
+              "example_reading": "nei5 hou2"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-vocab-2",
+              "language": "cantonese",
+              "term": "早晨",
+              "reading": "zou2 san4",
+              "meaning_ja": "おはよう",
+              "example": "早晨！",
+              "example_translation_ja": "おはようございます。",
+              "level": "a0",
+              "example_reading": "zou2 san4"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-vocab-3",
+              "language": "cantonese",
+              "term": "唔該",
+              "reading": "m4 goi1",
+              "meaning_ja": "お願いします・すみません・サービスへのお礼",
+              "example": "唔該！",
+              "example_translation_ja": "ありがとうございます（サービスへのお礼）。",
+              "level": "a0",
+              "example_reading": "m4 goi1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v2-lesson-01-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。」を広東語で。",
+              "expected_answers": [
+                "你好！"
+              ],
+              "acceptable_answers": [
+                "nei5 hou2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "你好"
+              ],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "朝会った相手に「おはよう。」",
+              "expected_answers": [
+                "早晨！"
+              ],
+              "acceptable_answers": [
+                "zou2 san4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "早晨"
+              ],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "店員に声をかけるときの「すみません。」",
+              "expected_answers": [
+                "唔該！"
+              ],
+              "acceptable_answers": [
+                "m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "唔該"
+              ],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-01-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。ありがとうございます（サービスへのお礼）。」の2表現を続けて書く。",
+              "expected_answers": [
+                "你好！唔該！"
+              ],
+              "acceptable_answers": [
+                "nei5 hou2 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "你好",
+                "唔該"
+              ],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-01",
+            "prerequisite_lesson_ids": [],
+            "introduced_forms": [
+              {
+                "key": "你好",
+                "display": "你好",
+                "meaning_ja": "こんにちは",
+                "reading": "nei5 hou2"
+              },
+              {
+                "key": "早晨",
+                "display": "早晨",
+                "meaning_ja": "おはよう",
+                "reading": "zou2 san4"
+              },
+              {
+                "key": "唔該",
+                "display": "唔該",
+                "meaning_ja": "お願いします・すみません・サービスへのお礼",
+                "reading": "m4 goi1"
+              },
+              {
+                "key": "二十",
+                "display": "二十",
+                "meaning_ja": "20",
+                "reading": "ji6 sap6"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v2-lesson-02",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "02 自己紹介",
+          "goal_ja": "名前と出身を述べ、相手に質問できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "我叫阿明。",
+                  "translation_ja": "私はアーミンといいます。",
+                  "reading": "ngo5 giu3 aa3 ming4"
+                },
+                {
+                  "id": "example-2",
+                  "text": "我係日本人。",
+                  "translation_ja": "私は日本人です。",
+                  "reading": "ngo5 hai6 jat6 bun2 jan4"
+                },
+                {
+                  "id": "example-3",
+                  "text": "你叫咩名呀？",
+                  "translation_ja": "お名前は何ですか。",
+                  "reading": "nei5 giu3 me1 meng2 aa3"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "我 は私、你 はあなた。係 hai6 は「～である」で、名詞を結ぶ。名前は 我叫 ... と述べる。疑問詞 咩 me1（何）は聞きたい内容の位置に置く。日本人は 日本人 jat6 bun2 jan4。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "普通話の 是 shì の代わりに広東語の日常会話では 係 hai6。係 は名詞を結ぶが、形容詞述語には通常不要。疑問詞を英語のように必ず文頭に移さない。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "我/你",
+            "係",
+            "叫",
+            "咩"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v2-lesson-02-vocab-1",
+              "language": "cantonese",
+              "term": "我",
+              "reading": "ngo5",
+              "meaning_ja": "私",
+              "example": "我叫阿明。",
+              "example_translation_ja": "私はアーミンといいます。",
+              "level": "a0",
+              "example_reading": "ngo5 giu3 aa3 ming4"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-vocab-2",
+              "language": "cantonese",
+              "term": "係",
+              "reading": "hai6",
+              "meaning_ja": "～である",
+              "example": "我係日本人。",
+              "example_translation_ja": "私は日本人です。",
+              "level": "a0",
+              "example_reading": "ngo5 hai6 jat6 bun2 jan4"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-vocab-3",
+              "language": "cantonese",
+              "term": "咩名",
+              "reading": "me1 meng2",
+              "meaning_ja": "何という名前",
+              "example": "你叫咩名呀？",
+              "example_translation_ja": "お名前は何ですか。",
+              "level": "a0",
+              "example_reading": "nei5 giu3 me1 meng2 aa3"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v2-lesson-02-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【復習：声調とあいさつ】「こんにちは。」を広東語で。",
+              "expected_answers": [
+                "你好！"
+              ],
+              "acceptable_answers": [
+                "nei5 hou2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「私はアーヤン（阿欣）といいます。」叫 を使う。",
+              "expected_answers": [
+                "我叫阿欣。"
+              ],
+              "acceptable_answers": [
+                "ngo5 giu3 aa3 jan1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我"
+              ],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「私は学生です。」學生 hok6 saang1 を使う。",
+              "expected_answers": [
+                "我係學生。"
+              ],
+              "acceptable_answers": [
+                "ngo5 hai6 hok6 saang1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我",
+                "係"
+              ],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「お名前は何ですか。」咩名 を使う。",
+              "expected_answers": [
+                "你叫咩名呀？"
+              ],
+              "acceptable_answers": [
+                "你叫咩名？",
+                "nei5 giu3 me1 meng2 aa3",
+                "nei5 giu3 me1 meng2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "咩名"
+              ],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「こんにちは。私は日本人です。」2文で。",
+              "expected_answers": [
+                "你好！我係日本人。"
+              ],
+              "acceptable_answers": [
+                "nei5 hou2 ngo5 hai6 jat6 bun2 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我",
+                "係"
+              ],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「私はアーミンといいます。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我叫阿明。"
+              ],
+              "acceptable_answers": [
+                "ngo5 giu3 aa3 ming4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-02-v3-recall-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「私は日本人です。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我係日本人。"
+              ],
+              "acceptable_answers": [
+                "ngo5 hai6 jat6 bun2 jan4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-02",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-01"
+            ],
+            "introduced_forms": [
+              {
+                "key": "我",
+                "display": "我",
+                "meaning_ja": "私",
+                "reading": "ngo5"
+              },
+              {
+                "key": "係",
+                "display": "係",
+                "meaning_ja": "～である",
+                "reading": "hai6"
+              },
+              {
+                "key": "咩名",
+                "display": "咩名",
+                "meaning_ja": "何という名前",
+                "reading": "me1 meng2"
+              },
+              {
+                "key": "叫",
+                "display": "叫",
+                "meaning_ja": "～という名前",
+                "reading": "giu3"
+              },
+              {
+                "key": "阿明",
+                "display": "阿明",
+                "meaning_ja": "アーミン（名前）",
+                "reading": "aa3 ming4"
+              },
+              {
+                "key": "日本人",
+                "display": "日本人",
+                "meaning_ja": "日本人",
+                "reading": "jat6 bun2 jan4"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v2-lesson-03",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "03 店で飲み物を頼む",
+          "goal_ja": "量詞を使って一杯の飲み物を注文できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "我想要一杯茶。",
+                  "translation_ja": "お茶を一杯お願いします。",
+                  "reading": "ngo5 soeng2 jiu3 jat1 bui1 caa4"
+                },
+                {
+                  "id": "example-2",
+                  "text": "一杯咖啡，唔該。",
+                  "translation_ja": "コーヒーを一杯お願いします。",
+                  "reading": "jat1 bui1 gaa3 fe1 m4 goi1"
+                },
+                {
+                  "id": "example-3",
+                  "text": "我想要一杯水。",
+                  "translation_ja": "水を一杯ください。",
+                  "reading": "ngo5 soeng2 jiu3 jat1 bui1 seoi2"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "我想要 ... は希望を伝える表現。飲み物一杯は 一杯 jat1 bui1、瓶一本なら 一樽 jat1 zeon1。広東語では数詞と名詞の間に適切な量詞を入れる。注文の末尾に 唔該 を添えると丁寧になる。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "一茶 ではなく 一杯茶。想要 は「欲しい」で、要 だけでも注文できる。贈り物に対する感謝には 多謝 do1 ze6、サービスへの感謝には 唔該 がよく使われる。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "要",
+            "一杯",
+            "唔該",
+            "量詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v2-lesson-03-vocab-1",
+              "language": "cantonese",
+              "term": "一杯",
+              "reading": "jat1 bui1",
+              "meaning_ja": "一杯",
+              "example": "我想要一杯茶。",
+              "example_translation_ja": "お茶を一杯お願いします。",
+              "level": "a0",
+              "example_reading": "ngo5 soeng2 jiu3 jat1 bui1 caa4"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-vocab-2",
+              "language": "cantonese",
+              "term": "咖啡",
+              "reading": "gaa3 fe1",
+              "meaning_ja": "コーヒー",
+              "example": "一杯咖啡，唔該。",
+              "example_translation_ja": "コーヒーを一杯お願いします。",
+              "level": "a0",
+              "example_reading": "jat1 bui1 gaa3 fe1 m4 goi1"
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-vocab-3",
+              "language": "cantonese",
+              "term": "水",
+              "reading": "seoi2",
+              "meaning_ja": "水",
+              "example": "我想要一杯水。",
+              "example_translation_ja": "水を一杯ください。",
+              "level": "a0",
+              "example_reading": "ngo5 soeng2 jiu3 jat1 bui1 seoi2"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v2-lesson-03-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【復習：自己紹介】「私はアーヤン（阿欣）といいます。」叫 を使う。",
+              "expected_answers": [
+                "我叫阿欣。"
+              ],
+              "acceptable_answers": [
+                "ngo5 giu3 aa3 jan1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-ex-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「お茶を一杯お願いします。」短く、唔該 を添える。",
+              "expected_answers": [
+                "一杯茶，唔該。"
+              ],
+              "acceptable_answers": [
+                "jat1 bui1 caa4 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一杯"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-ex-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「コーヒーを一杯欲しいです。」我想要 で。",
+              "expected_answers": [
+                "我想要一杯咖啡。"
+              ],
+              "acceptable_answers": [
+                "ngo5 soeng2 jiu3 jat1 bui1 gaa3 fe1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一杯",
+                "咖啡"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-ex-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「水を一杯お願いします。」短い注文で。",
+              "expected_answers": [
+                "一杯水，唔該。"
+              ],
+              "acceptable_answers": [
+                "jat1 bui1 seoi2 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一杯",
+                "水"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-ex-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "「コーヒーを二杯お願いします。」兩 loeng5 を使う。",
+              "expected_answers": [
+                "兩杯咖啡，唔該。"
+              ],
+              "acceptable_answers": [
+                "loeng5 bui1 gaa3 fe1 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ",
+                  "繁体字の口語広東語、または全文のJyutping（声調番号を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "咖啡"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「お茶を一杯お願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我想要一杯茶。"
+              ],
+              "acceptable_answers": [
+                "ngo5 soeng2 jiu3 jat1 bui1 caa4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v3-recall-07",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「コーヒーを一杯お願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "一杯咖啡，唔該。"
+              ],
+              "acceptable_answers": [
+                "jat1 bui1 gaa3 fe1 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v2-lesson-03-v3-recall-08",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「水を一杯ください。」を学習言語で書いてください。",
+              "expected_answers": [
+                "我想要一杯水。"
+              ],
+              "acceptable_answers": [
+                "ngo5 soeng2 jiu3 jat1 bui1 seoi2"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-03",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-01",
+              "cantonese-a0-v2-lesson-02"
+            ],
+            "introduced_forms": [
+              {
+                "key": "一杯",
+                "display": "一杯",
+                "meaning_ja": "一杯",
+                "reading": "jat1 bui1"
+              },
+              {
+                "key": "咖啡",
+                "display": "咖啡",
+                "meaning_ja": "コーヒー",
+                "reading": "gaa3 fe1"
+              },
+              {
+                "key": "水",
+                "display": "水",
+                "meaning_ja": "水",
+                "reading": "seoi2"
+              },
+              {
+                "key": "茶",
+                "display": "茶",
+                "meaning_ja": "お茶",
+                "reading": "caa4"
+              },
+              {
+                "key": "想要",
+                "display": "想要",
+                "meaning_ja": "欲しい",
+                "reading": "soeng2 jiu3"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v3-lesson-04",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "04 數字與價錢：数字と値段",
+          "goal_ja": "1〜10と値段を聞く表現を使える",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "呢杯茶幾多錢呀？",
+                  "translation_ja": "このお茶はいくらですか。",
+                  "reading": "ni1 bui1 caa4 gei2 do1 cin2 aa3"
+                },
+                {
+                  "id": "example-02",
+                  "text": "十蚊。",
+                  "translation_ja": "10ドルです。",
+                  "reading": "sap6 man1"
+                },
+                {
+                  "id": "example-03",
+                  "text": "兩杯水，唔該。",
+                  "translation_ja": "水を二杯お願いします。",
+                  "reading": "loeng5 bui1 seoi2 m4 goi1"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "1から10は 一 jat1、二 ji6、三 saam1、四 sei3、五 ng5、六 luk6、七 cat1、八 baat3、九 gau2、十 sap6。値段を聞くときは 幾多錢。量詞の前では二より兩が普通。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "二十は ji6 sap6、二杯は兩杯 loeng5 bui1。錢は cin2 と読むことが多い。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "幾多錢",
+            "数詞",
+            "量詞"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v3-lesson-04-vocab-01",
+              "language": "cantonese",
+              "term": "幾多錢",
+              "reading": "gei2 do1 cin2",
+              "meaning_ja": "いくら",
+              "example": "呢杯茶幾多錢呀？",
+              "example_translation_ja": "このお茶はいくらですか。",
+              "level": "a0",
+              "example_reading": "ni1 bui1 caa4 gei2 do1 cin2 aa3"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-vocab-02",
+              "language": "cantonese",
+              "term": "蚊",
+              "reading": "man1",
+              "meaning_ja": "ドル（口語）",
+              "example": "十蚊。",
+              "example_translation_ja": "10ドルです。",
+              "level": "a0",
+              "example_reading": "sap6 man1"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-vocab-03",
+              "language": "cantonese",
+              "term": "兩杯",
+              "reading": "loeng5 bui1",
+              "meaning_ja": "二杯",
+              "example": "兩杯水，唔該。",
+              "example_translation_ja": "水を二杯お願いします。",
+              "level": "a0",
+              "example_reading": "loeng5 bui1 seoi2 m4 goi1"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "このコーヒーはいくらですか。",
+              "expected_answers": [
+                "呢杯咖啡幾多錢呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bui1 gaa3 fe1 gei2 do1 cin2 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "幾多錢"
+              ],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "8ドルです。",
+              "expected_answers": [
+                "八蚊。"
+              ],
+              "acceptable_answers": [
+                "baat3 man1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "蚊"
+              ],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "お茶を3杯お願いします。",
+              "expected_answers": [
+                "三杯茶，唔該。"
+              ],
+              "acceptable_answers": [
+                "saam1 bui1 caa4 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「このお茶はいくらですか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "呢杯茶幾多錢呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bui1 caa4 gei2 do1 cin2 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「10ドルです。」を学習言語で書いてください。",
+              "expected_answers": [
+                "十蚊。"
+              ],
+              "acceptable_answers": [
+                "sap6 man1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-recall-06",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「水を二杯お願いします。」を学習言語で書いてください。",
+              "expected_answers": [
+                "兩杯水，唔該。"
+              ],
+              "acceptable_answers": [
+                "loeng5 bui1 seoi2 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 03 店で飲み物を頼む】「お茶を一杯お願いします。」短く、唔該 を添える。",
+              "expected_answers": [
+                "一杯茶，唔該。"
+              ],
+              "acceptable_answers": [
+                "jat1 bui1 caa4 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一杯"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-04-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 01 声調とあいさつ】朝会った相手に「おはよう。」",
+              "expected_answers": [
+                "早晨！"
+              ],
+              "acceptable_answers": [
+                "zou2 san4"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "早晨"
+              ],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-04",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "幾多錢",
+                "display": "幾多錢",
+                "meaning_ja": "いくら",
+                "reading": "gei2 do1 cin2"
+              },
+              {
+                "key": "蚊",
+                "display": "蚊",
+                "meaning_ja": "ドル（口語）",
+                "reading": "man1"
+              },
+              {
+                "key": "兩杯",
+                "display": "兩杯",
+                "meaning_ja": "二杯",
+                "reading": "loeng5 bui1"
+              },
+              {
+                "key": "呢杯",
+                "display": "呢杯",
+                "meaning_ja": "この一杯",
+                "reading": "ni1 bui1"
+              },
+              {
+                "key": "十",
+                "display": "十",
+                "meaning_ja": "10",
+                "reading": "sap6"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v3-lesson-05",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "05 指し示して確認する",
+          "goal_ja": "身近な物を指し、何かを質問できる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "例文を聞いて読み、訳を隠して意味を説明しましょう。",
+              "examples": [
+                {
+                  "id": "example-01",
+                  "text": "呢本書係我嘅。",
+                  "translation_ja": "この本は私のです。",
+                  "reading": "ni1 bun2 syu1 hai6 ngo5 ge3"
+                },
+                {
+                  "id": "example-02",
+                  "text": "嗰個係咩呀？",
+                  "translation_ja": "あれは何ですか。",
+                  "reading": "go2 go3 hai6 me1 aa3"
+                },
+                {
+                  "id": "example-03",
+                  "text": "呢個係咪你嘅？",
+                  "translation_ja": "これはあなたのですか。",
+                  "reading": "ni1 go3 hai6 mai6 nei5 ge3"
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 形と使い分け",
+              "body_ja": "呢 ni1 は近く、嗰 go2 は遠くの物を示す。指示詞の後は量詞、名詞の順。係咪 hai6 mai6 は確認の疑問表現。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 日本語話者の注意点",
+              "body_ja": "本 bun2 は本の量詞。個 go3 は万能ではない。係咪 の後に普通話の嗎を付けない。",
+              "examples": []
+            },
+            {
+              "id": "transfer",
+              "title_ja": "4. 実際に使う",
+              "body_ja": "例文の人・物・時を自分の状況に変えて声に出し、記述問題で確認しましょう。間違えた語句は復習カードに追加してください。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "呢/嗰",
+            "個/本",
+            "係咪"
+          ],
+          "target_vocab": [
+            {
+              "id": "cantonese-a0-v3-lesson-05-vocab-01",
+              "language": "cantonese",
+              "term": "呢本書",
+              "reading": "ni1 bun2 syu1",
+              "meaning_ja": "この本",
+              "example": "呢本書係我嘅。",
+              "example_translation_ja": "この本は私のです。",
+              "level": "a0",
+              "example_reading": "ni1 bun2 syu1 hai6 ngo5 ge3"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-vocab-02",
+              "language": "cantonese",
+              "term": "嗰個",
+              "reading": "go2 go3",
+              "meaning_ja": "あれ",
+              "example": "嗰個係咩呀？",
+              "example_translation_ja": "あれは何ですか。",
+              "level": "a0",
+              "example_reading": "go2 go3 hai6 me1 aa3"
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-vocab-03",
+              "language": "cantonese",
+              "term": "係咪",
+              "reading": "hai6 mai6",
+              "meaning_ja": "～ですか（確認）",
+              "example": "呢個係咪你嘅？",
+              "example_translation_ja": "これはあなたのですか。",
+              "level": "a0",
+              "example_reading": "ni1 go3 hai6 mai6 nei5 ge3"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "この本は何ですか。",
+              "expected_answers": [
+                "呢本書係咩呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bun2 syu1 hai6 me1 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "呢本書"
+              ],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "あれはあなたのですか。",
+              "expected_answers": [
+                "嗰個係咪你嘅？"
+              ],
+              "acceptable_answers": [
+                "go2 go3 hai6 mai6 nei5 ge3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "嗰個",
+                "係咪"
+              ],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "この本は私のです。",
+              "expected_answers": [
+                "呢本書係我嘅。"
+              ],
+              "acceptable_answers": [
+                "ni1 bun2 syu1 hai6 ngo5 ge3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "呢本書"
+              ],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-recall-04",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「あれは何ですか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "嗰個係咩呀？"
+              ],
+              "acceptable_answers": [
+                "go2 go3 hai6 me1 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-recall-05",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【再想起】例文を見ずに「これはあなたのですか。」を学習言語で書いてください。",
+              "expected_answers": [
+                "呢個係咪你嘅？"
+              ],
+              "acceptable_answers": [
+                "ni1 go3 hai6 mai6 nei5 ge3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 04 數字與價錢：数字と値段】このコーヒーはいくらですか。",
+              "expected_answers": [
+                "呢杯咖啡幾多錢呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bui1 gaa3 fe1 gei2 do1 cin2 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "幾多錢"
+              ],
+              "target_grammar": [
+                "幾多錢",
+                "数詞",
+                "量詞"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-05-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 02 自己紹介】「私は学生です。」學生 hok6 saang1 を使う。",
+              "expected_answers": [
+                "我係學生。"
+              ],
+              "acceptable_answers": [
+                "ngo5 hai6 hok6 saang1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "我",
+                "係"
+              ],
+              "target_grammar": [
+                "我/你",
+                "係",
+                "叫",
+                "咩"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-05",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-02",
+              "cantonese-a0-v2-lesson-03"
+            ],
+            "introduced_forms": [
+              {
+                "key": "呢本書",
+                "display": "呢本書",
+                "meaning_ja": "この本",
+                "reading": "ni1 bun2 syu1"
+              },
+              {
+                "key": "嗰個",
+                "display": "嗰個",
+                "meaning_ja": "あれ",
+                "reading": "go2 go3"
+              },
+              {
+                "key": "係咪",
+                "display": "係咪",
+                "meaning_ja": "～ですか（確認）",
+                "reading": "hai6 mai6"
+              },
+              {
+                "key": "呀",
+                "display": "呀",
+                "meaning_ja": "疑問の語気",
+                "reading": "aa3"
+              }
+            ],
+            "readings": []
+          }
+        },
+        {
+          "id": "cantonese-a0-v3-lesson-06",
+          "language": "cantonese",
+          "level": "a0",
+          "unit_id": "cantonese-a0-v2-unit-01",
+          "title_ja": "06 茶餐廳：注文と会計（総合読解）",
+          "goal_ja": "挨拶、出身、注文、金額を読み取れる",
+          "lesson_sections": [
+            {
+              "id": "overview",
+              "title_ja": "1. 読解の準備",
+              "body_ja": "このレベルの先行課で導入した語形を確認してください。初めて見る語は既知に登録せず、音声と文脈から意味を確かめましょう。",
+              "examples": []
+            },
+            {
+              "id": "strategy",
+              "title_ja": "2. 全体を読む・聞く",
+              "body_ja": "最初は訳を隠し、文章全体の目的・状況を把握します。次に事実と意見、時間・人物・理由などを見分け、2本目にも挑戦します。",
+              "examples": []
+            },
+            {
+              "id": "retell",
+              "title_ja": "3. 要点を再現する",
+              "body_ja": "本文を閉じて、誰が・何を・なぜ行ったかを学習言語で声に出しましょう。中級では情報源や立場、対立する理由も整理します。",
+              "examples": []
+            },
+            {
+              "id": "writing",
+              "title_ja": "4. 記述・応用",
+              "body_ja": "内容確認問題と新しい場面の記述問題を解きます。例文や解答をそのまま暗記するのではなく、意味の通る文を組み立てましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "既習文法の総合運用"
+          ],
+          "target_vocab": [],
+          "exercises": [
+            {
+              "id": "cantonese-a0-v3-lesson-06-v3-question-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "第1の会話でお茶の値段は？",
+              "expected_answers": [
+                "十蚊。"
+              ],
+              "acceptable_answers": [
+                "sap6 man1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶",
+                "我/你",
+                "係",
+                "叫",
+                "咩",
+                "要",
+                "一杯",
+                "唔該",
+                "量詞",
+                "幾多錢",
+                "数詞",
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-06-v3-question-02",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "第2の会話でコーヒーを何杯頼みましたか。",
+              "expected_answers": [
+                "兩杯。"
+              ],
+              "acceptable_answers": [
+                "loeng5 bui1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶",
+                "我/你",
+                "係",
+                "叫",
+                "咩",
+                "要",
+                "一杯",
+                "唔該",
+                "量詞",
+                "幾多錢",
+                "数詞",
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-06-v3-question-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "水を二杯お願いします。",
+              "expected_answers": [
+                "兩杯水，唔該。"
+              ],
+              "acceptable_answers": [
+                "loeng5 bui1 seoi2 m4 goi1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "Jyutping",
+                "6声調",
+                "定型挨拶",
+                "我/你",
+                "係",
+                "叫",
+                "咩",
+                "要",
+                "一杯",
+                "唔該",
+                "量詞",
+                "幾多錢",
+                "数詞",
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-06-v3-review-01",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 05 指し示して確認する】この本は何ですか。",
+              "expected_answers": [
+                "呢本書係咩呀？"
+              ],
+              "acceptable_answers": [
+                "ni1 bun2 syu1 hai6 me1 aa3"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "呢本書"
+              ],
+              "target_grammar": [
+                "呢/嗰",
+                "個/本",
+                "係咪"
+              ]
+            },
+            {
+              "id": "cantonese-a0-v3-lesson-06-v3-review-03",
+              "type": "handwriting_answer",
+              "language": "cantonese",
+              "level": "a0",
+              "prompt_ja": "【累積復習：A0 03 店で飲み物を頼む】「コーヒーを一杯欲しいです。」我想要 で。",
+              "expected_answers": [
+                "我想要一杯咖啡。"
+              ],
+              "acceptable_answers": [
+                "ngo5 soeng2 jiu3 jat1 bui1 gaa3 fe1"
+              ],
+              "grading": {
+                "checks": [
+                  "問題の意味と指定を満たす",
+                  "語順・文法・綴り",
+                  "口語広東語の繁体字または全文Jyutping（声調を含む）"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "一杯",
+                "咖啡"
+              ],
+              "target_grammar": [
+                "要",
+                "一杯",
+                "唔該",
+                "量詞"
+              ]
+            }
+          ],
+          "learning_plan": {
+            "grammar_key": "a0-06",
+            "prerequisite_lesson_ids": [
+              "cantonese-a0-v2-lesson-01",
+              "cantonese-a0-v2-lesson-02",
+              "cantonese-a0-v2-lesson-03",
+              "cantonese-a0-v3-lesson-04",
+              "cantonese-a0-v3-lesson-05"
+            ],
+            "introduced_forms": [],
+            "readings": [
+              {
+                "id": "reading-01",
+                "text": "你好！我叫阿明。我係日本人。一杯茶，唔該。呢杯幾多錢呀？十蚊。唔該！",
+                "translation_ja": "こんにちは。アーミンです。日本人です。お茶を一杯お願いします。この一杯はいくらですか。10ドルです。ありがとう。",
+                "reading": "nei5 hou2 ngo5 giu3 aa3 ming4 ngo5 hai6 jat6 bun2 jan4 jat1 bui1 caa4 m4 goi1 ni1 bui1 gei2 do1 cin2 aa3 sap6 man1 m4 goi1",
+                "tokens": [
+                  "你好",
+                  "我",
+                  "叫",
+                  "阿明",
+                  "我",
+                  "係",
+                  "日本人",
+                  "一杯",
+                  "茶",
+                  "唔該",
+                  "呢杯",
+                  "幾多錢",
+                  "呀",
+                  "十",
+                  "蚊",
+                  "唔該"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "你好",
+                    "display": "你好",
+                    "meaning_ja": "こんにちは",
+                    "reading": "nei5 hou2"
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "叫",
+                    "display": "叫",
+                    "meaning_ja": "～という名前",
+                    "reading": "giu3"
+                  },
+                  {
+                    "key": "阿明",
+                    "display": "阿明",
+                    "meaning_ja": "アーミン（名前）",
+                    "reading": "aa3 ming4"
+                  },
+                  {
+                    "key": "係",
+                    "display": "係",
+                    "meaning_ja": "～である",
+                    "reading": "hai6"
+                  },
+                  {
+                    "key": "日本人",
+                    "display": "日本人",
+                    "meaning_ja": "日本人",
+                    "reading": "jat6 bun2 jan4"
+                  },
+                  {
+                    "key": "一杯",
+                    "display": "一杯",
+                    "meaning_ja": "一杯",
+                    "reading": "jat1 bui1"
+                  },
+                  {
+                    "key": "茶",
+                    "display": "茶",
+                    "meaning_ja": "お茶",
+                    "reading": "caa4"
+                  },
+                  {
+                    "key": "唔該",
+                    "display": "唔該",
+                    "meaning_ja": "お願いします・ありがとう",
+                    "reading": "m4 goi1"
+                  },
+                  {
+                    "key": "呢杯",
+                    "display": "呢杯",
+                    "meaning_ja": "この一杯",
+                    "reading": "ni1 bui1"
+                  },
+                  {
+                    "key": "幾多錢",
+                    "display": "幾多錢",
+                    "meaning_ja": "いくら",
+                    "reading": "gei2 do1 cin2"
+                  },
+                  {
+                    "key": "呀",
+                    "display": "呀",
+                    "meaning_ja": "疑問の語気",
+                    "reading": "aa3"
+                  },
+                  {
+                    "key": "十",
+                    "display": "十",
+                    "meaning_ja": "10",
+                    "reading": "sap6"
+                  },
+                  {
+                    "key": "蚊",
+                    "display": "蚊",
+                    "meaning_ja": "ドル",
+                    "reading": "man1"
+                  }
+                ],
+                "planned_known_tokens": 16,
+                "before_prep_known_tokens": 9
+              },
+              {
+                "id": "reading-02",
+                "text": "你好！我想要兩杯咖啡。一杯水，唔該。兩杯咖啡幾多錢呀？二十蚊。唔該。",
+                "translation_ja": "こんにちは。コーヒーを二杯ください。水一杯お願いします。コーヒー二杯はいくらですか。20ドルです。ありがとう。",
+                "reading": "nei5 hou2 ngo5 soeng2 jiu3 loeng5 bui1 gaa3 fe1 jat1 bui1 seoi2 m4 goi1 loeng5 bui1 gaa3 fe1 gei2 do1 cin2 aa3 ji6 sap6 man1 m4 goi1",
+                "tokens": [
+                  "你好",
+                  "我",
+                  "想要",
+                  "兩杯",
+                  "咖啡",
+                  "一杯",
+                  "水",
+                  "唔該",
+                  "兩杯",
+                  "咖啡",
+                  "幾多錢",
+                  "呀",
+                  "二十",
+                  "蚊",
+                  "唔該"
+                ],
+                "vocabulary": [
+                  {
+                    "key": "你好",
+                    "display": "你好",
+                    "meaning_ja": "こんにちは",
+                    "reading": "nei5 hou2"
+                  },
+                  {
+                    "key": "我",
+                    "display": "我",
+                    "meaning_ja": "私",
+                    "reading": "ngo5"
+                  },
+                  {
+                    "key": "想要",
+                    "display": "想要",
+                    "meaning_ja": "欲しい",
+                    "reading": "soeng2 jiu3"
+                  },
+                  {
+                    "key": "兩杯",
+                    "display": "兩杯",
+                    "meaning_ja": "二杯",
+                    "reading": "loeng5 bui1"
+                  },
+                  {
+                    "key": "咖啡",
+                    "display": "咖啡",
+                    "meaning_ja": "コーヒー",
+                    "reading": "gaa3 fe1"
+                  },
+                  {
+                    "key": "一杯",
+                    "display": "一杯",
+                    "meaning_ja": "一杯",
+                    "reading": "jat1 bui1"
+                  },
+                  {
+                    "key": "水",
+                    "display": "水",
+                    "meaning_ja": "水",
+                    "reading": "seoi2"
+                  },
+                  {
+                    "key": "唔該",
+                    "display": "唔該",
+                    "meaning_ja": "お願いします・ありがとう",
+                    "reading": "m4 goi1"
+                  },
+                  {
+                    "key": "幾多錢",
+                    "display": "幾多錢",
+                    "meaning_ja": "いくら",
+                    "reading": "gei2 do1 cin2"
+                  },
+                  {
+                    "key": "呀",
+                    "display": "呀",
+                    "meaning_ja": "疑問の語気",
+                    "reading": "aa3"
+                  },
+                  {
+                    "key": "二十",
+                    "display": "二十",
+                    "meaning_ja": "20",
+                    "reading": "ji6 sap6"
+                  },
+                  {
+                    "key": "蚊",
+                    "display": "蚊",
+                    "meaning_ja": "ドル",
+                    "reading": "man1"
+                  }
+                ],
+                "planned_known_tokens": 15,
+                "before_prep_known_tokens": 12
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

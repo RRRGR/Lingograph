@@ -1,0 +1,128 @@
+@a0|数字と値段|数字を聞き取り、商品の値段を尋ねられる|数詞・hur mycket・kostar|1〜10は ett, två, tre, fyra, fem, sex, sju, åtta, nio, tio。名詞の性により1は en/ett。Hur mycket kostar ...? で値段を尋ねる。|金額では kronor（複数）、en krona（単数）。sju の音は日本語にないので音声で確認する。
+D|a0-02,a0-03
+E|hur mycket|いくら|Hur mycket kostar en kaffe?|コーヒー一杯はいくらですか。
+E|kronor|クローナ（複数）|Det kostar tio kronor.|10クローナです。
+E|två|二つ|Två kaffe, tack.|コーヒーを二杯お願いします。
+P|その本はいくらですか。boken を使う。|Hur mycket kostar boken?
+P|8クローナです。|Det kostar åtta kronor.
+P|コーヒーを三杯お願いします。|Tre kaffe, tack.
+@a0|出身と人を紹介する|出身と居住地を短く紹介できる|kommer från・bor i・han/hon|kommer från は出身、bor i は居住地。jag, du, han, hon, vi, ni, de は主語の代名詞。動詞は人称で変わらない。|från Japan と i Japan の違い。国名 Japan, Sverige は大文字。
+D|a0-01,a0-02
+E|komma från|～出身|Jag kommer från Japan.|私は日本出身です。
+E|bo i|～に住む|Hon bor i Sverige.|彼女はスウェーデンに住んでいます。
+E|var|どこ|Var bor du?|どこに住んでいますか。
+P|私はスウェーデン出身です。|Jag kommer från Sverige.
+P|彼は日本に住んでいます。|Han bor i Japan.
+P|どこ出身ですか。du を使う。|Var kommer du ifrån?|Var kommer du från?
+@a1|家族と複数形|家族の人数と所有関係を表せる|複数形・min/mitt/mina・har|en syster→systrar、ett barn→barn、en bror→bröder。所有詞 min はen語、mittはett語、minaは複数。所有詞の後に名詞の定形語尾を付けない。|min boken ではなく min bok。子ども一人は ett barn、二人は två barn。
+D|a0-02,a1-02
+E|mina föräldrar|私の両親|Mina föräldrar bor i Japan.|両親は日本に住んでいます。
+E|en syster|姉・妹|Jag har en syster.|姉妹が一人います。
+E|ett barn|子ども|Han har två barn.|彼には子どもが二人います。
+P|私の妹はスウェーデンに住んでいます。|Min syster bor i Sverige.
+P|彼女には子どもが二人います。|Hon har två barn.
+P|これは私の本です。|Det här är min bok.
+@a1|道を尋ねる|簡単な道案内を理解し、行き方を尋ねられる|imperativ・var/hur・till|命令形は Gå!（歩いて行く）、Sväng!（曲がる）、Ta!（取る）。Hur kommer jag till ...? で道を尋ねる。till höger / till vänster は右・左へ。|命令形は主語を通常置かない。丁寧さを出すなら Ursäkta, ... や tack を使う。
+D|a0-05,a1-01,a1-03
+E|rakt fram|まっすぐ|Gå rakt fram.|まっすぐ進んでください。
+E|till vänster|左へ|Sväng till vänster.|左へ曲がってください。
+E|ursäkta|すみません|Ursäkta, var ligger stationen?|すみません、駅はどこですか。
+P|右へ曲がってください。|Sväng till höger.
+P|駅への行き方を教えてください。Hur kommer jag ...?|Hur kommer jag till stationen?
+P|まっすぐ進んで、左へ曲がってください。|Gå rakt fram och sväng till vänster.
+@a2|体調と助言|症状を伝え、助言を理解できる|ha ont i・bör・sedan|ha ont i huvudet は頭が痛い。bör＋原形で助言する。sedan i går は昨日から。hur mår du? で状態を尋ねる。|Jag är kall は体が冷たいこと、Jag fryser は寒く感じること。bör と måste の強さを区別。
+D|a1-02,a2-01,a2-02
+E|huvudet|頭（定形）|Jag har ont i huvudet.|頭が痛いです。
+E|bör|～したほうがよい|Du bör vila.|休んだほうがいいです。
+E|sedan i går|昨日から|Jag har varit sjuk sedan i går.|昨日から具合が悪いです。
+P|お腹が痛いです。magen|Jag har ont i magen.
+P|水を飲んだほうがいいよ。|Du bör dricka vatten.
+P|昨日から疲れています。trött|Jag har varit trött sedan i går.
+@a2|計画を組み立てる|時刻と目的、優先事項をまとめて話せる|först/sedan・måste・för att＋不定詞|först, sedan で順序を示す。måste＋原形は必要性。för att＋原形で目的を述べる。時の副詞が先頭ならV2を守る。|för att studera は目的、för att jag studerar は理由節。måste att gå とは言わない。
+D|a1-01,a1-03,a2-02
+E|först|まず|Först måste jag jobba.|まず働かなければなりません。
+E|sedan|それから|Sedan ska jag läsa.|それから読書します。
+E|för att lära mig|学ぶため|Jag läser för att lära mig svenska.|スウェーデン語を学ぶため読書します。
+P|まず学校へ行かなければなりません。|Först måste jag gå till skolan.
+P|それから水を飲む予定です。|Sedan ska jag dricka vatten.
+P|スウェーデン語を学ぶため毎日勉強します。varje dag|Jag studerar varje dag för att lära mig svenska.
+@b1|過去の背景を語る|時系列と背景を説明し、経験を話せる|när・medan・pluskvamperfekt|när は時点、medan は同時進行。hade＋supinum は過去の基準時点より前の出来事。従属節を先頭にすると主節の定動詞が直後に来る。|När jag kom ... の後に jag var ... と続けず var jag ...。har と hade を区別。
+D|a2-01,a2-02,a2-05
+E|medan|～する間|Jag läste medan jag väntade.|待っている間に読みました。
+E|hade läst|読んでいた（大過去）|Jag hade redan läst boken.|その本はすでに読んでいました。
+E|när|～したとき|När jag kom hem var jag trött.|家に帰ったとき疲れていました。
+P|駅に着いたとき、彼はもう出発していました。åkt|När jag kom till stationen hade han redan åkt.
+P|待っている間にコーヒーを飲みました。|Jag drack kaffe medan jag väntade.
+P|家に帰ったとき、私は疲れていました。När から。|När jag kom hem var jag trött.
+@b1|条件と提案|条件を示して提案や仮定を述べられる|om・skulle・kunde|om は条件を導く。現実的な条件は Om du har tid ...、仮定的なら Om jag hade tid, skulle jag ...。skulle＋原形。|om 節の語順と主節のV2を区別。仮定に過去形を用いても過去の出来事とは限らない。
+D|a2-02,b1-01
+E|om|もし～なら|Om du har tid kan vi ses.|時間があれば会えます。
+E|skulle|～だろう・～するのに|Om jag hade tid skulle jag läsa mer.|時間があればもっと読めるのに。
+E|förslag|提案|Jag har ett förslag.|提案があります。
+P|時間があれば、一緒に勉強できます。Om から。|Om du har tid kan vi studera tillsammans.
+P|もっと時間があれば、もっと働くのに。|Om jag hade mer tid skulle jag jobba mer.
+P|明日会うのはどうですか。ska vi を使う。|Ska vi ses i morgon?
+@b1|他者の発言を伝える|発言や質問を間接話法で伝えられる|att・omの間接疑問・bisats|att は発言内容、om ははい/いいえの間接疑問。疑問詞の間接疑問は主語＋動詞の順。従属節の inte は定動詞の前。|Han frågade var jag bodde. とし、var bodde jag の直接疑問語順を残さない。
+D|a1-01,a2-02,b1-02
+E|säga|言う|Hon sa att hon var trött.|彼女は疲れていると言いました。
+E|fråga|尋ねる|Han frågade om jag hade tid.|彼は私に時間があるか尋ねました。
+E|berätta|語る|Hon berättade var hon bodde.|彼女は住んでいる場所を話しました。
+P|彼女は明日働くと言いました。|Hon sa att hon skulle jobba i morgon.
+P|彼は私にどこに住んでいるか尋ねました。|Han frågade var jag bodde.
+P|彼女は今日来ないと言いました。|Hon sa att hon inte skulle komma i dag.
+@b1|関係節で物を特定する|人物や物の特徴を追加して説明できる|som・vars・定形名詞|som は先行詞を修飾する関係詞。目的語の場合は省略可能だが主語の場合は省略しない。vars は所有関係。|Boken som jag läser は「私が読んでいる本」。som は名詞の性で変わらない。定形の形容詞句も確認する。
+D|a1-02,a2-03,b1-03
+E|som|～する（関係詞）|Boken som jag läser är bra.|私が読んでいる本は良いです。
+E|kollega|同僚|Det är en kollega som bor här.|ここに住む同僚です。
+E|vars|その～が|Jag känner en person vars syster bor här.|姉妹がここに住む人を知っています。
+P|これは私が必要としている本です。|Det här är boken som jag behöver.|Det här är boken jag behöver.
+P|ここに住む女性は私の同僚です。kvinnan|Kvinnan som bor här är min kollega.
+P|昨日読んだ本は良いです。|Boken som jag läste i går är bra.|Boken jag läste i går är bra.
+@b1|問題を説明して依頼する|不都合を伝え、丁寧な解決策を依頼できる|skulle kunna・behöva・så att|Skulle du kunna ...? は控えめな依頼。behöva＋原形は必要性。så att は目的・結果。事情を述べた後具体的に頼む。|ska と skulle のニュアンスを区別。tack för hjälpen で締めると自然。
+D|a2-02,b1-02,b1-03
+E|skulle kunna|～していただけますか|Skulle du kunna hjälpa mig?|手伝っていただけますか。
+E|behöva|必要とする|Jag behöver ändra tiden.|時間を変更する必要があります。
+E|så att|～するように|Skriv det så att jag inte glömmer.|忘れないよう書いてください。
+P|もう一度言っていただけますか。säga det igen|Skulle du kunna säga det igen?
+P|予約を変更する必要があります。bokningen|Jag behöver ändra bokningen.
+P|理解できるようゆっくり話してください。|Tala långsamt så att jag förstår.
+@b2|手順と制度を説明する|書き言葉の受動態を使って手順を説明できる|s-passiv・bli＋particip・man|審査・手順の説明では s受動（Ansökan granskas.）。bli＋過去分詞も過程を示す。man は一般的な行為者。目的に応じて主体を明示する。|sで終わる動詞が全て受動ではない（hoppasなど）。過去形の s受動は granskades。
+D|a2-01,b1-04,b1-05
+E|granskas|審査される|Ansökan granskas i dag.|申請は今日審査されます。
+E|skickas|送られる|Svaret skickas i morgon.|回答は明日送られます。
+E|godkänd|承認された|Ansökan blev godkänd.|申請は承認されました。
+P|書類は今日送られます。Dokumenten|Dokumenten skickas i dag.
+P|申請は昨日審査されました。|Ansökan granskades i går.
+P|回答は金曜日までに送られなければならない。senast fredag|Svaret måste skickas senast fredag.
+@b2|論拠と譲歩|対立する論点を比較し、理由をつなげられる|även om・trots att・å ena sidan|även om は仮定も含む譲歩。trots att は事実の譲歩。å ena sidan ... å andra sidan は二面性。論点の根拠と例を明示する。|従属節内の inte の位置。trots と trots att は後ろの構造が異なる。
+D|a2-02,b1-02,b1-03
+E|även om|たとえ～でも|Jag fortsätter även om det är svårt.|難しくても続けます。
+E|trots att|～にもかかわらず|Hon kom trots att hon var sjuk.|具合が悪いのに彼女は来ました。
+E|å andra sidan|他方では|Å andra sidan tar det tid.|他方で時間がかかります。
+P|忙しくても私は続けます。även om|Jag fortsätter även om jag är upptagen.
+P|時間がないにもかかわらず、彼は来ました。trots att|Han kom trots att han inte hade tid.
+P|一方では安い。他方では時間がかかる。|Å ena sidan är det billigt. Å andra sidan tar det tid.
+@b2|情報源と不確実性|伝聞と自分の判断を区別して報告できる|enligt・uppges・troligen・verkar|enligt は情報源、uppges は報じられる、troligen はおそらく、verkar は～らしい。推測は根拠を添え、事実として断定しない。|enligt の直後は名詞句。verkar の後の不定詞では att が通常必要。
+D|b1-03,b2-01
+E|enligt|～によると|Enligt rapporten har kostnaderna ökat.|報告によると費用が増加した。
+E|uppges|～とされる|Projektet uppges vara klart.|企画は完了したとされる。
+E|troligen|おそらく|Det tar troligen längre tid.|おそらくもっと時間がかかる。
+P|報告によると利用者が増えました。antalet användare|Enligt rapporten har antalet användare ökat.
+P|申請は承認されたとされています。|Ansökan uppges ha blivit godkänd.
+P|おそらく明日回答が来ます。|Svaret kommer troligen i morgon.
+@b2|正式なメールを書く|問い合わせと具体的な要望を明確に述べられる|angående・vore tacksam・varken...eller|メールでは件名→背景→要望→締め。angående は～に関して。Jag vore tacksam om ... は控えめな依頼。varken ... eller は両方の否定。|スウェーデン語では一般に du を使うが、正式な文面は明瞭に。否定を重複させない。
+D|b1-05,b2-01,b2-03
+E|angående|～に関して|Jag skriver angående bokningen.|予約について連絡します。
+E|vore tacksam|ありがたいのですが|Jag vore tacksam om du kunde svara.|回答いただければ幸いです。
+E|varken|～も～もない|Jag har fått varken svar eller bekräftelse.|回答も確認も受け取っていません。
+P|申請に関して連絡しています。|Jag skriver angående ansökan.
+P|金曜日までに回答いただければ幸いです。|Jag vore tacksam om du kunde svara senast fredag.
+P|本も請求書も受け取っていません。fakturan|Jag har fått varken boken eller fakturan.|Jag har varken fått boken eller fakturan.
+@b2|数量と比較から結論を出す|傾向と条件付き結論を表現できる|ju...desto・däremot・förutsatt att|ju ... desto は程度に伴う変化。däremot は明確な対比、förutsatt att は条件。結論はデータの範囲に限定する。|ju節の主語・動詞の順序、desto節のV2。相関を因果と断定しない。
+D|a2-03,b1-02,b2-02,b2-03
+E|ju ... desto|～すればするほど|Ju mer jag läser, desto bättre förstår jag.|読むほど理解が深まります。
+E|däremot|それに対して|Kostnaden ökade. Tiden minskade däremot.|費用は増えたが、一方時間は減った。
+E|förutsatt att|～という条件で|Vi kan fortsätta förutsatt att vi har tid.|時間があるという条件で続けられます。
+P|練習すればするほど、上手に話せます。övar, bättre|Ju mer jag övar, desto bättre talar jag.
+P|時間があるという条件で行けます。|Vi kan åka förutsatt att vi har tid.
+P|費用は減った。一方利用者は増えた。antalet användare|Kostnaden minskade. Antalet användare ökade däremot.

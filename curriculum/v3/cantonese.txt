@@ -1,0 +1,80 @@
+@a0|數字與價錢：数字と値段|1〜10と値段を聞く表現を使える|幾多錢・数詞・量詞|1から10は 一 jat1、二 ji6、三 saam1、四 sei3、五 ng5、六 luk6、七 cat1、八 baat3、九 gau2、十 sap6。値段を聞くときは 幾多錢。量詞の前では二より兩が普通。|二十は ji6 sap6、二杯は兩杯 loeng5 bui1。錢は cin2 と読むことが多い。
+D|a0-03
+E|幾多錢|いくら|呢杯茶幾多錢呀？|このお茶はいくらですか。|gei2 do1 cin2|ni1 bui1 caa4 gei2 do1 cin2 aa3
+E|蚊|ドル（口語）|十蚊。|10ドルです。|man1|sap6 man1
+E|兩杯|二杯|兩杯水，唔該。|水を二杯お願いします。|loeng5 bui1|loeng5 bui1 seoi2 m4 goi1
+P|このコーヒーはいくらですか。|呢杯咖啡幾多錢呀？|ni1 bui1 gaa3 fe1 gei2 do1 cin2 aa3
+P|8ドルです。|八蚊。|baat3 man1
+P|お茶を3杯お願いします。|三杯茶，唔該。|saam1 bui1 caa4 m4 goi1
+@a0|指し示して確認する|身近な物を指し、何かを質問できる|呢/嗰・個/本・係咪|呢 ni1 は近く、嗰 go2 は遠くの物を示す。指示詞の後は量詞、名詞の順。係咪 hai6 mai6 は確認の疑問表現。|本 bun2 は本の量詞。個 go3 は万能ではない。係咪 の後に普通話の嗎を付けない。
+D|a0-02,a0-03
+E|呢本書|この本|呢本書係我嘅。|この本は私のです。|ni1 bun2 syu1|ni1 bun2 syu1 hai6 ngo5 ge3
+E|嗰個|あれ|嗰個係咩呀？|あれは何ですか。|go2 go3|go2 go3 hai6 me1 aa3
+E|係咪|～ですか（確認）|呢個係咪你嘅？|これはあなたのですか。|hai6 mai6|ni1 go3 hai6 mai6 nei5 ge3
+P|この本は何ですか。|呢本書係咩呀？|ni1 bun2 syu1 hai6 me1 aa3
+P|あれはあなたのですか。|嗰個係咪你嘅？|go2 go3 hai6 mai6 nei5 ge3
+P|この本は私のです。|呢本書係我嘅。|ni1 bun2 syu1 hai6 ngo5 ge3
+@a1|家族と所有|家族の人数と所属を話せる|嘅・有/冇・人の量詞個|嘅 ge3 は所属を結ぶ。我嘅書（私の本）。親族など親密な関係では我阿媽のように嘅を省くことも多い。有/冇で所有を表す。|嘅 と文末助詞は区別する。個の前の二は兩。
+D|a0-05,a1-02
+E|阿媽|母|我阿媽喺香港。|母は香港にいます。|aa3 maa1|ngo5 aa3 maa1 hai2 hoeng1 gong2
+E|屋企|家・家庭|我喺屋企。|私は家にいます。|uk1 kei2|ngo5 hai2 uk1 kei2
+E|細佬|弟|我有兩個細佬。|弟が二人います。|sai3 lou2|ngo5 jau5 loeng5 go3 sai3 lou2
+P|私は弟がいません。|我冇細佬。|ngo5 mou5 sai3 lou2
+P|私の母は家にいます。|我阿媽喺屋企。|ngo5 aa3 maa1 hai2 uk1 kei2
+P|これは私の本です。|呢本書係我嘅。|ni1 bun2 syu1 hai6 ngo5 ge3
+@a1|時間と待ち合わせ|何時に来るか尋ね、時刻を答えられる|幾點・點鐘・時間語|幾點 gei2 dim2 は何時。三點 saam1 dim2 は3時、三點半は3時半。予定の時間は動詞の前に置くことが多い。|點だけでも時刻を表す。半は bun3。文末呀は柔らかい質問に使えるが疑問詞だけでも質問になる。
+D|a0-04,a1-02
+E|幾點|何時|你幾點嚟呀？|何時に来る？|gei2 dim2|nei5 gei2 dim2 lai4 aa3
+E|三點半|3時半|我三點半嚟。|3時半に来ます。|saam1 dim2 bun3|ngo5 saam1 dim2 bun3 lai4
+E|而家|今|而家五點。|今は5時です。|ji4 gaa1|ji4 gaa1 ng5 dim2
+P|今は8時です。|而家八點。|ji4 gaa1 baat3 dim2
+P|私は4時に来ます。|我四點嚟。|ngo5 sei3 dim2 lai4
+P|あなたは何時に学校へ行きますか。|你幾點去學校呀？|nei5 gei2 dim2 heoi3 hok6 haau6 aa3
+@a2|依頼と聞き返し|聞き取れないとき丁寧に依頼できる|可唔可以・唔該・慢啲/多次|可唔可以＋動詞で依頼する。慢啲は少しゆっくり、多次はもう一度。唔該を添えて協力を求める。|聽唔到（音が聞こえない）と唔明（分からない）を区別。命令だけでなく依頼の枠を使う。
+D|a0-01,a2-01,a2-03
+E|講多次|もう一度言う|唔該講多次。|もう一度言ってください。|gong2 do1 ci3|m4 goi1 gong2 do1 ci3
+E|慢啲|もう少しゆっくり|可唔可以講慢啲呀？|もう少しゆっくり話していただけますか。|maan6 di1|ho2 m4 ho2 ji5 gong2 maan6 di1 aa3
+E|唔明|分からない|我唔明。|分かりません。|m4 ming4|ngo5 m4 ming4
+P|もう一度言っていただけますか。可唔可以を使う。|可唔可以講多次呀？|ho2 m4 ho2 ji5 gong2 do1 ci3 aa3
+P|もう少しゆっくり話してください。|唔該講慢啲。|m4 goi1 gong2 maan6 di1
+P|分かりません。もう一度言ってください。|我唔明。唔該講多次。|ngo5 m4 ming4 m4 goi1 gong2 do1 ci3
+@a2|方向と交通|目的地への行き方を尋ねられる|點去・搭・行・轉|點 dim2 は方法。點去＋場所で行き方を聞く。搭 daap3 は交通機関に乗る、行 haang4 は歩く。轉 zyun2 は曲がる・乗り換える。|行は「行く」の去と同じではない。到 dou3 は到着・結果を表す。
+D|a1-02,a1-05,a2-01
+E|點去|どう行く|點去車站呀？|駅へはどう行きますか。|dim2 heoi3|dim2 heoi3 ce1 zaam6 aa3
+E|搭巴士|バスに乗る|我搭巴士去。|バスで行きます。|daap3 baa1 si2|ngo5 daap3 baa1 si2 heoi3
+E|行路|歩く|我行路返屋企。|歩いて家に帰ります。|haang4 lou6|ngo5 haang4 lou6 faan1 uk1 kei2
+P|学校へはどう行きますか。|點去學校呀？|dim2 heoi3 hok6 haau6 aa3
+P|私はバスで学校へ行きます。|我搭巴士去學校。|ngo5 daap3 baa1 si2 heoi3 hok6 haau6
+P|歩いて帰ります。|我行路返屋企。|ngo5 haang4 lou6 faan1 uk1 kei2
+@b1|変化と把握|以前と現在の状態を対比できる|以前/而家・變得・越嚟越|以前 ji5 cin4 と而家で時間を対比。越嚟越＋形容詞で進行する変化を表す。變得は状態の変化を明示する。|越嚟越は一度だけの変化でなく傾向を表す。程度の高まりと単純な完了咗を区別。
+D|a1-03,b1-01,b1-03
+E|以前|以前|我以前唔識講廣東話。|以前は広東語が話せませんでした。|ji5 cin4|ngo5 ji5 cin4 m4 sik1 gong2 gwong2 dung1 waa2
+E|越嚟越|ますます|而家越嚟越忙。|今はますます忙しくなっています。|jyut6 lai4 jyut6|ji4 gaa1 jyut6 lai4 jyut6 mong4
+E|識|（習得した能力が）できる|佢識講日文。|彼は日本語が話せます。|sik1|keoi5 sik1 gong2 jat6 man4
+P|以前は日本語が話せませんでした。|我以前唔識講日文。|ngo5 ji5 cin4 m4 sik1 gong2 jat6 man4
+P|今はますます寒くなっています。|而家越嚟越凍。|ji4 gaa1 jyut6 lai4 jyut6 dung3
+P|以前は話せなかったが、今は話せる。（広東語）|以前唔識講廣東話，而家識講。|ji5 cin4 m4 sik1 gong2 gwong2 dung1 waa2 ji4 gaa1 sik1 gong2
+@b1|出来事の背景を語る|行動の途中で起きた出来事を説明できる|嗰陣・一邊...一邊・突然|嗰陣 go2 zan6 はその時。一邊...一邊は同時進行。突然 dat6 jin4 は予期せぬ事態を示す。緊を使えば背景の動作を描ける。|一邊と一邊は時間的に同時であることが自然な動作に使う。
+D|a1-03,b1-01
+E|嗰陣|その時|嗰陣我睇緊書。|その時私は本を読んでいました。|go2 zan6|go2 zan6 ngo5 tai2 gan2 syu1
+E|一邊|～しながら|我一邊飲茶，一邊睇書。|お茶を飲みながら本を読みます。|jat1 bin1|ngo5 jat1 bin1 jam2 caa4 jat1 bin1 tai2 syu1
+E|突然|突然|突然落雨。|突然雨が降りました。|dat6 jin4|dat6 jin4 lok6 jyu5
+P|その時私は水を飲んでいました。|嗰陣我飲緊水。|go2 zan6 ngo5 jam2 gan2 seoi2
+P|コーヒーを飲みながら本を読みます。|我一邊飲咖啡，一邊睇書。|ngo5 jat1 bin1 jam2 gaa3 fe1 jat1 bin1 tai2 syu1
+P|その時私は歩いていました。突然雨が降りました。|嗰陣我行緊路。突然落雨。|go2 zan6 ngo5 haang4 gan2 lou6 dat6 jin4 lok6 jyu5
+@b2|数量と傾向を述べる|調査結果の増減を慎重に説明できる|大約・增加/減少・比起|大約 daai6 joek3 は概数。增加 zang1 gaa1、減少 gaam2 siu2 は増減。比起 bei2 hei2 で比較基準を明示する。|大約と準確な値を混同しない。増加咗は増えた量、增加到は到達した量を示し得る。
+D|a2-03,b1-04,b2-02
+E|大約|およそ|大約有十個人。|およそ10人います。|daai6 joek3|daai6 joek3 jau5 sap6 go3 jan4
+E|增加|増える|人數增加咗。|人数が増えました。|zang1 gaa1|jan4 sou3 zang1 gaa1 zo2
+E|比起|～に比べて|比起以前，而家方便啲。|以前より今は便利です。|bei2 hei2|bei2 hei2 ji5 cin4 ji4 gaa1 fong1 bin6 di1
+P|およそ20人います。|大約有二十個人。|daai6 joek3 jau5 ji6 sap6 go3 jan4
+P|人数が減りました。|人數減少咗。|jan4 sou3 gaam2 siu2 zo2
+P|以前より今は忙しいです。|比起以前，而家忙啲。|bei2 hei2 ji5 cin4 ji4 gaa1 mong4 di1
+@b2|条件付きで合意する|留保付きの賛成と条件を説明できる|只要...就・除非・前提・未必|只要...就 は十分条件、除非は例外条件を表す。條件 tiu4 gin6（条件）を明示して提案に留保を付ける。|只要と只有を混同しない。未必で不確実性を示すときは理由を添える。
+D|b1-02,b2-01,b2-02,b2-03
+E|只要|～さえすれば|只要你得閒，我哋就一齊去。|時間さえあれば一緒に行こう。|zi2 jiu3|zi2 jiu3 nei5 dak1 haan4 ngo5 dei6 zau6 jat1 cai4 heoi3
+E|除非|～でない限り|除非落雨，否則我會去。|雨が降らない限り行きます。|ceoi4 fei1|ceoi4 fei1 lok6 jyu5 fau2 zak1 ngo5 wui5 heoi3
+E|條件|条件|我有一個條件。|一つ条件があります。|tiu4 gin6|ngo5 jau5 jat1 go3 tiu4 gin6
+P|時間さえあれば私は行きます。|只要得閒，我就會去。|zi2 jiu3 dak1 haan4 ngo5 zau6 wui5 heoi3
+P|忙しくない限り、行きます。（除非忙）|除非忙，否則我會去。|ceoi4 fei1 mong4 fau2 zak1 ngo5 wui5 heoi3
+P|私は一つ条件があります。明日は時間があるとは限りません。|我有一個條件。我聽日未必得閒。|ngo5 jau5 jat1 go3 tiu4 gin6 ngo5 ting1 jat6 mei6 bit1 dak1 haan4

@@ -185,6 +185,7 @@ public enum ChatExplanationLanguage: String, CaseIterable, Codable, Identifiable
     case german
     case korean
     case swedish
+    case finnish
     case english
 
     public var id: String { rawValue }
@@ -196,6 +197,7 @@ public enum ChatExplanationLanguage: String, CaseIterable, Codable, Identifiable
         case .german: "ドイツ語"
         case .korean: "韓国語"
         case .swedish: "スウェーデン語"
+        case .finnish: "フィンランド語"
         case .english: "英語"
         }
     }
@@ -212,6 +214,8 @@ public enum ChatExplanationLanguage: String, CaseIterable, Codable, Identifiable
             "Korean"
         case .swedish:
             "Swedish"
+        case .finnish:
+            "Finnish"
         case .english:
             "English"
         }

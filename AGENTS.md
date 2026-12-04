@@ -23,10 +23,11 @@ Initial MVP languages:
 - German
 - Korean
 - Swedish
+- Finnish
 
 Initial learning level target:
 
-- Beginner to A2
+- Beginner to B2 (core curricula, not a comprehensive CEFR certification course)
 
 ## Engineering rules
 
