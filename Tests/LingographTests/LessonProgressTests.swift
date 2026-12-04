@@ -98,6 +98,43 @@ final class LessonProgressTests: XCTestCase {
         XCTAssertTrue(prepared.grading.checks.contains("Jyutping"))
     }
 
+    func testCantoneseVocabularyReadingIsNotAcceptedForFullSentence() {
+        let exercise = Exercise(
+            id: "sentence",
+            type: .handwritingAnswer,
+            language: .cantonese,
+            level: .a0,
+            promptJa: "私は水を飲みます。",
+            expectedAnswers: ["我飲水。"],
+            acceptableAnswers: [],
+            grading: GradingSpec(checks: ["意味"], allowMinorTypos: false),
+            targetVocab: ["水"],
+            targetGrammar: ["語順"]
+        )
+        let lesson = Lesson(
+            id: "lesson",
+            language: .cantonese,
+            level: .a0,
+            unitID: "unit",
+            titleJa: "飲み物",
+            goalJa: "飲み物を伝える",
+            lessonSections: [],
+            targetGrammar: ["語順"],
+            targetVocab: [
+                VocabularyItem(id: "water", language: .cantonese, term: "水",
+                    reading: "seoi2", meaningJa: "水", example: "我飲水。",
+                    exampleTranslationJa: "私は水を飲みます。", level: .a0,
+                    exampleReading: "ngo5 jam2 seoi2")
+            ],
+            exercises: [exercise]
+        )
+        let prepared = lesson.exercisePreparedForGrading(exercise)
+        XCTAssertFalse(prepared.acceptableAnswers.contains("seoi2"))
+        XCTAssertTrue(prepared.acceptableAnswers.contains("ngo5 jam2 seoi2"))
+        XCTAssertFalse(LocalAnswerGrader.grade(exercise: prepared, recognizedText: "seoi2").isCorrect)
+        XCTAssertTrue(LocalAnswerGrader.grade(exercise: prepared, recognizedText: "ngo5 jam2 seoi2").isCorrect)
+    }
+
     func testCantoneseExerciseAddsJyutpingFromMatchingExampleForGrading() {
         let exercise = Exercise(
             id: "ex1",

@@ -50,15 +50,43 @@ final class ContentLoaderTests: XCTestCase {
         }
     }
 
+    func testRebuiltCurriculumHasUniqueIDsAndCumulativePractice() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let units = courses.flatMap(\.units)
+        let lessons = units.flatMap(\.lessons)
+        let exercises = lessons.flatMap(\.exercises)
+        let vocabulary = lessons.flatMap(\.targetVocab)
+        let ids = units.map(\.id) + lessons.map(\.id) + exercises.map(\.id) + vocabulary.map(\.id)
+        XCTAssertEqual(Set(ids).count, ids.count)
+        for course in courses {
+            let requiredLevels: Set<CEFRLevel> = [.german, .cantonese].contains(course.language)
+                ? [.a0, .a1, .a2, .b1, .b2] : [.a0, .a1, .a2]
+            XCTAssertTrue(Set(course.levels).isSuperset(of: requiredLevels))
+            for level in requiredLevels {
+                let levelLessons = course.units.filter { $0.level == level }.flatMap(\.lessons)
+                XCTAssertGreaterThanOrEqual(levelLessons.count, 3)
+            }
+        }
+        for lesson in lessons {
+            XCTAssertFalse(lesson.goalJa.isEmpty)
+            XCTAssertGreaterThanOrEqual(lesson.lessonSections.count, 4)
+            XCTAssertGreaterThanOrEqual(lesson.targetVocab.count, 3)
+            XCTAssertGreaterThanOrEqual(lesson.exercises.count, 4)
+            if lesson.level != .a0 {
+                XCTAssertTrue(lesson.exercises.contains { $0.promptJa.hasPrefix("【復習：") })
+            }
+        }
+    }
+
     func testLoadsGrammarSyllabusUnits() throws {
         let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
 
         for language in Language.courseLanguages {
             let course = try XCTUnwrap(courses.first { $0.language == language })
             let grammarLessons = course.units
-                .filter { $0.id.contains("grammar") }
                 .flatMap(\.lessons)
 
+            XCTAssertFalse(grammarLessons.isEmpty)
             XCTAssertTrue(grammarLessons.allSatisfy { !$0.targetGrammar.isEmpty })
         }
     }

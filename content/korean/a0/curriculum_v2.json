@@ -1,0 +1,663 @@
+{
+  "language": "korean",
+  "level": "a0",
+  "units": [
+    {
+      "id": "korean-a0-v2-unit-01",
+      "language": "korean",
+      "level": "a0",
+      "title_ja": "入門：最初のやりとり（基幹3課）",
+      "lessons": [
+        {
+          "id": "korean-a0-v2-lesson-01",
+          "language": "korean",
+          "level": "a0",
+          "unit_id": "korean-a0-v2-unit-01",
+          "title_ja": "01 ハングルの組み立て",
+          "goal_ja": "基本字母を組み合わせて短い音節を書ける",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "나",
+                  "translation_ja": "私",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "문",
+                  "translation_ja": "ドア",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "오이",
+                  "translation_ja": "きゅうり",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "ハングルは字母を音節の四角い枠に組み合わせる文字。ㅏ・ㅓ・ㅣ のような縦母音は子音の右、ㅗ・ㅜ のような横母音は子音の下に置く。母音で始まる音節は初声のㅇを置く（아）。音節末のㅇは無音ではなく鼻音 ng。ㄱ＋ㅏ＝가、ㄴ＋ㅏ＝나、ㅁ＋ㅜ＋ㄴ＝문。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "日本語のカナに置き換えるより、字母と音を対応させる。ㅓ とㅗは異なる母音。音声を聞き、文字を見ずに言えるか確かめる。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "初声",
+            "中声",
+            "終声",
+            "無音のㅇ"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-a0-v2-lesson-01-vocab-1",
+              "language": "korean",
+              "term": "나",
+              "reading": null,
+              "meaning_ja": "私（くだけた表現）",
+              "example": "나",
+              "example_translation_ja": "私",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-vocab-2",
+              "language": "korean",
+              "term": "문",
+              "reading": null,
+              "meaning_ja": "ドア",
+              "example": "문",
+              "example_translation_ja": "ドア",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-vocab-3",
+              "language": "korean",
+              "term": "오이",
+              "reading": null,
+              "meaning_ja": "きゅうり",
+              "example": "오이",
+              "example_translation_ja": "きゅうり",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a0-v2-lesson-01-ex-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "ㄴ と ㅏ を一つの音節に組み立てて書く。",
+              "expected_answers": [
+                "나"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "나"
+              ],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-ex-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "ㅁ と ㅗ を一つの音節に組み立てて書く。",
+              "expected_answers": [
+                "모"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-ex-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "母音だけの ㅏ をハングル一字で書く。",
+              "expected_answers": [
+                "아"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-01-ex-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "ㅁ、ㅜ、ㄴ を初声・中声・終声の順に組み立てる。",
+              "expected_answers": [
+                "문"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "문"
+              ],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "korean-a0-v2-lesson-02",
+          "language": "korean",
+          "level": "a0",
+          "unit_id": "korean-a0-v2-unit-01",
+          "title_ja": "02 初対面で挨拶する",
+          "goal_ja": "丁寧な挨拶と感謝を場面に応じて使える",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "안녕하세요.",
+                  "translation_ja": "こんにちは。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "감사합니다.",
+                  "translation_ja": "ありがとうございます。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "죄송합니다.",
+                  "translation_ja": "申し訳ありません。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "안녕하세요 は初対面や日常の丁寧な挨拶。감사합니다 は感謝、죄송합니다 は謝罪に使う。語尾 -ㅂ니다/-습니다 を含む表現はここでは定型句として覚える。相手が去るときは 안녕히 가세요、相手が残るときは 안녕히 계세요。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "감사합니다 のㅂは後続のㄴの影響で鼻音に近く発音される。綴りは 감사합니다 のまま。友達に使う 안녕 を初対面の目上の人に使わない。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "定型挨拶",
+            "합니다体"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-a0-v2-lesson-02-vocab-1",
+              "language": "korean",
+              "term": "안녕하세요",
+              "reading": null,
+              "meaning_ja": "こんにちは",
+              "example": "안녕하세요.",
+              "example_translation_ja": "こんにちは。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-vocab-2",
+              "language": "korean",
+              "term": "감사합니다",
+              "reading": null,
+              "meaning_ja": "ありがとうございます",
+              "example": "감사합니다.",
+              "example_translation_ja": "ありがとうございます。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-vocab-3",
+              "language": "korean",
+              "term": "죄송합니다",
+              "reading": null,
+              "meaning_ja": "すみません（謝罪）",
+              "example": "죄송합니다.",
+              "example_translation_ja": "申し訳ありません。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a0-v2-lesson-02-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "【復習：ハングルの組み立て】ㄴ と ㅏ を一つの音節に組み立てて書く。",
+              "expected_answers": [
+                "나"
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "初声",
+                "中声",
+                "終声",
+                "無音のㅇ"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-ex-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "初めて会った年上の人に「こんにちは。」",
+              "expected_answers": [
+                "안녕하세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "안녕하세요"
+              ],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-ex-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "助けてもらった相手に「ありがとうございます。」",
+              "expected_answers": [
+                "감사합니다."
+              ],
+              "acceptable_answers": [
+                "고맙습니다."
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "감사합니다"
+              ],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-ex-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "人にぶつかって「すみません。」丁寧に謝る。",
+              "expected_answers": [
+                "죄송합니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "죄송합니다"
+              ],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-02-ex-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "店員に挨拶し、助けてもらって感謝する。2つの表現を書く。",
+              "expected_answers": [
+                "안녕하세요. 감사합니다."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "안녕하세요",
+                "감사합니다"
+              ],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "korean-a0-v2-lesson-03",
+          "language": "korean",
+          "level": "a0",
+          "unit_id": "korean-a0-v2-unit-01",
+          "title_ja": "03 自己紹介と名前",
+          "goal_ja": "名前と出身を丁寧に伝えられる",
+          "lesson_sections": [
+            {
+              "id": "model",
+              "title_ja": "1. 場面と例文",
+              "body_ja": "まず例文を読み、読み上げを聞いて場面を想像しましょう。訳を隠して意味を思い出し、次に音声だけで理解できるか確かめてください。",
+              "examples": [
+                {
+                  "id": "example-1",
+                  "text": "저는 유나예요.",
+                  "translation_ja": "私はユナです。",
+                  "reading": null
+                },
+                {
+                  "id": "example-2",
+                  "text": "저는 학생이에요.",
+                  "translation_ja": "私は学生です。",
+                  "reading": null
+                },
+                {
+                  "id": "example-3",
+                  "text": "저는 일본 사람이에요.",
+                  "translation_ja": "私は日本人です。",
+                  "reading": null
+                }
+              ]
+            },
+            {
+              "id": "form",
+              "title_ja": "2. 仕組みと使い方",
+              "body_ja": "저 は丁寧な「私」。主題の助詞はパッチムがあれば 은、なければ 는。名詞の後の丁寧なコピュラはパッチムありなら 이에요、なしなら 예요。疑問文では同じ形を上昇調で発音することが多い。",
+              "examples": []
+            },
+            {
+              "id": "mistakes",
+              "title_ja": "3. 間違えやすい点",
+              "body_ja": "예요 を 에요 と綴らない。저는 일본 사람이에요 の 사람 はパッチムㅁで終わるため 이에요。助詞は前の語に続けて書く。",
+              "examples": []
+            },
+            {
+              "id": "practice",
+              "title_ja": "4. 自分の言葉で使う",
+              "body_ja": "例文を見ずに同じ場面を再現してみましょう。まず声に出し、次に問題に書いて答えます。既習の復習問題も先に解き、誤った箇所は解説と照合してください。翌日にも例文を思い出して書き、覚えにくい語句は復習カードに追加しましょう。",
+              "examples": []
+            }
+          ],
+          "target_grammar": [
+            "저는",
+            "이에요/예요",
+            "은/는"
+          ],
+          "target_vocab": [
+            {
+              "id": "korean-a0-v2-lesson-03-vocab-1",
+              "language": "korean",
+              "term": "저",
+              "reading": null,
+              "meaning_ja": "私（丁寧）",
+              "example": "저는 유나예요.",
+              "example_translation_ja": "私はユナです。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-vocab-2",
+              "language": "korean",
+              "term": "학생",
+              "reading": null,
+              "meaning_ja": "学生",
+              "example": "저는 학생이에요.",
+              "example_translation_ja": "私は学生です。",
+              "level": "a0",
+              "example_reading": null
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-vocab-3",
+              "language": "korean",
+              "term": "일본 사람",
+              "reading": null,
+              "meaning_ja": "日本人",
+              "example": "저는 일본 사람이에요.",
+              "example_translation_ja": "私は日本人です。",
+              "level": "a0",
+              "example_reading": null
+            }
+          ],
+          "exercises": [
+            {
+              "id": "korean-a0-v2-lesson-03-ex-review-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "【復習：初対面で挨拶する】初めて会った年上の人に「こんにちは。」",
+              "expected_answers": [
+                "안녕하세요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [],
+              "target_grammar": [
+                "定型挨拶",
+                "합니다体"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-ex-01",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「私はミナ（미나）です。」丁寧に。",
+              "expected_answers": [
+                "저는 미나예요."
+              ],
+              "acceptable_answers": [
+                "저는 미나입니다."
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "저"
+              ],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-ex-02",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「私は学生です。」이에요 を使う。",
+              "expected_answers": [
+                "저는 학생이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "저",
+                "학생"
+              ],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-ex-03",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「日本人ですか。」일본 사람 を使う。",
+              "expected_answers": [
+                "일본 사람이에요?"
+              ],
+              "acceptable_answers": [
+                "일본 사람입니까?"
+              ],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "일본 사람"
+              ],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ]
+            },
+            {
+              "id": "korean-a0-v2-lesson-03-ex-04",
+              "type": "handwriting_answer",
+              "language": "korean",
+              "level": "a0",
+              "prompt_ja": "「私は会社員です。」（회사원）이에요/예요 を使う。",
+              "expected_answers": [
+                "저는 회사원이에요."
+              ],
+              "acceptable_answers": [],
+              "grading": {
+                "checks": [
+                  "問題文の意味と指定に合うこと",
+                  "文法・語順・綴りの正確さ"
+                ],
+                "allow_minor_typos": false
+              },
+              "target_vocab": [
+                "저"
+              ],
+              "target_grammar": [
+                "저는",
+                "이에요/예요",
+                "은/는"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

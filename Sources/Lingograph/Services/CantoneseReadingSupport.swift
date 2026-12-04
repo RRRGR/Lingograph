@@ -4,7 +4,6 @@ public extension Lesson {
     func jyutpingReadings(for exercise: Exercise) -> [String] {
         guard language == .cantonese else { return [] }
 
-        let targetTerms = Set(exercise.targetVocab.map { $0.normalizedForReadingMatch })
         let answerTexts = Set((exercise.expectedAnswers + exercise.acceptableAnswers).map { $0.normalizedForReadingMatch })
 
         var readings: [String] = []
@@ -16,7 +15,8 @@ public extension Lesson {
         }
 
         for vocabulary in targetVocab {
-            let termMatches = targetTerms.contains(vocabulary.term.normalizedForReadingMatch)
+            // A vocabulary item is a valid answer only if it matches the entire expected text.
+            let termMatches = answerTexts.contains(vocabulary.term.normalizedForReadingMatch)
             let exampleMatches = answerTexts.contains(vocabulary.example.normalizedForReadingMatch)
 
             if termMatches, let reading = vocabulary.reading, !reading.isEmpty {
@@ -55,6 +55,8 @@ private extension String {
             .replacingOccurrences(of: ".", with: "")
             .replacingOccurrences(of: "?", with: "")
             .replacingOccurrences(of: "？", with: "")
+            .replacingOccurrences(of: "!", with: "")
+            .replacingOccurrences(of: "！", with: "")
             .lowercased()
     }
 }

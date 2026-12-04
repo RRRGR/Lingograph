@@ -253,7 +253,13 @@ private enum LessonNavigationRoute: Hashable {
 }
 
 private struct LessonRowView: View {
+    @EnvironmentObject private var store: AppStore
     var lesson: Lesson
+
+    private var attemptedCount: Int {
+        let attempted = store.progressByLessonID[lesson.id]?.completedExerciseIDs ?? []
+        return lesson.exercises.filter { attempted.contains($0.id) }.count
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
@@ -264,6 +270,9 @@ private struct LessonRowView: View {
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
+            Text("回答済み \(attemptedCount)/\(lesson.exercises.count) 問")
+                .font(.caption)
+                .foregroundStyle(.secondary)
             if !lesson.targetGrammar.isEmpty {
                 Text(lesson.targetGrammar.joined(separator: " / "))
                     .font(.caption)
@@ -276,6 +285,7 @@ private struct LessonRowView: View {
 }
 
 public struct LessonDetailView: View {
+    @State private var showTranslations = true
     public var lesson: Lesson
     public var nextLessonTitle: String?
     public var goToNextLesson: (() -> Void)?
@@ -304,6 +314,13 @@ public struct LessonDetailView: View {
                 }
             }
 
+            Section("学習モード") {
+                Toggle("例文の訳と読みを表示", isOn: $showTranslations)
+                Text("オフにして、音声と例文から意味を思い出してみましょう。")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+
             ForEach(lesson.lessonSections) { section in
                 Section(section.titleJa) {
                     Text(section.bodyJa)
@@ -316,14 +333,16 @@ public struct LessonDetailView: View {
                                 Spacer()
                                 SpeechButton(text: example.text, language: lesson.language)
                             }
-                            if let reading = example.reading, !reading.isEmpty {
+                            if showTranslations, let reading = example.reading, !reading.isEmpty {
                                 Text(reading)
                                     .font(.subheadline.monospaced())
                                     .foregroundStyle(.blue)
                             }
-                            Text(example.translationJa)
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
+                            if showTranslations {
+                                Text(example.translationJa)
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
                         }
                     }
                 }
@@ -374,7 +393,7 @@ public struct LessonDetailView: View {
                 }
             }
 
-            Section("Exercises") {
+            Section("記述練習・復習") {
                 ForEach(lesson.exercises) { exercise in
                     if let exerciseRow {
                         exerciseRow(exercise)

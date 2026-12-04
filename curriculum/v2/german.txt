@@ -1,0 +1,120 @@
+@a0|名前と出身|丁寧に名乗り、相手の名前を尋ねられる|ich heiße・Sie heißen・wie・aus|初対面では Guten Tag と Sie（敬称）を使う。heißen は名前を表す動詞で、ich の後は heiße、Sie の後は heißen。Wie heißen Sie? のように疑問詞を先頭に置く。出身は Ich komme aus Japan. とまとまりで覚える。|Sie は敬称なら大文字。Ich bin Yui. でも名乗れるが、今回は heißen の活用を練習する。日本語の語順を直訳して名前だけを文末に残さない。
+E|heißen|～という名前である||Ich heiße Yui.|私はユイといいます。|
+E|wie|どのように・何と||Wie heißen Sie?|お名前は何とおっしゃいますか。|
+E|aus|～から（出身）||Ich komme aus Japan.|私は日本出身です。|
+P|「私はミカといいます。」heißen を使って書く。|Ich heiße Mika.
+P|丁寧に「お名前は何とおっしゃいますか。」と尋ねる。|Wie heißen Sie?
+P|「私は韓国出身です。」Ich komme aus ... の形で書く（韓国: Korea）。|Ich komme aus Korea.
+P|初対面で「こんにちは。私はケンといいます。」と書く。|Guten Tag. Ich heiße Ken.|Guten Tag, ich heiße Ken.
+@a0|身近な物を指す|身近な物を不定冠詞付きで紹介できる|Das ist・ein/eine・名詞の性|物を指して Das ist ... と紹介する。不定冠詞は男性・中性名詞なら ein、女性名詞なら eine。名詞の性は意味から必ず予測できるわけではないため、der Tisch、die Tasche、das Buch のように定冠詞と一緒に覚える。|Das ist は女性名詞でも Das のまま。名詞の先頭は大文字にする。日本語の「一つの」を毎回訳す必要はないが、単数の可算名詞を紹介するときは冠詞を忘れない。
+E|der Tisch|机||Das ist ein Tisch.|これは机です。|
+E|die Tasche|かばん||Das ist eine Tasche.|これはかばんです。|
+E|das Buch|本||Das ist ein Buch.|これは本です。|
+P|「これは本です。」と書く。|Das ist ein Buch.
+P|「これはかばんです。」と書く。|Das ist eine Tasche.
+P|「これはペンです。」（der Stift）と書く。|Das ist ein Stift.
+P|「これはカップです。」（die Tasse）と書く。|Das ist eine Tasse.
+@a0|カフェで注文する|飲み物を一つ丁寧に注文できる|ich möchte・対格の ein/einen/eine・bitte|Ich möchte ... は注文や希望を丁寧に伝える定型表現。möchte の後の名詞目的語は対格で、男性名詞は einen に変わる。中性は ein、女性は eine のまま。短く注文するなら Einen Kaffee, bitte. でも自然。|男性名詞 der Kaffee の注文で ein Kaffee としない。Bitte は頼むときの「お願いします」にも、物を渡すときの「どうぞ」にもなる。
+E|der Kaffee|コーヒー||Ich möchte einen Kaffee.|コーヒーを一杯お願いします。|
+E|der Tee|紅茶・お茶||Einen Tee, bitte.|紅茶を一杯お願いします。|
+E|das Wasser|水||Ich möchte ein Wasser, bitte.|水を一杯お願いします。|
+P|「紅茶を一杯お願いします。」Ich möchte から始める。|Ich möchte einen Tee.|Ich möchte einen Tee, bitte.
+P|「コーヒーを一杯お願いします。」短い注文で書く。|Einen Kaffee, bitte.
+P|「スープを一杯お願いします。」（die Suppe）Ich möchte から始める。|Ich möchte eine Suppe.|Ich möchte eine Suppe, bitte.
+P|「水を一杯と紅茶を一杯お願いします。」と書く。|Ich möchte ein Wasser und einen Tee, bitte.|Ich möchte ein Wasser und einen Tee.
+@a1|日課を話す|時間を添えて日課を説明し、相手に質問できる|規則動詞の現在形・定動詞第2位・疑問文|ich は通常 -e、du は -st、wir は -en。平叙文では定動詞が第2の要素になる。Heute lerne ich Deutsch. のように時を先頭に置くと主語が動詞の後へ移る。ja/nein の質問は定動詞を先頭に置く。|第2位とは2番目の単語ではなく2番目の要素。Am Morgen のような語群も1要素。Heute ich lerne ... は標準的な平叙文の語順ではない。
+E|lernen|学ぶ||Ich lerne Deutsch.|私はドイツ語を学びます。|
+E|arbeiten|働く||Am Morgen arbeite ich.|朝、私は働きます。|
+E|heute|今日||Lernst du heute Deutsch?|今日はドイツ語を勉強する？|
+P|「今日は私は働きます。」Heute から始める。|Heute arbeite ich.
+P|「君はドイツ語を勉強する？」はい・いいえで答える質問にする。|Lernst du Deutsch?
+P|「朝、私たちはドイツ語を勉強します。」Am Morgen から始める。|Am Morgen lernen wir Deutsch.
+P|「私は今日働きません。」と書く。|Ich arbeite heute nicht.|Heute arbeite ich nicht.
+@a1|買い物と持ち物|必要な物と持っていない物を説明できる|haben・brauchen・対格・kein|haben は ich habe, du hast, er/sie hat, wir haben。haben と brauchen の目的語は対格。名詞を否定するときは kein を使い、男性対格は keinen、女性は keine、中性は kein。動作全体の否定には nicht を使う。|Ich habe nicht einen Stift. は特に対比する場合を除き普通は Ich habe keinen Stift.。単数の不定冠詞では男性対格だけ ein → einen、kein → keinen と変わる。
+E|haben|持つ||Ich habe ein Buch.|私は本を一冊持っています。|
+E|brauchen|必要とする||Ich brauche einen Stift.|私はペンが一本必要です。|
+E|kein|一つも～ない||Ich habe keine Tasche.|私はかばんを持っていません。|
+P|「私はペンを持っていません。」|Ich habe keinen Stift.
+P|「私たちはかばんが必要です。」単数で。|Wir brauchen eine Tasche.
+P|「君は本を持っていますか。」du で尋ねる。|Hast du ein Buch?
+P|「私は本を持っていますが、ペンを持っていません。」aber を使う。|Ich habe ein Buch, aber ich habe keinen Stift.|Ich habe ein Buch, aber keinen Stift.
+@a1|待ち合わせと移動|時刻を指定し、目的地への移動を伝えられる|um＋時刻・zum/zur・分離動詞 ankommen|時刻を指定する um と、方向を示す zu を使う。zu は与格を取り、zu dem は zum、zu der は zur に縮まる。ankommen（到着する）は平叙文では komme ... an のように前つづりが文末に離れる。|um acht Uhr は8時に、acht Uhr は8時という時刻。Bahnhof は男性名詞なので zum Bahnhof。学校（die Schule）なら zur Schule。到着時刻と出発時刻を混同しない。
+E|der Bahnhof|駅||Ich gehe zum Bahnhof.|私は駅へ行きます。|
+E|um acht Uhr|8時に||Ich komme um acht Uhr an.|私は8時に到着します。|
+E|die Schule|学校||Heute gehe ich zur Schule.|今日は学校へ行きます。|
+P|「私は9時に到着します。」（neun）|Ich komme um neun Uhr an.
+P|「今日は駅へ行きます。」Heute から始める。|Heute gehe ich zum Bahnhof.
+P|「君は何時に到着する？」Wann と du を使う。|Wann kommst du an?
+P|「私たちは学校へ行きます。」|Wir gehen zur Schule.
+@a2|昨日の出来事|日常の経験を完了形で時系列に話せる|Perfekt・haben/sein・過去分詞|会話では過去の出来事を Perfekt で述べることが多い。規則動詞 lernen は gelernt、arbeiten は gearbeitet。多くは haben を使い、場所の移動を表す gehen などは sein を使う。定動詞 haben/sein を第2位、過去分詞を文末に置く。|gehen を hat gegangen としない。分離動詞 einkaufen は eingekauft のように ge が途中に入る。sein を選ぶ動詞は移動だけとは限らないので語ごとに覚える。
+E|gestern|昨日||Gestern habe ich Deutsch gelernt.|昨日ドイツ語を勉強しました。|
+E|gehen|行く||Ich bin zum Bahnhof gegangen.|私は駅へ行きました。|
+E|einkaufen|買い物する||Wir haben gestern eingekauft.|昨日私たちは買い物をしました。|
+P|「昨日私は働きました。」Gestern から始める。|Gestern habe ich gearbeitet.
+P|「私は学校へ行きました。」|Ich bin zur Schule gegangen.
+P|「君は昨日買い物をした？」|Hast du gestern eingekauft?
+P|「昨日私は駅へ行き、その後ドイツ語を勉強しました。」dann を使う。|Gestern bin ich zum Bahnhof gegangen, dann habe ich Deutsch gelernt.|Gestern bin ich zum Bahnhof gegangen und habe dann Deutsch gelernt.
+@a2|理由を伝え、誘いに答える|都合が悪い理由を述べ、代替案を出せる|weil・従属節の動詞末尾・können・müssen|weil は理由を導く従属接続詞で、定動詞を節の末尾に置く。Ich komme nicht, weil ich arbeiten muss. のように助動詞があると、その直前に不定詞を置く。主節では助動詞が第2位、不定詞は文末。|weil ich muss arbeiten は標準書き言葉の語順ではない。主節と従属節の間にはコンマを置く。断るときは理由だけでなく代替案も提示すると親切。
+E|weil|～なので||Ich komme nicht, weil ich arbeiten muss.|仕事をしなければならないので行けません。|
+E|morgen|明日||Morgen kann ich kommen.|明日なら行けます。|
+E|Zeit haben|時間がある||Hast du morgen Zeit?|明日時間ある？|
+P|「勉強しなければならないので行けません。」Ich komme nicht ... で書く。|Ich komme nicht, weil ich lernen muss.
+P|「明日なら働けます。」Morgen から始める。|Morgen kann ich arbeiten.
+P|「今日は時間がありません。」|Ich habe heute keine Zeit.|Heute habe ich keine Zeit.
+P|「今日は働かなければならないので行けません。明日なら行けます。」weil を使い2文で。|Ich komme heute nicht, weil ich arbeiten muss. Morgen kann ich kommen.
+@a2|場所と方向を説明する|物の位置と移動先の違いを説明できる|Wechselpräpositionen・wo/wohin・in/auf|in や auf などの二格支配前置詞では、位置（wo?）には与格、位置の変化の目的地（wohin?）には対格を使う。im は in dem の縮約。動いていても場所の内部での活動なら与格（im Park laufen）。|「動きがある＝対格」と覚えない。in die Tasche はかばんの中へ、in der Tasche はかばんの中に。中性名詞 das Buch も男性名詞 der Tisch も与格の定冠詞は dem。
+E|liegen|横たわる・置いてある||Das Buch liegt auf dem Tisch.|本は机の上にあります。|
+E|legen|横に置く||Ich lege das Buch auf den Tisch.|本を机の上に置きます。|
+E|in der Tasche|かばんの中に||Der Stift ist in der Tasche.|ペンはかばんの中にあります。|
+P|「本をかばんの中に入れます。」legen を使う。|Ich lege das Buch in die Tasche.
+P|「本はかばんの中にあります。」liegen を使う。|Das Buch liegt in der Tasche.
+P|「ペンは机の上にあります。」liegen を使う。|Der Stift liegt auf dem Tisch.
+P|「どこに本を置きますか。」Wohin と du を使う。|Wohin legst du das Buch?
+@b1|経験と意見をつなぐ|経験に基づく意見を理由と対比で説明できる|dass・obwohl・主節と従属節|dass は思考や発言の内容、obwohl は予想に反する事実を導く。両方とも定動詞を節末に置く。Obwohl ... が文頭なら、その従属節全体が第1要素となり、続く主節は動詞から始まる。|Ich denke, dass ... と Ich denke, ... はどちらも可能だが、dass を使った場合は語順が変わる。obwohl と trotzdem を機械的に重ねる必要はない。
+E|die Erfahrung|経験||Ich denke, dass Erfahrung wichtig ist.|経験が大切だと思います。|
+E|obwohl|～にもかかわらず||Obwohl ich wenig Zeit habe, lerne ich jeden Tag.|時間が少ないですが、毎日勉強しています。|
+E|nützlich|役に立つ||Ich finde, dass die Übung nützlich ist.|その練習は役に立つと思います。|
+P|「時間がないにもかかわらず、私は勉強します。」Obwohl から始める。|Obwohl ich keine Zeit habe, lerne ich.
+P|「毎日練習することが大切だと思います。」dass と es ... zu ... を使う。|Ich denke, dass es wichtig ist, jeden Tag zu üben.|Ich finde, dass es wichtig ist, jeden Tag zu üben.
+P|「その練習が難しいことは知っています。」Ich weiß ... で。|Ich weiß, dass die Übung schwierig ist.
+P|「時間は少ないが、毎日練習しています。その練習は役立つと思います。」obwohl と dass を使う。|Obwohl ich wenig Zeit habe, übe ich jeden Tag. Ich finde, dass die Übung nützlich ist.
+@b1|情報を限定する|関係節で人物や物を詳しく特定できる|Relativsatz・関係代名詞の性と格|関係代名詞の性・数は先行詞に一致し、格は関係節の中の役割で決まる。der Mann, der ... は主格、der Mann, den ... は対格。die Frau, mit der ... は前置詞 mit が与格を要求する。関係節をコンマで区切り、動詞を末尾に置く。|先行詞が主節で対格でも、関係節で主語なら関係代名詞は主格。Das Buch, das ich lese, ... の das は接続詞 dass ではない。
+E|der Kollege|男性の同僚||Das ist der Kollege, der hier arbeitet.|こちらがここで働く同僚です。|
+E|das Buch|本||Das Buch, das ich lese, ist interessant.|私が読んでいる本は面白いです。|
+E|die Kollegin|女性の同僚||Das ist die Kollegin, mit der ich arbeite.|こちらが私が一緒に働く同僚です。|
+P|「これは私が必要としているペンです。」der Stift を関係節で修飾する。|Das ist der Stift, den ich brauche.
+P|「ここで働く女性はドイツ語を勉強しています。」die Frau を関係節で修飾する。|Die Frau, die hier arbeitet, lernt Deutsch.
+P|「これは私が一緒に勉強する男性の同僚です。」mit を使う。|Das ist der Kollege, mit dem ich lerne.
+P|「昨日買った本は役に立ちます。」Perfekt の関係節を使う。|Das Buch, das ich gestern gekauft habe, ist nützlich.
+@b1|丁寧な依頼と仮定|依頼や現実と異なる仮定を穏やかに述べられる|Konjunktiv II・könnte・hätte/wäre・würde|Könnten Sie ...? は丁寧な依頼。時間があればという仮定は Wenn ich Zeit hätte, ... のように hätte を使う。主節では würde＋不定詞が使える。現実に可能な条件（Wenn ich Zeit habe ...）と区別する。|Könnten Sie ... と Können Sie ... は両方依頼に使えるが、前者のほうが控えめ。sein と haben は通常 wäre, hätte が自然で、würde sein/haben ばかりに頼らない。
+E|könnten|～していただけますか||Könnten Sie mir helfen?|手伝っていただけますか。|
+E|hätte|（仮に）持っていれば||Wenn ich Zeit hätte, würde ich mehr lesen.|時間があればもっと読むのですが。|
+E|wäre|（仮に）～なら||Es wäre schön, wenn du kommen könntest.|来られるならうれしいです。|
+P|丁寧に「もう一度言っていただけますか。」（das wiederholen）|Könnten Sie das wiederholen?
+P|「もっと時間があれば、毎日練習するのですが。」wenn から始める。|Wenn ich mehr Zeit hätte, würde ich jeden Tag üben.
+P|「君が明日来られるならうれしいです。」Es wäre schön で。|Es wäre schön, wenn du morgen kommen könntest.
+P|「私なら（君の立場なら）先生に質問するでしょう。」An deiner Stelle から始める。|An deiner Stelle würde ich den Lehrer fragen.|An deiner Stelle würde ich die Lehrerin fragen.
+@b2|手続きや過程を説明する|行為者より過程を中心にした説明を書ける|Vorgangspassiv・Zustandspassiv・助動詞付き受動|werden＋過去分詞は行為・過程を、sein＋過去分詞は結果の状態を表す。Die Tür wird geöffnet は開ける過程、Die Tür ist geöffnet は開いている状態。助動詞付きでは過去分詞＋werden が文末に来る。|werden は未来にも使うが、受動では過去分詞と組み合わせる。行為者が重要なら von＋与格で示せる。責任を明確にしたい場面で受動態をむやみに使わない。
+E|prüfen|確認・審査する||Die Anträge werden geprüft.|申請書は審査されます。|
+E|die Tür|ドア||Die Tür ist geöffnet.|ドアは開いています。|
+E|einreichen|提出する||Der Antrag muss morgen eingereicht werden.|申請書は明日提出しなければなりません。|
+P|「書類は今日確認されます。」Die Unterlagen ... で受動態に。|Die Unterlagen werden heute geprüft.
+P|「ドアは今、閉められている最中です。」schließen を動作受動で。|Die Tür wird gerade geschlossen.
+P|「申請書は金曜日までに提出されなければならない。」bis Freitag。|Der Antrag muss bis Freitag eingereicht werden.
+P|「書類は確認され、その後申請書が処理されます。」bearbeiten と danach を使う。|Die Unterlagen werden geprüft, danach wird der Antrag bearbeitet.|Die Unterlagen werden geprüft, und danach wird der Antrag bearbeitet.
+@b2|対立する見解を比較する|長所・短所を対比し、条件付きの結論を書ける|einerseits/andererseits・zwar/aber・je/desto|einerseits ... andererseits は論点を並べて評価する。zwar ... aber は譲歩と対比を表す。je＋比較級で従属節を作り、desto＋比較級を主節の先頭に置く。どの表現も内容の対立や相関が本当に成立する場面で使う。|je 節では定動詞が末尾に来る。desto 節では比較級の語群に続いて定動詞を置く。対比語を多用するより、何がどう違うかを明示する。
+E|einerseits|一方では||Einerseits spart der Kurs Zeit, andererseits kostet er Geld.|一方でその講座は時間を節約できるが、他方では費用がかかる。|
+E|zwar|確かに～だが||Der Kurs ist zwar teuer, aber nützlich.|講座は確かに高いが役立つ。|
+E|je ... desto|～すればするほど||Je mehr ich übe, desto sicherer werde ich.|練習すればするほど自信がつく。|
+P|「その教材は確かに難しいが、面白い。」zwar ... aber。|Das Material ist zwar schwierig, aber interessant.
+P|「読めば読むほど、理解が深まります。」je ... desto、mehr/besser を使う。|Je mehr ich lese, desto besser verstehe ich.
+P|「一方ではアプリは安いが、他方では時間がかかる。」einerseits ... andererseits。|Einerseits ist die App günstig, andererseits kostet sie Zeit.
+P|「講座は確かに高いが、時間を節約できる。」zwar ... aber。|Der Kurs ist zwar teuer, aber er spart Zeit.|Der Kurs ist zwar teuer, spart aber Zeit.
+@b2|情報源を区別して伝える|報告内容と自分の評価を明確に分けられる|indirekte Rede・Konjunktiv I・soll・laut|報告文では Konjunktiv I が発言内容と書き手の主張を区別する。er sagt, er habe ... の habe は接続法I。ist に対する sei、wird に対する werde もよく使う。laut＋情報源や sollen で伝聞を示す方法もある。|接続法Iは発言が真実であるとも虚偽であるとも断定しない。直説法と同形なら接続法IIで代用する場合がある。自分の評価には Meiner Ansicht nach などを使う。
+E|berichten|報告する||Die Zeitung berichtet, der Kurs sei erfolgreich.|新聞は講座が成功していると報じている。|
+E|laut|～によると||Laut der Studie lernen die Teilnehmer schneller.|その研究によると参加者はより速く学ぶ。|
+E|die Ansicht|見解||Meiner Ansicht nach fehlen noch Daten.|私の見解ではまだデータが不足している。|
+P|「彼女は時間がないと言っている。」Sie sagt, ... と habe を使う。|Sie sagt, sie habe keine Zeit.
+P|「彼は講座は役立つと言っている。」sei を使う。|Er sagt, der Kurs sei nützlich.
+P|「研究によると参加者は毎日練習する。」laut der Studie。|Laut der Studie üben die Teilnehmer jeden Tag.|Laut der Studie üben die Teilnehmenden jeden Tag.
+P|「新聞はその講座が成功していると報じている。私の見解ではまだデータが足りない。」伝聞と評価を分ける。|Die Zeitung berichtet, der Kurs sei erfolgreich. Meiner Ansicht nach fehlen noch Daten.
