@@ -1,0 +1,50 @@
+a0|minä|pronoun|i|私|minun=属格;minua=部分格;minulla=外格|動詞の人称語尾から分かる場合は省略可能。|Minä olen täällä.|私はここにいます。
+a0|sinä|pronoun|you|あなた|sinun=属格;sinua=部分格;sinulla=外格|親しい相手や一般的な会話で使用。|Missä sinä asut?|どこに住んでいますか。
+a0|olla|verb|be|～である、いる|olen=1人称単数;olet=2人称単数;on=3人称単数;oli=過去;ollut=過去分詞|存在・属性を表す。|Olen väsynyt.|疲れています。
+a0|ei|verb|negation|～ない|en=1人称単数;et=2人称単数;emme=1人称複数|否定動詞＋主動詞の否定形。|En puhu suomea.|フィンランド語を話しません。
+a0|kyllä|particle|yes|はい、確かに||動詞を繰り返して肯定する返答も多い。|Kyllä, tulen.|はい、来ます。
+a0|kiitos|interjection|thanks|ありがとう||注文にも使える。|Kahvi, kiitos.|コーヒーをお願いします。
+a0|hei|interjection|hello|こんにちは||一般的な挨拶。|Hei, mitä kuuluu?|こんにちは、元気ですか。
+a0|anteeksi|interjection|sorry|すみません||謝罪や呼びかけ。|Anteeksi, missä asema on?|すみません、駅はどこですか。
+a0|tulla|verb|come|来る|tulen=1人称単数;tulee=3人称単数;tuli=過去3人称;tullut=過去分詞|場所から来る場合は出格など。|Tulen Japanista.|日本から来ます。
+a0|mikä|pronoun|what|何|mitä=部分格;missä=内格;mistä=出格|物を尋ねる疑問詞。|Mikä tämä on?|これは何ですか。
+a1|mennä|verb|go|行く|menen=1人称単数;menee=3人称単数;meni=過去;mennyt=過去分詞|mennä kouluun（学校へ行く）。|Menen kouluun.|学校へ行きます。
+a1|tehdä|verb|do|する、作る|teen=1人称単数;tekee=3人称単数;teki=過去;tehnyt=過去分詞|tehdä työtä（仕事をする）。|Mitä teet tänään?|今日は何をしますか。
+a1|asua|verb|reside|住む|asun=1人称単数;asuu=3人称単数;asui=過去;asunut=過去分詞|asua + 場所の内格など。|Asun Helsingissä.|ヘルシンキに住んでいます。
+a1|tarvita|verb|need|必要とする|tarvitsen=1人称単数;tarvitsee=3人称単数;tarvitsin=過去1人称;tarvinnut=過去分詞|動詞タイプ5。tarvita apua。|Tarvitsen apua.|助けが必要です。
+a1|voida|verb|can|～できる|voin=1人称単数;voi=3人称単数;voisi=条件法|voida + 不定詞。|Voitko auttaa?|手伝ってくれますか。
+a1|täytyä|verb|must|～しなければならない|täytyy=現在;täytyi=過去|属格の人＋täytyy＋不定詞。|Minun täytyy opiskella.|勉強しなければなりません。
+a1|aika|noun|time|時間|ajan=属格;aikaa=部分格;aikoja=複数部分格|Minulla on aikaa.（時間がある）。|Onko sinulla aikaa?|時間はありますか。
+a1|kirja|noun|book|本|kirjan=属格;kirjaa=部分格;kirjat=複数主格;kirjoja=複数部分格|lukea kirjaa（本を読んでいる）。|Luen kirjaa.|本を読んでいます。
+a1|vesi|noun|water|水|veden=属格;vettä=部分格;vedessä=内格|juoda vettä。|Juon vettä.|水を飲みます。
+a1|tänään|adverb|today|今日||時を表す副詞。|Tänään opiskelen suomea.|今日はフィンランド語を勉強します。
+a2|kertoa|verb|tell|話して聞かせる|kerron=1人称単数;kertoo=3人称単数;kertoi=過去|kertoa jostakin（～について話す）。|Kerro matkastasi.|旅行について話してください。
+a2|ymmärtää|verb|understand|理解する|ymmärrän=1人称単数;ymmärtää=3人称単数;ymmärsi=過去|目的語の格は文脈で変わる。|En ymmärrä kysymystä.|質問が分かりません。
+a2|unohtaa|verb|forget|忘れる|unohdan=1人称単数;unohtaa=3人称単数;unohti=過去;unohtanut=過去分詞|unohtaa avain（鍵を忘れる）。|Olen unohtanut avaimen.|鍵を忘れました。
+a2|varata|verb|reserve|予約する|varaan=1人称単数;varaa=3人称単数;varasi=過去|varata aika（日時を予約する）。|Haluan varata ajan.|予約したいです。
+a2|kokemus|noun|experience|経験|kokemuksen=属格;kokemusta=部分格;kokemuksia=複数部分格|kokemusta jostakin。|Minulla on kokemusta siitä.|それについて経験があります。
+a2|tärkeä|adjective|important|重要な|tärkeää=部分格;tärkeän=属格;tärkeämpi=比較級|名詞と格・数を一致させる。|Tämä on tärkeä asia.|これは重要なことです。
+a2|oikeastaan|adverb|actually|実は、本当は||説明・訂正を加える。|Mitä oikeastaan tarkoitat?|本当は何を意味しているのですか。
+a2|koska|conjunction|because|～なので||原因節を導く。|Jään kotiin, koska sataa.|雨なので家にいます。
+a2|silti|adverb|nevertheless|それでも||予想に反する結果。|Sataa, mutta lähden silti.|雨ですが、それでも出かけます。
+a2|parempi|adjective|better|より良い|parempaa=部分格;paremmin=より良く（副詞）|hyvä の比較級。|Tämä on parempi.|こちらのほうが良いです。
+b1|päättää|verb|decide|決める|päätän=1人称単数;päättää=3人称単数;päätti=過去|päättää tehdä jotakin。|Päätin opiskella suomea.|フィンランド語を勉強すると決めました。
+b1|päätös|noun|decision|決定|päätöksen=属格;päätöksiä=複数部分格|tehdä päätös。|Meidän täytyy tehdä päätös.|決定を下す必要があります。
+b1|saavuttaa|verb|achieve|達成する|saavutan=1人称単数;saavuttaa=3人称単数;saavutti=過去|saavuttaa tavoite。|Hän saavutti tavoitteensa.|その人は目標を達成しました。
+b1|ehdotus|noun|proposal|提案|ehdotuksen=属格;ehdotuksia=複数部分格|tehdä ehdotus。|Minulla on ehdotus.|提案があります。
+b1|mielipide|noun|opinion|意見|mielipiteen=属格;mielipidettä=部分格|mielipide jostakin。|Mikä on mielipiteesi?|あなたの意見は何ですか。
+b1|verrata|verb|compare|比較する|vertaan=1人称単数;vertaa=3人称単数;vertasi=過去|verrata A:ta B:hen。|Vertaamme hintoja.|価格を比較します。
+b1|vaikka|conjunction|although|～にもかかわらず||譲歩を示す。|Vaikka olen väsynyt, opiskelen.|疲れていますが勉強します。
+b1|riippua|verb|depend|～次第である|riippuu=3人称単数;riippui=過去|riippua + 出格。|Se riippuu säästä.|天気次第です。
+b1|välttää|verb|avoid|避ける|vältän=1人称単数;välttää=3人称単数;vältti=過去|välttää virheitä。|Haluan välttää virheitä.|誤りを避けたいです。
+b1|mahdollinen|adjective|possible|可能な|mahdollista=部分格;mahdollisen=属格|On mahdollista, että ...。|Onko se mahdollista?|それは可能ですか。
+b2|edellytys|noun|prerequisite|前提条件|edellytyksen=属格;edellytyksiä=複数部分格|edellytys jollekin。|Aika on tärkeä edellytys.|時間は重要な前提条件です。
+b2|vaikutus|noun|effect|影響|vaikutuksen=属格;vaikutuksia=複数部分格|vaikutus johonkin。|Sillä on vaikutuksia ympäristöön.|それは環境に影響します。
+b2|huomioida|verb|consider|考慮に入れる|huomioin=1人称単数;huomioi=3人称単数;huomioitu=受動過去分詞|費用・条件などを考慮する。|Meidän täytyy huomioida kustannukset.|費用を考慮する必要があります。
+b2|osoittaa|verb|demonstrate|示す、実証する|osoitan=1人称単数;osoittaa=3人称単数;osoitti=過去|osoittaa, että ...。|Tutkimus osoittaa, että hinnat nousivat.|研究は価格が上昇したことを示しています。
+b2|laajuus|noun|extent|範囲、規模|laajuuden=属格;laajuutta=部分格|tutkimuksen laajuus。|Tutkimuksen laajuus on rajallinen.|研究の範囲は限られています。
+b2|kuitenkin|adverb|however|しかしながら、それでも||対比・留保を表す。|Se on mahdollista, mutta kuitenkin kallista.|可能ですが、それでも高価です。
+b2|varmistaa|verb|ensure|確保する、確認する|varmistan=1人称単数;varmistaa=3人称単数;varmisti=過去|varmistaa turvallisuus。|Haluamme varmistaa turvallisuuden.|安全を確保したいです。
+b2|johtopäätös|noun|conclusion|結論|johtopäätöksen=属格;johtopäätöksiä=複数部分格|tehdä johtopäätös。|Johtopäätös on alustava.|結論は暫定的です。
+b2|vakuuttaa|verb|convince|納得させる|vakuutan=1人称単数;vakuuttaa=3人称単数;vakuutti=過去|vakuuttaa joku jostakin。|Perustelu vakuutti minut.|その理由に納得しました。
+b2|yhteys|noun|connection|関連、つながり|yhteyden=属格;yhteyksiä=複数部分格|yhteys A:n ja B:n välillä。|Niiden välillä on yhteys.|それらの間には関連があります。

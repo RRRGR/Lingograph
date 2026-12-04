@@ -447,6 +447,16 @@ public struct LessonDetailView: View {
                 }
             }
 
+            if !lesson.targetVocab.isEmpty || !(lesson.learningPlan?.introducedForms ?? []).isEmpty {
+                Section("単語の予習・復習") {
+                    NavigationLink {
+                        LessonVocabularyView(lesson: lesson)
+                    } label: {
+                        Label("この課の単語を学習", systemImage: "text.book.closed")
+                    }
+                }
+            }
+
             if !lesson.targetVocab.isEmpty {
                 Section("語彙") {
                     ForEach(lesson.targetVocab) { vocabulary in

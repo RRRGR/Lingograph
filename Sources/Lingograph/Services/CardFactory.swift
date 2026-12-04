@@ -134,7 +134,8 @@ public struct CardFactory: Sendable {
     public func duplicateCards(for candidate: Card, in existingCards: [Card]) -> [Card] {
         existingCards.filter {
             $0.language == candidate.language
-                && comparableText($0.front) == comparableText(candidate.front)
+                && VocabularyService().mode(of: $0) == VocabularyService().mode(of: candidate)
+                && VocabularyService.spelling($0.front, language: candidate.language) == VocabularyService.spelling(candidate.front, language: candidate.language)
                 && comparableText($0.back) == comparableText(candidate.back)
         }
     }

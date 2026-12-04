@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "counts": {
+    "cantonese": 50,
+    "german": 50,
+    "korean": 50,
+    "swedish": 50,
+    "finnish": 50
+  },
+  "matched": {
+    "cantonese": 0,
+    "german": 50,
+    "korean": 42,
+    "swedish": 48,
+    "finnish": 48
+  },
+  "total": 250,
+  "review_status": "ai_draft",
+  "corpus_match_kind": "subtitle surface form, not lemma rank; Cantonese not bundled"
+}

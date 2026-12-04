@@ -1,0 +1,6052 @@
+[
+  {
+    "id": "cantonese.我.i",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "我",
+    "part_of_speech": "pronoun",
+    "sense_id": "i",
+    "meaning_ja": "私",
+    "forms": [],
+    "usage_ja": "主語・目的語に使う。",
+    "example": "我係學生。",
+    "example_translation_ja": "私は学生です。",
+    "reading": "ngo5",
+    "example_reading": "ngo5 hai6 hok6 saang1",
+    "editorial_order": 1,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.你.you",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "你",
+    "part_of_speech": "pronoun",
+    "sense_id": "you",
+    "meaning_ja": "あなた",
+    "forms": [],
+    "usage_ja": "複数は你哋。",
+    "example": "你叫咩名呀？",
+    "example_translation_ja": "名前は何ですか。",
+    "reading": "nei5",
+    "example_reading": "nei5 giu3 me1 meng2 aa3",
+    "editorial_order": 2,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.係.be",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "係",
+    "part_of_speech": "verb",
+    "sense_id": "be",
+    "meaning_ja": "～である",
+    "forms": [],
+    "usage_ja": "否定は唔係。",
+    "example": "我係日本人。",
+    "example_translation_ja": "私は日本人です。",
+    "reading": "hai6",
+    "example_reading": "ngo5 hai6 jat6 bun2 jan4",
+    "editorial_order": 3,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.有.have",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "有",
+    "part_of_speech": "verb",
+    "sense_id": "have",
+    "meaning_ja": "ある、持つ",
+    "forms": [],
+    "usage_ja": "否定は冇。",
+    "example": "我有一本書。",
+    "example_translation_ja": "本を一冊持っています。",
+    "reading": "jau5",
+    "example_reading": "ngo5 jau5 jat1 bun2 syu1",
+    "editorial_order": 4,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.冇.absent",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "冇",
+    "part_of_speech": "verb",
+    "sense_id": "absent",
+    "meaning_ja": "ない、持たない",
+    "forms": [],
+    "usage_ja": "有の否定。",
+    "example": "我冇時間。",
+    "example_translation_ja": "時間がありません。",
+    "reading": "mou5",
+    "example_reading": "ngo5 mou5 si4 gaan3",
+    "editorial_order": 5,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.唔.negation",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "唔",
+    "part_of_speech": "adverb",
+    "sense_id": "negation",
+    "meaning_ja": "～ない",
+    "forms": [],
+    "usage_ja": "動詞・形容詞の前。",
+    "example": "我唔去。",
+    "example_translation_ja": "私は行きません。",
+    "reading": "m4",
+    "example_reading": "ngo5 m4 heoi3",
+    "editorial_order": 6,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.你好.hello",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "你好",
+    "part_of_speech": "expression",
+    "sense_id": "hello",
+    "meaning_ja": "こんにちは",
+    "forms": [],
+    "usage_ja": "初対面の挨拶など。",
+    "example": "你好，我叫阿明。",
+    "example_translation_ja": "こんにちは、アーミンです。",
+    "reading": "nei5 hou2",
+    "example_reading": "nei5 hou2 ngo5 giu3 aa3 ming4",
+    "editorial_order": 7,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.唔該.please",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "唔該",
+    "part_of_speech": "expression",
+    "sense_id": "please",
+    "meaning_ja": "お願いします、ありがとう",
+    "forms": [],
+    "usage_ja": "依頼やサービスへの感謝。",
+    "example": "一杯水，唔該。",
+    "example_translation_ja": "水を一杯お願いします。",
+    "reading": "m4 goi1",
+    "example_reading": "jat1 bui1 seoi2 m4 goi1",
+    "editorial_order": 8,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.多謝.thanks",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "多謝",
+    "part_of_speech": "expression",
+    "sense_id": "thanks",
+    "meaning_ja": "ありがとう",
+    "forms": [],
+    "usage_ja": "贈り物・厚意への感謝。",
+    "example": "多謝你。",
+    "example_translation_ja": "ありがとう。",
+    "reading": "do1 ze6",
+    "example_reading": "do1 ze6 nei5",
+    "editorial_order": 9,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.嚟.come",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "嚟",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [],
+    "usage_ja": "去と方向を区別。",
+    "example": "我聽日嚟。",
+    "example_translation_ja": "明日来ます。",
+    "reading": "lai4",
+    "example_reading": "ngo5 ting1 jat6 lai4",
+    "editorial_order": 10,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.去.go",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "去",
+    "part_of_speech": "verb",
+    "sense_id": "go",
+    "meaning_ja": "行く",
+    "forms": [],
+    "usage_ja": "去＋場所。",
+    "example": "我去學校。",
+    "example_translation_ja": "学校へ行きます。",
+    "reading": "heoi3",
+    "example_reading": "ngo5 heoi3 hok6 haau6",
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.做.do",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "做",
+    "part_of_speech": "verb",
+    "sense_id": "do",
+    "meaning_ja": "する、作る",
+    "forms": [],
+    "usage_ja": "做嘢（仕事をする）。",
+    "example": "你做緊咩呀？",
+    "example_translation_ja": "何をしていますか。",
+    "reading": "zou6",
+    "example_reading": "nei5 zou6 gan2 me1 aa3",
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.住.reside",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "住",
+    "part_of_speech": "verb",
+    "sense_id": "reside",
+    "meaning_ja": "住む",
+    "forms": [],
+    "usage_ja": "住喺＋場所。",
+    "example": "我住喺香港。",
+    "example_translation_ja": "香港に住んでいます。",
+    "reading": "zyu6",
+    "example_reading": "ngo5 zyu6 hai2 hoeng1 gong2",
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.要.need",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "要",
+    "part_of_speech": "verb",
+    "sense_id": "need",
+    "meaning_ja": "必要とする、欲しい",
+    "forms": [],
+    "usage_ja": "要＋名詞・動詞。",
+    "example": "我要一杯水。",
+    "example_translation_ja": "水を一杯ください。",
+    "reading": "jiu3",
+    "example_reading": "ngo5 jiu3 jat1 bui1 seoi2",
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.識.know-how",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "識",
+    "part_of_speech": "verb",
+    "sense_id": "know-how",
+    "meaning_ja": "（習得した能力が）できる",
+    "forms": [],
+    "usage_ja": "識講廣東話。",
+    "example": "我識講日文。",
+    "example_translation_ja": "日本語が話せます。",
+    "reading": "sik1",
+    "example_reading": "ngo5 sik1 gong2 jat6 man4",
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.可以.can",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "可以",
+    "part_of_speech": "verb",
+    "sense_id": "can",
+    "meaning_ja": "～できる、～してよい",
+    "forms": [],
+    "usage_ja": "許可や可能性。",
+    "example": "我可以入去呀？",
+    "example_translation_ja": "入ってもいいですか。",
+    "reading": "ho2 ji5",
+    "example_reading": "ngo5 ho2 ji5 jap6 heoi3 aa3",
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.時間.time",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "時間",
+    "part_of_speech": "noun",
+    "sense_id": "time",
+    "meaning_ja": "時間",
+    "forms": [],
+    "usage_ja": "有時間 / 冇時間。",
+    "example": "你有冇時間呀？",
+    "example_translation_ja": "時間はありますか。",
+    "reading": "si4 gaan3",
+    "example_reading": "nei5 jau5 mou5 si4 gaan3 aa3",
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.書.book",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "書",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [],
+    "usage_ja": "量詞は本。",
+    "example": "我睇書。",
+    "example_translation_ja": "本を読みます。",
+    "reading": "syu1",
+    "example_reading": "ngo5 tai2 syu1",
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.水.water",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "水",
+    "part_of_speech": "noun",
+    "sense_id": "water",
+    "meaning_ja": "水",
+    "forms": [],
+    "usage_ja": "量詞は杯など。",
+    "example": "我飲水。",
+    "example_translation_ja": "水を飲みます。",
+    "reading": "seoi2",
+    "example_reading": "ngo5 jam2 seoi2",
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.今日.today",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "今日",
+    "part_of_speech": "noun",
+    "sense_id": "today",
+    "meaning_ja": "今日",
+    "forms": [],
+    "usage_ja": "時間語は通常動詞の前。",
+    "example": "我今日返工。",
+    "example_translation_ja": "今日は仕事に行きます。",
+    "reading": "gam1 jat6",
+    "example_reading": "ngo5 gam1 jat6 faan1 gung1",
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.講.tell",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "講",
+    "part_of_speech": "verb",
+    "sense_id": "tell",
+    "meaning_ja": "話す、言う",
+    "forms": [],
+    "usage_ja": "講故事（物語を話す）。",
+    "example": "佢講咗個故事。",
+    "example_translation_ja": "彼は物語を話しました。",
+    "reading": "gong2",
+    "example_reading": "keoi5 gong2 zo2 go3 gu3 si6",
+    "editorial_order": 21,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.明.understand",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "明",
+    "part_of_speech": "verb",
+    "sense_id": "understand",
+    "meaning_ja": "分かる",
+    "forms": [],
+    "usage_ja": "唔明（分からない）。",
+    "example": "我唔明呀。",
+    "example_translation_ja": "分かりません。",
+    "reading": "ming4",
+    "example_reading": "ngo5 m4 ming4 aa3",
+    "editorial_order": 22,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.唔記得.forget",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "唔記得",
+    "part_of_speech": "expression",
+    "sense_id": "forget",
+    "meaning_ja": "忘れる",
+    "forms": [],
+    "usage_ja": "記得（覚えている）。",
+    "example": "我唔記得咗。",
+    "example_translation_ja": "忘れてしまいました。",
+    "reading": "m4 gei3 dak1",
+    "example_reading": "ngo5 m4 gei3 dak1 zo2",
+    "editorial_order": 23,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.預約.reserve",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "預約",
+    "part_of_speech": "verb",
+    "sense_id": "reserve",
+    "meaning_ja": "予約する",
+    "forms": [],
+    "usage_ja": "預約時間。",
+    "example": "我想預約。",
+    "example_translation_ja": "予約したいです。",
+    "reading": "jyu6 joek3",
+    "example_reading": "ngo5 soeng2 jyu6 joek3",
+    "editorial_order": 24,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.經驗.experience",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "經驗",
+    "part_of_speech": "noun",
+    "sense_id": "experience",
+    "meaning_ja": "経験",
+    "forms": [],
+    "usage_ja": "有經驗。",
+    "example": "佢好有經驗。",
+    "example_translation_ja": "彼は経験豊富です。",
+    "reading": "ging1 jim6",
+    "example_reading": "keoi5 hou2 jau5 ging1 jim6",
+    "editorial_order": 25,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.重要.important",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "重要",
+    "part_of_speech": "adjective",
+    "sense_id": "important",
+    "meaning_ja": "重要な",
+    "forms": [],
+    "usage_ja": "好重要（とても重要）。",
+    "example": "呢件事好重要。",
+    "example_translation_ja": "このことはとても大切です。",
+    "reading": "zung6 jiu3",
+    "example_reading": "ni1 gin6 si6 hou2 zung6 jiu3",
+    "editorial_order": 26,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.其實.actually",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "其實",
+    "part_of_speech": "adverb",
+    "sense_id": "actually",
+    "meaning_ja": "実は",
+    "forms": [],
+    "usage_ja": "説明・対比。",
+    "example": "其實我唔知。",
+    "example_translation_ja": "実は知りません。",
+    "reading": "kei4 sat6",
+    "example_reading": "kei4 sat6 ngo5 m4 zi1",
+    "editorial_order": 27,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.因為.because",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "因為",
+    "part_of_speech": "conjunction",
+    "sense_id": "because",
+    "meaning_ja": "～なので",
+    "forms": [],
+    "usage_ja": "因為 ... 所以 ...。",
+    "example": "因為落雨，我唔去。",
+    "example_translation_ja": "雨なので行きません。",
+    "reading": "jan1 wai6",
+    "example_reading": "jan1 wai6 lok6 jyu5 ngo5 m4 heoi3",
+    "editorial_order": 28,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.但係.but",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "但係",
+    "part_of_speech": "conjunction",
+    "sense_id": "but",
+    "meaning_ja": "しかし",
+    "forms": [],
+    "usage_ja": "口語で対比を導く。",
+    "example": "我想去，但係冇時間。",
+    "example_translation_ja": "行きたいですが時間がありません。",
+    "reading": "daan6 hai6",
+    "example_reading": "ngo5 soeng2 heoi3 daan6 hai6 mou5 si4 gaan3",
+    "editorial_order": 29,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.比較.compare",
+    "language": "cantonese",
+    "level": "a2",
+    "lemma": "比較",
+    "part_of_speech": "verb",
+    "sense_id": "compare",
+    "meaning_ja": "比較する",
+    "forms": [],
+    "usage_ja": "名詞・副詞としての用法もある。",
+    "example": "我想比較下價錢。",
+    "example_translation_ja": "価格を比べたいです。",
+    "reading": "bei2 gaau3",
+    "example_reading": "ngo5 soeng2 bei2 gaau3 haa5 gaa3 cin2",
+    "editorial_order": 30,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.決定.decide",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "決定",
+    "part_of_speech": "verb",
+    "sense_id": "decide",
+    "meaning_ja": "決める",
+    "forms": [],
+    "usage_ja": "決定＋動詞。",
+    "example": "我決定學廣東話。",
+    "example_translation_ja": "広東語を学ぶことに決めました。",
+    "reading": "kyut3 ding6",
+    "example_reading": "ngo5 kyut3 ding6 hok6 gwong2 dung1 waa2",
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.達到.achieve",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "達到",
+    "part_of_speech": "verb",
+    "sense_id": "achieve",
+    "meaning_ja": "達成する、到達する",
+    "forms": [],
+    "usage_ja": "達到目標。",
+    "example": "我哋達到咗目標。",
+    "example_translation_ja": "目標を達成しました。",
+    "reading": "daat6 dou3",
+    "example_reading": "ngo5 dei6 daat6 dou3 zo2 muk6 biu1",
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.建議.suggestion",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "建議",
+    "part_of_speech": "noun",
+    "sense_id": "suggestion",
+    "meaning_ja": "提案、助言",
+    "forms": [],
+    "usage_ja": "一個建議。",
+    "example": "我有個建議。",
+    "example_translation_ja": "提案があります。",
+    "reading": "gin3 ji5",
+    "example_reading": "ngo5 jau5 go3 gin3 ji5",
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.意見.opinion",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "意見",
+    "part_of_speech": "noun",
+    "sense_id": "opinion",
+    "meaning_ja": "意見",
+    "forms": [],
+    "usage_ja": "有意見。",
+    "example": "你有咩意見呀？",
+    "example_translation_ja": "どんな意見がありますか。",
+    "reading": "ji3 gin3",
+    "example_reading": "nei5 jau5 me1 ji3 gin3 aa3",
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.雖然.although",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "雖然",
+    "part_of_speech": "conjunction",
+    "sense_id": "although",
+    "meaning_ja": "～にもかかわらず",
+    "forms": [],
+    "usage_ja": "雖然 ... 但係 ...。",
+    "example": "雖然好攰，但係我會繼續。",
+    "example_translation_ja": "疲れていますが続けます。",
+    "reading": "seoi1 jin4",
+    "example_reading": "seoi1 jin4 hou2 gui6 daan6 hai6 ngo5 wui5 gai3 zuk6",
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.視乎.depend",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "視乎",
+    "part_of_speech": "verb",
+    "sense_id": "depend",
+    "meaning_ja": "～次第である",
+    "forms": [],
+    "usage_ja": "視乎＋条件。",
+    "example": "要視乎情況。",
+    "example_translation_ja": "状況次第です。",
+    "reading": "si6 fu4",
+    "example_reading": "jiu3 si6 fu4 cing4 fong3",
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.避免.avoid",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "避免",
+    "part_of_speech": "verb",
+    "sense_id": "avoid",
+    "meaning_ja": "避ける",
+    "forms": [],
+    "usage_ja": "避免錯誤。",
+    "example": "我想避免犯錯。",
+    "example_translation_ja": "誤りを犯すのを避けたいです。",
+    "reading": "bei6 min5",
+    "example_reading": "ngo5 soeng2 bei6 min5 faan6 co3",
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.可能.possible",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "可能",
+    "part_of_speech": "adverb",
+    "sense_id": "possible",
+    "meaning_ja": "～かもしれない",
+    "forms": [],
+    "usage_ja": "可能＋動詞。",
+    "example": "聽日可能落雨。",
+    "example_translation_ja": "明日は雨が降るかもしれません。",
+    "reading": "ho2 nang4",
+    "example_reading": "ting1 jat6 ho2 nang4 lok6 jyu5",
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.情況.situation",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "情況",
+    "part_of_speech": "noun",
+    "sense_id": "situation",
+    "meaning_ja": "状況",
+    "forms": [],
+    "usage_ja": "睇情況（状況を見る）。",
+    "example": "要睇情況。",
+    "example_translation_ja": "状況を見て決めます。",
+    "reading": "cing4 fong3",
+    "example_reading": "jiu3 tai2 cing4 fong3",
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.繼續.continue",
+    "language": "cantonese",
+    "level": "b1",
+    "lemma": "繼續",
+    "part_of_speech": "verb",
+    "sense_id": "continue",
+    "meaning_ja": "続ける",
+    "forms": [],
+    "usage_ja": "繼續＋動詞。",
+    "example": "我會繼續學。",
+    "example_translation_ja": "勉強を続けます。",
+    "reading": "gai3 zuk6",
+    "example_reading": "ngo5 wui5 gai3 zuk6 hok6",
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.前提.prerequisite",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "前提",
+    "part_of_speech": "noun",
+    "sense_id": "prerequisite",
+    "meaning_ja": "前提",
+    "forms": [],
+    "usage_ja": "以 ... 為前提（書面寄り）。",
+    "example": "呢個係前提。",
+    "example_translation_ja": "これが前提です。",
+    "reading": "cin4 tai4",
+    "example_reading": "ni1 go3 hai6 cin4 tai4",
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.影響.effect",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "影響",
+    "part_of_speech": "noun",
+    "sense_id": "effect",
+    "meaning_ja": "影響",
+    "forms": [],
+    "usage_ja": "有影響 / 對 ... 有影響。",
+    "example": "對環境有影響。",
+    "example_translation_ja": "環境に影響があります。",
+    "reading": "jing2 hoeng2",
+    "example_reading": "deoi3 waan4 ging2 jau5 jing2 hoeng2",
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.考慮.consider",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "考慮",
+    "part_of_speech": "verb",
+    "sense_id": "consider",
+    "meaning_ja": "考慮する",
+    "forms": [],
+    "usage_ja": "考慮成本。",
+    "example": "要考慮成本。",
+    "example_translation_ja": "費用を考慮する必要があります。",
+    "reading": "haau2 leoi6",
+    "example_reading": "jiu3 haau2 leoi6 sing4 bun2",
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.證明.demonstrate",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "證明",
+    "part_of_speech": "verb",
+    "sense_id": "demonstrate",
+    "meaning_ja": "証明する",
+    "forms": [],
+    "usage_ja": "證明＋内容。",
+    "example": "呢啲資料唔足以證明呢點。",
+    "example_translation_ja": "これらの資料ではこの点を証明するには不十分です。",
+    "reading": "zing3 ming4",
+    "example_reading": "ni1 di1 zi1 liu2 m4 zuk1 ji5 zing3 ming4 ni1 dim2",
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.範圍.extent",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "範圍",
+    "part_of_speech": "noun",
+    "sense_id": "extent",
+    "meaning_ja": "範囲",
+    "forms": [],
+    "usage_ja": "研究範圍。",
+    "example": "研究範圍有限。",
+    "example_translation_ja": "研究範囲は限られています。",
+    "reading": "faan6 wai4",
+    "example_reading": "jin4 gau3 faan6 wai4 jau5 haan6",
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.不過.however",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "不過",
+    "part_of_speech": "conjunction",
+    "sense_id": "however",
+    "meaning_ja": "ただし、でも",
+    "forms": [],
+    "usage_ja": "口語の留保・対比。",
+    "example": "得，不過要等。",
+    "example_translation_ja": "大丈夫です。ただし待つ必要があります。",
+    "reading": "bat1 gwo3",
+    "example_reading": "dak1 bat1 gwo3 jiu3 dang2",
+    "editorial_order": 46,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.確保.ensure",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "確保",
+    "part_of_speech": "verb",
+    "sense_id": "ensure",
+    "meaning_ja": "確保する",
+    "forms": [],
+    "usage_ja": "確保安全。",
+    "example": "要確保安全。",
+    "example_translation_ja": "安全を確保する必要があります。",
+    "reading": "kok3 bou2",
+    "example_reading": "jiu3 kok3 bou2 on1 cyun4",
+    "editorial_order": 47,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.結論.conclusion",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "結論",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [],
+    "usage_ja": "得出結論。",
+    "example": "而家未有結論。",
+    "example_translation_ja": "今はまだ結論が出ていません。",
+    "reading": "git3 leon6",
+    "example_reading": "ji4 gaa1 mei6 jau5 git3 leon6",
+    "editorial_order": 48,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.說服.convince",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "說服",
+    "part_of_speech": "verb",
+    "sense_id": "convince",
+    "meaning_ja": "説得する",
+    "forms": [],
+    "usage_ja": "說服＋人。",
+    "example": "好難說服佢。",
+    "example_translation_ja": "彼を説得するのは難しいです。",
+    "reading": "syut3 fuk6",
+    "example_reading": "hou2 naan4 syut3 fuk6 keoi5",
+    "editorial_order": 49,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "cantonese.關係.connection",
+    "language": "cantonese",
+    "level": "b2",
+    "lemma": "關係",
+    "part_of_speech": "noun",
+    "sense_id": "connection",
+    "meaning_ja": "関係",
+    "forms": [],
+    "usage_ja": "有關係 / 冇關係。",
+    "example": "兩件事有關係。",
+    "example_translation_ja": "二つの事柄は関連があります。",
+    "reading": "gwaan1 hai6",
+    "example_reading": "loeng5 gin6 si6 jau5 gwaan1 hai6",
+    "editorial_order": 50,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.ich.i",
+    "language": "german",
+    "level": "a0",
+    "lemma": "ich",
+    "part_of_speech": "pronoun",
+    "sense_id": "i",
+    "meaning_ja": "私",
+    "forms": [
+      {
+        "display": "mich",
+        "features": "対格"
+      },
+      {
+        "display": "mir",
+        "features": "与格"
+      }
+    ],
+    "usage_ja": "主語の ich は文中小文字。",
+    "example": "Ich bin hier.",
+    "example_translation_ja": "私はここにいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 1,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.du.you",
+    "language": "german",
+    "level": "a0",
+    "lemma": "du",
+    "part_of_speech": "pronoun",
+    "sense_id": "you",
+    "meaning_ja": "君、あなた",
+    "forms": [
+      {
+        "display": "dich",
+        "features": "対格"
+      },
+      {
+        "display": "dir",
+        "features": "与格"
+      }
+    ],
+    "usage_ja": "親しい相手に。初対面では Sie が一般的。",
+    "example": "Wo wohnst du?",
+    "example_translation_ja": "君はどこに住んでいるの？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 2,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.sein.be",
+    "language": "german",
+    "level": "a0",
+    "lemma": "sein",
+    "part_of_speech": "verb",
+    "sense_id": "be",
+    "meaning_ja": "～である、いる",
+    "forms": [
+      {
+        "display": "bin",
+        "features": "ich"
+      },
+      {
+        "display": "bist",
+        "features": "du"
+      },
+      {
+        "display": "ist",
+        "features": "er/sie/es"
+      },
+      {
+        "display": "sind",
+        "features": "wir/Sie"
+      },
+      {
+        "display": "war",
+        "features": "過去"
+      },
+      {
+        "display": "gewesen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "sein + 名詞・形容詞・場所。",
+    "example": "Ich bin müde.",
+    "example_translation_ja": "私は疲れています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 3,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.haben.have",
+    "language": "german",
+    "level": "a0",
+    "lemma": "haben",
+    "part_of_speech": "verb",
+    "sense_id": "have",
+    "meaning_ja": "持っている",
+    "forms": [
+      {
+        "display": "habe",
+        "features": "ich"
+      },
+      {
+        "display": "hat",
+        "features": "er/sie/es"
+      },
+      {
+        "display": "hatte",
+        "features": "過去"
+      },
+      {
+        "display": "gehabt",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "haben + 対格。",
+    "example": "Ich habe ein Buch.",
+    "example_translation_ja": "私は本を持っています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 4,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.nicht.negation",
+    "language": "german",
+    "level": "a0",
+    "lemma": "nicht",
+    "part_of_speech": "adverb",
+    "sense_id": "negation",
+    "meaning_ja": "～ない",
+    "forms": [],
+    "usage_ja": "動詞・形容詞などを否定。名詞の不定数量には kein。",
+    "example": "Ich komme nicht.",
+    "example_translation_ja": "私は来ません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 5,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.ja.yes",
+    "language": "german",
+    "level": "a0",
+    "lemma": "ja",
+    "part_of_speech": "particle",
+    "sense_id": "yes",
+    "meaning_ja": "はい",
+    "forms": [],
+    "usage_ja": "肯定の返答。",
+    "example": "Ja, ich komme.",
+    "example_translation_ja": "はい、行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 6,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.nein.no",
+    "language": "german",
+    "level": "a0",
+    "lemma": "nein",
+    "part_of_speech": "particle",
+    "sense_id": "no",
+    "meaning_ja": "いいえ",
+    "forms": [],
+    "usage_ja": "否定の返答。",
+    "example": "Nein, danke.",
+    "example_translation_ja": "いいえ、結構です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 7,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.bitte.please",
+    "language": "german",
+    "level": "a0",
+    "lemma": "bitte",
+    "part_of_speech": "particle",
+    "sense_id": "please",
+    "meaning_ja": "お願いします",
+    "forms": [],
+    "usage_ja": "注文・依頼や感謝への返答。",
+    "example": "Ein Wasser, bitte.",
+    "example_translation_ja": "水を一杯お願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 8,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.danke.thanks",
+    "language": "german",
+    "level": "a0",
+    "lemma": "danke",
+    "part_of_speech": "particle",
+    "sense_id": "thanks",
+    "meaning_ja": "ありがとう",
+    "forms": [],
+    "usage_ja": "Danke schön. も使う。",
+    "example": "Danke für die Hilfe.",
+    "example_translation_ja": "助けてくれてありがとう。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 9,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.kommen.come",
+    "language": "german",
+    "level": "a0",
+    "lemma": "kommen",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [
+      {
+        "display": "kommt",
+        "features": "現在3人称"
+      },
+      {
+        "display": "kam",
+        "features": "過去"
+      },
+      {
+        "display": "gekommen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "aus + 地域で出身。",
+    "example": "Ich komme aus Japan.",
+    "example_translation_ja": "日本出身です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 10,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.gehen.go",
+    "language": "german",
+    "level": "a1",
+    "lemma": "gehen",
+    "part_of_speech": "verb",
+    "sense_id": "go",
+    "meaning_ja": "行く",
+    "forms": [
+      {
+        "display": "geht",
+        "features": "現在3人称"
+      },
+      {
+        "display": "ging",
+        "features": "過去"
+      },
+      {
+        "display": "gegangen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "zu Fuß gehen は徒歩で行く。",
+    "example": "Ich gehe zur Schule.",
+    "example_translation_ja": "学校へ行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.machen.do",
+    "language": "german",
+    "level": "a1",
+    "lemma": "machen",
+    "part_of_speech": "verb",
+    "sense_id": "do",
+    "meaning_ja": "する、作る",
+    "forms": [
+      {
+        "display": "macht",
+        "features": "現在3人称"
+      },
+      {
+        "display": "machte",
+        "features": "過去"
+      },
+      {
+        "display": "gemacht",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "Hausaufgaben machen。",
+    "example": "Was machst du heute?",
+    "example_translation_ja": "今日は何をするの？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.wohnen.reside",
+    "language": "german",
+    "level": "a1",
+    "lemma": "wohnen",
+    "part_of_speech": "verb",
+    "sense_id": "reside",
+    "meaning_ja": "住む",
+    "forms": [
+      {
+        "display": "wohnt",
+        "features": "現在3人称"
+      },
+      {
+        "display": "wohnte",
+        "features": "過去"
+      },
+      {
+        "display": "gewohnt",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "wohnen in + 与格。",
+    "example": "Ich wohne in Berlin.",
+    "example_translation_ja": "ベルリンに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.brauchen.need",
+    "language": "german",
+    "level": "a1",
+    "lemma": "brauchen",
+    "part_of_speech": "verb",
+    "sense_id": "need",
+    "meaning_ja": "必要とする",
+    "forms": [
+      {
+        "display": "braucht",
+        "features": "現在3人称"
+      },
+      {
+        "display": "brauchte",
+        "features": "過去"
+      },
+      {
+        "display": "gebraucht",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "brauchen + 対格。",
+    "example": "Ich brauche Hilfe.",
+    "example_translation_ja": "助けが必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.können.can",
+    "language": "german",
+    "level": "a1",
+    "lemma": "können",
+    "part_of_speech": "verb",
+    "sense_id": "can",
+    "meaning_ja": "～できる",
+    "forms": [
+      {
+        "display": "kann",
+        "features": "単数1・3人称"
+      },
+      {
+        "display": "kannst",
+        "features": "du"
+      },
+      {
+        "display": "konnte",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "助動詞＋原形。",
+    "example": "Kannst du mir helfen?",
+    "example_translation_ja": "手伝ってくれる？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.müssen.must",
+    "language": "german",
+    "level": "a1",
+    "lemma": "müssen",
+    "part_of_speech": "verb",
+    "sense_id": "must",
+    "meaning_ja": "～しなければならない",
+    "forms": [
+      {
+        "display": "muss",
+        "features": "単数1・3人称"
+      },
+      {
+        "display": "musst",
+        "features": "du"
+      },
+      {
+        "display": "musste",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "nicht müssen は必要がない。",
+    "example": "Ich muss arbeiten.",
+    "example_translation_ja": "働かなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.zeit.time",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Zeit",
+    "part_of_speech": "noun",
+    "sense_id": "time",
+    "meaning_ja": "時間",
+    "forms": [
+      {
+        "display": "Zeiten",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Zeit; Zeit haben。",
+    "example": "Hast du Zeit?",
+    "example_translation_ja": "時間はある？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.buch.book",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Buch",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "display": "Bücher",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "das Buch; ein Buch lesen。",
+    "example": "Ich lese ein Buch.",
+    "example_translation_ja": "本を読んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.wasser.water",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Wasser",
+    "part_of_speech": "noun",
+    "sense_id": "water",
+    "meaning_ja": "水",
+    "forms": [],
+    "usage_ja": "das Wasser; 通常不可算。",
+    "example": "Ich trinke Wasser.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.heute.today",
+    "language": "german",
+    "level": "a1",
+    "lemma": "heute",
+    "part_of_speech": "adverb",
+    "sense_id": "today",
+    "meaning_ja": "今日",
+    "forms": [],
+    "usage_ja": "heute Morgen は今朝。",
+    "example": "Heute lerne ich Deutsch.",
+    "example_translation_ja": "今日はドイツ語を勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.erzählen.tell",
+    "language": "german",
+    "level": "a2",
+    "lemma": "erzählen",
+    "part_of_speech": "verb",
+    "sense_id": "tell",
+    "meaning_ja": "話して聞かせる",
+    "forms": [
+      {
+        "display": "erzählt",
+        "features": "現在3人称 / 過去分詞"
+      },
+      {
+        "display": "erzählte",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "jemandem etwas erzählen。",
+    "example": "Sie erzählt mir eine Geschichte.",
+    "example_translation_ja": "彼女は私に話を聞かせます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 21,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.verstehen.understand",
+    "language": "german",
+    "level": "a2",
+    "lemma": "verstehen",
+    "part_of_speech": "verb",
+    "sense_id": "understand",
+    "meaning_ja": "理解する",
+    "forms": [
+      {
+        "display": "versteht",
+        "features": "現在3人称"
+      },
+      {
+        "display": "verstand",
+        "features": "過去"
+      },
+      {
+        "display": "verstanden",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "nicht verstehen。",
+    "example": "Ich verstehe die Frage nicht.",
+    "example_translation_ja": "質問が分かりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 22,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.vergessen.forget",
+    "language": "german",
+    "level": "a2",
+    "lemma": "vergessen",
+    "part_of_speech": "verb",
+    "sense_id": "forget",
+    "meaning_ja": "忘れる",
+    "forms": [
+      {
+        "display": "vergisst",
+        "features": "現在3人称"
+      },
+      {
+        "display": "vergaß",
+        "features": "過去"
+      },
+      {
+        "display": "vergessen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "etwas vergessen。",
+    "example": "Ich habe den Schlüssel vergessen.",
+    "example_translation_ja": "鍵を忘れました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 23,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.termin.appointment",
+    "language": "german",
+    "level": "a2",
+    "lemma": "Termin",
+    "part_of_speech": "noun",
+    "sense_id": "appointment",
+    "meaning_ja": "予約、約束の日時",
+    "forms": [
+      {
+        "display": "Termine",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "der Termin; einen Termin vereinbaren。",
+    "example": "Ich habe morgen einen Termin.",
+    "example_translation_ja": "明日予定があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 24,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.erfahrung.experience",
+    "language": "german",
+    "level": "a2",
+    "lemma": "Erfahrung",
+    "part_of_speech": "noun",
+    "sense_id": "experience",
+    "meaning_ja": "経験",
+    "forms": [
+      {
+        "display": "Erfahrungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Erfahrung; Erfahrung sammeln。",
+    "example": "Ich habe damit Erfahrung.",
+    "example_translation_ja": "それについて経験があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 25,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.wichtig.important",
+    "language": "german",
+    "level": "a2",
+    "lemma": "wichtig",
+    "part_of_speech": "adjective",
+    "sense_id": "important",
+    "meaning_ja": "重要な",
+    "forms": [
+      {
+        "display": "wichtiger",
+        "features": "比較級"
+      }
+    ],
+    "usage_ja": "wichtig für + 対格。",
+    "example": "Das ist mir wichtig.",
+    "example_translation_ja": "それは私にとって大切です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 26,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.eigentlich.actually",
+    "language": "german",
+    "level": "a2",
+    "lemma": "eigentlich",
+    "part_of_speech": "adverb",
+    "sense_id": "actually",
+    "meaning_ja": "実は、本来",
+    "forms": [],
+    "usage_ja": "質問を和らげる用法もある。",
+    "example": "Was willst du eigentlich?",
+    "example_translation_ja": "本当は何がしたいの？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 27,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.weil.because",
+    "language": "german",
+    "level": "a2",
+    "lemma": "weil",
+    "part_of_speech": "conjunction",
+    "sense_id": "because",
+    "meaning_ja": "～なので",
+    "forms": [],
+    "usage_ja": "従属節の定動詞は末尾。",
+    "example": "Ich bleibe hier, weil es regnet.",
+    "example_translation_ja": "雨なのでここにいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 28,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.trotzdem.nevertheless",
+    "language": "german",
+    "level": "a2",
+    "lemma": "trotzdem",
+    "part_of_speech": "adverb",
+    "sense_id": "nevertheless",
+    "meaning_ja": "それでも",
+    "forms": [],
+    "usage_ja": "文頭では定動詞が直後に来る。",
+    "example": "Es regnet. Trotzdem gehe ich raus.",
+    "example_translation_ja": "雨です。それでも外に出ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 29,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.besser.better",
+    "language": "german",
+    "level": "a2",
+    "lemma": "besser",
+    "part_of_speech": "adjective",
+    "sense_id": "better",
+    "meaning_ja": "より良い",
+    "forms": [],
+    "usage_ja": "gut の比較級。",
+    "example": "Heute geht es mir besser.",
+    "example_translation_ja": "今日は体調が良くなりました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 30,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.entscheiden.decide",
+    "language": "german",
+    "level": "b1",
+    "lemma": "entscheiden",
+    "part_of_speech": "verb",
+    "sense_id": "decide",
+    "meaning_ja": "決める",
+    "forms": [
+      {
+        "display": "entscheidet",
+        "features": "現在3人称"
+      },
+      {
+        "display": "entschied",
+        "features": "過去"
+      },
+      {
+        "display": "entschieden",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "sich für etwas entscheiden。",
+    "example": "Ich habe mich für den Kurs entschieden.",
+    "example_translation_ja": "その講座に決めました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.entscheidung.decision",
+    "language": "german",
+    "level": "b1",
+    "lemma": "Entscheidung",
+    "part_of_speech": "noun",
+    "sense_id": "decision",
+    "meaning_ja": "決定",
+    "forms": [
+      {
+        "display": "Entscheidungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Entscheidung; eine Entscheidung treffen。",
+    "example": "Wir müssen eine Entscheidung treffen.",
+    "example_translation_ja": "決断を下さなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.erreichen.reach",
+    "language": "german",
+    "level": "b1",
+    "lemma": "erreichen",
+    "part_of_speech": "verb",
+    "sense_id": "reach",
+    "meaning_ja": "到達する、達成する",
+    "forms": [
+      {
+        "display": "erreicht",
+        "features": "現在3人称 / 過去分詞"
+      },
+      {
+        "display": "erreichte",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "ein Ziel erreichen。",
+    "example": "Sie hat ihr Ziel erreicht.",
+    "example_translation_ja": "彼女は目標を達成しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.vorschlag.proposal",
+    "language": "german",
+    "level": "b1",
+    "lemma": "Vorschlag",
+    "part_of_speech": "noun",
+    "sense_id": "proposal",
+    "meaning_ja": "提案",
+    "forms": [
+      {
+        "display": "Vorschläge",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "der Vorschlag; einen Vorschlag machen。",
+    "example": "Ich habe einen Vorschlag.",
+    "example_translation_ja": "提案があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.meinung.opinion",
+    "language": "german",
+    "level": "b1",
+    "lemma": "Meinung",
+    "part_of_speech": "noun",
+    "sense_id": "opinion",
+    "meaning_ja": "意見",
+    "forms": [
+      {
+        "display": "Meinungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Meinung; meiner Meinung nach。",
+    "example": "Was ist deine Meinung dazu?",
+    "example_translation_ja": "それについてどう思う？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.vergleichen.compare",
+    "language": "german",
+    "level": "b1",
+    "lemma": "vergleichen",
+    "part_of_speech": "verb",
+    "sense_id": "compare",
+    "meaning_ja": "比較する",
+    "forms": [
+      {
+        "display": "vergleicht",
+        "features": "現在3人称"
+      },
+      {
+        "display": "verglich",
+        "features": "過去"
+      },
+      {
+        "display": "verglichen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "A mit B vergleichen。",
+    "example": "Wir vergleichen die Preise.",
+    "example_translation_ja": "値段を比較します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.obwohl.although",
+    "language": "german",
+    "level": "b1",
+    "lemma": "obwohl",
+    "part_of_speech": "conjunction",
+    "sense_id": "although",
+    "meaning_ja": "～にもかかわらず",
+    "forms": [],
+    "usage_ja": "従属節を導く。",
+    "example": "Obwohl ich müde bin, lerne ich.",
+    "example_translation_ja": "疲れていますが勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.abhängen.depend",
+    "language": "german",
+    "level": "b1",
+    "lemma": "abhängen",
+    "part_of_speech": "verb",
+    "sense_id": "depend",
+    "meaning_ja": "～次第である",
+    "forms": [
+      {
+        "display": "hängt ab",
+        "features": "現在3人称"
+      },
+      {
+        "display": "hing ab",
+        "features": "過去"
+      },
+      {
+        "display": "abgehangen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "von + 与格 abhängen。",
+    "example": "Das hängt vom Wetter ab.",
+    "example_translation_ja": "天気次第です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.vermeiden.avoid",
+    "language": "german",
+    "level": "b1",
+    "lemma": "vermeiden",
+    "part_of_speech": "verb",
+    "sense_id": "avoid",
+    "meaning_ja": "避ける",
+    "forms": [
+      {
+        "display": "vermeidet",
+        "features": "現在3人称"
+      },
+      {
+        "display": "vermied",
+        "features": "過去"
+      },
+      {
+        "display": "vermieden",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "Fehler vermeiden。",
+    "example": "Ich möchte Fehler vermeiden.",
+    "example_translation_ja": "誤りを避けたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.möglich.possible",
+    "language": "german",
+    "level": "b1",
+    "lemma": "möglich",
+    "part_of_speech": "adjective",
+    "sense_id": "possible",
+    "meaning_ja": "可能な",
+    "forms": [],
+    "usage_ja": "wenn möglich は可能なら。",
+    "example": "Ist das möglich?",
+    "example_translation_ja": "それは可能ですか？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.voraussetzung.prerequisite",
+    "language": "german",
+    "level": "b2",
+    "lemma": "Voraussetzung",
+    "part_of_speech": "noun",
+    "sense_id": "prerequisite",
+    "meaning_ja": "前提条件",
+    "forms": [
+      {
+        "display": "Voraussetzungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Voraussetzung; unter der Voraussetzung, dass ...。",
+    "example": "Zeit ist eine wichtige Voraussetzung.",
+    "example_translation_ja": "時間は重要な前提条件です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.auswirkung.effect",
+    "language": "german",
+    "level": "b2",
+    "lemma": "Auswirkung",
+    "part_of_speech": "noun",
+    "sense_id": "effect",
+    "meaning_ja": "影響",
+    "forms": [
+      {
+        "display": "Auswirkungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Auswirkung; Auswirkungen auf + 対格。",
+    "example": "Das hat Auswirkungen auf die Umwelt.",
+    "example_translation_ja": "それは環境に影響します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.berücksichtigen.consider",
+    "language": "german",
+    "level": "b2",
+    "lemma": "berücksichtigen",
+    "part_of_speech": "verb",
+    "sense_id": "consider",
+    "meaning_ja": "考慮に入れる",
+    "forms": [
+      {
+        "display": "berücksichtigt",
+        "features": "現在3人称 / 過去分詞"
+      },
+      {
+        "display": "berücksichtigte",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "die Kosten berücksichtigen。",
+    "example": "Wir müssen die Kosten berücksichtigen.",
+    "example_translation_ja": "費用を考慮する必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.nachweisen.demonstrate",
+    "language": "german",
+    "level": "b2",
+    "lemma": "nachweisen",
+    "part_of_speech": "verb",
+    "sense_id": "demonstrate",
+    "meaning_ja": "証明する",
+    "forms": [
+      {
+        "display": "weist nach",
+        "features": "現在3人称"
+      },
+      {
+        "display": "wies nach",
+        "features": "過去"
+      },
+      {
+        "display": "nachgewiesen",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "einen Zusammenhang nachweisen。",
+    "example": "Der Zusammenhang wurde nicht nachgewiesen.",
+    "example_translation_ja": "その関連は証明されませんでした。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.umfang.extent",
+    "language": "german",
+    "level": "b2",
+    "lemma": "Umfang",
+    "part_of_speech": "noun",
+    "sense_id": "extent",
+    "meaning_ja": "範囲、規模",
+    "forms": [
+      {
+        "display": "Umfänge",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "der Umfang; in großem Umfang。",
+    "example": "Der Umfang der Studie ist begrenzt.",
+    "example_translation_ja": "研究の範囲は限られています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.allerdings.however",
+    "language": "german",
+    "level": "b2",
+    "lemma": "allerdings",
+    "part_of_speech": "adverb",
+    "sense_id": "however",
+    "meaning_ja": "ただし",
+    "forms": [],
+    "usage_ja": "留保を加える接続副詞。",
+    "example": "Das ist möglich, allerdings sehr teuer.",
+    "example_translation_ja": "可能ですが、非常に高価です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 46,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.gewährleisten.ensure",
+    "language": "german",
+    "level": "b2",
+    "lemma": "gewährleisten",
+    "part_of_speech": "verb",
+    "sense_id": "ensure",
+    "meaning_ja": "保証する、確保する",
+    "forms": [
+      {
+        "display": "gewährleistet",
+        "features": "現在3人称 / 過去分詞"
+      },
+      {
+        "display": "gewährleistete",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "Sicherheit gewährleisten。",
+    "example": "Wir wollen die Sicherheit gewährleisten.",
+    "example_translation_ja": "安全を確保したいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 47,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.schlussfolgerung.conclusion",
+    "language": "german",
+    "level": "b2",
+    "lemma": "Schlussfolgerung",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "display": "Schlussfolgerungen",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "die Schlussfolgerung; eine Schlussfolgerung ziehen。",
+    "example": "Diese Schlussfolgerung ist vorläufig.",
+    "example_translation_ja": "この結論は暫定的です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 48,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.überzeugen.convince",
+    "language": "german",
+    "level": "b2",
+    "lemma": "überzeugen",
+    "part_of_speech": "verb",
+    "sense_id": "convince",
+    "meaning_ja": "納得させる",
+    "forms": [
+      {
+        "display": "überzeugt",
+        "features": "現在3人称 / 過去分詞"
+      },
+      {
+        "display": "überzeugte",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "jemanden von etwas überzeugen。",
+    "example": "Das Argument hat mich überzeugt.",
+    "example_translation_ja": "その論拠に納得しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 49,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "german.zusammenhang.connection",
+    "language": "german",
+    "level": "b2",
+    "lemma": "Zusammenhang",
+    "part_of_speech": "noun",
+    "sense_id": "connection",
+    "meaning_ja": "関連、文脈",
+    "forms": [
+      {
+        "display": "Zusammenhänge",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "der Zusammenhang; im Zusammenhang mit。",
+    "example": "Es gibt einen Zusammenhang zwischen beiden Faktoren.",
+    "example_translation_ja": "二つの要因には関連があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 50,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.저.i",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "저",
+    "part_of_speech": "pronoun",
+    "sense_id": "i",
+    "meaning_ja": "私（謙譲）",
+    "forms": [
+      {
+        "display": "제가",
+        "features": "主格"
+      },
+      {
+        "display": "저는",
+        "features": "主題"
+      },
+      {
+        "display": "저를",
+        "features": "目的格"
+      }
+    ],
+    "usage_ja": "丁寧な自己紹介に使う。",
+    "example": "저는 학생이에요.",
+    "example_translation_ja": "私は学生です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 1,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.나.i-casual",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "나",
+    "part_of_speech": "pronoun",
+    "sense_id": "i-casual",
+    "meaning_ja": "私、僕（くだけた形）",
+    "forms": [
+      {
+        "display": "내가",
+        "features": "主格"
+      },
+      {
+        "display": "나는",
+        "features": "主題"
+      },
+      {
+        "display": "나를",
+        "features": "目的格"
+      }
+    ],
+    "usage_ja": "親しい相手に使用。",
+    "example": "나는 괜찮아.",
+    "example_translation_ja": "私は大丈夫だよ。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 2,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.이다.be",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "이다",
+    "part_of_speech": "copula",
+    "sense_id": "be",
+    "meaning_ja": "～である",
+    "forms": [
+      {
+        "display": "이에요",
+        "features": "子音後丁寧"
+      },
+      {
+        "display": "예요",
+        "features": "母音後丁寧"
+      },
+      {
+        "display": "입니다",
+        "features": "正式"
+      }
+    ],
+    "usage_ja": "名詞に付く。",
+    "example": "저는 학생이에요.",
+    "example_translation_ja": "私は学生です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 3,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.있다.exist",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "있다",
+    "part_of_speech": "verb",
+    "sense_id": "exist",
+    "meaning_ja": "ある、いる",
+    "forms": [
+      {
+        "display": "있어요",
+        "features": "丁寧"
+      },
+      {
+        "display": "있었어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "存在・所有を表す。",
+    "example": "책이 있어요.",
+    "example_translation_ja": "本があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 4,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.없다.absent",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "없다",
+    "part_of_speech": "adjective",
+    "sense_id": "absent",
+    "meaning_ja": "ない、いない",
+    "forms": [
+      {
+        "display": "없어요",
+        "features": "丁寧"
+      },
+      {
+        "display": "없었어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "있다 の反対。",
+    "example": "시간이 없어요.",
+    "example_translation_ja": "時間がありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 5,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.안녕하세요.hello",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "안녕하세요",
+    "part_of_speech": "expression",
+    "sense_id": "hello",
+    "meaning_ja": "こんにちは",
+    "forms": [],
+    "usage_ja": "丁寧な挨拶。",
+    "example": "안녕하세요, 저는 유나예요.",
+    "example_translation_ja": "こんにちは、ユナです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 6,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.감사합니다.thanks",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "감사합니다",
+    "part_of_speech": "expression",
+    "sense_id": "thanks",
+    "meaning_ja": "ありがとうございます",
+    "forms": [],
+    "usage_ja": "正式な感謝。",
+    "example": "도와주셔서 감사합니다.",
+    "example_translation_ja": "助けてくださってありがとうございます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 7,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.주세요.please-give",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "주세요",
+    "part_of_speech": "expression",
+    "sense_id": "please-give",
+    "meaning_ja": "ください",
+    "forms": [],
+    "usage_ja": "名詞＋주세요。",
+    "example": "물 주세요.",
+    "example_translation_ja": "水をください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 8,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.뭐.what",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "뭐",
+    "part_of_speech": "pronoun",
+    "sense_id": "what",
+    "meaning_ja": "何",
+    "forms": [
+      {
+        "display": "무엇",
+        "features": "非縮約形"
+      },
+      {
+        "display": "뭘",
+        "features": "目的格縮約"
+      }
+    ],
+    "usage_ja": "뭐예요? で何ですか。",
+    "example": "이거 뭐예요?",
+    "example_translation_ja": "これは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 9,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.오다.come",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "오다",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [
+      {
+        "display": "와요",
+        "features": "丁寧"
+      },
+      {
+        "display": "왔어요",
+        "features": "過去"
+      },
+      {
+        "display": "올",
+        "features": "未来連体形"
+      }
+    ],
+    "usage_ja": "場所＋에。",
+    "example": "내일 와요.",
+    "example_translation_ja": "明日来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 10,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.가다.go",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "가다",
+    "part_of_speech": "verb",
+    "sense_id": "go",
+    "meaning_ja": "行く",
+    "forms": [
+      {
+        "display": "가요",
+        "features": "丁寧"
+      },
+      {
+        "display": "갔어요",
+        "features": "過去"
+      },
+      {
+        "display": "갈",
+        "features": "未来連体形"
+      }
+    ],
+    "usage_ja": "학교에 가다。",
+    "example": "학교에 가요.",
+    "example_translation_ja": "学校へ行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.하다.do",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "하다",
+    "part_of_speech": "verb",
+    "sense_id": "do",
+    "meaning_ja": "する",
+    "forms": [
+      {
+        "display": "해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "했어요",
+        "features": "過去"
+      },
+      {
+        "display": "하는",
+        "features": "現在連体形"
+      }
+    ],
+    "usage_ja": "공부하다 など多数の複合動詞。",
+    "example": "뭐 해요?",
+    "example_translation_ja": "何をしていますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.살다.reside",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "살다",
+    "part_of_speech": "verb",
+    "sense_id": "reside",
+    "meaning_ja": "住む",
+    "forms": [
+      {
+        "display": "살아요",
+        "features": "丁寧"
+      },
+      {
+        "display": "살았어요",
+        "features": "過去"
+      },
+      {
+        "display": "사는",
+        "features": "現在連体形"
+      }
+    ],
+    "usage_ja": "場所＋에 살다。",
+    "example": "서울에 살아요.",
+    "example_translation_ja": "ソウルに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.필요하다.need",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "필요하다",
+    "part_of_speech": "adjective",
+    "sense_id": "need",
+    "meaning_ja": "必要である",
+    "forms": [
+      {
+        "display": "필요해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "필요한",
+        "features": "連体形"
+      }
+    ],
+    "usage_ja": "必要な物＋이/가 필요하다。",
+    "example": "시간이 필요해요.",
+    "example_translation_ja": "時間が必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.먹다.eat",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "먹다",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "display": "먹어요",
+        "features": "丁寧"
+      },
+      {
+        "display": "먹었어요",
+        "features": "過去"
+      },
+      {
+        "display": "먹는",
+        "features": "現在連体形"
+      }
+    ],
+    "usage_ja": "밥을 먹다。",
+    "example": "밥을 먹어요.",
+    "example_translation_ja": "ご飯を食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.마시다.drink",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "마시다",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [
+      {
+        "display": "마셔요",
+        "features": "丁寧"
+      },
+      {
+        "display": "마셨어요",
+        "features": "過去"
+      },
+      {
+        "display": "마시는",
+        "features": "現在連体形"
+      }
+    ],
+    "usage_ja": "물을 마시다。",
+    "example": "물을 마셔요.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.시간.time",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "시간",
+    "part_of_speech": "noun",
+    "sense_id": "time",
+    "meaning_ja": "時間",
+    "forms": [],
+    "usage_ja": "시간이 있다。",
+    "example": "시간이 있어요?",
+    "example_translation_ja": "時間はありますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.책.book",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "책",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [],
+    "usage_ja": "책을 읽다。",
+    "example": "책을 읽어요.",
+    "example_translation_ja": "本を読みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.물.water",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "물",
+    "part_of_speech": "noun",
+    "sense_id": "water",
+    "meaning_ja": "水",
+    "forms": [],
+    "usage_ja": "물 한 잔。",
+    "example": "물 한 잔 주세요.",
+    "example_translation_ja": "水を一杯ください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.오늘.today",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "오늘",
+    "part_of_speech": "adverb",
+    "sense_id": "today",
+    "meaning_ja": "今日",
+    "forms": [],
+    "usage_ja": "오늘 に時の助詞 에 は通常不要。",
+    "example": "오늘 공부해요.",
+    "example_translation_ja": "今日は勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.이야기하다.tell",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "이야기하다",
+    "part_of_speech": "verb",
+    "sense_id": "tell",
+    "meaning_ja": "話す",
+    "forms": [
+      {
+        "display": "이야기해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "이야기했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "～에 대해 이야기하다。",
+    "example": "여행에 대해 이야기해요.",
+    "example_translation_ja": "旅行について話します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 21,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.이해하다.understand",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "이해하다",
+    "part_of_speech": "verb",
+    "sense_id": "understand",
+    "meaning_ja": "理解する",
+    "forms": [
+      {
+        "display": "이해해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "이해했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "내용을 이해하다。",
+    "example": "질문을 이해하지 못했어요.",
+    "example_translation_ja": "質問を理解できませんでした。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 22,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.잊다.forget",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "잊다",
+    "part_of_speech": "verb",
+    "sense_id": "forget",
+    "meaning_ja": "忘れる",
+    "forms": [
+      {
+        "display": "잊어요",
+        "features": "丁寧"
+      },
+      {
+        "display": "잊었어요",
+        "features": "過去"
+      },
+      {
+        "display": "잊은",
+        "features": "過去連体形"
+      }
+    ],
+    "usage_ja": "잊지 않다（忘れない）。",
+    "example": "약속을 잊었어요.",
+    "example_translation_ja": "約束を忘れました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 23,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.예약하다.reserve",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "예약하다",
+    "part_of_speech": "verb",
+    "sense_id": "reserve",
+    "meaning_ja": "予約する",
+    "forms": [
+      {
+        "display": "예약해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "예약했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "호텔을 예약하다。",
+    "example": "호텔을 예약하고 싶어요.",
+    "example_translation_ja": "ホテルを予約したいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 24,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.경험.experience",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "경험",
+    "part_of_speech": "noun",
+    "sense_id": "experience",
+    "meaning_ja": "経験",
+    "forms": [],
+    "usage_ja": "경험이 있다。",
+    "example": "그런 경험이 있어요.",
+    "example_translation_ja": "そのような経験があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 25,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.중요하다.important",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "중요하다",
+    "part_of_speech": "adjective",
+    "sense_id": "important",
+    "meaning_ja": "重要である",
+    "forms": [
+      {
+        "display": "중요해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "중요한",
+        "features": "連体形"
+      }
+    ],
+    "usage_ja": "중요한 일。",
+    "example": "이 일이 중요해요.",
+    "example_translation_ja": "この仕事は大切です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 26,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.사실.actually",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "사실",
+    "part_of_speech": "adverb",
+    "sense_id": "actually",
+    "meaning_ja": "実は",
+    "forms": [],
+    "usage_ja": "名詞としては事実。",
+    "example": "사실 잘 몰라요.",
+    "example_translation_ja": "実はよく分かりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 27,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.그래서.therefore",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "그래서",
+    "part_of_speech": "conjunction",
+    "sense_id": "therefore",
+    "meaning_ja": "だから",
+    "forms": [],
+    "usage_ja": "先行文の結果を述べる。",
+    "example": "비가 와요. 그래서 집에 있어요.",
+    "example_translation_ja": "雨です。だから家にいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 28,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.그래도.nevertheless",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "그래도",
+    "part_of_speech": "adverb",
+    "sense_id": "nevertheless",
+    "meaning_ja": "それでも",
+    "forms": [],
+    "usage_ja": "譲歩・対比。",
+    "example": "피곤해요. 그래도 공부해요.",
+    "example_translation_ja": "疲れています。それでも勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 29,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.더.more",
+    "language": "korean",
+    "level": "a2",
+    "lemma": "더",
+    "part_of_speech": "adverb",
+    "sense_id": "more",
+    "meaning_ja": "もっと",
+    "forms": [],
+    "usage_ja": "더 크다（もっと大きい）。",
+    "example": "더 큰 가방이 필요해요.",
+    "example_translation_ja": "もっと大きなかばんが必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 30,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.결정하다.decide",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "결정하다",
+    "part_of_speech": "verb",
+    "sense_id": "decide",
+    "meaning_ja": "決める",
+    "forms": [
+      {
+        "display": "결정해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "결정했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "결정하다 / -기로 하다。",
+    "example": "내일 가기로 결정했어요.",
+    "example_translation_ja": "明日行くことに決めました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.결정.decision",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "결정",
+    "part_of_speech": "noun",
+    "sense_id": "decision",
+    "meaning_ja": "決定",
+    "forms": [],
+    "usage_ja": "결정을 내리다。",
+    "example": "결정을 내려야 해요.",
+    "example_translation_ja": "決断を下さなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.달성하다.achieve",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "달성하다",
+    "part_of_speech": "verb",
+    "sense_id": "achieve",
+    "meaning_ja": "達成する",
+    "forms": [
+      {
+        "display": "달성해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "달성했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "목표를 달성하다。",
+    "example": "목표를 달성했어요.",
+    "example_translation_ja": "目標を達成しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.제안.proposal",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "제안",
+    "part_of_speech": "noun",
+    "sense_id": "proposal",
+    "meaning_ja": "提案",
+    "forms": [],
+    "usage_ja": "제안을 하다。",
+    "example": "제안이 하나 있어요.",
+    "example_translation_ja": "提案が一つあります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.의견.opinion",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "의견",
+    "part_of_speech": "noun",
+    "sense_id": "opinion",
+    "meaning_ja": "意見",
+    "forms": [],
+    "usage_ja": "의견을 말하다。",
+    "example": "의견을 말해 주세요.",
+    "example_translation_ja": "意見を聞かせてください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.비교하다.compare",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "비교하다",
+    "part_of_speech": "verb",
+    "sense_id": "compare",
+    "meaning_ja": "比較する",
+    "forms": [
+      {
+        "display": "비교해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "비교했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "A와 B를 비교하다。",
+    "example": "가격을 비교해요.",
+    "example_translation_ja": "価格を比較します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.비록.although",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "비록",
+    "part_of_speech": "adverb",
+    "sense_id": "although",
+    "meaning_ja": "たとえ～でも",
+    "forms": [],
+    "usage_ja": "비록 ... -지만 / -더라도。",
+    "example": "비록 어렵지만 계속할 거예요.",
+    "example_translation_ja": "難しいですが続けるつもりです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.달려-있다.depend",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "달려 있다",
+    "part_of_speech": "expression",
+    "sense_id": "depend",
+    "meaning_ja": "～次第である",
+    "forms": [
+      {
+        "display": "달려 있어요",
+        "features": "丁寧"
+      }
+    ],
+    "usage_ja": "～에 달려 있다。",
+    "example": "선택은 상황에 달려 있어요.",
+    "example_translation_ja": "選択は状況次第です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.피하다.avoid",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "피하다",
+    "part_of_speech": "verb",
+    "sense_id": "avoid",
+    "meaning_ja": "避ける",
+    "forms": [
+      {
+        "display": "피해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "피했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "실수를 피하다。",
+    "example": "실수를 피하고 싶어요.",
+    "example_translation_ja": "誤りを避けたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.가능하다.possible",
+    "language": "korean",
+    "level": "b1",
+    "lemma": "가능하다",
+    "part_of_speech": "adjective",
+    "sense_id": "possible",
+    "meaning_ja": "可能である",
+    "forms": [
+      {
+        "display": "가능해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "가능한",
+        "features": "連体形"
+      }
+    ],
+    "usage_ja": "가능하면（可能なら）。",
+    "example": "가능한 시간에 만나요.",
+    "example_translation_ja": "都合のつく時間に会いましょう。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.전제.prerequisite",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "전제",
+    "part_of_speech": "noun",
+    "sense_id": "prerequisite",
+    "meaning_ja": "前提",
+    "forms": [],
+    "usage_ja": "～을 전제로。",
+    "example": "이 조건을 전제로 논의해요.",
+    "example_translation_ja": "この条件を前提に議論します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.영향.effect",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "영향",
+    "part_of_speech": "noun",
+    "sense_id": "effect",
+    "meaning_ja": "影響",
+    "forms": [],
+    "usage_ja": "～에 영향을 미치다。",
+    "example": "환경에 영향을 미쳐요.",
+    "example_translation_ja": "環境に影響を与えます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.고려하다.consider",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "고려하다",
+    "part_of_speech": "verb",
+    "sense_id": "consider",
+    "meaning_ja": "考慮する",
+    "forms": [
+      {
+        "display": "고려해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "고려해야",
+        "features": "必要"
+      }
+    ],
+    "usage_ja": "비용을 고려하다。",
+    "example": "비용을 고려해야 해요.",
+    "example_translation_ja": "費用を考慮する必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.입증하다.demonstrate",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "입증하다",
+    "part_of_speech": "verb",
+    "sense_id": "demonstrate",
+    "meaning_ja": "立証する",
+    "forms": [
+      {
+        "display": "입증해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "입증했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "사실을 입증하다。",
+    "example": "이 자료만으로는 입증하기 어려워요.",
+    "example_translation_ja": "この資料だけでは立証が難しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.범위.extent",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "범위",
+    "part_of_speech": "noun",
+    "sense_id": "extent",
+    "meaning_ja": "範囲",
+    "forms": [],
+    "usage_ja": "조사 범위。",
+    "example": "조사 범위가 제한적이에요.",
+    "example_translation_ja": "調査範囲は限られています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.다만.however",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "다만",
+    "part_of_speech": "adverb",
+    "sense_id": "however",
+    "meaning_ja": "ただし",
+    "forms": [],
+    "usage_ja": "留保を加える。",
+    "example": "가능해요. 다만 시간이 필요해요.",
+    "example_translation_ja": "可能です。ただし時間が必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 46,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.확보하다.ensure",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "확보하다",
+    "part_of_speech": "verb",
+    "sense_id": "ensure",
+    "meaning_ja": "確保する",
+    "forms": [
+      {
+        "display": "확보해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "확보했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "안전 / 자료를 확보하다。",
+    "example": "안전을 확보해야 해요.",
+    "example_translation_ja": "安全を確保しなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 47,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.결론.conclusion",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "결론",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [],
+    "usage_ja": "결론을 내리다。",
+    "example": "아직 결론을 내리기 어려워요.",
+    "example_translation_ja": "まだ結論を出すのは難しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 48,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.설득하다.convince",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "설득하다",
+    "part_of_speech": "verb",
+    "sense_id": "convince",
+    "meaning_ja": "説得する",
+    "forms": [
+      {
+        "display": "설득해요",
+        "features": "丁寧"
+      },
+      {
+        "display": "설득했어요",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "사람을 설득하다。",
+    "example": "상대방을 설득하기 어려워요.",
+    "example_translation_ja": "相手を説得するのは難しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 49,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "korean.관련.connection",
+    "language": "korean",
+    "level": "b2",
+    "lemma": "관련",
+    "part_of_speech": "noun",
+    "sense_id": "connection",
+    "meaning_ja": "関連",
+    "forms": [],
+    "usage_ja": "～와 관련이 있다。",
+    "example": "두 사건은 관련이 있어요.",
+    "example_translation_ja": "二つの事件は関連があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 50,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.jag.i",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "jag",
+    "part_of_speech": "pronoun",
+    "sense_id": "i",
+    "meaning_ja": "私",
+    "forms": [
+      {
+        "display": "mig",
+        "features": "目的格"
+      }
+    ],
+    "usage_ja": "主語は jag。",
+    "example": "Jag är här.",
+    "example_translation_ja": "私はここにいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 1,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.du.you",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "du",
+    "part_of_speech": "pronoun",
+    "sense_id": "you",
+    "meaning_ja": "あなた",
+    "forms": [
+      {
+        "display": "dig",
+        "features": "目的格"
+      }
+    ],
+    "usage_ja": "一般に du で話しかける。",
+    "example": "Var bor du?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 2,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.vara.be",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "vara",
+    "part_of_speech": "verb",
+    "sense_id": "be",
+    "meaning_ja": "～である、いる",
+    "forms": [
+      {
+        "display": "är",
+        "features": "現在"
+      },
+      {
+        "display": "var",
+        "features": "過去"
+      },
+      {
+        "display": "varit",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "人称で変化しない。",
+    "example": "Jag är trött.",
+    "example_translation_ja": "疲れています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 3,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.ha.have",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "ha",
+    "part_of_speech": "verb",
+    "sense_id": "have",
+    "meaning_ja": "持つ",
+    "forms": [
+      {
+        "display": "har",
+        "features": "現在"
+      },
+      {
+        "display": "hade",
+        "features": "過去"
+      },
+      {
+        "display": "haft",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "har + 名詞。",
+    "example": "Jag har en bok.",
+    "example_translation_ja": "本を持っています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 4,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.inte.negation",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "inte",
+    "part_of_speech": "adverb",
+    "sense_id": "negation",
+    "meaning_ja": "～ない",
+    "forms": [],
+    "usage_ja": "主節では通常定動詞の後。",
+    "example": "Jag kommer inte.",
+    "example_translation_ja": "来ません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 5,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.ja.yes",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "ja",
+    "part_of_speech": "particle",
+    "sense_id": "yes",
+    "meaning_ja": "はい",
+    "forms": [],
+    "usage_ja": "肯定の返事。",
+    "example": "Ja, gärna.",
+    "example_translation_ja": "はい、ぜひ。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 6,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.nej.no",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "nej",
+    "part_of_speech": "particle",
+    "sense_id": "no",
+    "meaning_ja": "いいえ",
+    "forms": [],
+    "usage_ja": "否定の返事。",
+    "example": "Nej, tack.",
+    "example_translation_ja": "いいえ、結構です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 7,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.tack.thanks",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "tack",
+    "part_of_speech": "particle",
+    "sense_id": "thanks",
+    "meaning_ja": "ありがとう、お願いします",
+    "forms": [],
+    "usage_ja": "注文の最後にも付ける。",
+    "example": "En kaffe, tack.",
+    "example_translation_ja": "コーヒー一杯お願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 8,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.hej.hello",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "hej",
+    "part_of_speech": "interjection",
+    "sense_id": "hello",
+    "meaning_ja": "こんにちは",
+    "forms": [],
+    "usage_ja": "日常の挨拶。",
+    "example": "Hej, hur mår du?",
+    "example_translation_ja": "こんにちは、元気？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 9,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.komma.come",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "komma",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [
+      {
+        "display": "kommer",
+        "features": "現在"
+      },
+      {
+        "display": "kom",
+        "features": "過去"
+      },
+      {
+        "display": "kommit",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "komma från は出身。",
+    "example": "Jag kommer från Japan.",
+    "example_translation_ja": "日本出身です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 10,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.gå.go",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "gå",
+    "part_of_speech": "verb",
+    "sense_id": "go",
+    "meaning_ja": "歩いて行く",
+    "forms": [
+      {
+        "display": "går",
+        "features": "現在"
+      },
+      {
+        "display": "gick",
+        "features": "過去"
+      },
+      {
+        "display": "gått",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "乗り物では åka がよく使われる。",
+    "example": "Jag går till skolan.",
+    "example_translation_ja": "歩いて学校へ行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.göra.do",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "göra",
+    "part_of_speech": "verb",
+    "sense_id": "do",
+    "meaning_ja": "する、作る",
+    "forms": [
+      {
+        "display": "gör",
+        "features": "現在"
+      },
+      {
+        "display": "gjorde",
+        "features": "過去"
+      },
+      {
+        "display": "gjort",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "Vad gör du? は何をしていますか。",
+    "example": "Jag gör läxan.",
+    "example_translation_ja": "宿題をします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.bo.reside",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "bo",
+    "part_of_speech": "verb",
+    "sense_id": "reside",
+    "meaning_ja": "住む",
+    "forms": [
+      {
+        "display": "bor",
+        "features": "現在"
+      },
+      {
+        "display": "bodde",
+        "features": "過去"
+      },
+      {
+        "display": "bott",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "bo i + 場所。",
+    "example": "Jag bor i Stockholm.",
+    "example_translation_ja": "ストックホルムに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.behöva.need",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "behöva",
+    "part_of_speech": "verb",
+    "sense_id": "need",
+    "meaning_ja": "必要とする",
+    "forms": [
+      {
+        "display": "behöver",
+        "features": "現在"
+      },
+      {
+        "display": "behövde",
+        "features": "過去"
+      },
+      {
+        "display": "behövt",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "behöver + 名詞・不定詞。",
+    "example": "Jag behöver hjälp.",
+    "example_translation_ja": "助けが必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.kunna.can",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "kunna",
+    "part_of_speech": "verb",
+    "sense_id": "can",
+    "meaning_ja": "～できる",
+    "forms": [
+      {
+        "display": "kan",
+        "features": "現在"
+      },
+      {
+        "display": "kunde",
+        "features": "過去"
+      },
+      {
+        "display": "kunnat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "kan + 動詞原形。",
+    "example": "Kan du hjälpa mig?",
+    "example_translation_ja": "手伝ってくれますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.måste.must",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "måste",
+    "part_of_speech": "verb",
+    "sense_id": "must",
+    "meaning_ja": "～しなければならない",
+    "forms": [],
+    "usage_ja": "måste + 原形。",
+    "example": "Jag måste jobba.",
+    "example_translation_ja": "働かなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.tid.time",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "tid",
+    "part_of_speech": "noun",
+    "sense_id": "time",
+    "meaning_ja": "時間",
+    "forms": [
+      {
+        "display": "tiden",
+        "features": "定形"
+      },
+      {
+        "display": "tider",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en tid; ha tid。",
+    "example": "Har du tid?",
+    "example_translation_ja": "時間はありますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.bok.book",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "bok",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "display": "boken",
+        "features": "定形"
+      },
+      {
+        "display": "böcker",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en bok; läsa en bok。",
+    "example": "Jag läser en bok.",
+    "example_translation_ja": "本を読んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.vatten.water",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "vatten",
+    "part_of_speech": "noun",
+    "sense_id": "water",
+    "meaning_ja": "水",
+    "forms": [
+      {
+        "display": "vattnet",
+        "features": "定形"
+      }
+    ],
+    "usage_ja": "ett vatten（通常不可算）。",
+    "example": "Jag dricker vatten.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.idag.today",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "idag",
+    "part_of_speech": "adverb",
+    "sense_id": "today",
+    "meaning_ja": "今日",
+    "forms": [
+      {
+        "display": "i dag",
+        "features": "別表記"
+      }
+    ],
+    "usage_ja": "i dag とも書く。",
+    "example": "I dag läser jag svenska.",
+    "example_translation_ja": "今日はスウェーデン語を勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.berätta.tell",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "berätta",
+    "part_of_speech": "verb",
+    "sense_id": "tell",
+    "meaning_ja": "話して聞かせる",
+    "forms": [
+      {
+        "display": "berättar",
+        "features": "現在"
+      },
+      {
+        "display": "berättade",
+        "features": "過去"
+      },
+      {
+        "display": "berättat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "berätta om något。",
+    "example": "Berätta om din resa.",
+    "example_translation_ja": "旅行について話してください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 21,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.förstå.understand",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "förstå",
+    "part_of_speech": "verb",
+    "sense_id": "understand",
+    "meaning_ja": "理解する",
+    "forms": [
+      {
+        "display": "förstår",
+        "features": "現在"
+      },
+      {
+        "display": "förstod",
+        "features": "過去"
+      },
+      {
+        "display": "förstått",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "förstå frågan。",
+    "example": "Jag förstår inte frågan.",
+    "example_translation_ja": "質問が分かりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 22,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.glömma.forget",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "glömma",
+    "part_of_speech": "verb",
+    "sense_id": "forget",
+    "meaning_ja": "忘れる",
+    "forms": [
+      {
+        "display": "glömmer",
+        "features": "現在"
+      },
+      {
+        "display": "glömde",
+        "features": "過去"
+      },
+      {
+        "display": "glömt",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "glömma att + 原形。",
+    "example": "Jag har glömt nyckeln.",
+    "example_translation_ja": "鍵を忘れました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 23,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.boka.book",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "boka",
+    "part_of_speech": "verb",
+    "sense_id": "book",
+    "meaning_ja": "予約する",
+    "forms": [
+      {
+        "display": "bokar",
+        "features": "現在"
+      },
+      {
+        "display": "bokade",
+        "features": "過去"
+      },
+      {
+        "display": "bokat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "boka en tid。",
+    "example": "Jag vill boka en tid.",
+    "example_translation_ja": "予約したいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 24,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.erfarenhet.experience",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "erfarenhet",
+    "part_of_speech": "noun",
+    "sense_id": "experience",
+    "meaning_ja": "経験",
+    "forms": [
+      {
+        "display": "erfarenheten",
+        "features": "定形"
+      },
+      {
+        "display": "erfarenheter",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en erfarenhet; ha erfarenhet av。",
+    "example": "Hon har erfarenhet av det.",
+    "example_translation_ja": "彼女にはその経験があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 25,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.viktig.important",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "viktig",
+    "part_of_speech": "adjective",
+    "sense_id": "important",
+    "meaning_ja": "重要な",
+    "forms": [
+      {
+        "display": "viktigt",
+        "features": "ett語"
+      },
+      {
+        "display": "viktiga",
+        "features": "複数・定形"
+      }
+    ],
+    "usage_ja": "viktig för。",
+    "example": "Det är viktigt för mig.",
+    "example_translation_ja": "私にとって大切です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 26,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.egentligen.actually",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "egentligen",
+    "part_of_speech": "adverb",
+    "sense_id": "actually",
+    "meaning_ja": "実は、本当は",
+    "forms": [],
+    "usage_ja": "本来の意図を明らかにする。",
+    "example": "Vad vill du egentligen?",
+    "example_translation_ja": "本当は何がしたいの？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 27,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.eftersom.because",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "eftersom",
+    "part_of_speech": "conjunction",
+    "sense_id": "because",
+    "meaning_ja": "～なので",
+    "forms": [],
+    "usage_ja": "原因を示す従属節。",
+    "example": "Jag stannar hemma eftersom det regnar.",
+    "example_translation_ja": "雨なので家にいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 28,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.ändå.nevertheless",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "ändå",
+    "part_of_speech": "adverb",
+    "sense_id": "nevertheless",
+    "meaning_ja": "それでも",
+    "forms": [],
+    "usage_ja": "予想に反する結果。",
+    "example": "Det regnar, men jag går ändå.",
+    "example_translation_ja": "雨ですがそれでも行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 29,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.bättre.better",
+    "language": "swedish",
+    "level": "a2",
+    "lemma": "bättre",
+    "part_of_speech": "adjective",
+    "sense_id": "better",
+    "meaning_ja": "より良い",
+    "forms": [],
+    "usage_ja": "bra の比較級。",
+    "example": "Jag mår bättre i dag.",
+    "example_translation_ja": "今日は体調が良いです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 30,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.bestämma.decide",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "bestämma",
+    "part_of_speech": "verb",
+    "sense_id": "decide",
+    "meaning_ja": "決める",
+    "forms": [
+      {
+        "display": "bestämmer",
+        "features": "現在"
+      },
+      {
+        "display": "bestämde",
+        "features": "過去"
+      },
+      {
+        "display": "bestämt",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "bestämma sig för。",
+    "example": "Jag har bestämt mig för att gå.",
+    "example_translation_ja": "行くことに決めました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.beslut.decision",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "beslut",
+    "part_of_speech": "noun",
+    "sense_id": "decision",
+    "meaning_ja": "決定",
+    "forms": [
+      {
+        "display": "beslutet",
+        "features": "定形"
+      },
+      {
+        "display": "besluten",
+        "features": "定複数"
+      }
+    ],
+    "usage_ja": "ett beslut; fatta ett beslut。",
+    "example": "Vi måste fatta ett beslut.",
+    "example_translation_ja": "決定を下す必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.uppnå.achieve",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "uppnå",
+    "part_of_speech": "verb",
+    "sense_id": "achieve",
+    "meaning_ja": "達成する",
+    "forms": [
+      {
+        "display": "uppnår",
+        "features": "現在"
+      },
+      {
+        "display": "uppnådde",
+        "features": "過去"
+      },
+      {
+        "display": "uppnått",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "uppnå ett mål。",
+    "example": "Hon har uppnått sitt mål.",
+    "example_translation_ja": "彼女は目標を達成しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.förslag.proposal",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "förslag",
+    "part_of_speech": "noun",
+    "sense_id": "proposal",
+    "meaning_ja": "提案",
+    "forms": [
+      {
+        "display": "förslaget",
+        "features": "定形"
+      },
+      {
+        "display": "förslagen",
+        "features": "定複数"
+      }
+    ],
+    "usage_ja": "ett förslag; lägga fram ett förslag。",
+    "example": "Jag har ett förslag.",
+    "example_translation_ja": "提案があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.åsikt.opinion",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "åsikt",
+    "part_of_speech": "noun",
+    "sense_id": "opinion",
+    "meaning_ja": "意見",
+    "forms": [
+      {
+        "display": "åsikten",
+        "features": "定形"
+      },
+      {
+        "display": "åsikter",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en åsikt; ha en åsikt om。",
+    "example": "Vad är din åsikt?",
+    "example_translation_ja": "あなたの意見は？",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.jämföra.compare",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "jämföra",
+    "part_of_speech": "verb",
+    "sense_id": "compare",
+    "meaning_ja": "比較する",
+    "forms": [
+      {
+        "display": "jämför",
+        "features": "現在"
+      },
+      {
+        "display": "jämförde",
+        "features": "過去"
+      },
+      {
+        "display": "jämfört",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "jämföra A med B。",
+    "example": "Vi jämför priserna.",
+    "example_translation_ja": "値段を比較します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.trots-att.although",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "trots att",
+    "part_of_speech": "conjunction",
+    "sense_id": "although",
+    "meaning_ja": "～にもかかわらず",
+    "forms": [],
+    "usage_ja": "事実に反する結果。",
+    "example": "Hon kom trots att hon var sjuk.",
+    "example_translation_ja": "具合が悪いのに彼女は来ました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.bero-på.depend",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "bero på",
+    "part_of_speech": "verb",
+    "sense_id": "depend",
+    "meaning_ja": "～次第である",
+    "forms": [
+      {
+        "display": "beror på",
+        "features": "現在"
+      },
+      {
+        "display": "berodde på",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "bero på + 名詞。",
+    "example": "Det beror på vädret.",
+    "example_translation_ja": "天気次第です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.undvika.avoid",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "undvika",
+    "part_of_speech": "verb",
+    "sense_id": "avoid",
+    "meaning_ja": "避ける",
+    "forms": [
+      {
+        "display": "undviker",
+        "features": "現在"
+      },
+      {
+        "display": "undvek",
+        "features": "過去"
+      },
+      {
+        "display": "undvikit",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "undvika misstag。",
+    "example": "Jag vill undvika misstag.",
+    "example_translation_ja": "誤りを避けたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.möjlig.possible",
+    "language": "swedish",
+    "level": "b1",
+    "lemma": "möjlig",
+    "part_of_speech": "adjective",
+    "sense_id": "possible",
+    "meaning_ja": "可能な",
+    "forms": [
+      {
+        "display": "möjligt",
+        "features": "ett語"
+      },
+      {
+        "display": "möjliga",
+        "features": "複数・定形"
+      }
+    ],
+    "usage_ja": "om möjligt は可能なら。",
+    "example": "Är det möjligt?",
+    "example_translation_ja": "可能ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.förutsättning.prerequisite",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "förutsättning",
+    "part_of_speech": "noun",
+    "sense_id": "prerequisite",
+    "meaning_ja": "前提条件",
+    "forms": [
+      {
+        "display": "förutsättningen",
+        "features": "定形"
+      },
+      {
+        "display": "förutsättningar",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en förutsättning; under förutsättning att。",
+    "example": "Tid är en viktig förutsättning.",
+    "example_translation_ja": "時間は重要な前提条件です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.konsekvens.consequence",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "konsekvens",
+    "part_of_speech": "noun",
+    "sense_id": "consequence",
+    "meaning_ja": "結果、影響",
+    "forms": [
+      {
+        "display": "konsekvensen",
+        "features": "定形"
+      },
+      {
+        "display": "konsekvenser",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en konsekvens; få konsekvenser。",
+    "example": "Beslutet får konsekvenser.",
+    "example_translation_ja": "決定は影響を及ぼします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.beakta.consider",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "beakta",
+    "part_of_speech": "verb",
+    "sense_id": "consider",
+    "meaning_ja": "考慮する",
+    "forms": [
+      {
+        "display": "beaktar",
+        "features": "現在"
+      },
+      {
+        "display": "beaktade",
+        "features": "過去"
+      },
+      {
+        "display": "beaktat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "beakta riskerna。",
+    "example": "Vi måste beakta riskerna.",
+    "example_translation_ja": "リスクを考慮する必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.påvisa.demonstrate",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "påvisa",
+    "part_of_speech": "verb",
+    "sense_id": "demonstrate",
+    "meaning_ja": "実証する",
+    "forms": [
+      {
+        "display": "påvisar",
+        "features": "現在"
+      },
+      {
+        "display": "påvisade",
+        "features": "過去"
+      },
+      {
+        "display": "påvisat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "påvisa ett samband。",
+    "example": "Studien påvisar ett samband.",
+    "example_translation_ja": "研究は関連を実証しています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.omfattning.extent",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "omfattning",
+    "part_of_speech": "noun",
+    "sense_id": "extent",
+    "meaning_ja": "範囲、規模",
+    "forms": [
+      {
+        "display": "omfattningen",
+        "features": "定形"
+      }
+    ],
+    "usage_ja": "en omfattning; i stor omfattning。",
+    "example": "Studiens omfattning är begränsad.",
+    "example_translation_ja": "研究の範囲は限られています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.dock.however",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "dock",
+    "part_of_speech": "adverb",
+    "sense_id": "however",
+    "meaning_ja": "ただし",
+    "forms": [],
+    "usage_ja": "書き言葉にも使う留保。",
+    "example": "Slutsatsen är dock preliminär.",
+    "example_translation_ja": "ただし結論は暫定的です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 46,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.säkerställa.ensure",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "säkerställa",
+    "part_of_speech": "verb",
+    "sense_id": "ensure",
+    "meaning_ja": "確保する",
+    "forms": [
+      {
+        "display": "säkerställer",
+        "features": "現在"
+      },
+      {
+        "display": "säkerställde",
+        "features": "過去"
+      },
+      {
+        "display": "säkerställt",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "säkerställa kvaliteten。",
+    "example": "Vi måste säkerställa kvaliteten.",
+    "example_translation_ja": "品質を確保しなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 47,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.slutsats.conclusion",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "slutsats",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "display": "slutsatsen",
+        "features": "定形"
+      },
+      {
+        "display": "slutsatser",
+        "features": "複数"
+      }
+    ],
+    "usage_ja": "en slutsats; dra en slutsats。",
+    "example": "Det är svårt att dra en slutsats.",
+    "example_translation_ja": "結論を出すのは難しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 48,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.övertyga.convince",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "övertyga",
+    "part_of_speech": "verb",
+    "sense_id": "convince",
+    "meaning_ja": "納得させる",
+    "forms": [
+      {
+        "display": "övertygar",
+        "features": "現在"
+      },
+      {
+        "display": "övertygade",
+        "features": "過去"
+      },
+      {
+        "display": "övertygat",
+        "features": "完了分詞"
+      }
+    ],
+    "usage_ja": "övertyga någon om något。",
+    "example": "Argumentet övertygade mig.",
+    "example_translation_ja": "その論拠に納得しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 49,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "swedish.samband.connection",
+    "language": "swedish",
+    "level": "b2",
+    "lemma": "samband",
+    "part_of_speech": "noun",
+    "sense_id": "connection",
+    "meaning_ja": "関連",
+    "forms": [
+      {
+        "display": "sambandet",
+        "features": "定形"
+      },
+      {
+        "display": "sambanden",
+        "features": "定複数"
+      }
+    ],
+    "usage_ja": "ett samband; samband mellan。",
+    "example": "Det finns ett samband mellan faktorerna.",
+    "example_translation_ja": "要因間には関連があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 50,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.minä.i",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "minä",
+    "part_of_speech": "pronoun",
+    "sense_id": "i",
+    "meaning_ja": "私",
+    "forms": [
+      {
+        "display": "minun",
+        "features": "属格"
+      },
+      {
+        "display": "minua",
+        "features": "部分格"
+      },
+      {
+        "display": "minulla",
+        "features": "外格"
+      }
+    ],
+    "usage_ja": "動詞の人称語尾から分かる場合は省略可能。",
+    "example": "Minä olen täällä.",
+    "example_translation_ja": "私はここにいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 1,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.sinä.you",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "sinä",
+    "part_of_speech": "pronoun",
+    "sense_id": "you",
+    "meaning_ja": "あなた",
+    "forms": [
+      {
+        "display": "sinun",
+        "features": "属格"
+      },
+      {
+        "display": "sinua",
+        "features": "部分格"
+      },
+      {
+        "display": "sinulla",
+        "features": "外格"
+      }
+    ],
+    "usage_ja": "親しい相手や一般的な会話で使用。",
+    "example": "Missä sinä asut?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 2,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.olla.be",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "olla",
+    "part_of_speech": "verb",
+    "sense_id": "be",
+    "meaning_ja": "～である、いる",
+    "forms": [
+      {
+        "display": "olen",
+        "features": "1人称単数"
+      },
+      {
+        "display": "olet",
+        "features": "2人称単数"
+      },
+      {
+        "display": "on",
+        "features": "3人称単数"
+      },
+      {
+        "display": "oli",
+        "features": "過去"
+      },
+      {
+        "display": "ollut",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "存在・属性を表す。",
+    "example": "Olen väsynyt.",
+    "example_translation_ja": "疲れています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 3,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.ei.negation",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "ei",
+    "part_of_speech": "verb",
+    "sense_id": "negation",
+    "meaning_ja": "～ない",
+    "forms": [
+      {
+        "display": "en",
+        "features": "1人称単数"
+      },
+      {
+        "display": "et",
+        "features": "2人称単数"
+      },
+      {
+        "display": "emme",
+        "features": "1人称複数"
+      }
+    ],
+    "usage_ja": "否定動詞＋主動詞の否定形。",
+    "example": "En puhu suomea.",
+    "example_translation_ja": "フィンランド語を話しません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 4,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kyllä.yes",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "kyllä",
+    "part_of_speech": "particle",
+    "sense_id": "yes",
+    "meaning_ja": "はい、確かに",
+    "forms": [],
+    "usage_ja": "動詞を繰り返して肯定する返答も多い。",
+    "example": "Kyllä, tulen.",
+    "example_translation_ja": "はい、来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 5,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kiitos.thanks",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "kiitos",
+    "part_of_speech": "interjection",
+    "sense_id": "thanks",
+    "meaning_ja": "ありがとう",
+    "forms": [],
+    "usage_ja": "注文にも使える。",
+    "example": "Kahvi, kiitos.",
+    "example_translation_ja": "コーヒーをお願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 6,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.hei.hello",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "hei",
+    "part_of_speech": "interjection",
+    "sense_id": "hello",
+    "meaning_ja": "こんにちは",
+    "forms": [],
+    "usage_ja": "一般的な挨拶。",
+    "example": "Hei, mitä kuuluu?",
+    "example_translation_ja": "こんにちは、元気ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 7,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.anteeksi.sorry",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "anteeksi",
+    "part_of_speech": "interjection",
+    "sense_id": "sorry",
+    "meaning_ja": "すみません",
+    "forms": [],
+    "usage_ja": "謝罪や呼びかけ。",
+    "example": "Anteeksi, missä asema on?",
+    "example_translation_ja": "すみません、駅はどこですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 8,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.tulla.come",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "tulla",
+    "part_of_speech": "verb",
+    "sense_id": "come",
+    "meaning_ja": "来る",
+    "forms": [
+      {
+        "display": "tulen",
+        "features": "1人称単数"
+      },
+      {
+        "display": "tulee",
+        "features": "3人称単数"
+      },
+      {
+        "display": "tuli",
+        "features": "過去3人称"
+      },
+      {
+        "display": "tullut",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "場所から来る場合は出格など。",
+    "example": "Tulen Japanista.",
+    "example_translation_ja": "日本から来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 9,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.mikä.what",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "mikä",
+    "part_of_speech": "pronoun",
+    "sense_id": "what",
+    "meaning_ja": "何",
+    "forms": [
+      {
+        "display": "mitä",
+        "features": "部分格"
+      },
+      {
+        "display": "missä",
+        "features": "内格"
+      },
+      {
+        "display": "mistä",
+        "features": "出格"
+      }
+    ],
+    "usage_ja": "物を尋ねる疑問詞。",
+    "example": "Mikä tämä on?",
+    "example_translation_ja": "これは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 10,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.mennä.go",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "mennä",
+    "part_of_speech": "verb",
+    "sense_id": "go",
+    "meaning_ja": "行く",
+    "forms": [
+      {
+        "display": "menen",
+        "features": "1人称単数"
+      },
+      {
+        "display": "menee",
+        "features": "3人称単数"
+      },
+      {
+        "display": "meni",
+        "features": "過去"
+      },
+      {
+        "display": "mennyt",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "mennä kouluun（学校へ行く）。",
+    "example": "Menen kouluun.",
+    "example_translation_ja": "学校へ行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.tehdä.do",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "tehdä",
+    "part_of_speech": "verb",
+    "sense_id": "do",
+    "meaning_ja": "する、作る",
+    "forms": [
+      {
+        "display": "teen",
+        "features": "1人称単数"
+      },
+      {
+        "display": "tekee",
+        "features": "3人称単数"
+      },
+      {
+        "display": "teki",
+        "features": "過去"
+      },
+      {
+        "display": "tehnyt",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "tehdä työtä（仕事をする）。",
+    "example": "Mitä teet tänään?",
+    "example_translation_ja": "今日は何をしますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.asua.reside",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "asua",
+    "part_of_speech": "verb",
+    "sense_id": "reside",
+    "meaning_ja": "住む",
+    "forms": [
+      {
+        "display": "asun",
+        "features": "1人称単数"
+      },
+      {
+        "display": "asuu",
+        "features": "3人称単数"
+      },
+      {
+        "display": "asui",
+        "features": "過去"
+      },
+      {
+        "display": "asunut",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "asua + 場所の内格など。",
+    "example": "Asun Helsingissä.",
+    "example_translation_ja": "ヘルシンキに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.tarvita.need",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "tarvita",
+    "part_of_speech": "verb",
+    "sense_id": "need",
+    "meaning_ja": "必要とする",
+    "forms": [
+      {
+        "display": "tarvitsen",
+        "features": "1人称単数"
+      },
+      {
+        "display": "tarvitsee",
+        "features": "3人称単数"
+      },
+      {
+        "display": "tarvitsin",
+        "features": "過去1人称"
+      },
+      {
+        "display": "tarvinnut",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "動詞タイプ5。tarvita apua。",
+    "example": "Tarvitsen apua.",
+    "example_translation_ja": "助けが必要です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.voida.can",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "voida",
+    "part_of_speech": "verb",
+    "sense_id": "can",
+    "meaning_ja": "～できる",
+    "forms": [
+      {
+        "display": "voin",
+        "features": "1人称単数"
+      },
+      {
+        "display": "voi",
+        "features": "3人称単数"
+      },
+      {
+        "display": "voisi",
+        "features": "条件法"
+      }
+    ],
+    "usage_ja": "voida + 不定詞。",
+    "example": "Voitko auttaa?",
+    "example_translation_ja": "手伝ってくれますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.täytyä.must",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "täytyä",
+    "part_of_speech": "verb",
+    "sense_id": "must",
+    "meaning_ja": "～しなければならない",
+    "forms": [
+      {
+        "display": "täytyy",
+        "features": "現在"
+      },
+      {
+        "display": "täytyi",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "属格の人＋täytyy＋不定詞。",
+    "example": "Minun täytyy opiskella.",
+    "example_translation_ja": "勉強しなければなりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.aika.time",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "aika",
+    "part_of_speech": "noun",
+    "sense_id": "time",
+    "meaning_ja": "時間",
+    "forms": [
+      {
+        "display": "ajan",
+        "features": "属格"
+      },
+      {
+        "display": "aikaa",
+        "features": "部分格"
+      },
+      {
+        "display": "aikoja",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "Minulla on aikaa.（時間がある）。",
+    "example": "Onko sinulla aikaa?",
+    "example_translation_ja": "時間はありますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kirja.book",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "kirja",
+    "part_of_speech": "noun",
+    "sense_id": "book",
+    "meaning_ja": "本",
+    "forms": [
+      {
+        "display": "kirjan",
+        "features": "属格"
+      },
+      {
+        "display": "kirjaa",
+        "features": "部分格"
+      },
+      {
+        "display": "kirjat",
+        "features": "複数主格"
+      },
+      {
+        "display": "kirjoja",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "lukea kirjaa（本を読んでいる）。",
+    "example": "Luen kirjaa.",
+    "example_translation_ja": "本を読んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.vesi.water",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "vesi",
+    "part_of_speech": "noun",
+    "sense_id": "water",
+    "meaning_ja": "水",
+    "forms": [
+      {
+        "display": "veden",
+        "features": "属格"
+      },
+      {
+        "display": "vettä",
+        "features": "部分格"
+      },
+      {
+        "display": "vedessä",
+        "features": "内格"
+      }
+    ],
+    "usage_ja": "juoda vettä。",
+    "example": "Juon vettä.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.tänään.today",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "tänään",
+    "part_of_speech": "adverb",
+    "sense_id": "today",
+    "meaning_ja": "今日",
+    "forms": [],
+    "usage_ja": "時を表す副詞。",
+    "example": "Tänään opiskelen suomea.",
+    "example_translation_ja": "今日はフィンランド語を勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kertoa.tell",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "kertoa",
+    "part_of_speech": "verb",
+    "sense_id": "tell",
+    "meaning_ja": "話して聞かせる",
+    "forms": [
+      {
+        "display": "kerron",
+        "features": "1人称単数"
+      },
+      {
+        "display": "kertoo",
+        "features": "3人称単数"
+      },
+      {
+        "display": "kertoi",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "kertoa jostakin（～について話す）。",
+    "example": "Kerro matkastasi.",
+    "example_translation_ja": "旅行について話してください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 21,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.ymmärtää.understand",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "ymmärtää",
+    "part_of_speech": "verb",
+    "sense_id": "understand",
+    "meaning_ja": "理解する",
+    "forms": [
+      {
+        "display": "ymmärrän",
+        "features": "1人称単数"
+      },
+      {
+        "display": "ymmärtää",
+        "features": "3人称単数"
+      },
+      {
+        "display": "ymmärsi",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "目的語の格は文脈で変わる。",
+    "example": "En ymmärrä kysymystä.",
+    "example_translation_ja": "質問が分かりません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 22,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.unohtaa.forget",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "unohtaa",
+    "part_of_speech": "verb",
+    "sense_id": "forget",
+    "meaning_ja": "忘れる",
+    "forms": [
+      {
+        "display": "unohdan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "unohtaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "unohti",
+        "features": "過去"
+      },
+      {
+        "display": "unohtanut",
+        "features": "過去分詞"
+      }
+    ],
+    "usage_ja": "unohtaa avain（鍵を忘れる）。",
+    "example": "Olen unohtanut avaimen.",
+    "example_translation_ja": "鍵を忘れました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 23,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.varata.reserve",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "varata",
+    "part_of_speech": "verb",
+    "sense_id": "reserve",
+    "meaning_ja": "予約する",
+    "forms": [
+      {
+        "display": "varaan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "varaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "varasi",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "varata aika（日時を予約する）。",
+    "example": "Haluan varata ajan.",
+    "example_translation_ja": "予約したいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 24,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kokemus.experience",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "kokemus",
+    "part_of_speech": "noun",
+    "sense_id": "experience",
+    "meaning_ja": "経験",
+    "forms": [
+      {
+        "display": "kokemuksen",
+        "features": "属格"
+      },
+      {
+        "display": "kokemusta",
+        "features": "部分格"
+      },
+      {
+        "display": "kokemuksia",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "kokemusta jostakin。",
+    "example": "Minulla on kokemusta siitä.",
+    "example_translation_ja": "それについて経験があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 25,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.tärkeä.important",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "tärkeä",
+    "part_of_speech": "adjective",
+    "sense_id": "important",
+    "meaning_ja": "重要な",
+    "forms": [
+      {
+        "display": "tärkeää",
+        "features": "部分格"
+      },
+      {
+        "display": "tärkeän",
+        "features": "属格"
+      },
+      {
+        "display": "tärkeämpi",
+        "features": "比較級"
+      }
+    ],
+    "usage_ja": "名詞と格・数を一致させる。",
+    "example": "Tämä on tärkeä asia.",
+    "example_translation_ja": "これは重要なことです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 26,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.oikeastaan.actually",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "oikeastaan",
+    "part_of_speech": "adverb",
+    "sense_id": "actually",
+    "meaning_ja": "実は、本当は",
+    "forms": [],
+    "usage_ja": "説明・訂正を加える。",
+    "example": "Mitä oikeastaan tarkoitat?",
+    "example_translation_ja": "本当は何を意味しているのですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 27,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.koska.because",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "koska",
+    "part_of_speech": "conjunction",
+    "sense_id": "because",
+    "meaning_ja": "～なので",
+    "forms": [],
+    "usage_ja": "原因節を導く。",
+    "example": "Jään kotiin, koska sataa.",
+    "example_translation_ja": "雨なので家にいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 28,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.silti.nevertheless",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "silti",
+    "part_of_speech": "adverb",
+    "sense_id": "nevertheless",
+    "meaning_ja": "それでも",
+    "forms": [],
+    "usage_ja": "予想に反する結果。",
+    "example": "Sataa, mutta lähden silti.",
+    "example_translation_ja": "雨ですが、それでも出かけます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 29,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.parempi.better",
+    "language": "finnish",
+    "level": "a2",
+    "lemma": "parempi",
+    "part_of_speech": "adjective",
+    "sense_id": "better",
+    "meaning_ja": "より良い",
+    "forms": [
+      {
+        "display": "parempaa",
+        "features": "部分格"
+      },
+      {
+        "display": "paremmin",
+        "features": "より良く（副詞）"
+      }
+    ],
+    "usage_ja": "hyvä の比較級。",
+    "example": "Tämä on parempi.",
+    "example_translation_ja": "こちらのほうが良いです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 30,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.päättää.decide",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "päättää",
+    "part_of_speech": "verb",
+    "sense_id": "decide",
+    "meaning_ja": "決める",
+    "forms": [
+      {
+        "display": "päätän",
+        "features": "1人称単数"
+      },
+      {
+        "display": "päättää",
+        "features": "3人称単数"
+      },
+      {
+        "display": "päätti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "päättää tehdä jotakin。",
+    "example": "Päätin opiskella suomea.",
+    "example_translation_ja": "フィンランド語を勉強すると決めました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.päätös.decision",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "päätös",
+    "part_of_speech": "noun",
+    "sense_id": "decision",
+    "meaning_ja": "決定",
+    "forms": [
+      {
+        "display": "päätöksen",
+        "features": "属格"
+      },
+      {
+        "display": "päätöksiä",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "tehdä päätös。",
+    "example": "Meidän täytyy tehdä päätös.",
+    "example_translation_ja": "決定を下す必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.saavuttaa.achieve",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "saavuttaa",
+    "part_of_speech": "verb",
+    "sense_id": "achieve",
+    "meaning_ja": "達成する",
+    "forms": [
+      {
+        "display": "saavutan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "saavuttaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "saavutti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "saavuttaa tavoite。",
+    "example": "Hän saavutti tavoitteensa.",
+    "example_translation_ja": "その人は目標を達成しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.ehdotus.proposal",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "ehdotus",
+    "part_of_speech": "noun",
+    "sense_id": "proposal",
+    "meaning_ja": "提案",
+    "forms": [
+      {
+        "display": "ehdotuksen",
+        "features": "属格"
+      },
+      {
+        "display": "ehdotuksia",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "tehdä ehdotus。",
+    "example": "Minulla on ehdotus.",
+    "example_translation_ja": "提案があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.mielipide.opinion",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "mielipide",
+    "part_of_speech": "noun",
+    "sense_id": "opinion",
+    "meaning_ja": "意見",
+    "forms": [
+      {
+        "display": "mielipiteen",
+        "features": "属格"
+      },
+      {
+        "display": "mielipidettä",
+        "features": "部分格"
+      }
+    ],
+    "usage_ja": "mielipide jostakin。",
+    "example": "Mikä on mielipiteesi?",
+    "example_translation_ja": "あなたの意見は何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.verrata.compare",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "verrata",
+    "part_of_speech": "verb",
+    "sense_id": "compare",
+    "meaning_ja": "比較する",
+    "forms": [
+      {
+        "display": "vertaan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "vertaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "vertasi",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "verrata A:ta B:hen。",
+    "example": "Vertaamme hintoja.",
+    "example_translation_ja": "価格を比較します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.vaikka.although",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "vaikka",
+    "part_of_speech": "conjunction",
+    "sense_id": "although",
+    "meaning_ja": "～にもかかわらず",
+    "forms": [],
+    "usage_ja": "譲歩を示す。",
+    "example": "Vaikka olen väsynyt, opiskelen.",
+    "example_translation_ja": "疲れていますが勉強します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.riippua.depend",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "riippua",
+    "part_of_speech": "verb",
+    "sense_id": "depend",
+    "meaning_ja": "～次第である",
+    "forms": [
+      {
+        "display": "riippuu",
+        "features": "3人称単数"
+      },
+      {
+        "display": "riippui",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "riippua + 出格。",
+    "example": "Se riippuu säästä.",
+    "example_translation_ja": "天気次第です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.välttää.avoid",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "välttää",
+    "part_of_speech": "verb",
+    "sense_id": "avoid",
+    "meaning_ja": "避ける",
+    "forms": [
+      {
+        "display": "vältän",
+        "features": "1人称単数"
+      },
+      {
+        "display": "välttää",
+        "features": "3人称単数"
+      },
+      {
+        "display": "vältti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "välttää virheitä。",
+    "example": "Haluan välttää virheitä.",
+    "example_translation_ja": "誤りを避けたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.mahdollinen.possible",
+    "language": "finnish",
+    "level": "b1",
+    "lemma": "mahdollinen",
+    "part_of_speech": "adjective",
+    "sense_id": "possible",
+    "meaning_ja": "可能な",
+    "forms": [
+      {
+        "display": "mahdollista",
+        "features": "部分格"
+      },
+      {
+        "display": "mahdollisen",
+        "features": "属格"
+      }
+    ],
+    "usage_ja": "On mahdollista, että ...。",
+    "example": "Onko se mahdollista?",
+    "example_translation_ja": "それは可能ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.edellytys.prerequisite",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "edellytys",
+    "part_of_speech": "noun",
+    "sense_id": "prerequisite",
+    "meaning_ja": "前提条件",
+    "forms": [
+      {
+        "display": "edellytyksen",
+        "features": "属格"
+      },
+      {
+        "display": "edellytyksiä",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "edellytys jollekin。",
+    "example": "Aika on tärkeä edellytys.",
+    "example_translation_ja": "時間は重要な前提条件です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.vaikutus.effect",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "vaikutus",
+    "part_of_speech": "noun",
+    "sense_id": "effect",
+    "meaning_ja": "影響",
+    "forms": [
+      {
+        "display": "vaikutuksen",
+        "features": "属格"
+      },
+      {
+        "display": "vaikutuksia",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "vaikutus johonkin。",
+    "example": "Sillä on vaikutuksia ympäristöön.",
+    "example_translation_ja": "それは環境に影響します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.huomioida.consider",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "huomioida",
+    "part_of_speech": "verb",
+    "sense_id": "consider",
+    "meaning_ja": "考慮に入れる",
+    "forms": [
+      {
+        "display": "huomioin",
+        "features": "1人称単数"
+      },
+      {
+        "display": "huomioi",
+        "features": "3人称単数"
+      },
+      {
+        "display": "huomioitu",
+        "features": "受動過去分詞"
+      }
+    ],
+    "usage_ja": "費用・条件などを考慮する。",
+    "example": "Meidän täytyy huomioida kustannukset.",
+    "example_translation_ja": "費用を考慮する必要があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.osoittaa.demonstrate",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "osoittaa",
+    "part_of_speech": "verb",
+    "sense_id": "demonstrate",
+    "meaning_ja": "示す、実証する",
+    "forms": [
+      {
+        "display": "osoitan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "osoittaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "osoitti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "osoittaa, että ...。",
+    "example": "Tutkimus osoittaa, että hinnat nousivat.",
+    "example_translation_ja": "研究は価格が上昇したことを示しています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.laajuus.extent",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "laajuus",
+    "part_of_speech": "noun",
+    "sense_id": "extent",
+    "meaning_ja": "範囲、規模",
+    "forms": [
+      {
+        "display": "laajuuden",
+        "features": "属格"
+      },
+      {
+        "display": "laajuutta",
+        "features": "部分格"
+      }
+    ],
+    "usage_ja": "tutkimuksen laajuus。",
+    "example": "Tutkimuksen laajuus on rajallinen.",
+    "example_translation_ja": "研究の範囲は限られています。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.kuitenkin.however",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "kuitenkin",
+    "part_of_speech": "adverb",
+    "sense_id": "however",
+    "meaning_ja": "しかしながら、それでも",
+    "forms": [],
+    "usage_ja": "対比・留保を表す。",
+    "example": "Se on mahdollista, mutta kuitenkin kallista.",
+    "example_translation_ja": "可能ですが、それでも高価です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 46,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.varmistaa.ensure",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "varmistaa",
+    "part_of_speech": "verb",
+    "sense_id": "ensure",
+    "meaning_ja": "確保する、確認する",
+    "forms": [
+      {
+        "display": "varmistan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "varmistaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "varmisti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "varmistaa turvallisuus。",
+    "example": "Haluamme varmistaa turvallisuuden.",
+    "example_translation_ja": "安全を確保したいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 47,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.johtopäätös.conclusion",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "johtopäätös",
+    "part_of_speech": "noun",
+    "sense_id": "conclusion",
+    "meaning_ja": "結論",
+    "forms": [
+      {
+        "display": "johtopäätöksen",
+        "features": "属格"
+      },
+      {
+        "display": "johtopäätöksiä",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "tehdä johtopäätös。",
+    "example": "Johtopäätös on alustava.",
+    "example_translation_ja": "結論は暫定的です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 48,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.vakuuttaa.convince",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "vakuuttaa",
+    "part_of_speech": "verb",
+    "sense_id": "convince",
+    "meaning_ja": "納得させる",
+    "forms": [
+      {
+        "display": "vakuutan",
+        "features": "1人称単数"
+      },
+      {
+        "display": "vakuuttaa",
+        "features": "3人称単数"
+      },
+      {
+        "display": "vakuutti",
+        "features": "過去"
+      }
+    ],
+    "usage_ja": "vakuuttaa joku jostakin。",
+    "example": "Perustelu vakuutti minut.",
+    "example_translation_ja": "その理由に納得しました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 49,
+    "review_status": "ai_draft",
+    "origin": "original"
+  },
+  {
+    "id": "finnish.yhteys.connection",
+    "language": "finnish",
+    "level": "b2",
+    "lemma": "yhteys",
+    "part_of_speech": "noun",
+    "sense_id": "connection",
+    "meaning_ja": "関連、つながり",
+    "forms": [
+      {
+        "display": "yhteyden",
+        "features": "属格"
+      },
+      {
+        "display": "yhteyksiä",
+        "features": "複数部分格"
+      }
+    ],
+    "usage_ja": "yhteys A:n ja B:n välillä。",
+    "example": "Niiden välillä on yhteys.",
+    "example_translation_ja": "それらの間には関連があります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 50,
+    "review_status": "ai_draft",
+    "origin": "original"
+  }
+]

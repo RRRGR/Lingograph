@@ -1,0 +1,36 @@
+# Core vocabulary v1
+
+A first usable edition: 250 independently authored vocabulary entries, 50 for each of the five languages, 10 in each of five provisional level bands A0–B2. This is a pilot, not a complete high-quality 5,000-word course or a CEFR-certified inventory. Core meanings, part of speech, major forms, collocations/usage, original example and Japanese translation are authored separately from corpus ranks. Cantonese has headword and sentence Jyutping. Review status is ai_draft; the data has not undergone independent native-speaker or dictionary verification.
+
+## Data and ranking
+
+- Edit vocabulary/core/{language}.txt. Fields: level, lemma, POS, stable sense slug, central Japanese gloss, forms as form=feature separated by semicolons, usage, example, Japanese translation; Cantonese adds two Jyutping fields.
+- Stable IDs derive from language, lemma, sense slug; do not rename released IDs without migration.
+- Source rank metadata is separately attributed and licensed CC BY-SA 4.0 in vocabulary/ATTRIBUTION.md and content/vocabulary/ATTRIBUTION.md. Exact-form matches: DE 50, SV 48, FI 48, KO 42, YUE 0. Frequency is a subtitle surface-form rank, not a lemma frequency or CEFR level; the highest-ranked listed form is used for prioritization within provisional bands. Cantonese uses editorial order, not Mandarin frequency. Cifu was inspected but no GPL-licensed records are bundled.
+- No dictionary data or proprietary wordbook is copied. The initial word selection is editorial and subsequently matched against frequency evidence, not extracted as a full corpus syllabus.
+- Future releases should first define independent language-specific frequency/educational lists, validate licenses, align lemmas and senses, verify collocations and examples independently, and only then extend the released set. Do not inflate item counts by counting inflections as independent lexemes.
+
+## Learning flow
+
+Vocab tab: cumulative level, search by headword/Japanese/reading/forms, status, recommended new vocabulary with next-lesson priority and daily capacity. The existing Review scheduler remains the only scheduler; mode cards have deterministic IDs and shared stable word tags. New suggestions respect global pending new cards and overdue reviews, up to ten candidates. Manually adding additional mode cards is explicit and uses the normal review limits.
+
+Recognition (term → meaning), production (Japanese → spelling, optional typed recall), listening (TTS → meaning), inflection (lemma/features → form) have distinct cards and histories. The review result is self-rated; exact typed comparison is a hint, not automatic grading. Retention is a heuristic (last Good/Easy, scheduled interval at least 21 days, not due), not a probability estimate. Self-declared known forms used for reading coverage remain separate; review results do not silently mark an entire lemma family known.
+
+Existing chat/manual basic cards with an unambiguous exact lemma and compatible central meaning can be linked via tags while preserving ID, text, schedule and logs. Ambiguous senses, inflected surface cards and duplicate legacy cards are kept independent. Lesson vocabulary gets a matching core ID only when form and gloss match uniquely; otherwise a separate stable lesson-derived entry is used. No loss of personal cards. Existing synchronization transports cards/tags/logs; independently created standard mode cards share deterministic IDs. Legacy cards independently linked on two devices can still have different IDs and require explicit review rather than destructive automatic merging.
+
+Settings moves from sixth tab to Today toolbar so iPhone keeps five primary tabs. Today and Lessons link directly to vocabulary. The core file is in the existing bundled content folder, no live network needed.
+
+## Checks
+
+```sh
+node vocabulary/build.mjs
+node vocabulary/build.mjs --check
+node --test vocabulary/compiler.test.mjs
+swift test
+```
+
+CI extends the existing Node checks; Swift tests cover catalog decoding, stable card identity, conservative sense matching, enrollment preserving history, daily pending budget. Structural verification of all entries and four negative cases was run during authoring. Native audio, iOS UI and full Swift test suite require Apple CI/device validation.
+
+## Deferred
+
+5,000 entries per language, independent dictionary and expert review, richer sense inventories and corpus-derived syllabus, full Cantonese corpus integration, actual proficiency calibration, FSRS, handwritten vocabulary-specific answer input, contextual cloze, and automatic review-to-reading mastery updates remain future work. This PR delivers the data and app integration foundation without claiming commercial-wordbook quality.

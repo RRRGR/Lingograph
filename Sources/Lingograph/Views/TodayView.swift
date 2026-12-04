@@ -46,6 +46,13 @@ public struct TodayView: View {
                         }
                     }
                 }
+                Section("単語学習") {
+                    NavigationLink {
+                        VocabularyView(initialLanguage: selectedLanguage, embedded: true)
+                    } label: {
+                        Label("基本語彙・レッスンの予習", systemImage: "text.book.closed")
+                    }
+                }
                 Section("次のレッスン") {
                     if let lesson = next {
                         NavigationLink {
@@ -89,6 +96,13 @@ public struct TodayView: View {
                 }
             }
             .navigationTitle("今日の学習")
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    NavigationLink {
+                        SettingsView()
+                    } label: { Label("設定", systemImage: "gearshape") }
+                }
+            }
         }
     }
 }

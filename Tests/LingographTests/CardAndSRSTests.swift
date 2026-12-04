@@ -342,3 +342,73 @@ private final class RecordingUserDataStore: UserDataStore, @unchecked Sendable {
         savedData = data
     }
 }
+
+extension CardAndSRSTests {
+    private func sampleCoreWord() -> CoreWord {
+        CoreWord(id: "finnish.kirja.book", language: .finnish, level: .a1, lemma: "kirja",
+                 partOfSpeech: "noun", senseId: "book", meaningJa: "本",
+                 forms: [CoreWordForm(display: "kirjaa", features: "部分格")],
+                 usageJa: "lukea kirjaa", example: "Luen kirjaa.", exampleTranslationJa: "本を読んでいます。",
+                 reading: nil, exampleReading: nil, editorialOrder: 1, reviewStatus: "ai_draft", origin: "original")
+    }
+
+    func testCoreVocabularyCatalogLoadsAllFiveLanguages() throws {
+        let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("content")
+        let catalog = try VocabularyCatalog.load(root: root)
+        XCTAssertEqual(catalog.entries.count, 250)
+        XCTAssertEqual(catalog.ranks.count, 188)
+        XCTAssertEqual(Set(catalog.entries.map(\.language)), Set(Language.courseLanguages))
+        XCTAssertTrue(catalog.entries.filter { $0.language == .cantonese }.allSatisfy { $0.reading != nil })
+    }
+
+    func testVocabularyModesHaveStableDistinctIDsAndSharedWordTag() {
+        let service = VocabularyService(), word = sampleCoreWord()
+        let cards = VocabularyMode.allCases.flatMap { service.makeCards(word, mode: $0, deckID: nil) }
+        XCTAssertEqual(cards.count, 4)
+        XCTAssertEqual(Set(cards.map(\.id)).count, 4)
+        XCTAssertTrue(cards.allSatisfy { $0.tags.contains(service.tag(word)) })
+        XCTAssertEqual(cards.first?.id, service.makeCards(word, mode: .recognition, deckID: UUID()).first?.id)
+    }
+
+    func testVocabularyDoesNotLinkDifferentSensesOrInflectedRecognition() {
+        let service = VocabularyService(), word = sampleCoreWord()
+        let wrong = Card(language: .finnish, front: "kirja", back: "雑誌", source: .manual)
+        let form = Card(language: .finnish, front: "kirjaa", back: "本", source: .manual)
+        let right = Card(language: .finnish, front: "kirja", back: "本", source: .manual)
+        XCTAssertNil(service.legacyRecognition(wrong, entries: [word]))
+        XCTAssertNil(service.legacyRecognition(form, entries: [word]))
+        XCTAssertEqual(service.legacyRecognition(right, entries: [word])?.id, word.id)
+        var ambiguous = word
+        ambiguous.id = "another-sense"
+        XCTAssertNil(service.legacyRecognition(right, entries: [word, ambiguous]))
+    }
+
+    @MainActor
+    func testVocabularyEnrollmentPreservesExistingCardAndDoesNotDuplicate() {
+        let word = sampleCoreWord()
+        let old = Card(language: .finnish, front: "kirja", back: "本", source: .chat(query: "kirja"),
+                       intervalDays: 14, state: .review)
+        let store = AppStore(vocabularyCatalog: VocabularyCatalog(entries: [word]), cards: [old],
+                             userDataStore: RecordingUserDataStore())
+        store.linkExistingVocabularyCards()
+        XCTAssertEqual(store.cards.first?.id, old.id)
+        XCTAssertEqual(store.cards.first?.intervalDays, 14)
+        XCTAssertEqual(store.enrollVocabulary([word]), 0)
+        XCTAssertEqual(store.enrollVocabulary([word], mode: .production), 1)
+        XCTAssertEqual(store.enrollVocabulary([word], mode: .production), 0)
+        XCTAssertEqual(store.cards.count, 2)
+    }
+
+    func testVocabularyRecommendationsRespectPendingNewCards() {
+        let service = VocabularyService(), word = sampleCoreWord()
+        let catalog = VocabularyCatalog(entries: [word])
+        let now = Date(timeIntervalSince1970: 1000)
+        let suggestions = service.suggestedWords(language: .finnish, level: .a1, catalog: catalog, lesson: nil,
+             cards: [], logs: [], options: StudyOptions(dailyNewLimit: 1), now: now)
+        XCTAssertEqual(suggestions.map(\.id), [word.id])
+        let pending = service.makeCards(word, mode: .listening, deckID: nil, now: now)
+        XCTAssertTrue(service.suggestedWords(language: .finnish, level: .a1, catalog: catalog, lesson: nil,
+             cards: pending, logs: [], options: StudyOptions(dailyNewLimit: 1), now: now).isEmpty)
+    }
+}

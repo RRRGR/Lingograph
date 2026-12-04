@@ -1,0 +1,778 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "source": "Hermit Dave / FrequencyWords, OpenSubtitles 2018; matched surface form rank (not lemma or CEFR rank)",
+  "languages": {
+    "german": {
+      "source": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/de/de_50k.txt",
+      "ranks": {
+        "ich.i": {
+          "form": "ich",
+          "rank": 1
+        },
+        "du.you": {
+          "form": "du",
+          "rank": 5
+        },
+        "sein.be": {
+          "form": "ist",
+          "rank": 4
+        },
+        "haben.have": {
+          "form": "hat",
+          "rank": 28
+        },
+        "nicht.negation": {
+          "form": "nicht",
+          "rank": 6
+        },
+        "ja.yes": {
+          "form": "ja",
+          "rank": 17
+        },
+        "nein.no": {
+          "form": "nein",
+          "rank": 38
+        },
+        "bitte.please": {
+          "form": "bitte",
+          "rank": 88
+        },
+        "danke.thanks": {
+          "form": "danke",
+          "rank": 98
+        },
+        "kommen.come": {
+          "form": "kommen",
+          "rank": 140
+        },
+        "gehen.go": {
+          "form": "geht",
+          "rank": 81
+        },
+        "machen.do": {
+          "form": "machen",
+          "rank": 97
+        },
+        "wohnen.reside": {
+          "form": "wohnen",
+          "rank": 1295
+        },
+        "brauchen.need": {
+          "form": "brauchen",
+          "rank": 289
+        },
+        "können.can": {
+          "form": "kann",
+          "rank": 51
+        },
+        "müssen.must": {
+          "form": "muss",
+          "rank": 77
+        },
+        "Zeit.time": {
+          "form": "zeit",
+          "rank": 137
+        },
+        "Buch.book": {
+          "form": "buch",
+          "rank": 723
+        },
+        "Wasser.water": {
+          "form": "wasser",
+          "rank": 491
+        },
+        "heute.today": {
+          "form": "heute",
+          "rank": 142
+        },
+        "erzählen.tell": {
+          "form": "erzählt",
+          "rank": 484
+        },
+        "verstehen.understand": {
+          "form": "verstehen",
+          "rank": 455
+        },
+        "vergessen.forget": {
+          "form": "vergessen",
+          "rank": 355
+        },
+        "Termin.appointment": {
+          "form": "termin",
+          "rank": 1935
+        },
+        "Erfahrung.experience": {
+          "form": "erfahrung",
+          "rank": 1769
+        },
+        "wichtig.important": {
+          "form": "wichtig",
+          "rank": 551
+        },
+        "eigentlich.actually": {
+          "form": "eigentlich",
+          "rank": 364
+        },
+        "weil.because": {
+          "form": "weil",
+          "rank": 138
+        },
+        "trotzdem.nevertheless": {
+          "form": "trotzdem",
+          "rank": 669
+        },
+        "besser.better": {
+          "form": "besser",
+          "rank": 204
+        },
+        "entscheiden.decide": {
+          "form": "entscheiden",
+          "rank": 1288
+        },
+        "Entscheidung.decision": {
+          "form": "entscheidung",
+          "rank": 977
+        },
+        "erreichen.reach": {
+          "form": "erreichen",
+          "rank": 1182
+        },
+        "Vorschlag.proposal": {
+          "form": "vorschlag",
+          "rank": 2459
+        },
+        "Meinung.opinion": {
+          "form": "meinung",
+          "rank": 872
+        },
+        "vergleichen.compare": {
+          "form": "vergleichen",
+          "rank": 5801
+        },
+        "obwohl.although": {
+          "form": "obwohl",
+          "rank": 946
+        },
+        "abhängen.depend": {
+          "form": "abhängen",
+          "rank": 6076
+        },
+        "vermeiden.avoid": {
+          "form": "vermeiden",
+          "rank": 3360
+        },
+        "möglich.possible": {
+          "form": "möglich",
+          "rank": 605
+        },
+        "Voraussetzung.prerequisite": {
+          "form": "voraussetzungen",
+          "rank": 18430
+        },
+        "Auswirkung.effect": {
+          "form": "auswirkungen",
+          "rank": 7788
+        },
+        "berücksichtigen.consider": {
+          "form": "berücksichtigen",
+          "rank": 14126
+        },
+        "nachweisen.demonstrate": {
+          "form": "nachweisen",
+          "rank": 12638
+        },
+        "Umfang.extent": {
+          "form": "umfang",
+          "rank": 17770
+        },
+        "allerdings.however": {
+          "form": "allerdings",
+          "rank": 1354
+        },
+        "gewährleisten.ensure": {
+          "form": "gewährleisten",
+          "rank": 17940
+        },
+        "Schlussfolgerung.conclusion": {
+          "form": "schlussfolgerung",
+          "rank": 15078
+        },
+        "überzeugen.convince": {
+          "form": "überzeugt",
+          "rank": 1928
+        },
+        "Zusammenhang.connection": {
+          "form": "zusammenhang",
+          "rank": 5209
+        }
+      }
+    },
+    "swedish": {
+      "source": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/sv/sv_50k.txt",
+      "ranks": {
+        "jag.i": {
+          "form": "jag",
+          "rank": 1
+        },
+        "du.you": {
+          "form": "du",
+          "rank": 4
+        },
+        "vara.be": {
+          "form": "är",
+          "rank": 3
+        },
+        "ha.have": {
+          "form": "har",
+          "rank": 9
+        },
+        "inte.negation": {
+          "form": "inte",
+          "rank": 6
+        },
+        "ja.yes": {
+          "form": "ja",
+          "rank": 35
+        },
+        "nej.no": {
+          "form": "nej",
+          "rank": 38
+        },
+        "tack.thanks": {
+          "form": "tack",
+          "rank": 76
+        },
+        "hej.hello": {
+          "form": "hej",
+          "rank": 85
+        },
+        "komma.come": {
+          "form": "kommer",
+          "rank": 42
+        },
+        "gå.go": {
+          "form": "gå",
+          "rank": 77
+        },
+        "göra.do": {
+          "form": "gör",
+          "rank": 46
+        },
+        "bo.reside": {
+          "form": "bor",
+          "rank": 417
+        },
+        "behöva.need": {
+          "form": "behöver",
+          "rank": 89
+        },
+        "kunna.can": {
+          "form": "kan",
+          "rank": 25
+        },
+        "måste.must": {
+          "form": "måste",
+          "rank": 44
+        },
+        "tid.time": {
+          "form": "tid",
+          "rank": 163
+        },
+        "bok.book": {
+          "form": "bok",
+          "rank": 955
+        },
+        "vatten.water": {
+          "form": "vatten",
+          "rank": 542
+        },
+        "idag.today": {
+          "form": "idag",
+          "rank": 333
+        },
+        "berätta.tell": {
+          "form": "berätta",
+          "rank": 168
+        },
+        "förstå.understand": {
+          "form": "förstår",
+          "rank": 161
+        },
+        "glömma.forget": {
+          "form": "glömde",
+          "rank": 813
+        },
+        "boka.book": {
+          "form": "boka",
+          "rank": 4086
+        },
+        "erfarenhet.experience": {
+          "form": "erfarenhet",
+          "rank": 2160
+        },
+        "viktig.important": {
+          "form": "viktigt",
+          "rank": 581
+        },
+        "egentligen.actually": {
+          "form": "egentligen",
+          "rank": 670
+        },
+        "eftersom.because": {
+          "form": "eftersom",
+          "rank": 454
+        },
+        "ändå.nevertheless": {
+          "form": "ändå",
+          "rank": 324
+        },
+        "bättre.better": {
+          "form": "bättre",
+          "rank": 184
+        },
+        "bestämma.decide": {
+          "form": "bestämmer",
+          "rank": 1179
+        },
+        "beslut.decision": {
+          "form": "beslut",
+          "rank": 914
+        },
+        "uppnå.achieve": {
+          "form": "uppnå",
+          "rank": 4812
+        },
+        "förslag.proposal": {
+          "form": "förslag",
+          "rank": 1720
+        },
+        "åsikt.opinion": {
+          "form": "åsikt",
+          "rank": 2141
+        },
+        "jämföra.compare": {
+          "form": "jämfört",
+          "rank": 4341
+        },
+        "undvika.avoid": {
+          "form": "undvika",
+          "rank": 1778
+        },
+        "möjlig.possible": {
+          "form": "möjligt",
+          "rank": 643
+        },
+        "förutsättning.prerequisite": {
+          "form": "förutsättningar",
+          "rank": 21170
+        },
+        "konsekvens.consequence": {
+          "form": "konsekvenser",
+          "rank": 5689
+        },
+        "beakta.consider": {
+          "form": "beakta",
+          "rank": 23678
+        },
+        "påvisa.demonstrate": {
+          "form": "påvisar",
+          "rank": 27545
+        },
+        "omfattning.extent": {
+          "form": "omfattningen",
+          "rank": 21115
+        },
+        "dock.however": {
+          "form": "dock",
+          "rank": 2595
+        },
+        "säkerställa.ensure": {
+          "form": "säkerställa",
+          "rank": 18741
+        },
+        "slutsats.conclusion": {
+          "form": "slutsatser",
+          "rank": 7985
+        },
+        "övertyga.convince": {
+          "form": "övertyga",
+          "rank": 2631
+        },
+        "samband.connection": {
+          "form": "samband",
+          "rank": 3737
+        }
+      }
+    },
+    "finnish": {
+      "source": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/fi/fi_50k.txt",
+      "ranks": {
+        "minä.i": {
+          "form": "minä",
+          "rank": 16
+        },
+        "sinä.you": {
+          "form": "sinä",
+          "rank": 21
+        },
+        "olla.be": {
+          "form": "on",
+          "rank": 1
+        },
+        "ei.negation": {
+          "form": "ei",
+          "rank": 2
+        },
+        "kyllä.yes": {
+          "form": "kyllä",
+          "rank": 46
+        },
+        "kiitos.thanks": {
+          "form": "kiitos",
+          "rank": 47
+        },
+        "hei.hello": {
+          "form": "hei",
+          "rank": 48
+        },
+        "anteeksi.sorry": {
+          "form": "anteeksi",
+          "rank": 71
+        },
+        "tulla.come": {
+          "form": "tulee",
+          "rank": 97
+        },
+        "mikä.what": {
+          "form": "mitä",
+          "rank": 7
+        },
+        "mennä.go": {
+          "form": "mennä",
+          "rank": 119
+        },
+        "tehdä.do": {
+          "form": "tehdä",
+          "rank": 81
+        },
+        "asua.reside": {
+          "form": "asuu",
+          "rank": 1051
+        },
+        "tarvita.need": {
+          "form": "tarvitsen",
+          "rank": 259
+        },
+        "voida.can": {
+          "form": "voi",
+          "rank": 20
+        },
+        "täytyä.must": {
+          "form": "täytyy",
+          "rank": 95
+        },
+        "aika.time": {
+          "form": "aika",
+          "rank": 134
+        },
+        "kirja.book": {
+          "form": "kirja",
+          "rank": 1701
+        },
+        "vesi.water": {
+          "form": "vettä",
+          "rank": 753
+        },
+        "tänään.today": {
+          "form": "tänään",
+          "rank": 173
+        },
+        "kertoa.tell": {
+          "form": "kertoa",
+          "rank": 209
+        },
+        "ymmärtää.understand": {
+          "form": "ymmärrän",
+          "rank": 354
+        },
+        "unohtaa.forget": {
+          "form": "unohtaa",
+          "rank": 1137
+        },
+        "varata.reserve": {
+          "form": "varaa",
+          "rank": 1312
+        },
+        "kokemus.experience": {
+          "form": "kokemusta",
+          "rank": 3953
+        },
+        "tärkeä.important": {
+          "form": "tärkeää",
+          "rank": 653
+        },
+        "oikeastaan.actually": {
+          "form": "oikeastaan",
+          "rank": 711
+        },
+        "koska.because": {
+          "form": "koska",
+          "rank": 77
+        },
+        "silti.nevertheless": {
+          "form": "silti",
+          "rank": 333
+        },
+        "parempi.better": {
+          "form": "parempi",
+          "rank": 335
+        },
+        "päättää.decide": {
+          "form": "päättää",
+          "rank": 1235
+        },
+        "päätös.decision": {
+          "form": "päätös",
+          "rank": 1984
+        },
+        "saavuttaa.achieve": {
+          "form": "saavuttaa",
+          "rank": 5090
+        },
+        "ehdotus.proposal": {
+          "form": "ehdotus",
+          "rank": 4741
+        },
+        "mielipide.opinion": {
+          "form": "mielipide",
+          "rank": 10547
+        },
+        "verrata.compare": {
+          "form": "vertaa",
+          "rank": 5893
+        },
+        "vaikka.although": {
+          "form": "vaikka",
+          "rank": 178
+        },
+        "riippua.depend": {
+          "form": "riippuu",
+          "rank": 1635
+        },
+        "välttää.avoid": {
+          "form": "välttää",
+          "rank": 3700
+        },
+        "mahdollinen.possible": {
+          "form": "mahdollista",
+          "rank": 733
+        },
+        "vaikutus.effect": {
+          "form": "vaikutuksen",
+          "rank": 2851
+        },
+        "huomioida.consider": {
+          "form": "huomioi",
+          "rank": 16837
+        },
+        "osoittaa.demonstrate": {
+          "form": "osoittaa",
+          "rank": 2228
+        },
+        "kuitenkin.however": {
+          "form": "kuitenkin",
+          "rank": 419
+        },
+        "varmistaa.ensure": {
+          "form": "varmistaa",
+          "rank": 1932
+        },
+        "johtopäätös.conclusion": {
+          "form": "johtopäätöksiä",
+          "rank": 16660
+        },
+        "vakuuttaa.convince": {
+          "form": "vakuuttaa",
+          "rank": 3883
+        },
+        "yhteys.connection": {
+          "form": "yhteys",
+          "rank": 1614
+        }
+      }
+    },
+    "korean": {
+      "source": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/525f9b560de45753a5ea01069454e72e9aa541c6/content/2018/ko/ko_50k.txt",
+      "ranks": {
+        "저.i": {
+          "form": "제가",
+          "rank": 34
+        },
+        "나.i-casual": {
+          "form": "내가",
+          "rank": 1
+        },
+        "이다.be": {
+          "form": "입니다",
+          "rank": 774
+        },
+        "있다.exist": {
+          "form": "있어요",
+          "rank": 29
+        },
+        "없다.absent": {
+          "form": "없어요",
+          "rank": 83
+        },
+        "안녕하세요.hello": {
+          "form": "안녕하세요",
+          "rank": 178
+        },
+        "감사합니다.thanks": {
+          "form": "감사합니다",
+          "rank": 240
+        },
+        "주세요.please-give": {
+          "form": "주세요",
+          "rank": 364
+        },
+        "뭐.what": {
+          "form": "무엇",
+          "rank": 5577
+        },
+        "오다.come": {
+          "form": "왔어요",
+          "rank": 410
+        },
+        "가다.go": {
+          "form": "갈",
+          "rank": 225
+        },
+        "하다.do": {
+          "form": "하는",
+          "rank": 74
+        },
+        "살다.reside": {
+          "form": "사는",
+          "rank": 573
+        },
+        "필요하다.need": {
+          "form": "필요한",
+          "rank": 463
+        },
+        "먹다.eat": {
+          "form": "먹는",
+          "rank": 1567
+        },
+        "마시다.drink": {
+          "form": "마시는",
+          "rank": 4328
+        },
+        "시간.time": {
+          "form": "시간",
+          "rank": 258
+        },
+        "책.book": {
+          "form": "책",
+          "rank": 1406
+        },
+        "물.water": {
+          "form": "물",
+          "rank": 793
+        },
+        "오늘.today": {
+          "form": "오늘",
+          "rank": 85
+        },
+        "이해하다.understand": {
+          "form": "이해해요",
+          "rank": 2884
+        },
+        "잊다.forget": {
+          "form": "잊은",
+          "rank": 6844
+        },
+        "경험.experience": {
+          "form": "경험",
+          "rank": 11157
+        },
+        "중요하다.important": {
+          "form": "중요한",
+          "rank": 317
+        },
+        "사실.actually": {
+          "form": "사실",
+          "rank": 285
+        },
+        "그래서.therefore": {
+          "form": "그래서",
+          "rank": 59
+        },
+        "그래도.nevertheless": {
+          "form": "그래도",
+          "rank": 217
+        },
+        "더.more": {
+          "form": "더",
+          "rank": 14
+        },
+        "결정하다.decide": {
+          "form": "결정했어요",
+          "rank": 17625
+        },
+        "결정.decision": {
+          "form": "결정",
+          "rank": 4959
+        },
+        "제안.proposal": {
+          "form": "제안",
+          "rank": 12687
+        },
+        "의견.opinion": {
+          "form": "의견",
+          "rank": 9081
+        },
+        "비록.although": {
+          "form": "비록",
+          "rank": 2524
+        },
+        "피하다.avoid": {
+          "form": "피해요",
+          "rank": 18543
+        },
+        "가능하다.possible": {
+          "form": "가능한",
+          "rank": 1200
+        },
+        "영향.effect": {
+          "form": "영향",
+          "rank": 26643
+        },
+        "고려하다.consider": {
+          "form": "고려해야",
+          "rank": 32097
+        },
+        "범위.extent": {
+          "form": "범위",
+          "rank": 18277
+        },
+        "다만.however": {
+          "form": "다만",
+          "rank": 3198
+        },
+        "확보하다.ensure": {
+          "form": "확보했어요",
+          "rank": 47586
+        },
+        "결론.conclusion": {
+          "form": "결론",
+          "rank": 22191
+        },
+        "관련.connection": {
+          "form": "관련",
+          "rank": 2787
+        }
+      }
+    }
+  }
+}
