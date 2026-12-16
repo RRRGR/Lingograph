@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "scope": "AI editorial screening of gloss/example/translation; not independent verification",
+  "languages": {
+    "cantonese": {
+      "total": 50,
+      "screened": 50,
+      "changed": 8,
+      "with_references": 3,
+      "independent_review": 0
+    },
+    "german": {
+      "total": 50,
+      "screened": 50,
+      "changed": 8,
+      "with_references": 1,
+      "independent_review": 0
+    },
+    "korean": {
+      "total": 50,
+      "screened": 50,
+      "changed": 8,
+      "with_references": 2,
+      "independent_review": 0
+    },
+    "swedish": {
+      "total": 50,
+      "screened": 50,
+      "changed": 7,
+      "with_references": 1,
+      "independent_review": 0
+    },
+    "finnish": {
+      "total": 50,
+      "screened": 50,
+      "changed": 7,
+      "with_references": 2,
+      "independent_review": 0
+    }
+  },
+  "total": 250,
+  "screened": 250,
+  "unscreened": 0,
+  "independently_reviewed": 0
+}
