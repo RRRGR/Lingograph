@@ -6,13 +6,13 @@ a0|numbers|seitsemän|numeral|number|七||二以上の数詞の後の可算名�
 a0|numbers|kahdeksan|numeral|number|八||二以上の数詞の後の可算名詞は通常単数部分格。|Kahdeksan kirjaa.|本8冊。
 a0|numbers|yhdeksän|numeral|number|九||二以上の数詞の後の可算名詞は通常単数部分格。|Yhdeksän kirjaa.|本9冊。
 a0|numbers|kymmenen|numeral|number|十||二以上の数詞の後の可算名詞は通常単数部分格。|Kymmenen kirjaa.|本10冊。
-a0|time|maanantai|noun|weekday|月曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä maanantaina.|月曜日は働きます。
-a0|time|tiistai|noun|weekday|火曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä tiistaina.|火曜日は働きます。
-a0|time|keskiviikko|noun|weekday|水曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä keskiviikkona.|水曜日は働きます。
-a0|time|torstai|noun|weekday|木曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä torstaina.|木曜日は働きます。
-a0|time|perjantai|noun|weekday|金曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä perjantaina.|金曜日は働きます。
-a0|time|lauantai|noun|weekday|土曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä lauantaina.|土曜日は働きます。
-a0|time|sunnuntai|noun|weekday|日曜日||曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä sunnuntaina.|日曜日は働きます。
+a0|time|maanantai|noun|weekday|月曜日|maanantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä maanantaina.|月曜日は働きます。
+a0|time|tiistai|noun|weekday|火曜日|tiistaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä tiistaina.|火曜日は働きます。
+a0|time|keskiviikko|noun|weekday|水曜日|keskiviikkona=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä keskiviikkona.|水曜日は働きます。
+a0|time|torstai|noun|weekday|木曜日|torstaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä torstaina.|木曜日は働きます。
+a0|time|perjantai|noun|weekday|金曜日|perjantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä perjantaina.|金曜日は働きます。
+a0|time|lauantai|noun|weekday|土曜日|lauantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä lauantaina.|土曜日は働きます。
+a0|time|sunnuntai|noun|weekday|日曜日|sunnuntaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä sunnuntaina.|日曜日は働きます。
 a1|time|kello|noun|clock|時計、〜時|kellon=属格;kelloa=部分格|時刻はkello＋数詞。|Kello on kolme.|3時です。
 a1|people|isä|noun|father|父|isän=属格;isää=部分格|家族の呼称。|Isä on töissä.|父は仕事中です。
 a1|people|äiti|noun|mother|母|äidin=属格;äitiä=部分格|子音階程交替に注意。|Äiti lukee kirjaa.|母は本を読んでいます。
@@ -27,4 +27,4 @@ a1|routine|pestä|verb|wash|洗う|pesen=1人称単数;peset=2人称単数;pesee
 a1|routine|odottaa|verb|wait|待つ|odotan=1人称単数;odotat=2人称単数;odottaa=3人称単数|待つ対象は通常部分格。|Odotan bussia.|バスを待ちます。
 a1|function|ja|conjunction|and|そして、〜と||等位接続詞。|Luen ja kirjoitan.|読み書きします。
 a1|function|kanssa|postposition|with|〜と一緒に||属格の後に置く。|Menen ystävän kanssa.|友人と行きます。
-a1|function|myös|adverb|also|〜も||追加する対象とともに使う。|Minäkin tulen. Tulen myös huomenna.|私も来ます。明日も来ます。
+a1|function|myös|adverb|also|〜も||追加する対象とともに使う。|Tulen myös huomenna.|明日も来ます。
