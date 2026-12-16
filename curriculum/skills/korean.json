@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "language": "korean",
+  "review_status": "ai_draft",
+  "tasks": [
+    {
+      "lesson_key": "a0-07",
+      "id": "korean.transfer.a0",
+      "prompt_ja": "服・本・ドアの語を見ずに書き、助詞이を付けて読んでみる。",
+      "criteria_ja": "パッチムを落とさず、綴りと連音を区別。",
+      "sample_answer": "옷이, 책이, 문이"
+    },
+    {
+      "lesson_key": "a1-07",
+      "id": "korean.transfer.a1",
+      "prompt_ja": "誰が来たか聞き、友人が来たことを答える。次に友人について対比する。",
+      "criteria_ja": "이/가と은/는の選択。",
+      "sample_answer": "누가 왔어요? 친구가 왔어요. 친구는 왔어요."
+    },
+    {
+      "lesson_key": "a2-07",
+      "id": "korean.transfer.a2",
+      "prompt_ja": "今日の天気、聴く音楽、分からないことを丁寧体で述べる。",
+      "criteria_ja": "ㅂ・ㄷ・르不規則の語幹交替。",
+      "sample_answer": "오늘은 더워요. 음악을 들어요. 잘 몰라요."
+    },
+    {
+      "lesson_key": "b1-07",
+      "id": "korean.transfer.b1",
+      "prompt_ja": "今読んでいる本と明日見る映画を説明し、勉強することについて述べる。",
+      "criteria_ja": "現在・未来の連体形、名詞化。",
+      "sample_answer": "지금 읽는 책이에요. 내일 볼 영화예요. 공부하기가 재미있어요."
+    },
+    {
+      "lesson_key": "b2-07",
+      "id": "korean.transfer.b2",
+      "prompt_ja": "根拠が不足している研究の結果について、観察と推測を分けて述べる。",
+      "criteria_ja": "観察された事実と推量、結論の留保。",
+      "sample_answer": "자료가 부족해요. 아직 결론을 내리기 어려운 것 같아요."
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "korean.pronunciation.stops",
+      "title_ja": "平音・激音・濃音",
+      "instruction_ja": "語頭の子音を比較する。息の強さだけでなく声の立ち上がりにも注意する。",
+      "examples": [
+        {
+          "text": "달",
+          "note_ja": "月"
+        },
+        {
+          "text": "탈",
+          "note_ja": "仮面"
+        },
+        {
+          "text": "딸",
+          "note_ja": "娘"
+        }
+      ]
+    },
+    {
+      "id": "korean.pronunciation.batchim",
+      "title_ja": "パッチム",
+      "instruction_ja": "音節末の子音に余分な母音を足さない。単独形と母音に続く形を比べる。",
+      "examples": [
+        {
+          "text": "옷",
+          "note_ja": "服"
+        },
+        {
+          "text": "옷이",
+          "note_ja": "服が（発音 오시）"
+        }
+      ]
+    },
+    {
+      "id": "korean.pronunciation.nasal",
+      "title_ja": "鼻音化",
+      "instruction_ja": "パッチムと後続の鼻音で発音が変わる例を聞く。綴りは変えない。",
+      "examples": [
+        {
+          "text": "국물",
+          "note_ja": "スープ（発音 궁물）"
+        },
+        {
+          "text": "밥 먹어요",
+          "note_ja": "ご飯を食べます（밥 먹- は 밤 먹-）"
+        }
+      ]
+    }
+  ]
+}

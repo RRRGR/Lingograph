@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "language": "cantonese",
+  "review_status": "ai_draft",
+  "tasks": [
+    {
+      "lesson_key": "a0-07",
+      "id": "cantonese.transfer.a0",
+      "prompt_ja": "一枚の紙と二冊の本を頼む。",
+      "criteria_ja": "物に合う量詞、数量、依頼の丁寧さ。",
+      "sample_answer": "一張紙、兩本書，唔該。"
+    },
+    {
+      "lesson_key": "a1-07",
+      "id": "cantonese.transfer.a1",
+      "prompt_ja": "友人に今日忙しいか、明日来るかを正反疑問で尋ねる。",
+      "criteria_ja": "二つの正反疑問、時を示す語。",
+      "sample_answer": "你今日忙唔忙呀？你聽日嚟唔嚟呀？"
+    },
+    {
+      "lesson_key": "a2-07",
+      "id": "cantonese.transfer.a2",
+      "prompt_ja": "友人に本を渡し、相手に水を一杯頼む。",
+      "criteria_ja": "受け手と物が明確で、依頼の表現を使う。",
+      "sample_answer": "我畀本書朋友。畀杯水我，唔該。"
+    },
+    {
+      "lesson_key": "b1-07",
+      "id": "cantonese.transfer.b1",
+      "prompt_ja": "友人に入ってもらい、読書が終わったことを伝える。",
+      "criteria_ja": "方向補語と結果補語を使い分ける。",
+      "sample_answer": "你入嚟啦。我睇完本書喇。"
+    },
+    {
+      "lesson_key": "b2-07",
+      "id": "cantonese.transfer.b2",
+      "prompt_ja": "調査資料が不足していると伝え、結論を急がないよう提案する。",
+      "criteria_ja": "資料不足、判断の留保、次の行動。",
+      "sample_answer": "而家資料未夠，未可以落結論。我哋要再確認。"
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "cantonese.pronunciation.tones",
+      "title_ja": "六声調",
+      "instruction_ja": "同じ音節でも声調で意味が変わる。高・中・低の高さと上昇・下降を比べ、声をまねる。",
+      "examples": [
+        {
+          "text": "詩",
+          "note_ja": "si1・詩"
+        },
+        {
+          "text": "史",
+          "note_ja": "si2・歴史"
+        },
+        {
+          "text": "試",
+          "note_ja": "si3・試す"
+        },
+        {
+          "text": "時",
+          "note_ja": "si4・時"
+        },
+        {
+          "text": "市",
+          "note_ja": "si5・市場"
+        },
+        {
+          "text": "事",
+          "note_ja": "si6・事柄"
+        }
+      ]
+    },
+    {
+      "id": "cantonese.pronunciation.aspiration",
+      "title_ja": "有気音と無気音",
+      "instruction_ja": "日本語の濁音・清音との単純な対応ではない。息の強さに注意して交互に発音する。",
+      "examples": [
+        {
+          "text": "巴",
+          "note_ja": "baa1・音節例"
+        },
+        {
+          "text": "趴",
+          "note_ja": "paa1・うつ伏せになる"
+        }
+      ]
+    },
+    {
+      "id": "cantonese.pronunciation.checked",
+      "title_ja": "入声の語末",
+      "instruction_ja": "p/t/kで終わる音節では語末を開放せず、母音の後に余分な母音を足さない。",
+      "examples": [
+        {
+          "text": "十",
+          "note_ja": "sap6・十"
+        },
+        {
+          "text": "八",
+          "note_ja": "baat3・八"
+        },
+        {
+          "text": "百",
+          "note_ja": "baak3・百"
+        }
+      ]
+    }
+  ]
+}

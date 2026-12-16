@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "language": "german",
+  "review_status": "ai_draft",
+  "tasks": [
+    {
+      "lesson_key": "a0-07",
+      "id": "german.transfer.a0",
+      "prompt_ja": "部屋にある物を三つ選び、冠詞と名詞を書いて大文字を確認する。",
+      "criteria_ja": "名詞の大文字、正しい冠詞、綴り。",
+      "sample_answer": "der Tisch, die Tasche, das Buch"
+    },
+    {
+      "lesson_key": "a1-07",
+      "id": "german.transfer.a1",
+      "prompt_ja": "友人にペンを、子どもに本を渡すことを二文で説明する。",
+      "criteria_ja": "受け手は与格、物は対格。",
+      "sample_answer": "Ich gebe meinem Freund einen Stift. Ich gebe dem Kind ein Buch."
+    },
+    {
+      "lesson_key": "a2-07",
+      "id": "german.transfer.a2",
+      "prompt_ja": "週末の予定で楽しみなことと興味のあることを述べる。",
+      "criteria_ja": "再帰代名詞と適切な前置詞。",
+      "sample_answer": "Ich freue mich auf das Wochenende. Ich interessiere mich für Musik."
+    },
+    {
+      "lesson_key": "b1-07",
+      "id": "german.transfer.b1",
+      "prompt_ja": "図書館で本が返却され、整理される流れを説明する。",
+      "criteria_ja": "動作受動、過去分詞、主語の選択。",
+      "sample_answer": "Die Bücher werden zurückgegeben. Danach werden sie sortiert."
+    },
+    {
+      "lesson_key": "b2-07",
+      "id": "german.transfer.b2",
+      "prompt_ja": "少ない調査データから判断する場面で、自分の意見に留保を加える。",
+      "criteria_ja": "根拠、暫定判断、留保を区別する。",
+      "sample_answer": "Soweit ich weiß, fehlen noch Daten. Die Schlussfolgerung ist daher vorläufig."
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "german.pronunciation.vowel-length",
+      "title_ja": "母音の長短",
+      "instruction_ja": "長母音と短母音は長さだけでなく音質も異なることがある。音を聞いて比べる。",
+      "examples": [
+        {
+          "text": "bieten",
+          "note_ja": "提供する"
+        },
+        {
+          "text": "bitten",
+          "note_ja": "頼む"
+        }
+      ]
+    },
+    {
+      "id": "german.pronunciation.umlaut",
+      "title_ja": "ウムラウト",
+      "instruction_ja": "üは舌をiの位置に保ち唇を丸める。uとの違いを聞いてまねる。",
+      "examples": [
+        {
+          "text": "Mutter",
+          "note_ja": "母"
+        },
+        {
+          "text": "Mütter",
+          "note_ja": "母たち"
+        }
+      ]
+    },
+    {
+      "id": "german.pronunciation.ch",
+      "title_ja": "chの二つの音",
+      "instruction_ja": "ichのchとachのchは調音位置が異なる。前の母音との関係に注意する。",
+      "examples": [
+        {
+          "text": "ich",
+          "note_ja": "私"
+        },
+        {
+          "text": "Buch",
+          "note_ja": "本"
+        }
+      ]
+    }
+  ]
+}

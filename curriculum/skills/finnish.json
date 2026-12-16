@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "language": "finnish",
+  "review_status": "ai_draft",
+  "tasks": [
+    {
+      "lesson_key": "a0-07",
+      "id": "finnish.transfer.a0",
+      "prompt_ja": "食べるか、飲むか、日本出身かを尋ねる三つの質問を書く。",
+      "criteria_ja": "母音調和に応じた-ko/-kö。",
+      "sample_answer": "Syötkö? Juotko? Oletko Japanista?"
+    },
+    {
+      "lesson_key": "a1-07",
+      "id": "finnish.transfer.a1",
+      "prompt_ja": "店にいることと花が机の上にあることを述べる。",
+      "criteria_ja": "子音階程交替と場所の格。",
+      "sample_answer": "Olen kaupassa. Kukka on pöydällä."
+    },
+    {
+      "lesson_key": "a2-07",
+      "id": "finnish.transfer.a2",
+      "prompt_ja": "ここに家が何軒かあることと、りんごを何個か持っていることを述べる。",
+      "criteria_ja": "複数部分格を使う。",
+      "sample_answer": "Täällä on taloja. Minulla on omenoita."
+    },
+    {
+      "lesson_key": "b1-07",
+      "id": "finnish.transfer.b1",
+      "prompt_ja": "自分の本と友人について述べ、自分の意見を添える。",
+      "criteria_ja": "所有接尾辞と意見の定型表現。",
+      "sample_answer": "Kirjani on pöydällä. Ystäväni asuu täällä. Mielestäni tämä on hyvä idea."
+    },
+    {
+      "lesson_key": "b2-07",
+      "id": "finnish.transfer.b2",
+      "prompt_ja": "報告の数値を確認する必要があり、まだ結論が暫定的だと説明する。",
+      "criteria_ja": "必要性、情報源、留保。",
+      "sample_answer": "On tarpeen tarkistaa tiedot. Johtopäätös on alustava."
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "finnish.pronunciation.vowel-length",
+      "title_ja": "母音の長短",
+      "instruction_ja": "長母音は同じ母音を長く保つ。母音の長さで語の意味が変わる。",
+      "examples": [
+        {
+          "text": "tuli",
+          "note_ja": "火"
+        },
+        {
+          "text": "tuuli",
+          "note_ja": "風"
+        }
+      ]
+    },
+    {
+      "id": "finnish.pronunciation.consonant-length",
+      "title_ja": "子音の長短",
+      "instruction_ja": "二重子音は閉鎖や摩擦の時間を長くする。余分な母音は入れない。",
+      "examples": [
+        {
+          "text": "tuli",
+          "note_ja": "火"
+        },
+        {
+          "text": "tulli",
+          "note_ja": "税関"
+        }
+      ]
+    },
+    {
+      "id": "finnish.pronunciation.harmony",
+      "title_ja": "母音調和と語の強勢",
+      "instruction_ja": "a/o/uとä/ö/yの系列を比べ、通常は第一音節に主強勢を置く。",
+      "examples": [
+        {
+          "text": "talossa",
+          "note_ja": "家の中で"
+        },
+        {
+          "text": "kylässä",
+          "note_ja": "村で・訪問中"
+        }
+      ]
+    }
+  ]
+}
