@@ -1,4 +1,5 @@
 // Preserve v2 source and stable identifiers.
+import {validJyutping} from "./jyutping.mjs";
 export function buildCurriculum(language, source) {
   const levels = language === "german" || language === "cantonese" ? ["a0","a1","a2","b1","b2"] : ["a0","a1","a2"];
   const names = {a0:"入門：最初のやりとり",a1:"基礎：日常生活",a2:"応用：予定・経験・選択",b1:"中級：状況と意見",b2:"中上級：情報・議論"};
@@ -6,7 +7,7 @@ export function buildCurriculum(language, source) {
   const isReading = s => readingPattern.test(s);
   const assert = (condition,message) => { if (!condition) throw Error(language + ": " + message); };
   function checkReading(text,reading) {
-    assert(isReading(reading),"invalid Jyutping: "+text+" / "+reading);
+    assert(validJyutping(reading),"invalid Jyutping: "+text+" / "+reading);
     assert((text.match(/\p{Script=Han}/gu)||[]).length===reading.split(" ").length,"syllable count mismatch: "+text+" / "+reading);
   }
   const raw=[]; let current;

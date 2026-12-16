@@ -1,15 +1,17 @@
 // v4: authored lexical families and explicit grammar-item prerequisites.
 // Augmentation preserves v3 lesson and question IDs.
+import {validJyutping} from "./jyutping.mjs";
+
 export function extendCurriculum(language, manifests, source, readerSource) {
  const yue=language==="cantonese", levels=["a0","a1","a2","b1","b2"];
  const normal=s=>s.normalize("NFC").toLowerCase();
  const assert=(v,msg)=>{if(!v)throw Error(language+": "+msg)};
  const tok=s=>normal(s).match(/[\p{L}\p{M}\p{N}]+(?:[-’'][\p{L}\p{M}\p{N}]+)*/gu)||[];
  const readingPattern=/^[a-z]+[1-6](?: [a-z]+[1-6])*$/;
- function reading(s,r){assert(readingPattern.test(r)&&r.split(" ").length===(s.match(/\p{Script=Han}/gu)||[]).length,"Jyutping mismatch: "+s+" / "+r)}
+ function reading(s,r){assert(validJyutping(r)&&r.split(" ").length===(s.match(/\p{Script=Han}/gu)||[]).length,"Jyutping mismatch: "+s+" / "+r)}
  const strip=s=>normal(s).replace(/[\p{P}\p{Z}\s]+/gu,"");
  const grammar=new Map(), byLabel=new Map(), lexical=new Map(), forms=new Map(), history=new Map();
- const stats={language,lessons:0,authoredNewLessons:0,readers:0,exercises:0,dictations:0,cloze:0,guidedWriting:0,grammarConcepts:0,explicitNewGrammarEdges:0,lexemes:0,lexicalForms:0,readerCoverage:[]};
+ const stats={language,lessons:0,authoredNewLessons:0,readers:0,exercises:0,dictations:0,cloze:0,guidedWriting:0,grammarConcepts:0,explicitNewGrammarEdges:0,lexemes:0,lexicalForms:0,readerCoverage:[],explicitVocabularyExamples:0,coverageMetric:"planned_surface_tokens_not_learner_mastery"};
  const add=new Map();let item;
  function question(a){
    assert(a.length>=3&&a.slice(1).every(Boolean),"empty question");
@@ -22,7 +24,7 @@ export function extendCurriculum(language, manifests, source, readerSource) {
    if(a[0].startsWith("@")){
      const level=a[0].slice(1);
      assert(levels.includes(level)&&a.length===7&&!add.has(level),"bad new lesson: "+line);
-     item={level,title:a[1],goal:a[2],slug:a[3],deps:a[4].split(","),body:a[5],mistakes:a[6],lexemes:[],examples:[],questions:[]};add.set(level,item);
+     item={level,title:a[1],goal:a[2],slug:a[3],deps:a[4].split(","),body:a[5],mistakes:a[6],lexemes:[],vocabExamples:new Map(),examples:[],questions:[]};add.set(level,item);
    }else if(a[0]==="V"){
      assert(item&&a.length===(yue?7:6)&&a.slice(1).every(Boolean),"bad lexical family "+line);
      const id=language+"."+normal(a[1])+"."+a[3];
@@ -30,6 +32,14 @@ export function extendCurriculum(language, manifests, source, readerSource) {
      assert(entries.every(e=>e.length===2&&e.every(Boolean)&&tok(e[0]).length===1),"bad lexical form "+line);
      if(yue){assert(entries.length===1,"multiple Yue forms without readings");reading(entries[0][0],a[6]);}
      item.lexemes.push({id,lemma:a[1],part_of_speech:a[2],sense_id:a[3],meaning_ja:a[4],forms:entries.map(([display,features])=>({key:normal(display),display,features,reading:a[6]||null}))});
+   }else if(a[0]==="X"){
+     const lex=item?.lexemes.at(-1);
+     assert(lex&&a.length===(yue?4:3)&&a.slice(1).every(Boolean)&&!item.vocabExamples.has(lex.id),"bad or duplicate vocabulary example "+line);
+     if(yue)reading(a[1],a[3]);
+     const keys=[normal(lex.lemma),...lex.forms.map(f=>f.key)];
+     const matches=keys.some(key=>yue?normal(a[1]).includes(key):tok(a[1]).includes(key));
+     assert(matches,"vocabulary example lacks listed form: "+lex.id+" / "+a[1]);
+     item.vocabExamples.set(lex.id,{text:a[1],translation_ja:a[2],reading:a[3]||null});
    }else if(a[0]==="E"){
      assert(item&&a.length===(yue?4:3),"bad example "+line);
      if(yue)reading(a[1],a[3]);
@@ -121,6 +131,7 @@ export function extendCurriculum(language, manifests, source, readerSource) {
    }
    const a=add.get(level);
    assert(a.lexemes.length>=3&&a.examples.length>=3&&a.questions.length>=3,"incomplete new lesson "+level);
+   assert(a.lexemes.every(v=>a.vocabExamples.has(v.id)),"missing explicit vocabulary example "+level);
    const deps=a.deps.map(k=>{assert(grammar.has(k),"unknown concept prerequisite "+k);return grammar.get(k)});
    const concept={id:language+"."+a.slug,title_ja:a.title,prerequisite_ids:deps.map(d=>d.node.id),dependency_status:"explicit"};
    const lesson={id:language+"-"+level+"-v4-lesson-07",language,level,unit_id:unit.id,title_ja:"07 "+a.title,goal_ja:a.goal,
@@ -130,8 +141,12 @@ export function extendCurriculum(language, manifests, source, readerSource) {
      {id:"transfer",title_ja:"4. 応用と再想起",body_ja:"例文を閉じて、学んだ形式を別の人物・物・状況に変えて書き、音声で再確認してください。",examples:[]}],
      target_grammar:[a.title],target_vocab:[],exercises:[],learning_plan:{grammar_key:level+"-07",prerequisite_lesson_ids:[...new Set(deps.map(d=>d.lessonId))],introduced_forms:[],readings:[],grammar_concepts:[concept],lexemes:[]}};
    lexemeRows(lesson,a.lexemes);
-   lesson.target_vocab=a.lexemes.map((v,i)=>({id:lesson.id+"-vocab-"+(i+1),language,level,term:v.lemma,reading:yue?v.forms[0].reading:null,meaning_ja:v.meaning_ja,
-     example:a.examples[i%a.examples.length].text,example_translation_ja:a.examples[i%a.examples.length].translation_ja,example_reading:a.examples[i%a.examples.length].reading}));
+   stats.explicitVocabularyExamples+=a.vocabExamples.size;
+   lesson.target_vocab=a.lexemes.map((v,i)=>{
+     const example=a.vocabExamples.get(v.id);
+     return {id:lesson.id+"-vocab-"+(i+1),language,level,term:v.lemma,reading:yue?v.forms[0].reading:null,meaning_ja:v.meaning_ja,
+       example:example.text,example_translation_ja:example.translation_ja,example_reading:example.reading};
+   });
    for(const [i,q] of a.questions.entries())lesson.exercises.push(exercise(lesson,q,"question-"+(i+1),[concept.id]));
    for(const [i,v] of a.lexemes.entries()){
      // Explicit form contrasts, not automatically inferred from a dictionary.

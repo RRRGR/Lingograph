@@ -8,6 +8,7 @@ import Vision
 
 public enum OCRGradingError: Error, Equatable {
     case handwritingOCRUnavailable
+    case guidedWritingRequiresAI
 }
 
 extension OCRGradingError: LocalizedError {
@@ -15,6 +16,8 @@ extension OCRGradingError: LocalizedError {
         switch self {
         case .handwritingOCRUnavailable:
             "この環境では手書きOCRを利用できません。キーボード入力かAI採点を使ってください。"
+        case .guidedWritingRequiresAI:
+            "自由作文はローカル採点できません。AI採点を選ぶか、模範解答と自分の回答を比較してください。"
         }
     }
 }
@@ -23,6 +26,7 @@ public struct OCRGradingService: Sendable {
     public init() {}
 
     public func grade(exercise: Exercise, answerText: String, drawingData: Data?) async throws -> GradingResult {
+        guard exercise.type != .guidedWriting else { throw OCRGradingError.guidedWritingRequiresAI }
         let recognizedText: String
         if !answerText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             recognizedText = answerText

@@ -18,6 +18,7 @@ test("reject duplicate and incomplete rows",()=>{
 });
 test("reject invalid Cantonese tone or syllable count",()=>{
  assert.throws(()=>compile({...sources,cantonese:sources.cantonese.replace("ngo5|ngo5","ngo9|ngo5")},evidence),/Jyutping/);
+ assert.throws(()=>compile({...sources,cantonese:sources.cantonese.replace("ngo5|ngo5","xyz3|ngo5")},evidence),/Jyutping/);
 });
 test("reject rank evidence not corresponding to listed form",()=>{
  const bad=structuredClone(evidence);
