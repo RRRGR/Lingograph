@@ -1,0 +1,50 @@
+a0|numbers|nolla|numeral|zero|ゼロ|nollan=属格;nollaa=部分格|数値の0。|Ulkona on nolla astetta.|外は0度です。
+a0|numbers|kaksikymmentä|numeral|twenty|二十||21はkaksikymmentäyksi。|Se maksaa kaksikymmentä euroa.|20ユーロです。
+a0|numbers|sata|numeral|hundred|百|sadan=属格;sataa=部分格|数詞も格変化する。|Se maksaa sata euroa.|100ユーロです。
+a0|numbers|tuhat|numeral|thousand|千|tuhannen=属格;tuhatta=部分格|数詞も格変化する。|Se maksaa tuhat euroa.|1000ユーロです。
+a0|time|tammikuu|noun|month-name|1月|tammikuuta=部分格;tammikuussa=内格|日付では部分格、月の中では内格。|Tulen tammikuussa.|1月に来ます。
+a0|time|helmikuu|noun|month-name|2月|helmikuuta=部分格;helmikuussa=内格|日付では部分格、月の中では内格。|Tulen helmikuussa.|2月に来ます。
+a0|time|maaliskuu|noun|month-name|3月|maaliskuuta=部分格;maaliskuussa=内格|日付では部分格、月の中では内格。|Tulen maaliskuussa.|3月に来ます。
+a0|time|huhtikuu|noun|month-name|4月|huhtikuuta=部分格;huhtikuussa=内格|日付では部分格、月の中では内格。|Tulen huhtikuussa.|4月に来ます。
+a0|time|toukokuu|noun|month-name|5月|toukokuuta=部分格;toukokuussa=内格|日付では部分格、月の中では内格。|Tulen toukokuussa.|5月に来ます。
+a0|time|kesäkuu|noun|month-name|6月|kesäkuuta=部分格;kesäkuussa=内格|日付では部分格、月の中では内格。|Tulen kesäkuussa.|6月に来ます。
+a0|time|heinäkuu|noun|month-name|7月|heinäkuuta=部分格;heinäkuussa=内格|日付では部分格、月の中では内格。|Tulen heinäkuussa.|7月に来ます。
+a0|time|elokuu|noun|month-name|8月|elokuuta=部分格;elokuussa=内格|日付では部分格、月の中では内格。|Tulen elokuussa.|8月に来ます。
+a0|time|syyskuu|noun|month-name|9月|syyskuuta=部分格;syyskuussa=内格|日付では部分格、月の中では内格。|Tulen syyskuussa.|9月に来ます。
+a0|time|lokakuu|noun|month-name|10月|lokakuuta=部分格;lokakuussa=内格|日付では部分格、月の中では内格。|Tulen lokakuussa.|10月に来ます。
+a0|time|marraskuu|noun|month-name|11月|marraskuuta=部分格;marraskuussa=内格|日付では部分格、月の中では内格。|Tulen marraskuussa.|11月に来ます。
+a0|time|joulukuu|noun|month-name|12月|joulukuuta=部分格;joulukuussa=内格|日付では部分格、月の中では内格。|Tulen joulukuussa.|12月に来ます。
+a0|time|minuutti|noun|minute|分|minuutin=属格;minuuttia=部分格|数詞の後の部分格に注意。|Odota viisi minuuttia.|5分待ってください。
+a0|time|tunti|noun|hour|時間|tunnin=属格;tuntia=部分格|時間の長さを表す。|Odotan tunnin.|1時間待ちます。
+a0|time|viikko|noun|week|週|viikon=属格;viikkoa=部分格|子音階程交替に注意。|Olen täällä viikon.|1週間ここにいます。
+a0|time|vuosi|noun|year|年|vuoden=属格;vuotta=部分格|語幹交替に注意。|Olen asunut täällä vuoden.|ここに1年間住んでいます。
+a1|food|riisi|noun|rice|米、ご飯|riisin=属格;riisiä=部分格|食材を表す部分目的語の例。|Syön riisiä.|ご飯を食べます。
+a1|food|kananmuna|noun|egg|卵|kananmunan=属格;kananmunaa=部分格|複合語。単独のmunaも使う。|Syön kananmunan.|卵を一つ食べます。
+a1|food|maito|noun|milk|牛乳|maidon=属格;maitoa=部分格|子音階程交替に注意。|Juon maitoa.|牛乳を飲みます。
+a1|food|tee|noun|tea|お茶|teen=属格;teetä=部分格|飲み物を表す。|Juon teetä.|お茶を飲みます。
+a1|food|kahvi|noun|coffee|コーヒー|kahvin=属格;kahvia=部分格|飲み物を表す。|Juon kahvia.|コーヒーを飲みます。
+a1|food|liha|noun|meat|肉|lihan=属格;lihaa=部分格|否定の目的語は部分格。|En syö lihaa.|肉は食べません。
+a1|food|kala|noun|fish|魚|kalan=属格;kalaa=部分格|食材としても使う。|Ostan kalaa.|魚を買います。
+a1|food|vihannes|noun|vegetable|野菜|vihanneksen=属格;vihannesta=部分格;vihanneksia=複数部分格|複数部分格は食事などでよく使う。|Syön vihanneksia.|野菜を食べます。
+a1|food|hedelmä|noun|fruit|果物|hedelmän=属格;hedelmää=部分格;hedelmiä=複数部分格|種類や複数の物には複数形。|Ostan hedelmiä.|果物を買います。
+a1|places|ravintola|noun|restaurant|レストラン|ravintolan=属格;ravintolassa=内格;ravintolaan=入格|場所に応じた格変化。|Missä ravintola on?|レストランはどこですか。
+a1|places|kauppa|noun|shop|店|kaupan=属格;kaupassa=内格;kauppaan=入格|子音階程交替に注意。|Menen kauppaan.|店に行きます。
+a1|places|sairaala|noun|hospital|病院|sairaalan=属格;sairaalassa=内格;sairaalaan=入格|病院の場所・方向を区別する。|Menen sairaalaan.|病院へ行きます。
+a1|places|vessa|noun|toilet|トイレ|vessan=属格;vessassa=内格;vessaan=入格|日常語。|Missä vessa on?|トイレはどこですか。
+a1|transport|lippu|noun|ticket|券、切符|lipun=属格;lippua=部分格|旗の意味もある。|Ostan lipun.|切符を買います。
+a1|transport|juna|noun|train|列車|junan=属格;junassa=内格;junalla=外格|junallaで列車で。|Menen junalla.|列車で行きます。
+a1|transport|lentokenttä|noun|airport|空港|lentokentän=属格;lentokentällä=外格|lentokentälleで空港へ。|Menen lentokentälle.|空港に行きます。
+a1|description|iso|adjective|big|大きい|ison=属格;isoa=部分格|日常的な大きさの形容詞。|Talo on iso.|その家は大きいです。
+a1|description|pieni|adjective|small|小さい|pienen=属格;pientä=部分格|語幹の変化に注意。|Huone on pieni.|その部屋は小さいです。
+a1|description|hyvä|adjective|good|良い|hyvän=属格;hyvää=部分格;parempi=比較級|副詞hyvinとは区別する。|Tämä on hyvä.|これは良いです。
+a1|interaction|auttaa|verb|help|助ける|autan=1人称単数;autat=2人称単数;auttaa=3人称単数|助ける相手は通常部分格。|Voitko auttaa minua?|手伝ってくれますか。
+a1|description|halpa|adjective|cheap|安い|halvan=属格;halpaa=部分格|子音階程交替に注意。|Kirja on halpa.|その本は安いです。
+a1|description|kuuma|adjective|hot|熱い、暑い|kuuman=属格;kuumaa=部分格|温度が高いことを表す。|Kahvi on kuumaa.|コーヒーは熱いです。
+a1|description|kylmä|adjective|cold|冷たい、寒い|kylmän=属格;kylmää=部分格|温度が低いことを表す。|Vesi on kylmää.|水は冷たいです。
+a1|routine|avata|verb|open|開ける|avaan=1人称単数;avaat=2人称単数;avaa=3人称単数|扉や窓などを開ける。|Voitko avata oven?|ドアを開けてもらえますか。
+a1|routine|sulkea|verb|close|閉める|suljen=1人称単数;suljet=2人称単数;sulkee=3人称単数|語幹の変化に注意。|Voitko sulkea oven?|ドアを閉めてもらえますか。
+a1|places|täällä|adverb|here|ここで、ここに||方向にはtänne。|Olen täällä.|ここにいます。
+a1|places|tuolla|adverb|over-there|あそこで、あそこに||方向にはtuonne。|Hän on tuolla.|その人はあそこにいます。
+a1|interaction|antaa|verb|give|与える|annan=1人称単数;annat=2人称単数;antaa=3人称単数|受け手は向格（-lle）などで示す。|Voitko antaa minulle kirjan?|本を渡してもらえますか。
+a1|questions|milloin|adverb|when|いつ||時点を尋ねる。|Milloin tulet?|いつ来ますか。
+a1|function|vielä|adverb|still|まだ、さらに||継続や追加を表す。|Olen vielä kotona.|まだ家にいます。

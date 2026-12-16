@@ -1,0 +1,50 @@
+a0|numbers|noll|numeral|zero|ゼロ||数値の0。|Det är noll grader.|0度です。
+a0|numbers|tjugo|numeral|twenty|二十||21はtjugoettなど。|Det kostar tjugo kronor.|20クローナです。
+a0|numbers|hundra|numeral|hundred|百||etthundraとも言える。|Det kostar hundra kronor.|100クローナです。
+a0|numbers|tusen|numeral|thousand|千||ettusenとも言える。|Det kostar tusen kronor.|1000クローナです。
+a0|time|januari|noun|month-name|1月||月名は通常小文字。i＋月名でその月に。|Jag kommer i januari.|1月に来ます。
+a0|time|februari|noun|month-name|2月||月名は通常小文字。i＋月名でその月に。|Jag kommer i februari.|2月に来ます。
+a0|time|mars|noun|month-name|3月||月名は通常小文字。i＋月名でその月に。|Jag kommer i mars.|3月に来ます。
+a0|time|april|noun|month-name|4月||月名は通常小文字。i＋月名でその月に。|Jag kommer i april.|4月に来ます。
+a0|time|maj|noun|month-name|5月||月名は通常小文字。i＋月名でその月に。|Jag kommer i maj.|5月に来ます。
+a0|time|juni|noun|month-name|6月||月名は通常小文字。i＋月名でその月に。|Jag kommer i juni.|6月に来ます。
+a0|time|juli|noun|month-name|7月||月名は通常小文字。i＋月名でその月に。|Jag kommer i juli.|7月に来ます。
+a0|time|augusti|noun|month-name|8月||月名は通常小文字。i＋月名でその月に。|Jag kommer i augusti.|8月に来ます。
+a0|time|september|noun|month-name|9月||月名は通常小文字。i＋月名でその月に。|Jag kommer i september.|9月に来ます。
+a0|time|oktober|noun|month-name|10月||月名は通常小文字。i＋月名でその月に。|Jag kommer i oktober.|10月に来ます。
+a0|time|november|noun|month-name|11月||月名は通常小文字。i＋月名でその月に。|Jag kommer i november.|11月に来ます。
+a0|time|december|noun|month-name|12月||月名は通常小文字。i＋月名でその月に。|Jag kommer i december.|12月に来ます。
+a0|time|minut|noun|minute|分|minuten=定単数;minuter=不定複数|en minut。|Vänta fem minuter.|5分待ってください。
+a0|time|timme|noun|hour|時間|timmen=定単数;timmar=不定複数|en timme。時間の長さを表す。|Jag väntar en timme.|1時間待ちます。
+a0|time|vecka|noun|week|週|veckan=定単数;veckor=不定複数|en vecka。|Jag stannar en vecka.|1週間滞在します。
+a0|time|år|noun|year|年|året=定単数;år=不定複数|ett år。複数不定形もår。|Jag har bott här i ett år.|ここに1年間住んでいます。
+a1|food|ris|noun|rice|米、ご飯|riset=定単数|ett語。食材の意味では通常不可算。|Jag äter ris.|ご飯を食べます。
+a1|food|ägg|noun|egg|卵|ägget=定単数;ägg=不定複数|ett ägg。複数不定形もägg。|Jag äter ett ägg.|卵を一つ食べます。
+a1|food|mjölk|noun|milk|牛乳|mjölken=定単数|en語。通常不可算。|Jag dricker mjölk.|牛乳を飲みます。
+a1|food|te|noun|tea|お茶|teet=定単数|ett te。物質名詞としては無冠詞。|En kopp te, tack.|お茶を一杯お願いします。
+a1|food|kaffe|noun|coffee|コーヒー|kaffet=定単数|ett語。杯を注文するときen kaffeとも言う。|Jag dricker kaffe.|コーヒーを飲みます。
+a1|food|kött|noun|meat|肉|köttet=定単数|ett語。通常不可算。|Jag äter inte kött.|肉は食べません。
+a1|food|fisk|noun|fish|魚|fisken=定単数;fiskar=不定複数|en fisk。食材としても使う。|Jag köper fisk.|魚を買います。
+a1|food|grönsak|noun|vegetable|野菜|grönsaken=定単数;grönsaker=不定複数|en grönsak。食事では複数が多い。|Jag äter grönsaker.|野菜を食べます。
+a1|food|frukt|noun|fruit|果物|frukten=定単数;frukter=不定複数|en frukt。集合的にも使う。|Jag köper frukt.|果物を買います。
+a1|places|restaurang|noun|restaurant|レストラン|restaurangen=定単数;restauranger=不定複数|en restaurang。|Var ligger restaurangen?|レストランはどこですか。
+a1|places|mataffär|noun|grocery-store|食料品店、スーパー|mataffären=定単数;mataffärer=不定複数|en mataffär。|Jag går till mataffären.|スーパーに行きます。
+a1|places|sjukhus|noun|hospital|病院|sjukhuset=定単数;sjukhus=不定複数|ett sjukhus。|Jag måste åka till sjukhuset.|病院に行かなければなりません。
+a1|places|toalett|noun|toilet|トイレ|toaletten=定単数;toaletter=不定複数|en toalett。|Var finns toaletten?|トイレはどこですか。
+a1|transport|biljett|noun|ticket|券、切符|biljetten=定単数;biljetter=不定複数|en biljett。|Jag köper en biljett.|切符を買います。
+a1|transport|tåg|noun|train|列車|tåget=定単数;tåg=不定複数|ett tåg。åka tågで列車で行く。|Jag åker tåg.|列車で行きます。
+a1|transport|flygplats|noun|airport|空港|flygplatsen=定単数;flygplatser=不定複数|en flygplats。|Jag åker till flygplatsen.|空港に行きます。
+a1|description|stor|adjective|big|大きい|stort=ett語;stora=定形・複数;större=比較級|性・数・定性に応じて変化する。|Huset är stort.|その家は大きいです。
+a1|description|liten|adjective|small|小さい|litet=ett語;små=複数;lilla=定形;mindre=比較級|不規則な形容詞。|Rummet är litet.|その部屋は小さいです。
+a1|description|bra|adjective|good|良い|bättre=比較級|原級は性・数により変化しない。|Det är bra.|それは良いです。
+a1|interaction|hjälpa|verb|help|助ける|hjälper=現在;hjälpte=過去;hjälpt=スピーヌム（ha と完了時制を作る形）|助ける相手を目的語に取る。|Kan du hjälpa mig?|手伝ってくれますか。
+a1|description|billig|adjective|cheap|安い|billigt=ett語;billiga=定形・複数|値段が安い。|Boken är billig.|その本は安いです。
+a1|description|varm|adjective|warm|暖かい、温かい|varmt=ett語;varma=定形・複数|気温や物の温度。|Teet är varmt.|お茶は温かいです。
+a1|description|kall|adjective|cold|冷たい、寒い|kallt=ett語;kalla=定形・複数|温度が低い。|Vattnet är kallt.|水は冷たいです。
+a1|routine|öppna|verb|open|開ける|öppnar=現在;öppnade=過去;öppnat=スピーヌム（ha と完了時制を作る形）|扉や窓を開ける。|Kan du öppna dörren?|ドアを開けてもらえますか。
+a1|routine|stänga|verb|close|閉める|stänger=現在;stängde=過去;stängt=スピーヌム（ha と完了時制を作る形）|扉や窓を閉める。|Kan du stänga dörren?|ドアを閉めてもらえますか。
+a1|places|här|adverb|here|ここ||場所を表す。方向にはhit。|Jag är här.|ここにいます。
+a1|places|där|adverb|there|そこ、あそこ||場所を表す。方向にはdit。|Han är där.|彼はあそこにいます。
+a1|interaction|ge|verb|give|与える|ger=現在;gav=過去;gett=スピーヌム（ha と完了時制を作る形）|人と物を目的語に取れる。|Kan du ge mig boken?|本を渡してもらえますか。
+a1|questions|när|adverb|when|いつ||時点を尋ねる。|När kommer du?|いつ来ますか。
+a1|function|fortfarande|adverb|still|まだ、依然として||継続を表す。|Jag är fortfarande hemma.|まだ家にいます。
