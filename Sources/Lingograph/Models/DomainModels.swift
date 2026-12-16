@@ -236,6 +236,51 @@ public struct Lexeme: Identifiable, Codable, Equatable, Sendable {
     public var lexicalFeatures: [String: String]? = nil
 }
 
+public struct SkillPracticeGroup: Codable, Equatable, Sendable, Identifiable {
+    public var skill: String
+    public var exerciseIds: [String]
+    public var id: String { skill }
+
+    public var titleJa: String {
+        switch skill {
+        case "controlled_writing": "記述・再現"
+        case "language_form": "語形・文法"
+        case "dictation": "書き取り"
+        case "reading": "読解"
+        case "guided_writing": "ガイド付き作文"
+        default: skill
+        }
+    }
+}
+
+public struct TransferSelfCheck: Codable, Equatable, Sendable, Identifiable {
+    public var id: String
+    public var promptJa: String
+    public var criteriaJa: String
+    public var sampleAnswer: String
+}
+
+public struct PronunciationExample: Codable, Equatable, Sendable {
+    public var text: String
+    public var noteJa: String
+}
+
+public struct PronunciationActivity: Codable, Equatable, Sendable, Identifiable {
+    public var id: String
+    public var titleJa: String
+    public var instructionJa: String
+    public var examples: [PronunciationExample]
+}
+
+public struct LessonSkillPlan: Codable, Equatable, Sendable {
+    public var goalJa: String
+    public var reviewStatus: String
+    public var practiceGroups: [SkillPracticeGroup]
+    public var unassessedSkills: [String]
+    public var transferTask: TransferSelfCheck?
+    public var pronunciation: [PronunciationActivity]
+}
+
 public struct LessonLearningPlan: Codable, Equatable, Sendable {
     public var grammarKey: String
     public var prerequisiteLessonIds: [String]
@@ -243,6 +288,7 @@ public struct LessonLearningPlan: Codable, Equatable, Sendable {
     public var readings: [ControlledReading]
     public var grammarConcepts: [GrammarConcept]? = nil
     public var lexemes: [Lexeme]? = nil
+    public var skillPlan: LessonSkillPlan? = nil
 }
 
 public struct LessonSection: Identifiable, Codable, Equatable, Sendable {

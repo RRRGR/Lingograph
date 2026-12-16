@@ -53,6 +53,46 @@ final class LessonProgressTests: XCTestCase {
         XCTAssertEqual(retry.completedExerciseIDs.count, 2)
     }
 
+    func testDelayedPracticeEvidenceRequiresSeparatedCorrectAttemptsAndResetsAfterError() {
+        let lesson = Lesson(id: "lesson", language: .german, level: .a0, unitID: "unit",
+            titleJa: "title", goalJa: "goal", lessonSections: [], targetGrammar: [], targetVocab: [],
+            exercises: [sampleExercise(id: "ex1"), sampleExercise(id: "ex2")])
+        let start = Date(timeIntervalSince1970: 1_000_000)
+        let day: TimeInterval = 86_400
+        func attempt(_ id: String, _ days: Double, correct: Bool = true, lessonID: String = "lesson", deleted: Bool = false) -> Attempt {
+            let date = start.addingTimeInterval(days * day)
+            return Attempt(lessonID: lessonID, exerciseID: id, inputMode: .keyboard,
+                submittedAnswer: "Hallo", gradingResult: GradingResult(recognizedText: "Hallo",
+                isCorrect: correct, score: correct ? 1 : 0, correctedAnswer: "Hallo",
+                feedbackJa: "OK", mistakes: [], cardsToCreate: []), createdAt: date,
+                updatedAt: date, deletedAt: deleted ? date : nil)
+        }
+        let service = LessonProgressService()
+        let initial = [attempt("ex1", 0), attempt("ex1", 1), attempt("ex2", 0, correct: false)]
+        let now = start.addingTimeInterval(8 * day)
+        let first = service.practiceEvidence(lesson: lesson, attempts: initial, now: now)
+        XCTAssertTrue(first.hasPracticedAll)
+        XCTAssertFalse(first.hasAllLatestCorrect)
+        XCTAssertEqual(first.latestCorrectIDs, ["ex1"])
+        XCTAssertEqual(first.readyForDelayedRetryIDs, ["ex1"])
+        XCTAssertTrue(first.delayedCorrectIDs.isEmpty)
+        let repeated = initial + [attempt("ex1", 7), attempt("ex2", 7, lessonID: "other"),
+            attempt("ex2", 7, deleted: true), attempt("ex2", 20)]
+        let second = service.practiceEvidence(lesson: lesson, attempts: Array(repeated.reversed()), now: now)
+        XCTAssertEqual(second.delayedCorrectIDs, ["ex1"])
+        XCTAssertTrue(second.readyForDelayedRetryIDs.isEmpty)
+        let reset = service.practiceEvidence(lesson: lesson,
+            attempts: repeated + [attempt("ex1", 7.5, correct: false), attempt("ex1", 8)], now: now)
+        XCTAssertEqual(reset.latestCorrectIDs, ["ex1"])
+        XCTAssertTrue(reset.delayedCorrectIDs.isEmpty)
+        XCTAssertTrue(reset.readyForDelayedRetryIDs.isEmpty)
+        let legacy = LessonProgress(lessonID: lesson.id, completedExerciseIDs: ["ex2"], isCompleted: true, correctExerciseIDs: ["ex2"])
+        let migrated = service.practiceEvidence(lesson: lesson, attempts: [], progress: legacy, now: now)
+        XCTAssertEqual(migrated.attemptedIDs, ["ex2"])
+        XCTAssertTrue(migrated.latestCorrectIDs.isEmpty)
+        XCTAssertTrue(migrated.delayedCorrectIDs.isEmpty)
+    }
+
     func testLocalGradingPreservesGermanCaseAndWordBoundaries() {
         var exercise = sampleExercise()
         exercise.expectedAnswers = ["Ich lese ein Buch."]

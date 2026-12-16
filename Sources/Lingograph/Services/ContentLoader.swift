@@ -119,6 +119,18 @@ public struct ContentLoader: Sendable {
                         throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
                     }
                 }
+                if let skillPlan = plan.skillPlan {
+                    let ids = skillPlan.practiceGroups.flatMap(\.exerciseIds)
+                    let allowedSkills: Set<String> = ["controlled_writing", "language_form", "dictation", "reading", "guided_writing"]
+                    guard skillPlan.goalJa == lesson.goalJa,
+                          Set(ids).count == ids.count,
+                          Set(ids) == Set(lesson.exercises.map(\.id)),
+                          Set(skillPlan.practiceGroups.map(\.skill)).count == skillPlan.practiceGroups.count,
+                          Set(skillPlan.practiceGroups.map(\.skill)).isSubset(of: allowedSkills),
+                          skillPlan.practiceGroups.allSatisfy({ !$0.exerciseIds.isEmpty }) else {
+                        throw ContentLoaderError.invalidLearningPlan(lessonID: lesson.id)
+                    }
+                }
                 for exercise in lesson.exercises {
                     guard Set(exercise.grammarIDs ?? []).isSubset(of: concepts),
                           exercise.type != .dictation || !(exercise.audioText ?? "").isEmpty,

@@ -385,6 +385,75 @@ public struct LessonDetailView: View {
                 }
             }
 
+            let evidence = store.progressService.practiceEvidence(lesson: lesson, attempts: store.attempts,
+                progress: store.progressByLessonID[lesson.id])
+            Section("練習と定着の目安") {
+                LabeledContent("回答済み", value: "\(evidence.attemptedIDs.count)/\(evidence.exerciseCount)")
+                LabeledContent("直近の回答が正解", value: "\(evidence.latestCorrectIDs.count)/\(evidence.exerciseCount)")
+                LabeledContent("7日以上空けて再正答", value: "\(evidence.delayedCorrectIDs.count)/\(evidence.exerciseCount)")
+                Text("同じ問題での再正答を記録します。未見問題の習得やCEFR到達を証明するものではありません。")
+                    .font(.caption).foregroundStyle(.secondary)
+                if !evidence.readyForDelayedRetryIDs.isEmpty {
+                    DisclosureGroup("時間を空けた復習候補（\(evidence.readyForDelayedRetryIDs.count)問）") {
+                        ForEach(lesson.exercises.filter { evidence.readyForDelayedRetryIDs.contains($0.id) }) { exercise in
+                            if let exerciseRow {
+                                exerciseRow(exercise)
+                            } else {
+                                NavigationLink(exercise.promptJa, value: exercise.id)
+                            }
+                        }
+                    }
+                }
+            }
+            if let skillPlan = lesson.learningPlan?.skillPlan {
+                Section("Can-do・技能別の練習") {
+                    Text(skillPlan.goalJa).font(.headline)
+                    ForEach(skillPlan.practiceGroups) { group in
+                        let ids = Set(group.exerciseIds)
+                        LabeledContent(group.titleJa, value: "\(ids.intersection(evidence.latestCorrectIDs).count)/\(ids.count)問正解")
+                    }
+                    if !skillPlan.unassessedSkills.isEmpty {
+                        Text("会話・発話・意味を理解する聴解は、この課の正答率から判定しません。書き取りは音声の文字化の練習です。")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                if let task = skillPlan.transferTask {
+                    Section("Can-do 応用課題（自己確認）") {
+                        Text(task.promptJa)
+                        Text("確認する点：\(task.criteriaJa)").font(.caption)
+                        Text("先に自分で答えを考え、書くか話してから例と比べてください。")
+                            .font(.caption).foregroundStyle(.secondary)
+                        DisclosureGroup("回答例を見る") {
+                            Text(task.sampleAnswer).textSelection(.enabled)
+                            SpeechButton(text: task.sampleAnswer, language: lesson.language)
+                        }
+                        Text("自己確認用の草稿です。正答履歴や完了判定には加算しません。")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                }
+                if !skillPlan.pronunciation.isEmpty {
+                    Section("発音の基礎・聞いてまねる") {
+                        Text("文字・音を比べ、読み上げを聞き、自分の声で繰り返す練習です。端末の合成音声は母語話者の録音ではなく、発音を自動採点しません。")
+                            .font(.caption).foregroundStyle(.secondary)
+                        ForEach(skillPlan.pronunciation) { activity in
+                            DisclosureGroup(activity.titleJa) {
+                                Text(activity.instructionJa)
+                                ForEach(activity.examples, id: \.text) { example in
+                                    HStack {
+                                        VStack(alignment: .leading) {
+                                            Text(example.text).font(.headline)
+                                            Text(example.noteJa).font(.caption).foregroundStyle(.secondary)
+                                        }
+                                        Spacer()
+                                        SpeechButton(text: example.text, language: lesson.language)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
             Section("学習モード") {
                 Toggle("例文の訳と読みを表示", isOn: $showTranslations)
                 Text("オフにして、音声と例文から意味を思い出してみましょう。")
@@ -583,6 +652,10 @@ struct SpeechButton: View {
     @StateObject private var speaker = ExampleSpeechSynthesizer()
 
     var body: some View {
+        if AVSpeechSynthesisVoice(language: language.speechVoiceIdentifier)?.language != language.speechVoiceIdentifier {
+            Text("音声未対応").font(.caption).foregroundStyle(.secondary)
+                .accessibilityLabel("この言語の読み上げ音声がありません")
+        } else {
         Button {
             speaker.speak(text, language: language)
         } label: {
@@ -592,6 +665,7 @@ struct SpeechButton: View {
         .buttonStyle(.borderless)
         .accessibilityLabel("例文を読み上げ")
         .disabled(text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+        }
     }
 }
 
@@ -615,7 +689,9 @@ private final class ExampleSpeechSynthesizer: NSObject, ObservableObject, AVSpee
         }
 
         let utterance = AVSpeechUtterance(string: trimmedText)
-        utterance.voice = AVSpeechSynthesisVoice(language: language.speechVoiceIdentifier)
+        guard let voice = AVSpeechSynthesisVoice(language: language.speechVoiceIdentifier),
+              voice.language == language.speechVoiceIdentifier else { return }
+        utterance.voice = voice
         utterance.rate = language == .cantonese ? 0.42 : 0.46
         utterance.pitchMultiplier = 1.0
         synthesizer.speak(utterance)

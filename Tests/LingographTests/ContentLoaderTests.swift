@@ -113,6 +113,25 @@ final class ContentLoaderTests: XCTestCase {
         XCTAssertTrue(forms.contains { $0.morphology?.analyses.contains(where: { $0.grammaticalCase == "partitive" }) == true })
     }
 
+    func testV5SkillPlansCoverExistingExercisesWithoutScoringSelfChecks() throws {
+        let courses = try ContentLoader().loadContent(rootURL: contentRootURL())
+        let lessons = courses.flatMap(\.units).flatMap(\.lessons)
+        let plans = lessons.compactMap { $0.learningPlan?.skillPlan }
+        XCTAssertEqual(plans.count, 180)
+        XCTAssertEqual(plans.compactMap(\.transferTask).count, 25)
+        XCTAssertEqual(plans.flatMap(\.pronunciation).count, 15)
+        XCTAssertEqual(lessons.flatMap(\.exercises).count, 2325)
+        for lesson in lessons {
+            let plan = try XCTUnwrap(lesson.learningPlan?.skillPlan)
+            XCTAssertEqual(plan.goalJa, lesson.goalJa)
+            XCTAssertEqual(Set(plan.practiceGroups.flatMap(\.exerciseIds)), Set(lesson.exercises.map(\.id)))
+            XCTAssertTrue(plan.unassessedSkills.contains("spoken_interaction"))
+        }
+        var units = try XCTUnwrap(courses.first).units
+        units[0].lessons[0].learningPlan?.skillPlan?.practiceGroups[0].exerciseIds.append("unknown")
+        XCTAssertThrowsError(try ContentLoader().validateLearningOrder(units))
+    }
+
     func testRejectsForwardGrammarPrerequisite() throws {
         let course = try XCTUnwrap(ContentLoader().loadContent(rootURL: contentRootURL()).first)
         var units = course.units

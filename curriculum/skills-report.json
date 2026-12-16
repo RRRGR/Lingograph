@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "languages": [
+    {
+      "language": "cantonese",
+      "lessons": 36,
+      "transfer_tasks": 5,
+      "pronunciation_activities": 3,
+      "practice_counts": {
+        "controlled_writing": 285,
+        "dictation": 90,
+        "reading": 22,
+        "guided_writing": 2
+      }
+    },
+    {
+      "language": "german",
+      "lessons": 36,
+      "transfer_tasks": 5,
+      "pronunciation_activities": 3,
+      "practice_counts": {
+        "controlled_writing": 288,
+        "dictation": 90,
+        "language_form": 92,
+        "reading": 21,
+        "guided_writing": 2
+      }
+    },
+    {
+      "language": "korean",
+      "lessons": 36,
+      "transfer_tasks": 5,
+      "pronunciation_activities": 3,
+      "practice_counts": {
+        "controlled_writing": 271,
+        "dictation": 90,
+        "language_form": 94,
+        "reading": 22,
+        "guided_writing": 2
+      }
+    },
+    {
+      "language": "swedish",
+      "lessons": 36,
+      "transfer_tasks": 5,
+      "pronunciation_activities": 3,
+      "practice_counts": {
+        "controlled_writing": 273,
+        "dictation": 90,
+        "language_form": 101,
+        "reading": 22,
+        "guided_writing": 2
+      }
+    },
+    {
+      "language": "finnish",
+      "lessons": 36,
+      "transfer_tasks": 5,
+      "pronunciation_activities": 3,
+      "practice_counts": {
+        "controlled_writing": 240,
+        "dictation": 90,
+        "language_form": 112,
+        "reading": 22,
+        "guided_writing": 2
+      }
+    }
+  ]
+}

@@ -39,6 +39,18 @@ public struct LessonProgress: Codable, Equatable, Sendable {
     }
 }
 
+/// Evidence of repeated practice, not certification of mastery or unseen transfer.
+public struct LessonPracticeEvidence: Equatable, Sendable {
+    public var exerciseCount: Int
+    public var attemptedIDs: Set<String>
+    public var latestCorrectIDs: Set<String>
+    public var delayedCorrectIDs: Set<String>
+    public var readyForDelayedRetryIDs: Set<String>
+
+    public var hasPracticedAll: Bool { exerciseCount > 0 && attemptedIDs.count == exerciseCount }
+    public var hasAllLatestCorrect: Bool { exerciseCount > 0 && latestCorrectIDs.count == exerciseCount }
+}
+
 public struct LessonProgressService: Sendable {
     public init() {}
 
@@ -77,6 +89,47 @@ public struct LessonProgressService: Sendable {
             }
             updated.updatedAt = max(updated.updatedAt, prior?.updatedAt ?? updated.updatedAt)
             result[lesson.id] = updated
+        }
+        return result
+    }
+
+    /// An item has delayed practice evidence only if a correct retry occurs at least
+    /// seven elapsed days after the beginning of the current correct streak.
+    /// Deleted, future-dated, wrong-lesson and unknown-exercise attempts do not count.
+    /// A later error resets the streak; the historical completion count remains separate.
+    public func practiceEvidence(lesson: Lesson, attempts: [Attempt], progress: LessonProgress? = nil, now: Date = Date()) -> LessonPracticeEvidence {
+        let ids = Set(lesson.exercises.map(\.id))
+        let interval: TimeInterval = 7 * 24 * 60 * 60
+        let relevant = attempts.filter {
+            $0.lessonID == lesson.id && ids.contains($0.exerciseID) &&
+            $0.deletedAt == nil && $0.createdAt <= now
+        }
+        let grouped = Dictionary(grouping: relevant, by: \.exerciseID)
+        var result = LessonPracticeEvidence(exerciseCount: ids.count,
+            attemptedIDs: (progress?.lessonID == lesson.id ? progress?.completedExerciseIDs ?? [] : []).intersection(ids).union(grouped.keys),
+            latestCorrectIDs: [], delayedCorrectIDs: [], readyForDelayedRetryIDs: [])
+        for (id, history) in grouped {
+            var firstCorrect: Date?
+            var latestCorrect: Date?
+            for attempt in history.sorted(by: {
+                if $0.createdAt == $1.createdAt { return $0.id.uuidString < $1.id.uuidString }
+                return $0.createdAt < $1.createdAt
+            }) {
+                if attempt.gradingResult.isCorrect {
+                    if firstCorrect == nil { firstCorrect = attempt.createdAt }
+                    latestCorrect = attempt.createdAt
+                } else {
+                    firstCorrect = nil
+                    latestCorrect = nil
+                }
+            }
+            guard let start = firstCorrect, let last = latestCorrect else { continue }
+            result.latestCorrectIDs.insert(id)
+            if last.timeIntervalSince(start) >= interval {
+                result.delayedCorrectIDs.insert(id)
+            } else if now.timeIntervalSince(start) >= interval {
+                result.readyForDelayedRetryIDs.insert(id)
+            }
         }
         return result
     }
