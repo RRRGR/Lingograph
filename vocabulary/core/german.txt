@@ -2,7 +2,7 @@ a0|ich|pronoun|i|私|mich=対格;mir=与格|主語の ich は文中小文字。|
 a0|du|pronoun|you|君、あなた|dich=対格;dir=与格|親しい相手に。初対面では Sie が一般的。|Wo wohnst du?|君はどこに住んでいるの？
 a0|sein|verb|be|～である、いる|bin=ich;bist=du;ist=er/sie/es;sind=wir/Sie;war=過去;gewesen=過去分詞|sein + 名詞・形容詞・場所。|Ich bin müde.|私は疲れています。
 a0|haben|verb|have|持っている|habe=ich;hat=er/sie/es;hatte=過去;gehabt=過去分詞|haben + 対格。|Ich habe ein Buch.|私は本を持っています。
-a0|nicht|adverb|negation|～ない||動詞・形容詞などを否定。名詞の不定数量には kein。|Ich komme nicht.|私は来ません。
+a0|nicht|adverb|negation|～ない||動詞・形容詞などを否定。不定冠詞付き・無冠詞の名詞を否定する場合は通常 kein。|Ich komme nicht.|私は来ません。
 a0|ja|particle|yes|はい||肯定の返答。|Ja, ich komme.|はい、行きます。
 a0|nein|particle|no|いいえ||否定の返答。|Nein, danke.|いいえ、結構です。
 a0|bitte|particle|please|お願いします||注文・依頼や感謝への返答。|Ein Wasser, bitte.|水を一杯お願いします。
@@ -27,7 +27,7 @@ a2|wichtig|adjective|important|重要な|wichtiger=比較級|wichtig für + 対�
 a2|eigentlich|adverb|actually|実は、本来||質問を和らげる用法もある。|Was willst du eigentlich?|本当は何がしたいの？
 a2|weil|conjunction|because|～なので||従属節の定動詞は末尾。|Ich bleibe hier, weil es regnet.|雨なのでここにいます。
 a2|trotzdem|adverb|nevertheless|それでも||文頭では定動詞が直後に来る。|Es regnet. Trotzdem gehe ich raus.|雨です。それでも外に出ます。
-a2|besser|adjective|better|より良い||gut の比較級。|Heute geht es mir besser.|今日は体調が良くなりました。
+a2|besser|adjective|better|より良い||gut の比較級。形容詞だけでなく副詞的にも使う。|Heute geht es mir besser.|今日は体調が良くなりました。
 b1|entscheiden|verb|decide|決める|entscheidet=現在3人称;entschied=過去;entschieden=過去分詞|sich für etwas entscheiden。|Ich habe mich für den Kurs entschieden.|その講座に決めました。
 b1|Entscheidung|noun|decision|決定|Entscheidungen=複数|die Entscheidung; eine Entscheidung treffen。|Wir müssen eine Entscheidung treffen.|決断を下さなければなりません。
 b1|erreichen|verb|reach|到達する、達成する|erreicht=現在3人称;erreichte=過去;erreicht=過去分詞|ein Ziel erreichen。|Sie hat ihr Ziel erreicht.|彼女は目標を達成しました。

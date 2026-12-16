@@ -25,3 +25,14 @@ test("reject rank evidence not corresponding to listed form",()=>{
  bad.languages.german.ranks["ich.i"].form="wrong";
  assert.throws(()=>compile(sources,bad),/rank not a listed form/);
 });
+
+test("review reporting and corrected morphology preserve draft status",()=>{
+ const r=compile(sources,evidence);
+ assert.equal(r.report.independently_reviewed_entries,0);
+ assert.equal(r.report.review_status_counts.ai_draft,250);
+ assert.ok(Object.values(r.report.level_counts).every(b=>Object.values(b).every(n=>n===10)));
+ const vara=r.entries.find(e=>e.id==="swedish.vara.be");
+ assert.ok(vara.forms.find(f=>f.display==="varit").features.includes("スピーヌム"));
+ const parempi=r.entries.find(e=>e.id==="finnish.parempi.better");
+ assert.ok(!parempi.forms.some(f=>f.display==="paremmin"));
+});

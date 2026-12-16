@@ -16,5 +16,47 @@
   },
   "total": 250,
   "review_status": "ai_draft",
-  "corpus_match_kind": "subtitle surface form, not lemma rank; Cantonese not bundled"
+  "corpus_match_kind": "subtitle surface form, not lemma rank; Cantonese not bundled",
+  "level_counts": {
+    "cantonese": {
+      "a0": 10,
+      "a1": 10,
+      "a2": 10,
+      "b1": 10,
+      "b2": 10
+    },
+    "german": {
+      "a0": 10,
+      "a1": 10,
+      "a2": 10,
+      "b1": 10,
+      "b2": 10
+    },
+    "korean": {
+      "a0": 10,
+      "a1": 10,
+      "a2": 10,
+      "b1": 10,
+      "b2": 10
+    },
+    "swedish": {
+      "a0": 10,
+      "a1": 10,
+      "a2": 10,
+      "b1": 10,
+      "b2": 10
+    },
+    "finnish": {
+      "a0": 10,
+      "a1": 10,
+      "a2": 10,
+      "b1": 10,
+      "b2": 10
+    }
+  },
+  "review_status_counts": {
+    "ai_draft": 250
+  },
+  "independently_reviewed_entries": 0,
+  "pronunciation_check": "Jyutping spelling and syllable count only; lexical readings not verified"
 }
