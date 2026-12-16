@@ -1,0 +1,25 @@
+a0|interaction|佢|pronoun|third-person|その人、彼・彼女||性別を区別しない三人称。|佢係我朋友。|その人は私の友人です。|keoi5|keoi5 hai6 ngo5 pang4 jau5
+a0|interaction|我哋|pronoun|we|私たち||哋は人称代名詞の複数標識。|我哋去。|私たちは行きます。|ngo5 dei6|ngo5 dei6 heoi3
+a0|questions|咩|pronoun|what|何||口語の疑問詞。|呢個係咩呀？|これは何ですか。|me1|ni1 go3 hai6 me1 aa3
+a0|questions|邊度|adverb|where|どこ||場所を尋ねる。|你住邊度呀？|どこに住んでいますか。|bin1 dou6|nei5 zyu6 bin1 dou6 aa3
+a0|questions|幾多|pronoun|how-many|いくつ、いくら||数量や価格を尋ねる。|幾多錢呀？|いくらですか。|gei2 do1|gei2 do1 cin2 aa3
+a0|interaction|呢個|expression|this|これ||呢＋量詞個。|我要呢個。|これが欲しいです。|ni1 go3|ngo5 jiu3 ni1 go3
+a0|interaction|嗰個|expression|that|あれ、それ||離れた対象を指す。|嗰個係咩呀？|あれは何ですか。|go2 go3|go2 go3 hai6 me1 aa3
+a0|numbers|一|numeral|one|一||量詞の前に置く。|一本書。|本一冊。|jat1|jat1 bun2 syu1
+a0|numbers|兩|numeral|two|二、二つ||量詞の前の二。番号などの二とは使い分ける。|兩本書。|本二冊。|loeng5|loeng5 bun2 syu1
+a0|interaction|對唔住|expression|sorry|すみません||謝罪の表現。|對唔住呀。|ごめんなさい。|deoi3 m4 zyu6|deoi3 m4 zyu6 aa3
+a1|food|食|verb|eat|食べる||食飯で食事をする。|我食飯。|ご飯を食べます。|sik6|ngo5 sik6 faan6
+a1|food|飲|verb|drink|飲む||飲水で水を飲む。|我飲水。|水を飲みます。|jam2|ngo5 jam2 seoi2
+a1|shopping|買|verb|buy|買う||目的語を後ろに置く。|我買書。|本を買います。|maai5|ngo5 maai5 syu1
+a1|shopping|錢|noun|money|お金||幾多錢で価格を尋ねる。|我冇錢。|お金がありません。|cin2|ngo5 mou5 cin2
+a1|food|飯|noun|rice-meal|ご飯、食事||食飯は食事をするという意味でも使う。|我想食飯。|食事をしたいです。|faan6|ngo5 soeng2 sik6 faan6
+a1|interaction|想|verb|want|〜したい||想＋動詞。|我想去。|行きたいです。|soeng2|ngo5 soeng2 heoi3
+a1|interaction|睇|verb|look|見る、読む||睇書で本を読む。|我睇書。|本を読みます。|tai2|ngo5 tai2 syu1
+a1|interaction|聽|verb|listen|聞く||聽＋音や話など。|我聽歌。|歌を聴きます。|teng1|ngo5 teng1 go1
+a1|time|聽日|noun|tomorrow|明日||香港口語で使う。|我聽日去。|明日行きます。|ting1 jat6|ngo5 ting1 jat6 heoi3
+a1|time|噚日|noun|yesterday|昨日||香港口語の時間表現。|我噚日買書。|昨日本を買いました。|cam4 jat6|ngo5 cam4 jat6 maai5 syu1
+a1|time|而家|adverb|now|今||動作の時点を示す。|我而家去。|今行きます。|ji4 gaa1|ngo5 ji4 gaa1 heoi3
+a1|people|朋友|noun|friend|友人||人を表す名詞。|佢係我朋友。|その人は私の友人です。|pang4 jau5|keoi5 hai6 ngo5 pang4 jau5
+a1|places|屋企|noun|home|家、自宅||返屋企で家に帰る。|我返屋企。|家に帰ります。|uk1 kei2|ngo5 faan1 uk1 kei2
+a1|transport|巴士|noun|bus|バス||搭巴士でバスに乗る。|我搭巴士。|バスに乗ります。|baa1 si2|ngo5 daap3 baa1 si2
+a1|shopping|平|adjective|cheap|安い||価格が低いという口語の語義。|呢個好平。|これはとても安いです。|peng4|ni1 go3 hou2 peng4

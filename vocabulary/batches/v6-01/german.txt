@@ -1,0 +1,25 @@
+a0|interaction|Sie|pronoun|you-formal|あなた、あなた方（敬称）|Ihnen=与格|敬称のSieは大文字で動詞は三人称複数形。|Wo wohnen Sie?|どこにお住まいですか。
+a0|interaction|wir|pronoun|we|私たち|uns=対格;uns=与格|wirに対応する動詞は一人称複数形。|Wir lernen Deutsch.|私たちはドイツ語を学びます。
+a0|questions|wer|pronoun|who|誰|wen=対格;wem=与格|尋ねる人の文中の役割で形が変わる。|Wer ist das?|それは誰ですか。
+a0|questions|was|pronoun|what|何||物や事柄を尋ねる。|Was ist das?|これは何ですか。
+a0|questions|wo|adverb|where|どこ||場所を尋ねる。移動先にはwohin。|Wo wohnst du?|どこに住んでいますか。
+a0|questions|wie|adverb|how|どのように||名前や様子を尋ねる定型表現にも使う。|Wie heißen Sie?|お名前は何ですか。
+a0|interaction|hallo|interjection|hello|こんにちは||日常の挨拶。|Hallo, wie geht es dir?|こんにちは、元気ですか。
+a0|interaction|Entschuldigung|noun|apology|すみません、謝罪|Entschuldigungen=複数|die Entschuldigung。呼びかけでは単独でも使う。|Entschuldigung, wo ist der Bahnhof?|すみません、駅はどこですか。
+a0|numbers|eins|numeral|one|一||数えるときの形。名詞の前では冠詞einなどを使う。|Eins, zwei, drei.|一、二、三。
+a0|numbers|zwei|numeral|two|二||数詞の後に複数名詞。|Zwei Bücher, bitte.|本を二冊お願いします。
+a1|food|essen|verb|eat|食べる|esse=ich;isst=du;isst=er/sie/es;gegessen=過去分詞|完了形はhabenを使う。|Ich esse Brot.|パンを食べます。
+a1|food|trinken|verb|drink|飲む|trinke=ich;trinkst=du;trinkt=er/sie/es;getrunken=過去分詞|完了形はhabenを使う。|Sie trinkt Wasser.|彼女は水を飲みます。
+a1|shopping|kaufen|verb|buy|買う|kaufe=ich;kauft=er/sie/es;gekauft=過去分詞|買う物は対格。|Ich kaufe ein Buch.|本を一冊買います。
+a1|shopping|Geld|noun|money|お金||das Geld。通常は不可算。|Ich habe kein Geld.|お金がありません。
+a1|food|Brot|noun|bread|パン|Brote=複数|das Brot。種類や個数を表す場合は複数も使う。|Ich möchte Brot.|パンが欲しいです。
+a1|interaction|möchten|verb|would-like|〜したい、欲しい|möchte=1・3人称単数;möchtest=2人称単数|mögenの接続法IIの形として丁寧な希望を表す。|Ich möchte Wasser.|水が欲しいです。
+a1|interaction|lesen|verb|read|読む|lese=ich;liest=du;liest=er/sie/es;gelesen=過去分詞|目的語は対格。|Wir lesen ein Buch.|私たちは本を読みます。
+a1|interaction|sprechen|verb|speak|話す|spreche=ich;sprichst=du;spricht=er/sie/es;gesprochen=過去分詞|言語名とともに使える。|Ich spreche Deutsch.|ドイツ語を話します。
+a1|time|morgen|adverb|tomorrow|明日||副詞morgenは小文字。名詞Morgenとは区別。|Ich komme morgen.|明日来ます。
+a1|time|gestern|adverb|yesterday|昨日||過去の時点。|Gestern war ich hier.|昨日ここにいました。
+a1|time|jetzt|adverb|now|今||現在の時点。|Ich gehe jetzt.|今行きます。
+a1|people|Familie|noun|family|家族|Familien=複数|die Familie。|Meine Familie wohnt hier.|私の家族はここに住んでいます。
+a1|places|Bahnhof|noun|station|鉄道駅|Bahnhöfe=複数|der Bahnhof。zum Bahnhofは駅へ。|Wo ist der Bahnhof?|駅はどこですか。
+a1|transport|Bus|noun|bus|バス|Busse=複数|der Bus。mit dem Busでバスで。|Ich fahre mit dem Bus.|バスで行きます。
+a1|shopping|teuer|adjective|expensive|高い||価格について使う形容詞。|Das ist zu teuer.|それは高すぎます。
