@@ -1240,8 +1240,11 @@
               {
                 "id": "korean.legacy.b1-02:2",
                 "title_ja": "는 게 어때요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a2-05:4"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "連体形を含む提案"
               },
               {
                 "id": "korean.legacy.b1-02:3",
@@ -1844,8 +1847,11 @@
               {
                 "id": "korean.legacy.b1-03:2",
                 "title_ja": "냐고 하다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.b1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "間接話法の疑問文"
               }
             ]
           }
@@ -2423,8 +2429,11 @@
               {
                 "id": "korean.legacy.b1-04:3",
                 "title_ja": "는 동안",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a2-05:4"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "連体形を用いた時間節"
               }
             ]
           }
@@ -4339,27 +4348,67 @@
                     "key": "읽는",
                     "display": "읽는",
                     "features": "現在連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "읽은",
                     "display": "읽은",
                     "features": "過去連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "읽을",
                     "display": "읽을",
                     "features": "未来連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "prospective"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "읽기",
                     "display": "읽기",
                     "features": "名詞化",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "nominalized"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.공부하다.study",
@@ -4372,21 +4421,51 @@
                     "key": "공부하는",
                     "display": "공부하는",
                     "features": "現在連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "공부한",
                     "display": "공부한",
                     "features": "過去連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "공부하기",
                     "display": "공부하기",
                     "features": "名詞化",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "nominalized"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.보다.see",
@@ -4399,21 +4478,52 @@
                     "key": "보는",
                     "display": "보는",
                     "features": "現在連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "본",
                     "display": "본",
                     "features": "過去連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "볼",
                     "display": "볼",
                     "features": "未来連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "prospective"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

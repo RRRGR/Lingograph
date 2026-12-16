@@ -1,0 +1,819 @@
+{
+  "language": "korean",
+  "review_status": "ai_draft",
+  "nodes": [
+    {
+      "key": "a0-01:1",
+      "lesson_id": "korean-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "korean.legacy.a0-01:1",
+      "title_ja": "初声",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:2",
+      "lesson_id": "korean-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "korean.legacy.a0-01:2",
+      "title_ja": "中声",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:3",
+      "lesson_id": "korean-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "korean.legacy.a0-01:3",
+      "title_ja": "終声",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:4",
+      "lesson_id": "korean-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "korean.legacy.a0-01:4",
+      "title_ja": "無音のㅇ",
+      "prerequisite_ids": [
+        "korean.legacy.a0-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "初声位置のㅇの役割"
+    },
+    {
+      "key": "a0-02:1",
+      "lesson_id": "korean-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "korean.legacy.a0-02:1",
+      "title_ja": "定型挨拶",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:2",
+      "lesson_id": "korean-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "korean.legacy.a0-02:2",
+      "title_ja": "합니다体",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:1",
+      "lesson_id": "korean-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "korean.legacy.a0-03:1",
+      "title_ja": "저는",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:2",
+      "lesson_id": "korean-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "korean.legacy.a0-03:2",
+      "title_ja": "이에요/예요",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:3",
+      "lesson_id": "korean-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "korean.legacy.a0-03:3",
+      "title_ja": "은/는",
+      "prerequisite_ids": [
+        "korean.legacy.a0-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "主題助詞を代名詞と結び付ける"
+    },
+    {
+      "key": "a0-04:1",
+      "lesson_id": "korean-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "korean.legacy.a0-04:1",
+      "title_ja": "固有数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:2",
+      "lesson_id": "korean-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "korean.legacy.a0-04:2",
+      "title_ja": "漢数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:3",
+      "lesson_id": "korean-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "korean.legacy.a0-04:3",
+      "title_ja": "얼마예요",
+      "prerequisite_ids": [
+        "korean.legacy.a0-03:2",
+        "korean.legacy.a0-04:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "数詞を使った価格質問"
+    },
+    {
+      "key": "a0-05:1",
+      "lesson_id": "korean-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "korean.legacy.a0-05:1",
+      "title_ja": "이/그/저",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:2",
+      "lesson_id": "korean-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "korean.legacy.a0-05:2",
+      "title_ja": "뭐",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:3",
+      "lesson_id": "korean-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "korean.legacy.a0-05:3",
+      "title_ja": "의",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-07:1",
+      "lesson_id": "korean-a0-v4-lesson-07",
+      "level": "a0",
+      "id": "korean.batchim-liaison",
+      "title_ja": "パッチムと連音",
+      "prerequisite_ids": [
+        "korean.legacy.a0-01:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a1-01:1",
+      "lesson_id": "korean-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "korean.legacy.a1-01:1",
+      "title_ja": "아요/어요",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:2",
+      "lesson_id": "korean-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "korean.legacy.a1-01:2",
+      "title_ja": "해요",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "해요体の하다活用"
+    },
+    {
+      "key": "a1-01:3",
+      "lesson_id": "korean-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "korean.legacy.a1-01:3",
+      "title_ja": "을/를",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:1",
+      "lesson_id": "korean-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "korean.legacy.a1-02:1",
+      "title_ja": "에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:2",
+      "lesson_id": "korean-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "korean.legacy.a1-02:2",
+      "title_ja": "에서",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:3",
+      "lesson_id": "korean-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "korean.legacy.a1-02:3",
+      "title_ja": "가다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:4",
+      "lesson_id": "korean-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "korean.legacy.a1-02:4",
+      "title_ja": "있다/없다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:1",
+      "lesson_id": "korean-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "korean.legacy.a1-03:1",
+      "title_ja": "았/었어요",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "丁寧体の過去"
+    },
+    {
+      "key": "a1-03:2",
+      "lesson_id": "korean-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "korean.legacy.a1-03:2",
+      "title_ja": "했어요",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:2",
+        "korean.legacy.a1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "하다の過去丁寧形"
+    },
+    {
+      "key": "a1-03:3",
+      "lesson_id": "korean-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "korean.legacy.a1-03:3",
+      "title_ja": "안",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:1",
+      "lesson_id": "korean-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "korean.legacy.a1-04:1",
+      "title_ja": "이/가",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:2",
+      "lesson_id": "korean-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "korean.legacy.a1-04:2",
+      "title_ja": "(으)시",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:3",
+      "lesson_id": "korean-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "korean.legacy.a1-04:3",
+      "title_ja": "께서",
+      "prerequisite_ids": [
+        "korean.legacy.a1-04:1",
+        "korean.legacy.a1-04:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "主格助詞の尊敬形"
+    },
+    {
+      "key": "a1-05:1",
+      "lesson_id": "korean-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "korean.legacy.a1-05:1",
+      "title_ja": "시/분",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:2",
+      "lesson_id": "korean-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "korean.legacy.a1-05:2",
+      "title_ja": "에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:3",
+      "lesson_id": "korean-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "korean.legacy.a1-05:3",
+      "title_ja": "부터/까지",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-07:1",
+      "lesson_id": "korean-a1-v4-lesson-07",
+      "level": "a1",
+      "id": "korean.topic-subject",
+      "title_ja": "主題と主語の助詞",
+      "prerequisite_ids": [
+        "korean.legacy.a0-03:3",
+        "korean.legacy.a1-04:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a2-01:1",
+      "lesson_id": "korean-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "korean.legacy.a2-01:1",
+      "title_ja": "고 싶어요",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:2",
+      "lesson_id": "korean-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "korean.legacy.a2-01:2",
+      "title_ja": "(으)ㄹ 거예요",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:1",
+      "lesson_id": "korean-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "korean.legacy.a2-02:1",
+      "title_ja": "아서/어서",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "아/어系語尾の連結"
+    },
+    {
+      "key": "a2-02:2",
+      "lesson_id": "korean-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "korean.legacy.a2-02:2",
+      "title_ja": "하지만",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:3",
+      "lesson_id": "korean-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "korean.legacy.a2-02:3",
+      "title_ja": "(으)ㄹ 수 있다/없다",
+      "prerequisite_ids": [
+        "korean.legacy.a1-02:4"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "存在動詞を含む可能構文"
+    },
+    {
+      "key": "a2-03:1",
+      "lesson_id": "korean-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "korean.legacy.a2-03:1",
+      "title_ja": "아/어 주세요",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "아/어系依頼"
+    },
+    {
+      "key": "a2-03:2",
+      "lesson_id": "korean-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "korean.legacy.a2-03:2",
+      "title_ja": "아/어 보다",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "아/어系試行"
+    },
+    {
+      "key": "a2-03:3",
+      "lesson_id": "korean-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "korean.legacy.a2-03:3",
+      "title_ja": "(으)ㄴ 적이 있다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:1",
+      "lesson_id": "korean-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "korean.legacy.a2-04:1",
+      "title_ja": "(으)로",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:2",
+      "lesson_id": "korean-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "korean.legacy.a2-04:2",
+      "title_ja": "에서 ... 까지",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:3",
+      "lesson_id": "korean-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "korean.legacy.a2-04:3",
+      "title_ja": "-(으)세요",
+      "prerequisite_ids": [
+        "korean.legacy.a1-04:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "尊敬語幹を用いた依頼"
+    },
+    {
+      "key": "a2-05:1",
+      "lesson_id": "korean-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "korean.legacy.a2-05:1",
+      "title_ja": "보다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:2",
+      "lesson_id": "korean-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "korean.legacy.a2-05:2",
+      "title_ja": "더",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:3",
+      "lesson_id": "korean-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "korean.legacy.a2-05:3",
+      "title_ja": "제일",
+      "prerequisite_ids": [
+        "korean.legacy.a2-05:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "比較と最上級"
+    },
+    {
+      "key": "a2-05:4",
+      "lesson_id": "korean-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "korean.legacy.a2-05:4",
+      "title_ja": "-(으)ㄴ名詞修飾",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-07:1",
+      "lesson_id": "korean-a2-v4-lesson-07",
+      "level": "a2",
+      "id": "korean.irregular-verbs",
+      "title_ja": "不規則活用を整理する",
+      "prerequisite_ids": [
+        "korean.legacy.a1-01:1",
+        "korean.legacy.a1-03:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b1-01:1",
+      "lesson_id": "korean-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "korean.legacy.b1-01:1",
+      "title_ja": "고 나서",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:2",
+      "lesson_id": "korean-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "korean.legacy.b1-01:2",
+      "title_ja": "기 전에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:3",
+      "lesson_id": "korean-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "korean.legacy.b1-01:3",
+      "title_ja": "-(으)ㄹ 때",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:1",
+      "lesson_id": "korean-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "korean.legacy.b1-02:1",
+      "title_ja": "(으)면",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:2",
+      "lesson_id": "korean-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "korean.legacy.b1-02:2",
+      "title_ja": "는 게 어때요",
+      "prerequisite_ids": [
+        "korean.legacy.a2-05:4"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "連体形を含む提案"
+    },
+    {
+      "key": "b1-02:3",
+      "lesson_id": "korean-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "korean.legacy.b1-02:3",
+      "title_ja": "-(으)ㅂ시다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:1",
+      "lesson_id": "korean-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "korean.legacy.b1-03:1",
+      "title_ja": "다고/라고 하다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:2",
+      "lesson_id": "korean-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "korean.legacy.b1-03:2",
+      "title_ja": "냐고 하다",
+      "prerequisite_ids": [
+        "korean.legacy.b1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "間接話法の疑問文"
+    },
+    {
+      "key": "b1-04:1",
+      "lesson_id": "korean-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "korean.legacy.b1-04:1",
+      "title_ja": "는데/은데",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:2",
+      "lesson_id": "korean-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "korean.legacy.b1-04:2",
+      "title_ja": "지만",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:3",
+      "lesson_id": "korean-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "korean.legacy.b1-04:3",
+      "title_ja": "는 동안",
+      "prerequisite_ids": [
+        "korean.legacy.a2-05:4"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "連体形を用いた時間節"
+    },
+    {
+      "key": "b1-05:1",
+      "lesson_id": "korean-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "korean.legacy.b1-05:1",
+      "title_ja": "(으)려고",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:2",
+      "lesson_id": "korean-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "korean.legacy.b1-05:2",
+      "title_ja": "기로 하다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:3",
+      "lesson_id": "korean-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "korean.legacy.b1-05:3",
+      "title_ja": "도록",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-07:1",
+      "lesson_id": "korean-b1-v4-lesson-07",
+      "level": "b1",
+      "id": "korean.nominalization-relative",
+      "title_ja": "連体形と名詞化",
+      "prerequisite_ids": [
+        "korean.legacy.a2-05:4",
+        "korean.legacy.a1-03:1",
+        "korean.legacy.b1-01:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b2-01:1",
+      "lesson_id": "korean-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "korean.legacy.b2-01:1",
+      "title_ja": "에 따르면",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:2",
+      "lesson_id": "korean-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "korean.legacy.b2-01:2",
+      "title_ja": "더라도",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:3",
+      "lesson_id": "korean-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "korean.legacy.b2-01:3",
+      "title_ja": "반면에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:1",
+      "lesson_id": "korean-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "korean.legacy.b2-02:1",
+      "title_ja": "는 바람에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:2",
+      "lesson_id": "korean-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "korean.legacy.b2-02:2",
+      "title_ja": "덕분에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:3",
+      "lesson_id": "korean-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "korean.legacy.b2-02:3",
+      "title_ja": "탓에",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:1",
+      "lesson_id": "korean-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "korean.legacy.b2-03:1",
+      "title_ja": "는 것 같다",
+      "prerequisite_ids": [
+        "korean.nominalization-relative"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "連体形と形式名詞による推量"
+    },
+    {
+      "key": "b2-03:2",
+      "lesson_id": "korean-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "korean.legacy.b2-03:2",
+      "title_ja": "나 보다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:3",
+      "lesson_id": "korean-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "korean.legacy.b2-03:3",
+      "title_ja": "-(으)ㄹ 리가 없다",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:1",
+      "lesson_id": "korean-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "korean.legacy.b2-04:1",
+      "title_ja": "습니다体",
+      "prerequisite_ids": [
+        "korean.legacy.a0-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "改まった文体の再利用"
+    },
+    {
+      "key": "b2-04:2",
+      "lesson_id": "korean-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "korean.legacy.b2-04:2",
+      "title_ja": "기 바랍니다",
+      "prerequisite_ids": [
+        "korean.nominalization-relative",
+        "korean.legacy.b2-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "名詞化と改まった依頼"
+    },
+    {
+      "key": "b2-04:3",
+      "lesson_id": "korean-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "korean.legacy.b2-04:3",
+      "title_ja": "주시면 감사하겠습니다",
+      "prerequisite_ids": [
+        "korean.legacy.a2-03:1",
+        "korean.legacy.b1-02:1",
+        "korean.legacy.a1-04:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "依頼、条件、尊敬"
+    },
+    {
+      "key": "b2-05:1",
+      "lesson_id": "korean-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "korean.legacy.b2-05:1",
+      "title_ja": "뿐만 아니라",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:2",
+      "lesson_id": "korean-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "korean.legacy.b2-05:2",
+      "title_ja": "다는 점에서",
+      "prerequisite_ids": [
+        "korean.legacy.b1-03:1",
+        "korean.nominalization-relative"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "引用的連体形による論点"
+    },
+    {
+      "key": "b2-05:3",
+      "lesson_id": "korean-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "korean.legacy.b2-05:3",
+      "title_ja": "결국",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-07:1",
+      "lesson_id": "korean-b2-v4-lesson-07",
+      "level": "b2",
+      "id": "korean.argument-qualification",
+      "title_ja": "判断の根拠と限定",
+      "prerequisite_ids": [
+        "korean.legacy.b1-03:1",
+        "korean.legacy.b2-01:1",
+        "korean.legacy.b2-03:1"
+      ],
+      "dependency_status": "explicit"
+    }
+  ],
+  "report": {
+    "concepts": 80,
+    "editorial_draft": 21,
+    "explicit": 5,
+    "legacy_cluster": 54,
+    "edges": 39
+  }
+}

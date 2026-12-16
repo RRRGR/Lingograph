@@ -413,8 +413,11 @@
               {
                 "id": "korean.legacy.a0-01:4",
                 "title_ja": "無音のㅇ",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a0-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "初声位置のㅇの役割"
               }
             ]
           }
@@ -1391,8 +1394,11 @@
               {
                 "id": "korean.legacy.a0-03:3",
                 "title_ja": "은/는",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a0-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "主題助詞を代名詞と結び付ける"
               }
             ]
           }
@@ -1951,8 +1957,12 @@
               {
                 "id": "korean.legacy.a0-04:3",
                 "title_ja": "얼마예요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a0-03:2",
+                  "korean.legacy.a0-04:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "数詞を使った価格質問"
               }
             ]
           }
@@ -3497,21 +3507,51 @@
                     "key": "옷",
                     "display": "옷",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "옷이",
                     "display": "옷이",
                     "features": "主語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "옷을",
                     "display": "옷을",
                     "features": "目的語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "accusative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.책.book",
@@ -3524,21 +3564,51 @@
                     "key": "책",
                     "display": "책",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "책이",
                     "display": "책이",
                     "features": "主語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "책을",
                     "display": "책을",
                     "features": "目的語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "accusative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.문.door",
@@ -3551,21 +3621,51 @@
                     "key": "문",
                     "display": "문",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "문이",
                     "display": "문이",
                     "features": "主語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "문을",
                     "display": "문을",
                     "features": "目的語助詞付き",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "accusative",
+                          "construction": "particle_attached"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

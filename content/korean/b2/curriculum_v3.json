@@ -2014,8 +2014,11 @@
               {
                 "id": "korean.legacy.b2-03:1",
                 "title_ja": "는 것 같다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.nominalization-relative"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "連体形と形式名詞による推量"
               },
               {
                 "id": "korean.legacy.b2-03:2",
@@ -2702,20 +2705,32 @@
               {
                 "id": "korean.legacy.b2-04:1",
                 "title_ja": "습니다体",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a0-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "改まった文体の再利用"
               },
               {
                 "id": "korean.legacy.b2-04:2",
                 "title_ja": "기 바랍니다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.nominalization-relative",
+                  "korean.legacy.b2-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "名詞化と改まった依頼"
               },
               {
                 "id": "korean.legacy.b2-04:3",
                 "title_ja": "주시면 감사하겠습니다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a2-03:1",
+                  "korean.legacy.b1-02:1",
+                  "korean.legacy.a1-04:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "依頼、条件、尊敬"
               }
             ]
           }
@@ -3348,8 +3363,12 @@
               {
                 "id": "korean.legacy.b2-05:2",
                 "title_ja": "다는 점에서",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.b1-03:1",
+                  "korean.nominalization-relative"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "引用的連体形による論点"
               },
               {
                 "id": "korean.legacy.b2-05:3",
@@ -5161,21 +5180,49 @@
                     "key": "근거",
                     "display": "근거",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "근거가",
                     "display": "근거가",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "근거는",
                     "display": "근거는",
                     "features": "主題",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "discourse_role": "topic"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.결론.conclusion",
@@ -5188,15 +5235,34 @@
                     "key": "결론",
                     "display": "결론",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "결론을",
                     "display": "결론을",
                     "features": "目的格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "accusative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.현재.present",
@@ -5209,15 +5275,34 @@
                     "key": "현재",
                     "display": "현재",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "현재로서는",
                     "display": "현재로서는",
                     "features": "現時点では",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "temporal_expression"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.자료.data",
@@ -5230,21 +5315,49 @@
                     "key": "자료",
                     "display": "자료",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "자료가",
                     "display": "자료가",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "자료를",
                     "display": "자료를",
                     "features": "目的格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "accusative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.부족하다.insufficient",
@@ -5257,15 +5370,36 @@
                     "key": "부족해요",
                     "display": "부족해요",
                     "features": "丁寧現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "speech_level": "haeyo",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "부족합니다",
                     "display": "부족합니다",
                     "features": "正式現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "speech_level": "hapsyo",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.필요하다.necessary",
@@ -5278,15 +5412,36 @@
                     "key": "필요해요",
                     "display": "필요해요",
                     "features": "丁寧現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "speech_level": "haeyo",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "필요합니다",
                     "display": "필요합니다",
                     "features": "正式現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "speech_level": "hapsyo",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.내리다.conclude",
@@ -5299,21 +5454,49 @@
                     "key": "내리다",
                     "display": "내리다",
                     "features": "辞書形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "dictionary"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "내리기",
                     "display": "내리기",
                     "features": "名詞化",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "nominalized"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "내려요",
                     "display": "내려요",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.아직.still",
@@ -5326,9 +5509,19 @@
                     "key": "아직",
                     "display": "아직",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.확인하다.confirm",
@@ -5341,15 +5534,35 @@
                     "key": "확인할",
                     "display": "확인할",
                     "features": "未来連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "prospective"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "확인해야",
                     "display": "확인해야",
                     "features": "確認しなければ",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "obligation_connective"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.어렵다.difficult",
@@ -5362,15 +5575,36 @@
                     "key": "어려워요",
                     "display": "어려워요",
                     "features": "丁寧現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "speech_level": "haeyo",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "어려울",
                     "display": "어려울",
                     "features": "未来連体形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "adnominal",
+                          "relative_time": "prospective"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.필요.need",
@@ -5383,15 +5617,34 @@
                     "key": "필요",
                     "display": "필요",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "필요가",
                     "display": "필요가",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }
