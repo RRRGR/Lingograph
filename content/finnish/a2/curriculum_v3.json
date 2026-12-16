@@ -593,7 +593,53 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "語幹交替と属格"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "行為の途中と完了した結果を区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-01-v3-question-01",
+                    "finnish-a2-v3-lesson-01-v3-question-02",
+                    "finnish-a2-v3-lesson-01-v3-question-03",
+                    "finnish-a2-v3-lesson-01-v3-recall-04",
+                    "finnish-a2-v3-lesson-01-v3-recall-05",
+                    "finnish-a2-v3-lesson-01-v3-review-03",
+                    "finnish-a2-v3-lesson-01-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-01-v4-dictation-1",
+                    "finnish-a2-v3-lesson-01-v4-dictation-2",
+                    "finnish-a2-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-01-v4-cloze-1",
+                    "finnish-a2-v3-lesson-01-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1141,7 +1187,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "過去の行動を肯定・否定で述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-02-v3-question-01",
+                    "finnish-a2-v3-lesson-02-v3-question-02",
+                    "finnish-a2-v3-lesson-02-v3-question-03",
+                    "finnish-a2-v3-lesson-02-v3-recall-04",
+                    "finnish-a2-v3-lesson-02-v3-recall-05",
+                    "finnish-a2-v3-lesson-02-v3-review-01",
+                    "finnish-a2-v3-lesson-02-v3-review-03",
+                    "finnish-a2-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-02-v4-dictation-1",
+                    "finnish-a2-v3-lesson-02-v4-dictation-2",
+                    "finnish-a2-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-02-v4-cloze-1",
+                    "finnish-a2-v3-lesson-02-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1808,7 +1895,56 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "経験を表す完了形"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "これまでの経験を完了形で語れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-03-v3-question-01",
+                    "finnish-a2-v3-lesson-03-v3-question-02",
+                    "finnish-a2-v3-lesson-03-v3-question-03",
+                    "finnish-a2-v3-lesson-03-v3-recall-04",
+                    "finnish-a2-v3-lesson-03-v3-recall-05",
+                    "finnish-a2-v3-lesson-03-v3-recall-06",
+                    "finnish-a2-v3-lesson-03-v3-review-01",
+                    "finnish-a2-v3-lesson-03-v3-review-07",
+                    "finnish-a2-v3-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-03-v4-dictation-1",
+                    "finnish-a2-v3-lesson-03-v4-dictation-2",
+                    "finnish-a2-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-03-v4-cloze-1",
+                    "finnish-a2-v3-lesson-03-v4-cloze-2",
+                    "finnish-a2-v3-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2413,7 +2549,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "予定や必要なことを伝えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-04-v3-question-01",
+                    "finnish-a2-v3-lesson-04-v3-question-02",
+                    "finnish-a2-v3-lesson-04-v3-question-03",
+                    "finnish-a2-v3-lesson-04-v3-recall-04",
+                    "finnish-a2-v3-lesson-04-v3-recall-05",
+                    "finnish-a2-v3-lesson-04-v3-recall-06",
+                    "finnish-a2-v3-lesson-04-v3-review-01",
+                    "finnish-a2-v3-lesson-04-v3-review-03",
+                    "finnish-a2-v3-lesson-04-v3-review-07",
+                    "finnish-a2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-04-v4-dictation-1",
+                    "finnish-a2-v3-lesson-04-v4-dictation-2",
+                    "finnish-a2-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-04-v4-cloze-1",
+                    "finnish-a2-v3-lesson-04-v4-cloze-2",
+                    "finnish-a2-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3033,7 +3213,50 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "形容詞の格一致"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "特徴を比べて選択できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-05-v3-question-01",
+                    "finnish-a2-v3-lesson-05-v3-question-02",
+                    "finnish-a2-v3-lesson-05-v3-question-03",
+                    "finnish-a2-v3-lesson-05-v3-recall-04",
+                    "finnish-a2-v3-lesson-05-v3-recall-05",
+                    "finnish-a2-v3-lesson-05-v3-review-01",
+                    "finnish-a2-v3-lesson-05-v3-review-03",
+                    "finnish-a2-v3-lesson-05-v3-review-07",
+                    "finnish-a2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-05-v4-dictation-1",
+                    "finnish-a2-v3-lesson-05-v4-dictation-2",
+                    "finnish-a2-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-05-v4-cloze-1",
+                    "finnish-a2-v3-lesson-05-v4-cloze-2",
+                    "finnish-a2-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3669,7 +3892,37 @@
                 "before_prep_known_tokens": 11
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "過去と完了、希望、比較を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-06-v3-question-01",
+                    "finnish-a2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v3-lesson-06-v3-question-03",
+                    "finnish-a2-v3-lesson-06-v3-review-01",
+                    "finnish-a2-v3-lesson-06-v3-review-03",
+                    "finnish-a2-v3-lesson-06-v3-review-07",
+                    "finnish-a2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4451,7 +4704,56 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "複数主格と複数部分格を区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a2-v4-lesson-07-v4-question-1",
+                    "finnish-a2-v4-lesson-07-v4-question-2",
+                    "finnish-a2-v4-lesson-07-v4-question-3",
+                    "finnish-a2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a2-v4-lesson-07-v4-form-1-2",
+                    "finnish-a2-v4-lesson-07-v4-form-1-3",
+                    "finnish-a2-v4-lesson-07-v4-form-2-2",
+                    "finnish-a2-v4-lesson-07-v4-form-2-3",
+                    "finnish-a2-v4-lesson-07-v4-form-3-2",
+                    "finnish-a2-v4-lesson-07-v4-form-3-3",
+                    "finnish-a2-v4-lesson-07-v4-cloze-1",
+                    "finnish-a2-v4-lesson-07-v4-cloze-2",
+                    "finnish-a2-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a2-v4-lesson-07-v4-dictation-1",
+                    "finnish-a2-v4-lesson-07-v4-dictation-2",
+                    "finnish-a2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "finnish.transfer.a2",
+                "prompt_ja": "ここに家が何軒かあることと、りんごを何個か持っていることを述べる。",
+                "criteria_ja": "複数部分格を使う。",
+                "sample_answer": "Täällä on taloja. Minulla on omenoita."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

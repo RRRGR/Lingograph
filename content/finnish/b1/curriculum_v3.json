@@ -708,7 +708,56 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "理由と結果を説明して会話をつなげられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-01-v3-question-01",
+                    "finnish-b1-v3-lesson-01-v3-question-02",
+                    "finnish-b1-v3-lesson-01-v3-question-03",
+                    "finnish-b1-v3-lesson-01-v3-recall-04",
+                    "finnish-b1-v3-lesson-01-v3-recall-05",
+                    "finnish-b1-v3-lesson-01-v3-recall-06",
+                    "finnish-b1-v3-lesson-01-v3-review-03",
+                    "finnish-b1-v3-lesson-01-v3-review-07",
+                    "finnish-b1-v3-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-01-v4-dictation-1",
+                    "finnish-b1-v3-lesson-01-v4-dictation-2",
+                    "finnish-b1-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-01-v4-cloze-1",
+                    "finnish-b1-v3-lesson-01-v4-cloze-2",
+                    "finnish-b1-v3-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1355,7 +1404,55 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "可能動詞の条件法疑問"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "条件に応じた提案や丁寧な依頼ができる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-02-v3-question-01",
+                    "finnish-b1-v3-lesson-02-v3-question-02",
+                    "finnish-b1-v3-lesson-02-v3-question-03",
+                    "finnish-b1-v3-lesson-02-v3-recall-04",
+                    "finnish-b1-v3-lesson-02-v3-recall-05",
+                    "finnish-b1-v3-lesson-02-v3-review-01",
+                    "finnish-b1-v3-lesson-02-v3-review-03",
+                    "finnish-b1-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-02-v4-dictation-1",
+                    "finnish-b1-v3-lesson-02-v4-dictation-2",
+                    "finnish-b1-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-02-v4-cloze-1",
+                    "finnish-b1-v3-lesson-02-v4-cloze-2",
+                    "finnish-b1-v3-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1949,7 +2046,54 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "関係詞の格選択"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "人物や物を特定し、情報を追加できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-03-v3-question-01",
+                    "finnish-b1-v3-lesson-03-v3-question-02",
+                    "finnish-b1-v3-lesson-03-v3-question-03",
+                    "finnish-b1-v3-lesson-03-v3-recall-04",
+                    "finnish-b1-v3-lesson-03-v3-review-01",
+                    "finnish-b1-v3-lesson-03-v3-review-07",
+                    "finnish-b1-v3-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-03-v4-dictation-1",
+                    "finnish-b1-v3-lesson-03-v4-dictation-2",
+                    "finnish-b1-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-03-v4-cloze-1",
+                    "finnish-b1-v3-lesson-03-v4-cloze-2",
+                    "finnish-b1-v3-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2504,7 +2648,48 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "過去完了の助動詞"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "過去の出来事を前後関係とともに語れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-04-v3-question-01",
+                    "finnish-b1-v3-lesson-04-v3-question-02",
+                    "finnish-b1-v3-lesson-04-v3-question-03",
+                    "finnish-b1-v3-lesson-04-v3-recall-04",
+                    "finnish-b1-v3-lesson-04-v3-review-01",
+                    "finnish-b1-v3-lesson-04-v3-review-03",
+                    "finnish-b1-v3-lesson-04-v3-review-07",
+                    "finnish-b1-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-04-v4-dictation-1",
+                    "finnish-b1-v3-lesson-04-v4-dictation-2",
+                    "finnish-b1-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-04-v4-cloze-1",
+                    "finnish-b1-v3-lesson-04-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3137,7 +3322,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "理由を添えて反対意見や代替案を出せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-05-v3-question-01",
+                    "finnish-b1-v3-lesson-05-v3-question-02",
+                    "finnish-b1-v3-lesson-05-v3-question-03",
+                    "finnish-b1-v3-lesson-05-v3-recall-04",
+                    "finnish-b1-v3-lesson-05-v3-recall-05",
+                    "finnish-b1-v3-lesson-05-v3-recall-06",
+                    "finnish-b1-v3-lesson-05-v3-review-01",
+                    "finnish-b1-v3-lesson-05-v3-review-03",
+                    "finnish-b1-v3-lesson-05-v3-review-07",
+                    "finnish-b1-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-05-v4-dictation-1",
+                    "finnish-b1-v3-lesson-05-v4-dictation-2",
+                    "finnish-b1-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-05-v4-cloze-1",
+                    "finnish-b1-v3-lesson-05-v4-cloze-2",
+                    "finnish-b1-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3860,7 +4089,37 @@
                 "before_prep_known_tokens": 13
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "関係節、仮定、過去の前後関係を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-06-v3-question-01",
+                    "finnish-b1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v3-lesson-06-v3-question-03",
+                    "finnish-b1-v3-lesson-06-v3-review-01",
+                    "finnish-b1-v3-lesson-06-v3-review-03",
+                    "finnish-b1-v3-lesson-06-v3-review-07",
+                    "finnish-b1-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4482,7 +4741,52 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "自分と他者の所有を明確に表現できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-b1-v4-lesson-07-v4-question-1",
+                    "finnish-b1-v4-lesson-07-v4-question-2",
+                    "finnish-b1-v4-lesson-07-v4-question-3",
+                    "finnish-b1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-b1-v4-lesson-07-v4-form-1-2",
+                    "finnish-b1-v4-lesson-07-v4-form-1-3",
+                    "finnish-b1-v4-lesson-07-v4-form-2-2",
+                    "finnish-b1-v4-lesson-07-v4-form-3-2",
+                    "finnish-b1-v4-lesson-07-v4-cloze-1"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-b1-v4-lesson-07-v4-dictation-1",
+                    "finnish-b1-v4-lesson-07-v4-dictation-2",
+                    "finnish-b1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "finnish.transfer.b1",
+                "prompt_ja": "自分の本と友人について述べ、自分の意見を添える。",
+                "criteria_ja": "所有接尾辞と意見の定型表現。",
+                "sample_answer": "Kirjani on pöydällä. Ystäväni asuu täällä. Mielestäni tämä on hyvä idea."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

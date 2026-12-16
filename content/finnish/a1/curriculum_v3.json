@@ -582,7 +582,53 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "母音調和と疑問接語"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "毎日の行動を人称に合わせて述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-01-v3-question-01",
+                    "finnish-a1-v3-lesson-01-v3-question-02",
+                    "finnish-a1-v3-lesson-01-v3-question-03",
+                    "finnish-a1-v3-lesson-01-v3-recall-04",
+                    "finnish-a1-v3-lesson-01-v3-recall-05",
+                    "finnish-a1-v3-lesson-01-v3-recall-06",
+                    "finnish-a1-v3-lesson-01-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-01-v4-dictation-1",
+                    "finnish-a1-v3-lesson-01-v4-dictation-2",
+                    "finnish-a1-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-01-v4-cloze-2",
+                    "finnish-a1-v3-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1135,7 +1181,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "日常の行動を否定し、相手に尋ねられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-02-v3-question-01",
+                    "finnish-a1-v3-lesson-02-v3-question-02",
+                    "finnish-a1-v3-lesson-02-v3-question-03",
+                    "finnish-a1-v3-lesson-02-v3-recall-04",
+                    "finnish-a1-v3-lesson-02-v3-recall-05",
+                    "finnish-a1-v3-lesson-02-v3-review-01",
+                    "finnish-a1-v3-lesson-02-v3-review-03",
+                    "finnish-a1-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-02-v4-dictation-1",
+                    "finnish-a1-v3-lesson-02-v4-dictation-2",
+                    "finnish-a1-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-02-v4-cloze-2",
+                    "finnish-a1-v3-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1744,7 +1831,54 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "内部の位置と方向"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "どこに・どこから・どこへを区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-03-v3-question-01",
+                    "finnish-a1-v3-lesson-03-v3-question-02",
+                    "finnish-a1-v3-lesson-03-v3-question-03",
+                    "finnish-a1-v3-lesson-03-v3-recall-04",
+                    "finnish-a1-v3-lesson-03-v3-recall-05",
+                    "finnish-a1-v3-lesson-03-v3-review-01",
+                    "finnish-a1-v3-lesson-03-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-03-v4-dictation-1",
+                    "finnish-a1-v3-lesson-03-v4-dictation-2",
+                    "finnish-a1-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-03-v4-cloze-1",
+                    "finnish-a1-v3-lesson-03-v4-cloze-2",
+                    "finnish-a1-v3-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2360,7 +2494,50 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "外部の位置と方向"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "所有を表し、物の位置を説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-04-v3-question-01",
+                    "finnish-a1-v3-lesson-04-v3-question-02",
+                    "finnish-a1-v3-lesson-04-v3-question-03",
+                    "finnish-a1-v3-lesson-04-v3-recall-04",
+                    "finnish-a1-v3-lesson-04-v3-recall-05",
+                    "finnish-a1-v3-lesson-04-v3-recall-06",
+                    "finnish-a1-v3-lesson-04-v3-review-01",
+                    "finnish-a1-v3-lesson-04-v3-review-03",
+                    "finnish-a1-v3-lesson-04-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-04-v4-dictation-1",
+                    "finnish-a1-v3-lesson-04-v4-dictation-2",
+                    "finnish-a1-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-04-v4-cloze-1",
+                    "finnish-a1-v3-lesson-04-v4-cloze-2",
+                    "finnish-a1-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2925,7 +3102,49 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "何時に行動するか説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-05-v3-question-01",
+                    "finnish-a1-v3-lesson-05-v3-question-02",
+                    "finnish-a1-v3-lesson-05-v3-question-03",
+                    "finnish-a1-v3-lesson-05-v3-recall-04",
+                    "finnish-a1-v3-lesson-05-v3-recall-05",
+                    "finnish-a1-v3-lesson-05-v3-recall-06",
+                    "finnish-a1-v3-lesson-05-v3-review-01",
+                    "finnish-a1-v3-lesson-05-v3-review-03",
+                    "finnish-a1-v3-lesson-05-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-05-v4-dictation-1",
+                    "finnish-a1-v3-lesson-05-v4-dictation-2",
+                    "finnish-a1-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-05-v4-cloze-1",
+                    "finnish-a1-v3-lesson-05-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3491,7 +3710,36 @@
                 "before_prep_known_tokens": 7
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "場所・所有・時刻を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-06-v3-question-01",
+                    "finnish-a1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v3-lesson-06-v3-question-03",
+                    "finnish-a1-v3-lesson-06-v3-review-01",
+                    "finnish-a1-v3-lesson-06-v3-review-03",
+                    "finnish-a1-v3-lesson-06-v3-review-07"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4313,7 +4561,57 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "内格・所有格の語幹を適切に選べる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a1-v4-lesson-07-v4-question-1",
+                    "finnish-a1-v4-lesson-07-v4-question-2",
+                    "finnish-a1-v4-lesson-07-v4-question-3",
+                    "finnish-a1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a1-v4-lesson-07-v4-form-1-2",
+                    "finnish-a1-v4-lesson-07-v4-form-1-3",
+                    "finnish-a1-v4-lesson-07-v4-form-2-2",
+                    "finnish-a1-v4-lesson-07-v4-form-2-3",
+                    "finnish-a1-v4-lesson-07-v4-form-2-4",
+                    "finnish-a1-v4-lesson-07-v4-form-3-2",
+                    "finnish-a1-v4-lesson-07-v4-form-3-3",
+                    "finnish-a1-v4-lesson-07-v4-cloze-1",
+                    "finnish-a1-v4-lesson-07-v4-cloze-2",
+                    "finnish-a1-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a1-v4-lesson-07-v4-dictation-1",
+                    "finnish-a1-v4-lesson-07-v4-dictation-2",
+                    "finnish-a1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "finnish.transfer.a1",
+                "prompt_ja": "店にいることと花が机の上にあることを述べる。",
+                "criteria_ja": "子音階程交替と場所の格。",
+                "sample_answer": "Olen kaupassa. Kukka on pöydällä."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

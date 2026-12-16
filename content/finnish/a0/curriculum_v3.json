@@ -453,7 +453,92 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "挨拶を書き、長母音と重子音を区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-01-v3-question-01",
+                    "finnish-a0-v3-lesson-01-v3-question-02",
+                    "finnish-a0-v3-lesson-01-v3-question-03",
+                    "finnish-a0-v3-lesson-01-v3-recall-04",
+                    "finnish-a0-v3-lesson-01-v3-recall-05"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-01-v4-dictation-1",
+                    "finnish-a0-v3-lesson-01-v4-dictation-2",
+                    "finnish-a0-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-01-v4-cloze-1",
+                    "finnish-a0-v3-lesson-01-v4-cloze-2",
+                    "finnish-a0-v3-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": [
+                {
+                  "id": "finnish.pronunciation.vowel-length",
+                  "title_ja": "母音の長短",
+                  "instruction_ja": "長母音は同じ母音を長く保つ。母音の長さで語の意味が変わる。",
+                  "examples": [
+                    {
+                      "text": "tuli",
+                      "note_ja": "火"
+                    },
+                    {
+                      "text": "tuuli",
+                      "note_ja": "風"
+                    }
+                  ]
+                },
+                {
+                  "id": "finnish.pronunciation.consonant-length",
+                  "title_ja": "子音の長短",
+                  "instruction_ja": "二重子音は閉鎖や摩擦の時間を長くする。余分な母音は入れない。",
+                  "examples": [
+                    {
+                      "text": "tuli",
+                      "note_ja": "火"
+                    },
+                    {
+                      "text": "tulli",
+                      "note_ja": "税関"
+                    }
+                  ]
+                },
+                {
+                  "id": "finnish.pronunciation.harmony",
+                  "title_ja": "母音調和と語の強勢",
+                  "instruction_ja": "a/o/uとä/ö/yの系列を比べ、通常は第一音節に主強勢を置く。",
+                  "examples": [
+                    {
+                      "text": "talossa",
+                      "note_ja": "家の中で"
+                    },
+                    {
+                      "text": "kylässä",
+                      "note_ja": "村で・訪問中"
+                    }
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -974,7 +1059,47 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "名前と出身を丁寧に尋ねて答えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-02-v3-question-01",
+                    "finnish-a0-v3-lesson-02-v3-question-02",
+                    "finnish-a0-v3-lesson-02-v3-question-03",
+                    "finnish-a0-v3-lesson-02-v3-recall-04",
+                    "finnish-a0-v3-lesson-02-v3-recall-05",
+                    "finnish-a0-v3-lesson-02-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-02-v4-dictation-1",
+                    "finnish-a0-v3-lesson-02-v4-dictation-2",
+                    "finnish-a0-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-02-v4-cloze-1",
+                    "finnish-a0-v3-lesson-02-v4-cloze-2",
+                    "finnish-a0-v3-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1525,7 +1650,48 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "ollaの疑問形"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "身の回りの物を指して質問できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-03-v3-question-01",
+                    "finnish-a0-v3-lesson-03-v3-question-02",
+                    "finnish-a0-v3-lesson-03-v3-question-03",
+                    "finnish-a0-v3-lesson-03-v3-recall-04",
+                    "finnish-a0-v3-lesson-03-v3-recall-05",
+                    "finnish-a0-v3-lesson-03-v3-recall-06",
+                    "finnish-a0-v3-lesson-03-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-03-v4-dictation-1",
+                    "finnish-a0-v3-lesson-03-v4-dictation-2",
+                    "finnish-a0-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-03-v4-cloze-1",
+                    "finnish-a0-v3-lesson-03-v4-cloze-2",
+                    "finnish-a0-v3-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2069,7 +2235,48 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "主格と部分格を数詞で対照"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "飲み物を一杯頼み、感謝できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-04-v3-question-01",
+                    "finnish-a0-v3-lesson-04-v3-question-02",
+                    "finnish-a0-v3-lesson-04-v3-question-03",
+                    "finnish-a0-v3-lesson-04-v3-recall-04",
+                    "finnish-a0-v3-lesson-04-v3-recall-05",
+                    "finnish-a0-v3-lesson-04-v3-review-01",
+                    "finnish-a0-v3-lesson-04-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-04-v4-dictation-1",
+                    "finnish-a0-v3-lesson-04-v4-dictation-2",
+                    "finnish-a0-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-04-v4-cloze-1",
+                    "finnish-a0-v3-lesson-04-v4-cloze-2",
+                    "finnish-a0-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2625,7 +2832,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "1〜10と金額を聞いて注文できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-05-v3-question-01",
+                    "finnish-a0-v3-lesson-05-v3-question-02",
+                    "finnish-a0-v3-lesson-05-v3-question-03",
+                    "finnish-a0-v3-lesson-05-v3-recall-04",
+                    "finnish-a0-v3-lesson-05-v3-recall-05",
+                    "finnish-a0-v3-lesson-05-v3-review-01",
+                    "finnish-a0-v3-lesson-05-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-05-v4-dictation-1",
+                    "finnish-a0-v3-lesson-05-v4-dictation-2",
+                    "finnish-a0-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-05-v4-cloze-1",
+                    "finnish-a0-v3-lesson-05-v4-cloze-2",
+                    "finnish-a0-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3113,7 +3361,35 @@
                 "before_prep_known_tokens": 6
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "挨拶と注文、値段を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-06-v3-question-01",
+                    "finnish-a0-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v3-lesson-06-v3-question-03",
+                    "finnish-a0-v3-lesson-06-v3-review-01",
+                    "finnish-a0-v3-lesson-06-v3-review-03"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3990,7 +4266,58 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "語の母音に合わせて疑問の接語を選べる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "finnish-a0-v4-lesson-07-v4-question-1",
+                    "finnish-a0-v4-lesson-07-v4-question-2",
+                    "finnish-a0-v4-lesson-07-v4-question-3",
+                    "finnish-a0-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "finnish-a0-v4-lesson-07-v4-form-1-2",
+                    "finnish-a0-v4-lesson-07-v4-form-1-3",
+                    "finnish-a0-v4-lesson-07-v4-form-1-4",
+                    "finnish-a0-v4-lesson-07-v4-form-2-2",
+                    "finnish-a0-v4-lesson-07-v4-form-2-3",
+                    "finnish-a0-v4-lesson-07-v4-form-2-4",
+                    "finnish-a0-v4-lesson-07-v4-form-3-2",
+                    "finnish-a0-v4-lesson-07-v4-form-3-3",
+                    "finnish-a0-v4-lesson-07-v4-cloze-1",
+                    "finnish-a0-v4-lesson-07-v4-cloze-2",
+                    "finnish-a0-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "finnish-a0-v4-lesson-07-v4-dictation-1",
+                    "finnish-a0-v4-lesson-07-v4-dictation-2",
+                    "finnish-a0-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "finnish.transfer.a0",
+                "prompt_ja": "食べるか、飲むか、日本出身かを尋ねる三つの質問を書く。",
+                "criteria_ja": "母音調和に応じた-ko/-kö。",
+                "sample_answer": "Syötkö? Juotko? Oletko Japanista?"
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
