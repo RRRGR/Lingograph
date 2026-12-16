@@ -13,7 +13,7 @@ a1|food|trinken|verb|drink|飲む|trinke=ich;trinkst=du;trinkt=er/sie/es;getrunk
 a1|shopping|kaufen|verb|buy|買う|kaufe=ich;kauft=er/sie/es;gekauft=過去分詞|買う物は対格。|Ich kaufe ein Buch.|本を一冊買います。
 a1|shopping|Geld|noun|money|お金||das Geld。通常は不可算。|Ich habe kein Geld.|お金がありません。
 a1|food|Brot|noun|bread|パン|Brote=複数|das Brot。種類や個数を表す場合は複数も使う。|Ich möchte Brot.|パンが欲しいです。
-a1|interaction|möchten|verb|would-like|〜したい、欲しい|möchte=1・3人称単数;möchtest=2人称単数|mögenの接続法IIの形として丁寧な希望を表す。|Ich möchte Wasser.|水が欲しいです。
+a1|interaction|mögen|verb|like|好む、好きである|mag=1・3人称単数;magst=2人称単数;gemocht=過去分詞|magは直説法。möchteは接続法IIで丁寧な希望を表す。|Ich mag Musik.|音楽が好きです。
 a1|interaction|lesen|verb|read|読む|lese=ich;liest=du;liest=er/sie/es;gelesen=過去分詞|目的語は対格。|Wir lesen ein Buch.|私たちは本を読みます。
 a1|interaction|sprechen|verb|speak|話す|spreche=ich;sprichst=du;spricht=er/sie/es;gesprochen=過去分詞|言語名とともに使える。|Ich spreche Deutsch.|ドイツ語を話します。
 a1|time|morgen|adverb|tomorrow|明日||副詞morgenは小文字。名詞Morgenとは区別。|Ich komme morgen.|明日来ます。

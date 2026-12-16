@@ -6,7 +6,7 @@ a0|questions|var|adverb|where|どこ||場所を尋ねる。方向にはvartも�
 a0|questions|hur|adverb|how|どのように||様子や方法を尋ねる。|Hur mår du?|元気ですか。
 a0|interaction|det här|expression|this|これ||近くの物を指す。|Vad är det här?|これは何ですか。
 a0|interaction|förlåt|interjection|sorry|ごめんなさい||謝罪に使う。|Förlåt, jag är sen.|ごめんなさい、遅れました。
-a0|numbers|en|numeral|one|一||ett語の前ではett。|En bok, tack.|本を一冊お願いします。
+a0|numbers|en|numeral|one|一|ett=ett語|ett語の前ではett。|En bok, tack.|本を一冊お願いします。
 a0|numbers|två|numeral|two|二||複数名詞と組み合わせる。|Två böcker, tack.|本を二冊お願いします。
 a1|food|äta|verb|eat|食べる|äter=現在;åt=過去;ätit=スピーヌム（ha と完了時制を作る形）|不規則動詞。|Jag äter bröd.|パンを食べます。
 a1|food|dricka|verb|drink|飲む|dricker=現在;drack=過去;druckit=スピーヌム（ha と完了時制を作る形）|不規則動詞。|Jag dricker vatten.|水を飲みます。
