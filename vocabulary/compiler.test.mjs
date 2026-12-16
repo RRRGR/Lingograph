@@ -36,3 +36,23 @@ test("review reporting and corrected morphology preserve draft status",()=>{
  const parempi=r.entries.find(e=>e.id==="finnish.parempi.better");
  assert.ok(!parempi.forms.some(f=>f.display==="paremmin"));
 });
+
+import {auditVocabulary} from "./audit.mjs";
+const ledger=JSON.parse(read("review/records.json"));
+test("review ledger covers current entries without upgrading draft status",()=>{
+ const result=auditVocabulary(compile(sources,evidence).entries,ledger);
+ assert.equal(result.review_report.screened,250);
+ assert.equal(result.review_report.independently_reviewed,0);
+ assert.ok(result.entries.every(e=>e.review_status==="ai_draft"&&e.editorial_review));
+ assert.equal(result.lexicon.lexemes.flatMap(l=>l.senses).length,250);
+ assert.deepEqual(result,auditVocabulary(compile(sources,evidence).entries,ledger));
+});
+test("review ledger rejects stale and orphaned reviews",()=>{
+ const entries=compile(sources,evidence).entries;
+ const stale=structuredClone(ledger);stale.records[0].snapshot.meaning_ja="changed";
+ assert.throws(()=>auditVocabulary(entries,stale),/stale vocabulary review/);
+ const orphan=structuredClone(ledger);orphan.records[0].id="unknown";
+ assert.throws(()=>auditVocabulary(entries,orphan),/unknown or duplicate review ID/);
+ const duplicate=structuredClone(ledger);duplicate.records.push(duplicate.records[0]);
+ assert.throws(()=>auditVocabulary(entries,duplicate),/unknown or duplicate review ID/);
+});

@@ -15,7 +15,19 @@
     "example_reading": "ngo5 hai6 hok6 saang1",
     "editorial_order": 1,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.你.you",
@@ -33,7 +45,19 @@
     "example_reading": "nei5 giu3 me1 meng2 aa3",
     "editorial_order": 2,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.係.be",
@@ -51,7 +75,19 @@
     "example_reading": "ngo5 hai6 jat6 bun2 jan4",
     "editorial_order": 3,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.有.have",
@@ -69,7 +105,19 @@
     "example_reading": "ngo5 jau5 jat1 bun2 syu1",
     "editorial_order": 4,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.冇.absent",
@@ -87,7 +135,19 @@
     "example_reading": "ngo5 mou5 si4 gaan3",
     "editorial_order": 5,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.唔.negation",
@@ -105,7 +165,19 @@
     "example_reading": "ngo5 m4 heoi3",
     "editorial_order": 6,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.你好.hello",
@@ -116,14 +188,28 @@
     "sense_id": "hello",
     "meaning_ja": "こんにちは",
     "forms": [],
-    "usage_ja": "初対面の挨拶など。",
+    "usage_ja": "挨拶。初対面や丁寧な場面で使う。親しい相手には別の挨拶も自然。",
     "example": "你好，我叫阿明。",
     "example_translation_ja": "こんにちは、アーミンです。",
     "reading": "nei5 hou2",
     "example_reading": "nei5 hou2 ngo5 giu3 aa3 ming4",
     "editorial_order": 7,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.唔該.please",
@@ -141,7 +227,19 @@
     "example_reading": "jat1 bui1 seoi2 m4 goi1",
     "editorial_order": 8,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.多謝.thanks",
@@ -159,7 +257,19 @@
     "example_reading": "do1 ze6 nei5",
     "editorial_order": 9,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.嚟.come",
@@ -177,7 +287,19 @@
     "example_reading": "ngo5 ting1 jat6 lai4",
     "editorial_order": 10,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.去.go",
@@ -188,14 +310,28 @@
     "sense_id": "go",
     "meaning_ja": "行く",
     "forms": [],
-    "usage_ja": "去＋場所。",
+    "usage_ja": "去＋場所。嚟との方向の違いに注意。",
     "example": "我去學校。",
     "example_translation_ja": "学校へ行きます。",
     "reading": "heoi3",
     "example_reading": "ngo5 heoi3 hok6 haau6",
     "editorial_order": 11,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.做.do",
@@ -206,14 +342,28 @@
     "sense_id": "do",
     "meaning_ja": "する、作る",
     "forms": [],
-    "usage_ja": "做嘢（仕事をする）。",
+    "usage_ja": "做嘢（働く、作業する、何かをする）。文脈により意味が変わる。",
     "example": "你做緊咩呀？",
     "example_translation_ja": "何をしていますか。",
     "reading": "zou6",
     "example_reading": "nei5 zou6 gan2 me1 aa3",
     "editorial_order": 12,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.住.reside",
@@ -231,7 +381,19 @@
     "example_reading": "ngo5 zyu6 hai2 hoeng1 gong2",
     "editorial_order": 13,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.要.need",
@@ -249,7 +411,19 @@
     "example_reading": "ngo5 jiu3 jat1 bui1 seoi2",
     "editorial_order": 14,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.識.know-how",
@@ -267,7 +441,19 @@
     "example_reading": "ngo5 sik1 gong2 jat6 man4",
     "editorial_order": 15,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.可以.can",
@@ -279,13 +465,28 @@
     "meaning_ja": "～できる、～してよい",
     "forms": [],
     "usage_ja": "許可や可能性。",
-    "example": "我可以入去呀？",
+    "example": "我可唔可以入去呀？",
     "example_translation_ja": "入ってもいいですか。",
     "reading": "ho2 ji5",
-    "example_reading": "ngo5 ho2 ji5 jap6 heoi3 aa3",
+    "example_reading": "ngo5 ho2 m4 ho2 ji5 jap6 heoi3 aa3",
     "editorial_order": 16,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example",
+        "example_reading"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.時間.time",
@@ -303,7 +504,19 @@
     "example_reading": "nei5 jau5 mou5 si4 gaan3 aa3",
     "editorial_order": 17,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.書.book",
@@ -321,7 +534,19 @@
     "example_reading": "ngo5 tai2 syu1",
     "editorial_order": 18,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.水.water",
@@ -339,7 +564,19 @@
     "example_reading": "ngo5 jam2 seoi2",
     "editorial_order": 19,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.今日.today",
@@ -357,7 +594,19 @@
     "example_reading": "ngo5 gam1 jat6 faan1 gung1",
     "editorial_order": 20,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.講.tell",
@@ -368,14 +617,34 @@
     "sense_id": "tell",
     "meaning_ja": "話す、言う",
     "forms": [],
-    "usage_ja": "講故事（物語を話す）。",
+    "usage_ja": "講故事（物語を話す）。佢は性別を特定しない三人称代名詞。",
     "example": "佢講咗個故事。",
-    "example_translation_ja": "彼は物語を話しました。",
+    "example_translation_ja": "その人は物語を話しました。",
     "reading": "gong2",
     "example_reading": "keoi5 gong2 zo2 go3 gu3 si6",
     "editorial_order": 21,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja",
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://jyutdictionary.com/dictionary/entry/%E4%BD%A2",
+          "scope": "例文に含まれる三人称代名詞の用法"
+        }
+      ]
+    }
   },
   {
     "id": "cantonese.明.understand",
@@ -393,7 +662,19 @@
     "example_reading": "ngo5 m4 ming4 aa3",
     "editorial_order": 22,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.唔記得.forget",
@@ -402,16 +683,36 @@
     "lemma": "唔記得",
     "part_of_speech": "expression",
     "sense_id": "forget",
-    "meaning_ja": "忘れる",
+    "meaning_ja": "覚えていない、忘れる",
     "forms": [],
-    "usage_ja": "記得（覚えている）。",
+    "usage_ja": "記得（覚えている）の否定。唔記得咗は忘れてしまったことを表せる。",
     "example": "我唔記得咗。",
     "example_translation_ja": "忘れてしまいました。",
     "reading": "m4 gei3 dak1",
     "example_reading": "ngo5 m4 gei3 dak1 zo2",
     "editorial_order": 23,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "meaning_ja",
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://jyutdictionary.com/dictionary/entry/%E5%94%94%E8%A8%98%E5%BE%97",
+          "scope": "語義・用例における記憶の否定"
+        }
+      ]
+    }
   },
   {
     "id": "cantonese.預約.reserve",
@@ -429,7 +730,19 @@
     "example_reading": "ngo5 soeng2 jyu6 joek3",
     "editorial_order": 24,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.經驗.experience",
@@ -442,12 +755,26 @@
     "forms": [],
     "usage_ja": "有經驗。",
     "example": "佢好有經驗。",
-    "example_translation_ja": "彼は経験豊富です。",
+    "example_translation_ja": "その人は経験豊富です。",
     "reading": "ging1 jim6",
     "example_reading": "keoi5 hou2 jau5 ging1 jim6",
     "editorial_order": 25,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.重要.important",
@@ -465,7 +792,19 @@
     "example_reading": "ni1 gin6 si6 hou2 zung6 jiu3",
     "editorial_order": 26,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.其實.actually",
@@ -483,7 +822,19 @@
     "example_reading": "kei4 sat6 ngo5 m4 zi1",
     "editorial_order": 27,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.因為.because",
@@ -501,7 +852,19 @@
     "example_reading": "jan1 wai6 lok6 jyu5 ngo5 m4 heoi3",
     "editorial_order": 28,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.但係.but",
@@ -519,7 +882,19 @@
     "example_reading": "ngo5 soeng2 heoi3 daan6 hai6 mou5 si4 gaan3",
     "editorial_order": 29,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.比較.compare",
@@ -537,7 +912,19 @@
     "example_reading": "ngo5 soeng2 bei2 gaau3 haa5 gaa3 cin2",
     "editorial_order": 30,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.決定.decide",
@@ -555,7 +942,19 @@
     "example_reading": "ngo5 kyut3 ding6 hok6 gwong2 dung1 waa2",
     "editorial_order": 31,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.達到.achieve",
@@ -573,7 +972,19 @@
     "example_reading": "ngo5 dei6 daat6 dou3 zo2 muk6 biu1",
     "editorial_order": 32,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.建議.suggestion",
@@ -591,7 +1002,19 @@
     "example_reading": "ngo5 jau5 go3 gin3 ji5",
     "editorial_order": 33,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.意見.opinion",
@@ -609,7 +1032,19 @@
     "example_reading": "nei5 jau5 me1 ji3 gin3 aa3",
     "editorial_order": 34,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.雖然.although",
@@ -627,7 +1062,19 @@
     "example_reading": "seoi1 jin4 hou2 gui6 daan6 hai6 ngo5 wui5 gai3 zuk6",
     "editorial_order": 35,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.視乎.depend",
@@ -645,7 +1092,19 @@
     "example_reading": "jiu3 si6 fu4 cing4 fong3",
     "editorial_order": 36,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.避免.avoid",
@@ -663,7 +1122,19 @@
     "example_reading": "ngo5 soeng2 bei6 min5 faan6 co3",
     "editorial_order": 37,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.可能.possible",
@@ -681,7 +1152,19 @@
     "example_reading": "ting1 jat6 ho2 nang4 lok6 jyu5",
     "editorial_order": 38,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.情況.situation",
@@ -699,7 +1182,19 @@
     "example_reading": "jiu3 tai2 cing4 fong3",
     "editorial_order": 39,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.繼續.continue",
@@ -717,7 +1212,19 @@
     "example_reading": "ngo5 wui5 gai3 zuk6 hok6",
     "editorial_order": 40,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.前提.prerequisite",
@@ -735,7 +1242,19 @@
     "example_reading": "ni1 go3 hai6 cin4 tai4",
     "editorial_order": 41,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.影響.effect",
@@ -753,7 +1272,19 @@
     "example_reading": "deoi3 waan4 ging2 jau5 jing2 hoeng2",
     "editorial_order": 42,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.考慮.consider",
@@ -771,7 +1302,19 @@
     "example_reading": "jiu3 haau2 leoi6 sing4 bun2",
     "editorial_order": 43,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.證明.demonstrate",
@@ -789,7 +1332,19 @@
     "example_reading": "ni1 di1 zi1 liu2 m4 zuk1 ji5 zing3 ming4 ni1 dim2",
     "editorial_order": 44,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.範圍.extent",
@@ -807,7 +1362,19 @@
     "example_reading": "jin4 gau3 faan6 wai4 jau5 haan6",
     "editorial_order": 45,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.不過.however",
@@ -825,7 +1392,24 @@
     "example_reading": "dak1 bat1 gwo3 jiu3 dang2",
     "editorial_order": 46,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": [
+        {
+          "url": "https://jyutdictionary.com/dictionary/entry/%E4%B8%8D%E9%81%8E",
+          "scope": "接続表現・Jyutpingの確認。CEFRレベルは未検証"
+        }
+      ]
+    }
   },
   {
     "id": "cantonese.確保.ensure",
@@ -843,7 +1427,19 @@
     "example_reading": "jiu3 kok3 bou2 on1 cyun4",
     "editorial_order": 47,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.結論.conclusion",
@@ -861,7 +1457,19 @@
     "example_reading": "ji4 gaa1 mei6 jau5 git3 leon6",
     "editorial_order": 48,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.說服.convince",
@@ -874,12 +1482,26 @@
     "forms": [],
     "usage_ja": "說服＋人。",
     "example": "好難說服佢。",
-    "example_translation_ja": "彼を説得するのは難しいです。",
+    "example_translation_ja": "その人を説得するのは難しいです。",
     "reading": "syut3 fuk6",
     "example_reading": "hou2 naan4 syut3 fuk6 keoi5",
     "editorial_order": 49,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "cantonese.關係.connection",
@@ -897,7 +1519,19 @@
     "example_reading": "loeng5 gin6 si6 jau5 gwaan1 hai6",
     "editorial_order": 50,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.ich.i",
@@ -924,7 +1558,19 @@
     "example_reading": null,
     "editorial_order": 1,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.du.you",
@@ -944,14 +1590,28 @@
         "features": "与格"
       }
     ],
-    "usage_ja": "親しい相手に。初対面では Sie が一般的。",
+    "usage_ja": "親しい相手や互いにduを使うことにした相手に。初対面ではSieを使う場面も多い。",
     "example": "Wo wohnst du?",
     "example_translation_ja": "君はどこに住んでいるの？",
     "reading": null,
     "example_reading": null,
     "editorial_order": 2,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.sein.be",
@@ -987,14 +1647,28 @@
         "features": "過去分詞"
       }
     ],
-    "usage_ja": "sein + 名詞・形容詞・場所。",
+    "usage_ja": "sein + 名詞・形容詞・場所。完了形の助動詞としても使う。",
     "example": "Ich bin müde.",
     "example_translation_ja": "私は疲れています。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 3,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.haben.have",
@@ -1029,7 +1703,19 @@
     "example_reading": null,
     "editorial_order": 4,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.nicht.negation",
@@ -1047,7 +1733,19 @@
     "example_reading": null,
     "editorial_order": 5,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.ja.yes",
@@ -1065,7 +1763,19 @@
     "example_reading": null,
     "editorial_order": 6,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.nein.no",
@@ -1083,7 +1793,19 @@
     "example_reading": null,
     "editorial_order": 7,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.bitte.please",
@@ -1101,7 +1823,19 @@
     "example_reading": null,
     "editorial_order": 8,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.danke.thanks",
@@ -1119,7 +1853,19 @@
     "example_reading": null,
     "editorial_order": 9,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.kommen.come",
@@ -1143,14 +1889,28 @@
         "features": "過去分詞"
       }
     ],
-    "usage_ja": "aus + 地域で出身。",
+    "usage_ja": "aus + 地域で出身を表せる。移動動詞としての完了形はseinを使う。",
     "example": "Ich komme aus Japan.",
     "example_translation_ja": "日本出身です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 10,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.gehen.go",
@@ -1174,14 +1934,28 @@
         "features": "過去分詞"
       }
     ],
-    "usage_ja": "zu Fuß gehen は徒歩で行く。",
+    "usage_ja": "zu Fuß gehen は徒歩で行く。完了形は通常seinを使う。",
     "example": "Ich gehe zur Schule.",
     "example_translation_ja": "学校へ行きます。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 11,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.machen.do",
@@ -1212,7 +1986,19 @@
     "example_reading": null,
     "editorial_order": 12,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.wohnen.reside",
@@ -1243,7 +2029,19 @@
     "example_reading": null,
     "editorial_order": 13,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.brauchen.need",
@@ -1274,7 +2072,19 @@
     "example_reading": null,
     "editorial_order": 14,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.können.can",
@@ -1305,7 +2115,19 @@
     "example_reading": null,
     "editorial_order": 15,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.müssen.must",
@@ -1336,7 +2158,19 @@
     "example_reading": null,
     "editorial_order": 16,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.zeit.time",
@@ -1352,14 +2186,28 @@
         "features": "複数"
       }
     ],
-    "usage_ja": "die Zeit; Zeit haben。",
+    "usage_ja": "die Zeit。Zeit habenでは通常無冠詞。Zeitenは時代・時期などの複数。",
     "example": "Hast du Zeit?",
     "example_translation_ja": "時間はある？",
     "reading": null,
     "example_reading": null,
     "editorial_order": 17,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.buch.book",
@@ -1382,7 +2230,19 @@
     "example_reading": null,
     "editorial_order": 18,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.wasser.water",
@@ -1400,7 +2260,19 @@
     "example_reading": null,
     "editorial_order": 19,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.heute.today",
@@ -1418,7 +2290,19 @@
     "example_reading": null,
     "editorial_order": 20,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.erzählen.tell",
@@ -1445,7 +2329,19 @@
     "example_reading": null,
     "editorial_order": 21,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.verstehen.understand",
@@ -1476,7 +2372,19 @@
     "example_reading": null,
     "editorial_order": 22,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.vergessen.forget",
@@ -1507,7 +2415,19 @@
     "example_reading": null,
     "editorial_order": 23,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.termin.appointment",
@@ -1525,12 +2445,26 @@
     ],
     "usage_ja": "der Termin; einen Termin vereinbaren。",
     "example": "Ich habe morgen einen Termin.",
-    "example_translation_ja": "明日予定があります。",
+    "example_translation_ja": "明日、約束の予定があります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 24,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.erfahrung.experience",
@@ -1553,7 +2487,19 @@
     "example_reading": null,
     "editorial_order": 25,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.wichtig.important",
@@ -1576,7 +2522,19 @@
     "example_reading": null,
     "editorial_order": 26,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.eigentlich.actually",
@@ -1594,7 +2552,19 @@
     "example_reading": null,
     "editorial_order": 27,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.weil.because",
@@ -1612,7 +2582,19 @@
     "example_reading": null,
     "editorial_order": 28,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.trotzdem.nevertheless",
@@ -1630,7 +2612,19 @@
     "example_reading": null,
     "editorial_order": 29,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.besser.better",
@@ -1639,16 +2633,31 @@
     "lemma": "besser",
     "part_of_speech": "adjective",
     "sense_id": "better",
-    "meaning_ja": "より良い",
+    "meaning_ja": "より良い、より良く",
     "forms": [],
     "usage_ja": "gut の比較級。形容詞だけでなく副詞的にも使う。",
     "example": "Heute geht es mir besser.",
-    "example_translation_ja": "今日は体調が良くなりました。",
+    "example_translation_ja": "今日は体調が前より良いです。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 30,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "meaning_ja",
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "german.entscheiden.decide",
@@ -1679,7 +2688,19 @@
     "example_reading": null,
     "editorial_order": 31,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.entscheidung.decision",
@@ -1702,7 +2723,19 @@
     "example_reading": null,
     "editorial_order": 32,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.erreichen.reach",
@@ -1729,7 +2762,19 @@
     "example_reading": null,
     "editorial_order": 33,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.vorschlag.proposal",
@@ -1752,7 +2797,19 @@
     "example_reading": null,
     "editorial_order": 34,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.meinung.opinion",
@@ -1775,7 +2832,19 @@
     "example_reading": null,
     "editorial_order": 35,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.vergleichen.compare",
@@ -1806,7 +2875,19 @@
     "example_reading": null,
     "editorial_order": 36,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.obwohl.although",
@@ -1824,7 +2905,19 @@
     "example_reading": null,
     "editorial_order": 37,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.abhängen.depend",
@@ -1848,14 +2941,33 @@
         "features": "過去分詞"
       }
     ],
-    "usage_ja": "von + 与格 abhängen。",
+    "usage_ja": "von + 与格 abhängen（分離動詞）。この意味の完了形は hat abgehangen。abgehängtとなる別の意味と区別する。",
     "example": "Das hängt vom Wetter ab.",
     "example_translation_ja": "天気次第です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 38,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://sites.lsa.umich.edu/german-resources/232wissenschaftsdeutsch/abhaengen/",
+          "scope": "vonを伴う語義・主要動詞形"
+        }
+      ]
+    }
   },
   {
     "id": "german.vermeiden.avoid",
@@ -1886,7 +2998,19 @@
     "example_reading": null,
     "editorial_order": 39,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.möglich.possible",
@@ -1904,7 +3028,19 @@
     "example_reading": null,
     "editorial_order": 40,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.voraussetzung.prerequisite",
@@ -1927,7 +3063,19 @@
     "example_reading": null,
     "editorial_order": 41,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.auswirkung.effect",
@@ -1950,7 +3098,19 @@
     "example_reading": null,
     "editorial_order": 42,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.berücksichtigen.consider",
@@ -1977,7 +3137,19 @@
     "example_reading": null,
     "editorial_order": 43,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.nachweisen.demonstrate",
@@ -2008,7 +3180,19 @@
     "example_reading": null,
     "editorial_order": 44,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.umfang.extent",
@@ -2031,7 +3215,19 @@
     "example_reading": null,
     "editorial_order": 45,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.allerdings.however",
@@ -2049,7 +3245,19 @@
     "example_reading": null,
     "editorial_order": 46,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.gewährleisten.ensure",
@@ -2076,7 +3284,19 @@
     "example_reading": null,
     "editorial_order": 47,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.schlussfolgerung.conclusion",
@@ -2099,7 +3319,19 @@
     "example_reading": null,
     "editorial_order": 48,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.überzeugen.convince",
@@ -2126,7 +3358,19 @@
     "example_reading": null,
     "editorial_order": 49,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "german.zusammenhang.connection",
@@ -2149,7 +3393,19 @@
     "example_reading": null,
     "editorial_order": 50,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.저.i",
@@ -2158,7 +3414,7 @@
     "lemma": "저",
     "part_of_speech": "pronoun",
     "sense_id": "i",
-    "meaning_ja": "私（謙譲）",
+    "meaning_ja": "私（へりくだった一人称）",
     "forms": [
       {
         "display": "제가",
@@ -2173,14 +3429,29 @@
         "features": "目的格"
       }
     ],
-    "usage_ja": "丁寧な自己紹介に使う。",
+    "usage_ja": "改まった場面・丁寧な自己紹介に使う。",
     "example": "저는 학생이에요.",
     "example_translation_ja": "私は学生です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 1,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "meaning_ja",
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.나.i-casual",
@@ -2204,14 +3475,28 @@
         "features": "目的格"
       }
     ],
-    "usage_ja": "親しい相手に使用。",
+    "usage_ja": "同年代の親しい相手などに使用。話し相手との関係に注意。",
     "example": "나는 괜찮아.",
     "example_translation_ja": "私は大丈夫だよ。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 2,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.이다.be",
@@ -2235,14 +3520,28 @@
         "features": "正式"
       }
     ],
-    "usage_ja": "名詞に付く。",
+    "usage_ja": "名詞に付く。이에요/예요は해요体、입니다は改まった하십시오体。",
     "example": "저는 학생이에요.",
     "example_translation_ja": "私は学生です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 3,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.있다.exist",
@@ -2262,14 +3561,33 @@
         "features": "過去"
       }
     ],
-    "usage_ja": "存在・所有を表す。",
+    "usage_ja": "存在・所有を表す。辞書では滞在など動作の用法と状態の用法を区別する。",
     "example": "책이 있어요.",
     "example_translation_ja": "本があります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 4,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://krdict.korean.go.kr/jpn/dicMarinerSearch/search?mainSearchWord=%EC%9E%88%EB%8B%A4",
+          "scope": "辞書の品詞・語義区分。全文の校閲ではない"
+        }
+      ]
+    }
   },
   {
     "id": "korean.없다.absent",
@@ -2296,7 +3614,19 @@
     "example_reading": null,
     "editorial_order": 5,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.안녕하세요.hello",
@@ -2314,7 +3644,19 @@
     "example_reading": null,
     "editorial_order": 6,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.감사합니다.thanks",
@@ -2332,7 +3674,19 @@
     "example_reading": null,
     "editorial_order": 7,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.주세요.please-give",
@@ -2343,14 +3697,28 @@
     "sense_id": "please-give",
     "meaning_ja": "ください",
     "forms": [],
-    "usage_ja": "名詞＋주세요。",
+    "usage_ja": "名詞＋주세요で物を頼む。動詞 -아/어 주세요で行為を頼む。",
     "example": "물 주세요.",
     "example_translation_ja": "水をください。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 8,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.뭐.what",
@@ -2377,7 +3745,19 @@
     "example_reading": null,
     "editorial_order": 9,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.오다.come",
@@ -2408,7 +3788,19 @@
     "example_reading": null,
     "editorial_order": 10,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.가다.go",
@@ -2439,7 +3831,19 @@
     "example_reading": null,
     "editorial_order": 11,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.하다.do",
@@ -2470,7 +3874,19 @@
     "example_reading": null,
     "editorial_order": 12,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.살다.reside",
@@ -2501,7 +3917,19 @@
     "example_reading": null,
     "editorial_order": 13,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.필요하다.need",
@@ -2528,7 +3956,19 @@
     "example_reading": null,
     "editorial_order": 14,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.먹다.eat",
@@ -2559,7 +3999,19 @@
     "example_reading": null,
     "editorial_order": 15,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.마시다.drink",
@@ -2590,7 +4042,19 @@
     "example_reading": null,
     "editorial_order": 16,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.시간.time",
@@ -2608,7 +4072,19 @@
     "example_reading": null,
     "editorial_order": 17,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.책.book",
@@ -2626,7 +4102,19 @@
     "example_reading": null,
     "editorial_order": 18,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.물.water",
@@ -2644,7 +4132,19 @@
     "example_reading": null,
     "editorial_order": 19,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.오늘.today",
@@ -2662,7 +4162,19 @@
     "example_reading": null,
     "editorial_order": 20,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.이야기하다.tell",
@@ -2689,7 +4201,19 @@
     "example_reading": null,
     "editorial_order": 21,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.이해하다.understand",
@@ -2716,7 +4240,19 @@
     "example_reading": null,
     "editorial_order": 22,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.잊다.forget",
@@ -2747,7 +4283,19 @@
     "example_reading": null,
     "editorial_order": 23,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.예약하다.reserve",
@@ -2774,7 +4322,19 @@
     "example_reading": null,
     "editorial_order": 24,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.경험.experience",
@@ -2792,7 +4352,19 @@
     "example_reading": null,
     "editorial_order": 25,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.중요하다.important",
@@ -2814,12 +4386,26 @@
     ],
     "usage_ja": "중요한 일。",
     "example": "이 일이 중요해요.",
-    "example_translation_ja": "この仕事は大切です。",
+    "example_translation_ja": "このことは大切です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 26,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.사실.actually",
@@ -2837,7 +4423,19 @@
     "example_reading": null,
     "editorial_order": 27,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.그래서.therefore",
@@ -2855,7 +4453,19 @@
     "example_reading": null,
     "editorial_order": 28,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.그래도.nevertheless",
@@ -2873,7 +4483,19 @@
     "example_reading": null,
     "editorial_order": 29,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.더.more",
@@ -2891,7 +4513,19 @@
     "example_reading": null,
     "editorial_order": 30,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.결정하다.decide",
@@ -2918,7 +4552,19 @@
     "example_reading": null,
     "editorial_order": 31,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.결정.decision",
@@ -2936,7 +4582,19 @@
     "example_reading": null,
     "editorial_order": 32,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.달성하다.achieve",
@@ -2963,7 +4621,19 @@
     "example_reading": null,
     "editorial_order": 33,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.제안.proposal",
@@ -2981,7 +4651,19 @@
     "example_reading": null,
     "editorial_order": 34,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.의견.opinion",
@@ -2999,7 +4681,19 @@
     "example_reading": null,
     "editorial_order": 35,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.비교하다.compare",
@@ -3026,7 +4720,19 @@
     "example_reading": null,
     "editorial_order": 36,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.비록.although",
@@ -3035,16 +4741,36 @@
     "lemma": "비록",
     "part_of_speech": "adverb",
     "sense_id": "although",
-    "meaning_ja": "たとえ～でも",
+    "meaning_ja": "〜ではあるが、たとえ〜でも",
     "forms": [],
-    "usage_ja": "비록 ... -지만 / -더라도。",
+    "usage_ja": "비록 ... -지만 / -더라도。事実の譲歩と仮定の譲歩を区別する。",
     "example": "비록 어렵지만 계속할 거예요.",
     "example_translation_ja": "難しいですが続けるつもりです。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 37,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "meaning_ja",
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=60894",
+          "scope": "副詞・譲歩の用例"
+        }
+      ]
+    }
   },
   {
     "id": "korean.달려-있다.depend",
@@ -3067,7 +4793,19 @@
     "example_reading": null,
     "editorial_order": 38,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.피하다.avoid",
@@ -3094,7 +4832,19 @@
     "example_reading": null,
     "editorial_order": 39,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.가능하다.possible",
@@ -3114,14 +4864,28 @@
         "features": "連体形"
       }
     ],
-    "usage_ja": "가능하면（可能なら）。",
+    "usage_ja": "가능하면（可能なら）。가능한 시간は都合のつく時間。",
     "example": "가능한 시간에 만나요.",
     "example_translation_ja": "都合のつく時間に会いましょう。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 40,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "korean.전제.prerequisite",
@@ -3139,7 +4903,19 @@
     "example_reading": null,
     "editorial_order": 41,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.영향.effect",
@@ -3157,7 +4933,19 @@
     "example_reading": null,
     "editorial_order": 42,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.고려하다.consider",
@@ -3184,7 +4972,19 @@
     "example_reading": null,
     "editorial_order": 43,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.입증하다.demonstrate",
@@ -3211,7 +5011,19 @@
     "example_reading": null,
     "editorial_order": 44,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.범위.extent",
@@ -3229,7 +5041,19 @@
     "example_reading": null,
     "editorial_order": 45,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.다만.however",
@@ -3247,7 +5071,19 @@
     "example_reading": null,
     "editorial_order": 46,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.확보하다.ensure",
@@ -3274,7 +5110,19 @@
     "example_reading": null,
     "editorial_order": 47,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.결론.conclusion",
@@ -3292,7 +5140,19 @@
     "example_reading": null,
     "editorial_order": 48,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.설득하다.convince",
@@ -3319,7 +5179,19 @@
     "example_reading": null,
     "editorial_order": 49,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "korean.관련.connection",
@@ -3337,7 +5209,19 @@
     "example_reading": null,
     "editorial_order": 50,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.jag.i",
@@ -3360,7 +5244,19 @@
     "example_reading": null,
     "editorial_order": 1,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.du.you",
@@ -3383,7 +5279,19 @@
     "example_reading": null,
     "editorial_order": 2,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.vara.be",
@@ -3414,7 +5322,19 @@
     "example_reading": null,
     "editorial_order": 3,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.ha.have",
@@ -3445,7 +5365,19 @@
     "example_reading": null,
     "editorial_order": 4,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.inte.negation",
@@ -3463,7 +5395,19 @@
     "example_reading": null,
     "editorial_order": 5,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.ja.yes",
@@ -3481,7 +5425,19 @@
     "example_reading": null,
     "editorial_order": 6,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.nej.no",
@@ -3499,7 +5455,19 @@
     "example_reading": null,
     "editorial_order": 7,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.tack.thanks",
@@ -3517,7 +5485,19 @@
     "example_reading": null,
     "editorial_order": 8,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.hej.hello",
@@ -3535,7 +5515,19 @@
     "example_reading": null,
     "editorial_order": 9,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.komma.come",
@@ -3566,7 +5558,19 @@
     "example_reading": null,
     "editorial_order": 10,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.gå.go",
@@ -3597,7 +5601,19 @@
     "example_reading": null,
     "editorial_order": 11,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.göra.do",
@@ -3628,7 +5644,19 @@
     "example_reading": null,
     "editorial_order": 12,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.bo.reside",
@@ -3659,7 +5687,19 @@
     "example_reading": null,
     "editorial_order": 13,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.behöva.need",
@@ -3690,7 +5730,19 @@
     "example_reading": null,
     "editorial_order": 14,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.kunna.can",
@@ -3721,7 +5773,19 @@
     "example_reading": null,
     "editorial_order": 15,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.måste.must",
@@ -3739,7 +5803,19 @@
     "example_reading": null,
     "editorial_order": 16,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.tid.time",
@@ -3759,14 +5835,28 @@
         "features": "複数"
       }
     ],
-    "usage_ja": "en tid; ha tid。",
+    "usage_ja": "en tid（時期・時刻・予約枠など）。ha tidのtidは通常無冠詞で、時間の余裕を表す。",
     "example": "Har du tid?",
     "example_translation_ja": "時間はありますか。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 17,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.bok.book",
@@ -3793,7 +5883,19 @@
     "example_reading": null,
     "editorial_order": 18,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.vatten.water",
@@ -3809,14 +5911,28 @@
         "features": "定形"
       }
     ],
-    "usage_ja": "ett vatten（通常不可算）。",
+    "usage_ja": "ett語。物質としての水は通常不可算・無冠詞。",
     "example": "Jag dricker vatten.",
     "example_translation_ja": "水を飲みます。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 19,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.idag.today",
@@ -3839,7 +5955,19 @@
     "example_reading": null,
     "editorial_order": 20,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.berätta.tell",
@@ -3870,7 +5998,19 @@
     "example_reading": null,
     "editorial_order": 21,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.förstå.understand",
@@ -3901,7 +6041,19 @@
     "example_reading": null,
     "editorial_order": 22,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.glömma.forget",
@@ -3932,7 +6084,19 @@
     "example_reading": null,
     "editorial_order": 23,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.boka.book",
@@ -3963,7 +6127,19 @@
     "example_reading": null,
     "editorial_order": 24,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.erfarenhet.experience",
@@ -3990,7 +6166,19 @@
     "example_reading": null,
     "editorial_order": 25,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.viktig.important",
@@ -4017,7 +6205,19 @@
     "example_reading": null,
     "editorial_order": 26,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.egentligen.actually",
@@ -4035,7 +6235,19 @@
     "example_reading": null,
     "editorial_order": 27,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.eftersom.because",
@@ -4053,7 +6265,19 @@
     "example_reading": null,
     "editorial_order": 28,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.ändå.nevertheless",
@@ -4071,7 +6295,19 @@
     "example_reading": null,
     "editorial_order": 29,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.bättre.better",
@@ -4080,16 +6316,37 @@
     "lemma": "bättre",
     "part_of_speech": "adjective",
     "sense_id": "better",
-    "meaning_ja": "より良い",
+    "meaning_ja": "より良い、より良く",
     "forms": [],
-    "usage_ja": "bra の比較級。",
+    "usage_ja": "braの比較級。må bättreは体調・気分が前より良い。",
     "example": "Jag mår bättre i dag.",
-    "example_translation_ja": "今日は体調が良いです。",
+    "example_translation_ja": "今日は前より体調が良いです。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 30,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "meaning_ja",
+        "usage_ja",
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://svenska.se/?activeTab=alla&q=b%C3%A4sta",
+          "scope": "braの比較級bättre"
+        }
+      ]
+    }
   },
   {
     "id": "swedish.bestämma.decide",
@@ -4120,7 +6377,19 @@
     "example_reading": null,
     "editorial_order": 31,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.beslut.decision",
@@ -4140,14 +6409,28 @@
         "features": "定複数"
       }
     ],
-    "usage_ja": "ett beslut; fatta ett beslut。",
+    "usage_ja": "ett beslut。複数不定形もbeslut。fatta ett beslut（決定を下す）。",
     "example": "Vi måste fatta ett beslut.",
     "example_translation_ja": "決定を下す必要があります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 32,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.uppnå.achieve",
@@ -4178,7 +6461,19 @@
     "example_reading": null,
     "editorial_order": 33,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.förslag.proposal",
@@ -4198,14 +6493,28 @@
         "features": "定複数"
       }
     ],
-    "usage_ja": "ett förslag; lägga fram ett förslag。",
+    "usage_ja": "ett förslag。複数不定形もförslag。lägga fram ett förslag（提案する）。",
     "example": "Jag har ett förslag.",
     "example_translation_ja": "提案があります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 34,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.åsikt.opinion",
@@ -4232,7 +6541,19 @@
     "example_reading": null,
     "editorial_order": 35,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.jämföra.compare",
@@ -4263,7 +6584,19 @@
     "example_reading": null,
     "editorial_order": 36,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.trots-att.although",
@@ -4274,14 +6607,28 @@
     "sense_id": "although",
     "meaning_ja": "～にもかかわらず",
     "forms": [],
-    "usage_ja": "予想に反する結果を示す譲歩節。",
+    "usage_ja": "既知の事実に対し予想に反する結果を示す譲歩節。",
     "example": "Hon kom trots att hon var sjuk.",
     "example_translation_ja": "具合が悪いのに彼女は来ました。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 37,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.bero-på.depend",
@@ -4301,14 +6648,28 @@
         "features": "過去"
       }
     ],
-    "usage_ja": "bero på + 名詞。",
+    "usage_ja": "bero på + 名詞。原因・依存先を表す。",
     "example": "Det beror på vädret.",
     "example_translation_ja": "天気次第です。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 38,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "swedish.undvika.avoid",
@@ -4339,7 +6700,19 @@
     "example_reading": null,
     "editorial_order": 39,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.möjlig.possible",
@@ -4366,7 +6739,19 @@
     "example_reading": null,
     "editorial_order": 40,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.förutsättning.prerequisite",
@@ -4393,7 +6778,19 @@
     "example_reading": null,
     "editorial_order": 41,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.konsekvens.consequence",
@@ -4420,7 +6817,19 @@
     "example_reading": null,
     "editorial_order": 42,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.beakta.consider",
@@ -4451,7 +6860,19 @@
     "example_reading": null,
     "editorial_order": 43,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.påvisa.demonstrate",
@@ -4482,7 +6903,19 @@
     "example_reading": null,
     "editorial_order": 44,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.omfattning.extent",
@@ -4505,7 +6938,19 @@
     "example_reading": null,
     "editorial_order": 45,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.dock.however",
@@ -4523,7 +6968,19 @@
     "example_reading": null,
     "editorial_order": 46,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.säkerställa.ensure",
@@ -4554,7 +7011,19 @@
     "example_reading": null,
     "editorial_order": 47,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.slutsats.conclusion",
@@ -4581,7 +7050,19 @@
     "example_reading": null,
     "editorial_order": 48,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.övertyga.convince",
@@ -4612,7 +7093,19 @@
     "example_reading": null,
     "editorial_order": 49,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "swedish.samband.connection",
@@ -4639,7 +7132,19 @@
     "example_reading": null,
     "editorial_order": 50,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.minä.i",
@@ -4670,7 +7175,19 @@
     "example_reading": null,
     "editorial_order": 1,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.sinä.you",
@@ -4701,7 +7218,19 @@
     "example_reading": null,
     "editorial_order": 2,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.olla.be",
@@ -4740,7 +7269,19 @@
     "example_reading": null,
     "editorial_order": 3,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.ei.negation",
@@ -4771,7 +7312,19 @@
     "example_reading": null,
     "editorial_order": 4,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.kyllä.yes",
@@ -4789,7 +7342,19 @@
     "example_reading": null,
     "editorial_order": 5,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.kiitos.thanks",
@@ -4807,7 +7372,19 @@
     "example_reading": null,
     "editorial_order": 6,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.hei.hello",
@@ -4825,7 +7402,19 @@
     "example_reading": null,
     "editorial_order": 7,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.anteeksi.sorry",
@@ -4843,7 +7432,19 @@
     "example_reading": null,
     "editorial_order": 8,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.tulla.come",
@@ -4873,12 +7474,26 @@
     ],
     "usage_ja": "場所から来る場合は出格など。",
     "example": "Tulen Japanista.",
-    "example_translation_ja": "日本から来ます。",
+    "example_translation_ja": "日本から来ます（文脈によって日本出身です）。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 9,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "finnish.mikä.what",
@@ -4902,14 +7517,28 @@
         "features": "出格"
       }
     ],
-    "usage_ja": "物を尋ねる疑問詞。",
+    "usage_ja": "物を尋ねる疑問詞。missäは場所、mistäは出所を尋ねる。",
     "example": "Mikä tämä on?",
     "example_translation_ja": "これは何ですか。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 10,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "finnish.mennä.go",
@@ -4944,7 +7573,19 @@
     "example_reading": null,
     "editorial_order": 11,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.tehdä.do",
@@ -4979,7 +7620,19 @@
     "example_reading": null,
     "editorial_order": 12,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.asua.reside",
@@ -5014,7 +7667,19 @@
     "example_reading": null,
     "editorial_order": 13,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.tarvita.need",
@@ -5049,7 +7714,19 @@
     "example_reading": null,
     "editorial_order": 14,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.voida.can",
@@ -5080,7 +7757,19 @@
     "example_reading": null,
     "editorial_order": 15,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.täytyä.must",
@@ -5107,7 +7796,19 @@
     "example_reading": null,
     "editorial_order": 16,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.aika.time",
@@ -5138,7 +7839,19 @@
     "example_reading": null,
     "editorial_order": 17,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.kirja.book",
@@ -5173,7 +7886,19 @@
     "example_reading": null,
     "editorial_order": 18,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.vesi.water",
@@ -5204,7 +7929,19 @@
     "example_reading": null,
     "editorial_order": 19,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.tänään.today",
@@ -5222,7 +7959,19 @@
     "example_reading": null,
     "editorial_order": 20,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.kertoa.tell",
@@ -5253,7 +8002,19 @@
     "example_reading": null,
     "editorial_order": 21,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.ymmärtää.understand",
@@ -5284,7 +8045,19 @@
     "example_reading": null,
     "editorial_order": 22,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.unohtaa.forget",
@@ -5312,14 +8085,33 @@
         "features": "過去分詞"
       }
     ],
-    "usage_ja": "unohtaa avain（鍵を忘れる）。",
+    "usage_ja": "例文では全体目的語として属格形avaimenを使う。否定では部分格avainta。",
     "example": "Olen unohtanut avaimen.",
     "example_translation_ja": "鍵を忘れました。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 23,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://uusikielemme.fi/finnish-grammar/syntax/object-sentences/the-finnish-object-for-advanced-learners",
+          "scope": "全体目的語の格の一般規則"
+        }
+      ]
+    }
   },
   {
     "id": "finnish.varata.reserve",
@@ -5343,14 +8135,33 @@
         "features": "過去"
       }
     ],
-    "usage_ja": "varata aika（日時を予約する）。",
+    "usage_ja": "Haluan varata ajan. の ajan は全体目的語の属格形。",
     "example": "Haluan varata ajan.",
     "example_translation_ja": "予約したいです。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 24,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": [
+        {
+          "url": "https://uusikielemme.fi/finnish-grammar/syntax/constructions/long-form-of-the-first-infinitive-finaalirakenne",
+          "scope": "varataとajanの用例"
+        }
+      ]
+    }
   },
   {
     "id": "finnish.kokemus.experience",
@@ -5381,7 +8192,19 @@
     "example_reading": null,
     "editorial_order": 25,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.tärkeä.important",
@@ -5412,7 +8235,19 @@
     "example_reading": null,
     "editorial_order": 26,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.oikeastaan.actually",
@@ -5430,7 +8265,19 @@
     "example_reading": null,
     "editorial_order": 27,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.koska.because",
@@ -5448,7 +8295,19 @@
     "example_reading": null,
     "editorial_order": 28,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.silti.nevertheless",
@@ -5466,7 +8325,19 @@
     "example_reading": null,
     "editorial_order": 29,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.parempi.better",
@@ -5493,7 +8364,19 @@
     "example_reading": null,
     "editorial_order": 30,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.päättää.decide",
@@ -5524,7 +8407,19 @@
     "example_reading": null,
     "editorial_order": 31,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.päätös.decision",
@@ -5551,7 +8446,19 @@
     "example_reading": null,
     "editorial_order": 32,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.saavuttaa.achieve",
@@ -5575,14 +8482,28 @@
         "features": "過去"
       }
     ],
-    "usage_ja": "saavuttaa tavoite。",
+    "usage_ja": "目標を達成する：saavuttaa tavoite（辞書的な表記）。文中の目的語は文脈に応じて格が変わる。",
     "example": "Hän saavutti tavoitteensa.",
     "example_translation_ja": "その人は目標を達成しました。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 33,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "finnish.ehdotus.proposal",
@@ -5609,7 +8530,19 @@
     "example_reading": null,
     "editorial_order": 34,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.mielipide.opinion",
@@ -5636,7 +8569,19 @@
     "example_reading": null,
     "editorial_order": 35,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.verrata.compare",
@@ -5667,7 +8612,19 @@
     "example_reading": null,
     "editorial_order": 36,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.vaikka.although",
@@ -5685,7 +8642,19 @@
     "example_reading": null,
     "editorial_order": 37,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.riippua.depend",
@@ -5712,7 +8681,19 @@
     "example_reading": null,
     "editorial_order": 38,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.välttää.avoid",
@@ -5743,7 +8724,19 @@
     "example_reading": null,
     "editorial_order": 39,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.mahdollinen.possible",
@@ -5770,7 +8763,19 @@
     "example_reading": null,
     "editorial_order": 40,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.edellytys.prerequisite",
@@ -5797,7 +8802,19 @@
     "example_reading": null,
     "editorial_order": 41,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.vaikutus.effect",
@@ -5824,7 +8841,19 @@
     "example_reading": null,
     "editorial_order": 42,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.huomioida.consider",
@@ -5855,7 +8884,19 @@
     "example_reading": null,
     "editorial_order": 43,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.osoittaa.demonstrate",
@@ -5886,7 +8927,19 @@
     "example_reading": null,
     "editorial_order": 44,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.laajuus.extent",
@@ -5913,7 +8966,19 @@
     "example_reading": null,
     "editorial_order": 45,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.kuitenkin.however",
@@ -5925,13 +8990,28 @@
     "meaning_ja": "しかしながら、それでも",
     "forms": [],
     "usage_ja": "対比・留保を表す。",
-    "example": "Se on mahdollista, mutta kuitenkin kallista.",
-    "example_translation_ja": "可能ですが、それでも高価です。",
+    "example": "Se on mahdollista. Se on kuitenkin kallista.",
+    "example_translation_ja": "可能です。しかし、費用がかかります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 46,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "example",
+        "example_translation_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   },
   {
     "id": "finnish.varmistaa.ensure",
@@ -5962,7 +9042,19 @@
     "example_reading": null,
     "editorial_order": 47,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.johtopäätös.conclusion",
@@ -5989,7 +9081,19 @@
     "example_reading": null,
     "editorial_order": 48,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.vakuuttaa.convince",
@@ -6020,7 +9124,19 @@
     "example_reading": null,
     "editorial_order": 49,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [],
+      "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
+      "references": []
+    }
   },
   {
     "id": "finnish.yhteys.connection",
@@ -6040,13 +9156,27 @@
         "features": "複数部分格"
       }
     ],
-    "usage_ja": "yhteys A:n ja B:n välillä。",
+    "usage_ja": "yhteys A:n ja B:n välillä（AとBの関連）。",
     "example": "Niiden välillä on yhteys.",
     "example_translation_ja": "それらの間には関連があります。",
     "reading": null,
     "example_reading": null,
     "editorial_order": 50,
     "review_status": "ai_draft",
-    "origin": "original"
+    "origin": "original",
+    "editorial_review": {
+      "status": "ai_editorial_screening",
+      "date": "2026-12-16",
+      "fields": [
+        "meaning_ja",
+        "example",
+        "example_translation_ja"
+      ],
+      "changed_fields": [
+        "usage_ja"
+      ],
+      "note_ja": "編集スクリーニングで語義・訳・語法または例文を調整。",
+      "references": []
+    }
   }
 ]

@@ -4,25 +4,25 @@ a0|係|verb|be|～である||否定は唔係。|我係日本人。|私は日本�
 a0|有|verb|have|ある、持つ||否定は冇。|我有一本書。|本を一冊持っています。|jau5|ngo5 jau5 jat1 bun2 syu1
 a0|冇|verb|absent|ない、持たない||有の否定。|我冇時間。|時間がありません。|mou5|ngo5 mou5 si4 gaan3
 a0|唔|adverb|negation|～ない||動詞・形容詞の前。|我唔去。|私は行きません。|m4|ngo5 m4 heoi3
-a0|你好|expression|hello|こんにちは||初対面の挨拶など。|你好，我叫阿明。|こんにちは、アーミンです。|nei5 hou2|nei5 hou2 ngo5 giu3 aa3 ming4
+a0|你好|expression|hello|こんにちは||挨拶。初対面や丁寧な場面で使う。親しい相手には別の挨拶も自然。|你好，我叫阿明。|こんにちは、アーミンです。|nei5 hou2|nei5 hou2 ngo5 giu3 aa3 ming4
 a0|唔該|expression|please|お願いします、ありがとう||依頼やサービスへの感謝。|一杯水，唔該。|水を一杯お願いします。|m4 goi1|jat1 bui1 seoi2 m4 goi1
 a0|多謝|expression|thanks|ありがとう||贈り物・厚意への感謝。|多謝你。|ありがとう。|do1 ze6|do1 ze6 nei5
 a0|嚟|verb|come|来る||去と方向を区別。|我聽日嚟。|明日来ます。|lai4|ngo5 ting1 jat6 lai4
-a1|去|verb|go|行く||去＋場所。|我去學校。|学校へ行きます。|heoi3|ngo5 heoi3 hok6 haau6
-a1|做|verb|do|する、作る||做嘢（仕事をする）。|你做緊咩呀？|何をしていますか。|zou6|nei5 zou6 gan2 me1 aa3
+a1|去|verb|go|行く||去＋場所。嚟との方向の違いに注意。|我去學校。|学校へ行きます。|heoi3|ngo5 heoi3 hok6 haau6
+a1|做|verb|do|する、作る||做嘢（働く、作業する、何かをする）。文脈により意味が変わる。|你做緊咩呀？|何をしていますか。|zou6|nei5 zou6 gan2 me1 aa3
 a1|住|verb|reside|住む||住喺＋場所。|我住喺香港。|香港に住んでいます。|zyu6|ngo5 zyu6 hai2 hoeng1 gong2
 a1|要|verb|need|必要とする、欲しい||要＋名詞・動詞。|我要一杯水。|水を一杯ください。|jiu3|ngo5 jiu3 jat1 bui1 seoi2
 a1|識|verb|know-how|（習得した能力が）できる||識講廣東話。|我識講日文。|日本語が話せます。|sik1|ngo5 sik1 gong2 jat6 man4
-a1|可以|verb|can|～できる、～してよい||許可や可能性。|我可以入去呀？|入ってもいいですか。|ho2 ji5|ngo5 ho2 ji5 jap6 heoi3 aa3
+a1|可以|verb|can|～できる、～してよい||許可や可能性。|我可唔可以入去呀？|入ってもいいですか。|ho2 ji5|ngo5 ho2 m4 ho2 ji5 jap6 heoi3 aa3
 a1|時間|noun|time|時間||有時間 / 冇時間。|你有冇時間呀？|時間はありますか。|si4 gaan3|nei5 jau5 mou5 si4 gaan3 aa3
 a1|書|noun|book|本||量詞は本。|我睇書。|本を読みます。|syu1|ngo5 tai2 syu1
 a1|水|noun|water|水||量詞は杯など。|我飲水。|水を飲みます。|seoi2|ngo5 jam2 seoi2
 a1|今日|noun|today|今日||時間語は通常動詞の前。|我今日返工。|今日は仕事に行きます。|gam1 jat6|ngo5 gam1 jat6 faan1 gung1
-a2|講|verb|tell|話す、言う||講故事（物語を話す）。|佢講咗個故事。|彼は物語を話しました。|gong2|keoi5 gong2 zo2 go3 gu3 si6
+a2|講|verb|tell|話す、言う||講故事（物語を話す）。佢は性別を特定しない三人称代名詞。|佢講咗個故事。|その人は物語を話しました。|gong2|keoi5 gong2 zo2 go3 gu3 si6
 a2|明|verb|understand|分かる||唔明（分からない）。|我唔明呀。|分かりません。|ming4|ngo5 m4 ming4 aa3
-a2|唔記得|expression|forget|忘れる||記得（覚えている）。|我唔記得咗。|忘れてしまいました。|m4 gei3 dak1|ngo5 m4 gei3 dak1 zo2
+a2|唔記得|expression|forget|覚えていない、忘れる||記得（覚えている）の否定。唔記得咗は忘れてしまったことを表せる。|我唔記得咗。|忘れてしまいました。|m4 gei3 dak1|ngo5 m4 gei3 dak1 zo2
 a2|預約|verb|reserve|予約する||預約時間。|我想預約。|予約したいです。|jyu6 joek3|ngo5 soeng2 jyu6 joek3
-a2|經驗|noun|experience|経験||有經驗。|佢好有經驗。|彼は経験豊富です。|ging1 jim6|keoi5 hou2 jau5 ging1 jim6
+a2|經驗|noun|experience|経験||有經驗。|佢好有經驗。|その人は経験豊富です。|ging1 jim6|keoi5 hou2 jau5 ging1 jim6
 a2|重要|adjective|important|重要な||好重要（とても重要）。|呢件事好重要。|このことはとても大切です。|zung6 jiu3|ni1 gin6 si6 hou2 zung6 jiu3
 a2|其實|adverb|actually|実は||説明・対比。|其實我唔知。|実は知りません。|kei4 sat6|kei4 sat6 ngo5 m4 zi1
 a2|因為|conjunction|because|～なので||因為 ... 所以 ...。|因為落雨，我唔去。|雨なので行きません。|jan1 wai6|jan1 wai6 lok6 jyu5 ngo5 m4 heoi3
@@ -46,5 +46,5 @@ b2|範圍|noun|extent|範囲||研究範圍。|研究範圍有限。|研究範囲
 b2|不過|conjunction|however|ただし、でも||口語の留保・対比。日常会話でも使うためB2専用の表現ではない。|得，不過要等。|大丈夫です。ただし待つ必要があります。|bat1 gwo3|dak1 bat1 gwo3 jiu3 dang2
 b2|確保|verb|ensure|確保する||確保安全。|要確保安全。|安全を確保する必要があります。|kok3 bou2|jiu3 kok3 bou2 on1 cyun4
 b2|結論|noun|conclusion|結論||得出結論。|而家未有結論。|今はまだ結論が出ていません。|git3 leon6|ji4 gaa1 mei6 jau5 git3 leon6
-b2|說服|verb|convince|説得する||說服＋人。|好難說服佢。|彼を説得するのは難しいです。|syut3 fuk6|hou2 naan4 syut3 fuk6 keoi5
+b2|說服|verb|convince|説得する||說服＋人。|好難說服佢。|その人を説得するのは難しいです。|syut3 fuk6|hou2 naan4 syut3 fuk6 keoi5
 b2|關係|noun|connection|関係||有關係 / 冇關係。|兩件事有關係。|二つの事柄は関連があります。|gwaan1 hai6|loeng5 gin6 si6 jau5 gwaan1 hai6

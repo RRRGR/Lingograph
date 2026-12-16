@@ -301,6 +301,19 @@ struct CoreWordDetail: View {
             }
             Section("編集情報") {
                 Text(word.origin == "lesson" ? "既存教材の語彙・語形（校閲前）" : "Lingograph 独自編集草稿（母語話者校閲前）")
+                if let review = word.editorialReview, review.status == "ai_editorial_screening" {
+                    Text("AI編集確認：\(review.date)（中心義・例文・日本語訳）")
+                        .font(.caption)
+                    Text(review.noteJa).font(.caption).foregroundStyle(.secondary)
+                    ForEach(Array(review.references.enumerated()), id: \.offset) { item in
+                        if let url = URL(string: item.element.url), url.scheme == "https" {
+                            Link(item.element.scope, destination: url)
+                                .font(.caption)
+                        }
+                    }
+                    Text("出典がある項目も、語彙全体・発音・レベルの独立校閲を保証しません。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
                 Text("意味を理解する既知語形の自己申告は、教科書の読解画面で別途登録できます。")
                     .font(.caption).foregroundStyle(.secondary)
             }
