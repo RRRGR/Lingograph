@@ -780,8 +780,12 @@
               {
                 "id": "cantonese.legacy.b2-01:2",
                 "title_ja": "但係",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a2-02:3",
+                  "cantonese.legacy.b2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "譲歩と対比を接続する"
               },
               {
                 "id": "cantonese.legacy.b2-01:3",
@@ -2198,8 +2202,12 @@
               {
                 "id": "cantonese.legacy.b2-03:2",
                 "title_ja": "唔係...而係",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-02:2",
+                  "cantonese.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "コピュラを否定し対比する"
               },
               {
                 "id": "cantonese.legacy.b2-03:3",
@@ -3382,8 +3390,11 @@
               {
                 "id": "cantonese.legacy.b2-05:1",
                 "title_ja": "只要...就",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.b1-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "条件と帰結を表す"
               },
               {
                 "id": "cantonese.legacy.b2-05:2",
@@ -4642,9 +4653,19 @@
                     "key": "暫時",
                     "display": "暫時",
                     "features": "基本形",
-                    "reading": "zaam6 si4"
+                    "reading": "zaam6 si4",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.資料.data",
@@ -4657,9 +4678,19 @@
                     "key": "資料",
                     "display": "資料",
                     "features": "基本形",
-                    "reading": "zi1 liu2"
+                    "reading": "zi1 liu2",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.證據.evidence",
@@ -4672,9 +4703,19 @@
                     "key": "證據",
                     "display": "證據",
                     "features": "基本形",
-                    "reading": "zing3 geoi3"
+                    "reading": "zing3 geoi3",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.足夠.sufficient",
@@ -4687,9 +4728,19 @@
                     "key": "足夠",
                     "display": "足夠",
                     "features": "基本形",
-                    "reading": "zuk1 gau3"
+                    "reading": "zuk1 gau3",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.結論.conclusion",
@@ -4702,9 +4753,19 @@
                     "key": "結論",
                     "display": "結論",
                     "features": "基本形",
-                    "reading": "git3 leon6"
+                    "reading": "git3 leon6",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.啱.correct",
@@ -4717,9 +4778,19 @@
                     "key": "啱",
                     "display": "啱",
                     "features": "基本形",
-                    "reading": "ngaam1"
+                    "reading": "ngaam1",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.再.again",
@@ -4732,9 +4803,19 @@
                     "key": "再",
                     "display": "再",
                     "features": "基本形",
-                    "reading": "zoi3"
+                    "reading": "zoi3",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.確認.confirm",
@@ -4747,9 +4828,19 @@
                     "key": "確認",
                     "display": "確認",
                     "features": "基本形",
-                    "reading": "kok3 jing6"
+                    "reading": "kok3 jing6",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.結果.result",
@@ -4762,9 +4853,19 @@
                     "key": "結果",
                     "display": "結果",
                     "features": "基本形",
-                    "reading": "git3 gwo2"
+                    "reading": "git3 gwo2",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

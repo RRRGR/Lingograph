@@ -369,8 +369,11 @@
               {
                 "id": "cantonese.legacy.a0-01:2",
                 "title_ja": "6声調",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "声調をJyutping表記と結び付ける"
               },
               {
                 "id": "cantonese.legacy.a0-01:3",
@@ -1936,8 +1939,12 @@
               {
                 "id": "cantonese.legacy.a0-04:3",
                 "title_ja": "量詞",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-03:4",
+                  "cantonese.legacy.a0-04:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "数詞と量詞を組み合わせる"
               }
             ]
           }
@@ -2407,8 +2414,11 @@
               {
                 "id": "cantonese.legacy.a0-05:2",
                 "title_ja": "個/本",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-03:4"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "量詞を名詞に合わせる"
               },
               {
                 "id": "cantonese.legacy.a0-05:3",
@@ -3278,9 +3288,19 @@
                     "key": "書",
                     "display": "書",
                     "features": "基本形",
-                    "reading": "syu1"
+                    "reading": "syu1",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.張.flat",
@@ -3293,9 +3313,19 @@
                     "key": "張",
                     "display": "張",
                     "features": "基本形",
-                    "reading": "zoeng1"
+                    "reading": "zoeng1",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.紙.paper",
@@ -3308,9 +3338,19 @@
                     "key": "紙",
                     "display": "紙",
                     "features": "基本形",
-                    "reading": "zi2"
+                    "reading": "zi2",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

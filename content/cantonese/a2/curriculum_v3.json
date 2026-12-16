@@ -727,8 +727,12 @@
               {
                 "id": "cantonese.legacy.a2-01:4",
                 "title_ja": "唔可以",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:2",
+                  "cantonese.legacy.a2-01:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "可能を否定する"
               }
             ]
           }
@@ -1362,8 +1366,11 @@
               {
                 "id": "cantonese.legacy.a2-02:2",
                 "title_ja": "所以",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a2-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "原因と結果を接続する"
               },
               {
                 "id": "cantonese.legacy.a2-02:3",
@@ -2663,8 +2670,12 @@
               {
                 "id": "cantonese.legacy.a2-04:1",
                 "title_ja": "可唔可以",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a2-01:3",
+                  "cantonese.a-not-a"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "可能表現の正反疑問"
               },
               {
                 "id": "cantonese.legacy.a2-04:2",
@@ -4308,9 +4319,19 @@
                     "key": "畀",
                     "display": "畀",
                     "features": "基本形",
-                    "reading": "bei2"
+                    "reading": "bei2",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.禮物.gift",
@@ -4323,9 +4344,19 @@
                     "key": "禮物",
                     "display": "禮物",
                     "features": "基本形",
-                    "reading": "lai5 mat6"
+                    "reading": "lai5 mat6",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.朋友.friend",
@@ -4338,9 +4369,19 @@
                     "key": "朋友",
                     "display": "朋友",
                     "features": "基本形",
-                    "reading": "pang4 jau5"
+                    "reading": "pang4 jau5",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

@@ -34,7 +34,7 @@ for(const language of languages){
  output(join(root,"curriculum","lexicon",language+".json"),lexicon.map(l=>annotateLexeme(language,l)));
  for(const manifest of Object.values(manifests))for(const unit of manifest.units)for(const lesson of unit.lessons){
    const plan=lesson.learning_plan;
-   plan.lexemes=plan.lexemes.map(l=>annotateLexeme(language,l));
+   if(plan.lexemes)plan.lexemes=plan.lexemes.map(l=>annotateLexeme(language,l));
  }
  for(const [level,manifest] of Object.entries(manifests)){
    const dir=join(root,"content",language,level);
