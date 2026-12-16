@@ -412,3 +412,25 @@ extension CardAndSRSTests {
              cards: pending, logs: [], options: StudyOptions(dailyNewLimit: 1), now: now).isEmpty)
     }
 }
+
+extension CardAndSRSTests {
+    func testPreviewRechecksCapacityAndDeduplicatesWords() {
+        let service = VocabularyService(), word = sampleCoreWord()
+        var other = word
+        other.id = "finnish.other"
+        var foreign = word
+        foreign.id = "german.other"
+        foreign.language = .german
+        let options = StudyOptions(dailyNewLimit: 2)
+        let now = Date(timeIntervalSince1970: 1000)
+        let candidates = service.previewCandidates([word, word, foreign, other], language: .finnish,
+            cards: [], logs: [], options: options, now: now)
+        XCTAssertEqual(candidates.map(\.id), [word.id, other.id])
+        let pending = service.makeCards(word, mode: .recognition, deckID: nil, now: now)
+        let rechecked = service.previewCandidates(candidates, language: .finnish,
+            cards: pending, logs: [], options: options, now: now)
+        XCTAssertEqual(rechecked.map(\.id), [other.id])
+        XCTAssertTrue(service.previewCandidates(candidates, language: .finnish,
+            cards: pending, logs: [], options: StudyOptions(dailyNewLimit: 1), now: now).isEmpty)
+    }
+}

@@ -6,7 +6,9 @@ public struct VocabularyView: View {
     @State private var level: CEFRLevel = .a1
     @State private var search = ""
     @State private var onlyUnseen = false
-    @State private var message = ""
+    @AppStorage("lingograph.vocabulary.guideSeen.v1") private var guideSeen = false
+    @State private var showingGuide = false
+    @State private var preview: VocabularyPreviewBatch?
 
     private let embedded: Bool
 
@@ -72,35 +74,45 @@ public struct VocabularyView: View {
                         .font(.caption).foregroundStyle(.secondary)
                 }
                 Section("今日の単語学習") {
+                    Text("復習 → 新しい単語 → 教材で使う、の順で進めましょう。")
+                        .font(.subheadline).foregroundStyle(.secondary)
                     let due = store.dueCards.filter { $0.language == language && store.vocabularyService.mode(of: $0) != nil }.count
                     NavigationLink {
                         VocabularyReviewView(language: language)
                     } label: {
-                        Label("復習・新規カード \(due)枚", systemImage: "rectangle.stack")
+                        VStack(alignment: .leading, spacing: 4) {
+                            Label("1. 復習を始める", systemImage: "rectangle.stack")
+                                .font(.headline)
+                            Text("今練習できるカード：\(due)枚（新規を含む）")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
                     }
+                    .disabled(due == 0)
                     let suggestions = store.vocabularySuggestions(language: language, level: level)
                     Button {
-                        let added = store.enrollVocabulary(suggestions)
-                        message = "\(added)枚のカードを追加しました（既存カードは維持）"
+                        preview = VocabularyPreviewBatch(words: suggestions, language: language)
                     } label: {
-                        Label("推奨の新規語彙 \(suggestions.count)項目を追加", systemImage: "plus.circle")
+                        VStack(alignment: .leading, spacing: 4) {
+                            Label("2. 新しい単語を学ぶ", systemImage: "book")
+                                .font(.headline)
+                            Text("\(suggestions.count)項目 · 意味・音声・例文を確認してから練習")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
                     }
                     .disabled(suggestions.isEmpty)
-                    if !suggestions.isEmpty {
-                        Text(suggestions.map(\.lemma).joined(separator: " · "))
-                            .font(.caption).foregroundStyle(.secondary)
-                    } else {
-                        Text("新規候補がないか、復習・新規カードの上限に達しています。先に復習してください。")
+                    if suggestions.isEmpty {
+                        Text("新規候補がないか、日次上限・復習の滞留により追加できません。復習を先に済ませるか、累積範囲・Review・設定を確認してください。")
                             .font(.caption).foregroundStyle(.secondary)
                     }
-                    if !message.isEmpty { Text(message).font(.caption) }
                     if let lesson = store.nextVocabularyLesson(language: language) {
                         NavigationLink {
                             LessonVocabularyView(lesson: lesson)
                         } label: {
-                            VStack(alignment: .leading) {
-                                Text("次の課の語彙を予習")
-                                Text(lesson.titleJa).font(.caption).foregroundStyle(.secondary)
+                            VStack(alignment: .leading, spacing: 4) {
+                                Label("3. 教材の単語を予習する", systemImage: "book.open")
+                                    .font(.headline)
+                                Text(lesson.level.displayName + " · " + lesson.titleJa)
+                                    .font(.caption).foregroundStyle(.secondary)
                             }
                         }
                     }
@@ -135,8 +147,22 @@ public struct VocabularyView: View {
             }
             .navigationTitle("単語学習")
             .searchable(text: $search, prompt: "見出し語・読み・日本語訳")
-            .onChange(of: language) { _, _ in message = "" }
-            .onChange(of: level) { _, _ in message = "" }
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button { showingGuide = true } label: {
+                        Label("使い方", systemImage: "questionmark.circle")
+                    }
+                }
+            }
+            .onAppear {
+                if !guideSeen { showingGuide = true }
+            }
+            .sheet(isPresented: $showingGuide, onDismiss: { guideSeen = true }) {
+                VocabularyGuideView()
+            }
+            .sheet(item: $preview) { batch in
+                VocabularyPreviewView(batch: batch)
+            }
     }
 
     private func metric(_ title: String, _ count: Int) -> some View {
@@ -169,7 +195,7 @@ struct VocabularyRow: View {
 struct LessonVocabularyView: View {
     @EnvironmentObject private var store: AppStore
     let lesson: Lesson
-    @State private var message = ""
+    @State private var preview: VocabularyPreviewBatch?
 
     private var words: [CoreWord] { store.vocabularyService.lessonWords(lesson, catalog: store.vocabularyCatalog) }
 
@@ -179,12 +205,15 @@ struct LessonVocabularyView: View {
                 Text(lesson.titleJa).font(.headline)
                 Text("教材で使う語彙を、標準語彙と同じ復習システムに登録します。自動照合できない語義・語形は教材語彙として残します。")
                     .font(.caption).foregroundStyle(.secondary)
-                let unseen = words.filter { store.vocabularyService.cards(for: $0, in: store.cards).isEmpty }
-                Button("未登録から最大10項目を追加") {
-                    let count = store.enrollVocabulary(Array(unseen.prefix(10)))
-                    message = "\(count)枚追加しました"
-                }.disabled(unseen.isEmpty)
-                if !message.isEmpty { Text(message).font(.caption) }
+                let candidates = store.vocabularyService.previewCandidates(words, language: lesson.language,
+                    cards: store.cards, logs: store.reviewLogs, options: store.studyOptions)
+                Button("新しい単語を学ぶ（\(candidates.count)項目）") {
+                    preview = VocabularyPreviewBatch(words: candidates, language: lesson.language)
+                }.disabled(candidates.isEmpty)
+                if candidates.isEmpty {
+                    Text("未登録の語彙がないか、日次上限に達しています。先に復習してください。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
                 NavigationLink("単語を復習") { VocabularyReviewView(language: lesson.language) }
             }
             Section("この課の語彙") {
@@ -194,6 +223,9 @@ struct LessonVocabularyView: View {
             }
         }
         .navigationTitle("語彙の予習")
+        .sheet(item: $preview) { batch in
+            VocabularyPreviewView(batch: batch)
+        }
     }
 }
 
@@ -242,17 +274,20 @@ struct CoreWordDetail: View {
                 }
             }
             Section("練習モード") {
+                Text("まず「意味」を学び、必要に応じて記述・聞き取り・語形を追加します。追加した練習は復習に登場します。")
+                    .font(.caption).foregroundStyle(.secondary)
                 ForEach(VocabularyMode.allCases) { mode in
                     if mode != .inflection || !word.forms.isEmpty {
                         let cards = store.vocabularyService.cards(for: word, in: store.cards, mode: mode)
                         HStack {
                             VStack(alignment: .leading) {
                                 Text(mode.title)
+                                Text(mode.studyExplanation).font(.caption).foregroundStyle(.secondary)
                                 Text(store.vocabularyService.status(cards, logs: store.reviewLogs).title)
                                     .font(.caption).foregroundStyle(.secondary)
                             }
                             Spacer()
-                            Button("追加") {
+                            Button("学習に追加") {
                                 let count = store.enrollVocabulary([word], mode: mode)
                                 message = "\(count)枚追加しました。既存カードは維持されます。"
                             }.buttonStyle(.bordered).disabled(mode == .inflection ? cards.count >= word.forms.count : !cards.isEmpty)
@@ -284,5 +319,179 @@ struct VocabularyReviewView: View {
                 .font(.caption).foregroundStyle(.secondary).padding()
         }
         .navigationTitle("単語の復習")
+    }
+}
+
+
+// The first-run guide is local to each device and can be reopened from the toolbar.
+private struct VocabularyGuideView: View {
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section("毎日の進め方") {
+                    step("1. 復習する", "期限が来たカードを先に練習。答えを表示する前に、自力で思い出します。", "rectangle.stack")
+                    step("2. 新しい単語を学ぶ", "おすすめの意味・発音・例文を一つずつ確認。最後に学習へ登録すると、意味のカードが作られます。途中で閉じても登録されません。", "book")
+                    step("3. 教材で使う", "次の課の語彙を予習してからLessonsで解説・問題に取り組みます。", "book.open")
+                }
+                Section("4種類の練習") {
+                    ForEach(VocabularyMode.allCases) { mode in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(mode.title).font(.headline)
+                            Text(mode.studyExplanation).font(.subheadline)
+                        }
+                    }
+                    Text("意味以外は単語詳細で必要なものだけ追加できます。語形がない語では語形練習は表示されません。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                Section("復習の評価（答えを見た後）") {
+                    ForEach(ReviewRating.allCases) { rating in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(rating.studyLabel).font(.headline)
+                            Text(rating.studyExplanation).font(.subheadline)
+                        }
+                    }
+                    Text("自己評価が次回の復習日を決めます。正答を見てから分かった場合はAgainを選びます。")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+                Section("画面の違い・学習状況") {
+                    step("Vocab", "標準語彙帳を検索し、新しい語彙を学びます。累積範囲は選択したレベル以下の語彙です。", "text.book.closed")
+                    step("Review", "チャット・手動登録・教材由来を含む全カードの復習と管理。Vocabと同じ履歴・上限を使います。", "rectangle.stack")
+                    Text("未登録：意味のカードがない／学習中：登録済み／要復習：期限到来／定着目安：直近GoodまたはEasy、間隔21日以上、期限前。定着目安は習得の保証ではありません。")
+                        .font(.subheadline)
+                    Text("今日の新規候補は最大10項目で、日次上限・他言語や個人カード・復習の滞留にも左右されます。個別追加は別操作です。設定はToday右上。読解の既知語形は別途自己申告します。")
+                        .font(.subheadline)
+                }
+                Section("教材について") {
+                    Text("標準語彙帳は各言語50項目のAI編集草稿です。レベルは暫定、字幕の頻度は語形の順位です。広東語頻度は未収録で、母語話者校閲も未実施です。")
+                        .font(.caption)
+                }
+            }
+            .navigationTitle("単語学習の使い方")
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("閉じる") { dismiss() }
+                }
+            }
+        }
+    }
+
+    private func step(_ title: String, _ description: String, _ symbol: String) -> some View {
+        Label {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.headline)
+                Text(description).font(.subheadline)
+            }
+        } icon: {
+            Image(systemName: symbol)
+        }
+    }
+}
+
+private extension VocabularyMode {
+    var studyExplanation: String {
+        switch self {
+        case .recognition: "外国語を見て日本語の意味を思い出す"
+        case .production: "日本語を見て外国語の綴りを自力で書く"
+        case .listening: "音声だけを聞いて意味を思い出す"
+        case .inflection: "原形と文法情報から指定された語形を書く"
+        }
+    }
+}
+
+private struct VocabularyPreviewBatch: Identifiable {
+    let id = UUID()
+    let words: [CoreWord]
+    let language: Language
+}
+
+private struct VocabularyPreviewView: View {
+    @EnvironmentObject private var store: AppStore
+    @Environment(\.dismiss) private var dismiss
+    let batch: VocabularyPreviewBatch
+    @State private var index = 0
+    @State private var result: String?
+
+    var body: some View {
+        NavigationStack {
+            List {
+                if let result {
+                    Section("予習の完了") {
+                        Text(result)
+                        NavigationLink {
+                            VocabularyReviewView(language: batch.language)
+                        } label: {
+                            Label("想起練習を始める", systemImage: "rectangle.stack")
+                        }
+                        Text("練習は既存の復習上限に従います。期限が来ている他のカードが先に出ることもあります。")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                } else if batch.words.indices.contains(index) {
+                    let word = batch.words[index]
+                    Section {
+                        ProgressView(value: Double(index + 1), total: Double(batch.words.count))
+                        Text("\(index + 1) / \(batch.words.count) 項目")
+                            .font(.caption).foregroundStyle(.secondary)
+                        HStack {
+                            Text(word.lemma).font(.largeTitle.bold())
+                            Spacer()
+                            SpeechButton(text: word.lemma, language: word.language)
+                        }
+                        if let reading = word.reading { Text(reading).font(.body.monospaced()) }
+                        Text(word.meaningJa).font(.title2)
+                        Text(word.level.displayName).font(.caption)
+                    }
+                    if !word.usageJa.isEmpty {
+                        Section("使い方") { Text(word.usageJa) }
+                    }
+                    if !word.example.isEmpty {
+                        Section("例文") {
+                            Text(word.example)
+                            SpeechButton(text: word.example, language: word.language)
+                            if let reading = word.exampleReading { Text(reading).font(.caption.monospaced()) }
+                            Text(word.exampleTranslationJa).foregroundStyle(.secondary)
+                        }
+                    }
+                    if !word.forms.isEmpty {
+                        Section("主な語形") {
+                            ForEach(word.forms) { form in
+                                LabeledContent(form.features, value: form.display)
+                            }
+                        }
+                    }
+                    Section {
+                        if index + 1 < batch.words.count {
+                            Button("確認した・次の単語へ") { index += 1 }
+                                .buttonStyle(.borderedProminent)
+                        } else {
+                            Button("確認完了・学習に登録") { finish() }
+                                .buttonStyle(.borderedProminent)
+                        }
+                        Button("前の単語へ") { index -= 1 }.disabled(index == 0)
+                        Text("最後に登録するまでカードは作成しません。確認しただけでは習得済みになりません。")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                } else {
+                    Text("予習する語彙がありません。")
+                }
+            }
+            .navigationTitle("新しい単語の予習")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button(result == nil ? "中止" : "閉じる") { dismiss() }
+                }
+            }
+        }
+    }
+
+    private func finish() {
+        let candidates = store.vocabularyService.previewCandidates(batch.words, language: batch.language,
+            cards: store.cards, logs: store.reviewLogs, options: store.studyOptions)
+        let added = store.enrollVocabulary(candidates)
+        let registered = batch.words.filter {
+            !store.vocabularyService.cards(for: $0, in: store.cards).isEmpty
+        }.count
+        result = "\(batch.words.count)項目を確認しました。新規カード \(added)枚、登録済み \(registered)項目。上限や既存登録の変化で追加できなかった語は、次の候補に残ります。"
     }
 }

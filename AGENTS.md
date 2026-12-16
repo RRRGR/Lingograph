@@ -59,3 +59,16 @@ Initial learning level target:
 - Use adaptive layouts so the same features work on both iPhone and iPad.
 - On iPad, make handwriting and lesson work feel first-class.
 - On iPhone, make chat lookup and quick review feel first-class.
+
+## Curriculum and vocabulary authoring
+
+Before editing any teaching material, read the Japanese [pedagogy](docs/PEDAGOGY.md), [textbook authoring](docs/TEXTBOOK_AUTHORING.md), [vocabulary authoring](docs/VOCABULARY_AUTHORING.md) and [quality standards](docs/QUALITY_STANDARDS.md). Use [prompt templates](prompts/README.md) for planning, authoring and independent review; they are prospective templates, not historical logs.
+
+- Plan Can-do, prerequisites, allowed vocabulary and recycling before prose.
+- Prefer language-specific sources; record exact provenance, licenses and actual verification. Never fabricate frequency, citations, review status or proficiency claims.
+- Preserve published IDs and learner history; never count inflections as unrelated lemmas just to reach a target.
+- Modify curriculum/ or vocabulary/ source files, regenerate content/ JSON and reports, and run both build checks and Node test suites. Do not hand-edit generated JSON.
+- Separate mechanical verification from linguistic and pedagogical review. AI output remains a draft unless the actual review level is documented. Do not claim native-speaker review if it did not occur.
+- Document changed objectives, source evidence, review decisions, residual gaps, and actual test results in the PR. The current A0–B2 labels are provisional, not comprehensive CEFR certification.
+
+For UI changes, prefer a clear learner-facing action instead of internal concepts such as enrollment or tags. Keep [user guide](docs/USER_GUIDE.md) and in-app guidance aligned with the actual workflow, and preserve the shared review history and limits.
