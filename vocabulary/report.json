@@ -1,11 +1,11 @@
 {
   "version": 1,
   "counts": {
-    "cantonese": 105,
-    "german": 105,
-    "korean": 105,
-    "swedish": 105,
-    "finnish": 105
+    "cantonese": 155,
+    "german": 155,
+    "korean": 155,
+    "swedish": 155,
+    "finnish": 155
   },
   "matched": {
     "cantonese": 0,
@@ -14,48 +14,48 @@
     "swedish": 48,
     "finnish": 48
   },
-  "total": 525,
+  "total": 775,
   "review_status": "ai_draft",
   "corpus_match_kind": "subtitle surface form, not lemma rank; Cantonese not bundled",
   "level_counts": {
     "cantonese": {
-      "a0": 35,
-      "a1": 40,
+      "a0": 55,
+      "a1": 70,
       "a2": 10,
       "b1": 10,
       "b2": 10
     },
     "german": {
-      "a0": 35,
-      "a1": 40,
+      "a0": 55,
+      "a1": 70,
       "a2": 10,
       "b1": 10,
       "b2": 10
     },
     "korean": {
-      "a0": 35,
-      "a1": 40,
+      "a0": 55,
+      "a1": 70,
       "a2": 10,
       "b1": 10,
       "b2": 10
     },
     "swedish": {
-      "a0": 35,
-      "a1": 40,
+      "a0": 55,
+      "a1": 70,
       "a2": 10,
       "b1": 10,
       "b2": 10
     },
     "finnish": {
-      "a0": 35,
-      "a1": 40,
+      "a0": 55,
+      "a1": 70,
       "a2": 10,
       "b1": 10,
       "b2": 10
     }
   },
   "review_status_counts": {
-    "ai_draft": 525
+    "ai_draft": 775
   },
   "independently_reviewed_entries": 0,
   "pronunciation_check": "Jyutping spelling and syllable count only; lexical readings not verified"
