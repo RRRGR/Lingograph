@@ -731,7 +731,57 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "日常の経験を完了形で時系列に話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-01-ex-review-01",
+                    "german-a2-v2-lesson-01-ex-review-03",
+                    "german-a2-v2-lesson-01-ex-01",
+                    "german-a2-v2-lesson-01-ex-02",
+                    "german-a2-v2-lesson-01-ex-03",
+                    "german-a2-v2-lesson-01-ex-04",
+                    "german-a2-v2-lesson-01-v3-recall-07",
+                    "german-a2-v2-lesson-01-v3-recall-08",
+                    "german-a2-v2-lesson-01-v3-recall-09",
+                    "german-a2-v2-lesson-01-v3-review-03",
+                    "german-a2-v2-lesson-01-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-01-v4-dictation-1",
+                    "german-a2-v2-lesson-01-v4-dictation-2",
+                    "german-a2-v2-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-01-v4-cloze-1",
+                    "german-a2-v2-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1415,7 +1465,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "都合が悪い理由を述べ、代替案を出せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-02-ex-review-01",
+                    "german-a2-v2-lesson-02-ex-review-03",
+                    "german-a2-v2-lesson-02-ex-01",
+                    "german-a2-v2-lesson-02-ex-02",
+                    "german-a2-v2-lesson-02-ex-03",
+                    "german-a2-v2-lesson-02-ex-04",
+                    "german-a2-v2-lesson-02-v3-recall-07",
+                    "german-a2-v2-lesson-02-v3-recall-08",
+                    "german-a2-v2-lesson-02-v3-recall-09",
+                    "german-a2-v2-lesson-02-v3-review-03",
+                    "german-a2-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-02-v4-dictation-1",
+                    "german-a2-v2-lesson-02-v4-dictation-2",
+                    "german-a2-v2-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-02-v4-cloze-1",
+                    "german-a2-v2-lesson-02-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2061,7 +2155,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "物の位置と移動先の違いを説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-03-ex-review-01",
+                    "german-a2-v2-lesson-03-ex-review-03",
+                    "german-a2-v2-lesson-03-ex-01",
+                    "german-a2-v2-lesson-03-ex-02",
+                    "german-a2-v2-lesson-03-ex-03",
+                    "german-a2-v2-lesson-03-ex-04",
+                    "german-a2-v2-lesson-03-v3-recall-07",
+                    "german-a2-v2-lesson-03-v3-recall-08",
+                    "german-a2-v2-lesson-03-v3-recall-09",
+                    "german-a2-v2-lesson-03-v3-review-07",
+                    "german-a2-v2-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v2-lesson-03-v4-dictation-1",
+                    "german-a2-v2-lesson-03-v4-dictation-2",
+                    "german-a2-v2-lesson-03-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2619,7 +2756,43 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "形容詞の性と格の一致"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "衣類の特徴を説明し、比較して選べる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-04-v3-question-01",
+                    "german-a2-v3-lesson-04-v3-question-02",
+                    "german-a2-v3-lesson-04-v3-question-03",
+                    "german-a2-v3-lesson-04-v3-recall-04",
+                    "german-a2-v3-lesson-04-v3-recall-05",
+                    "german-a2-v3-lesson-04-v3-recall-06",
+                    "german-a2-v3-lesson-04-v3-review-01",
+                    "german-a2-v3-lesson-04-v3-review-03",
+                    "german-a2-v3-lesson-04-v3-review-07",
+                    "german-a2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-04-v4-dictation-1",
+                    "german-a2-v3-lesson-04-v4-dictation-2",
+                    "german-a2-v3-lesson-04-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3283,7 +3456,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "症状を伝え、簡単な助言を理解できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-05-v3-question-01",
+                    "german-a2-v3-lesson-05-v3-question-02",
+                    "german-a2-v3-lesson-05-v3-question-03",
+                    "german-a2-v3-lesson-05-v3-recall-04",
+                    "german-a2-v3-lesson-05-v3-recall-05",
+                    "german-a2-v3-lesson-05-v3-recall-06",
+                    "german-a2-v3-lesson-05-v3-review-01",
+                    "german-a2-v3-lesson-05-v3-review-03",
+                    "german-a2-v3-lesson-05-v3-review-07",
+                    "german-a2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-05-v4-dictation-1",
+                    "german-a2-v3-lesson-05-v4-dictation-2",
+                    "german-a2-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-05-v4-cloze-1",
+                    "german-a2-v3-lesson-05-v4-cloze-2",
+                    "german-a2-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4011,7 +4228,37 @@
                 "before_prep_known_tokens": 11
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "過去の出来事と変更理由を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-06-v3-question-01",
+                    "german-a2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v3-lesson-06-v3-question-03",
+                    "german-a2-v3-lesson-06-v3-review-01",
+                    "german-a2-v3-lesson-06-v3-review-03",
+                    "german-a2-v3-lesson-06-v3-review-07",
+                    "german-a2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4701,7 +4948,54 @@
                   "gender": "neuter"
                 }
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "楽しみや関心の対象を適切な前置詞で述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a2-v4-lesson-07-v4-question-1",
+                    "german-a2-v4-lesson-07-v4-question-2",
+                    "german-a2-v4-lesson-07-v4-question-3",
+                    "german-a2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a2-v4-lesson-07-v4-form-1-2",
+                    "german-a2-v4-lesson-07-v4-form-1-3",
+                    "german-a2-v4-lesson-07-v4-form-2-2",
+                    "german-a2-v4-lesson-07-v4-form-3-2",
+                    "german-a2-v4-lesson-07-v4-cloze-1",
+                    "german-a2-v4-lesson-07-v4-cloze-2",
+                    "german-a2-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a2-v4-lesson-07-v4-dictation-1",
+                    "german-a2-v4-lesson-07-v4-dictation-2",
+                    "german-a2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "german.transfer.a2",
+                "prompt_ja": "週末の予定で楽しみなことと興味のあることを述べる。",
+                "criteria_ja": "再帰代名詞と適切な前置詞。",
+                "sample_answer": "Ich freue mich auf das Wochenende. Ich interessiere mich für Musik."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
