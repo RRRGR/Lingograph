@@ -814,8 +814,11 @@
               {
                 "id": "german.legacy.b1-01:3",
                 "title_ja": "主節と従属節",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "従属節を連結する"
               }
             ]
           }
@@ -1477,8 +1480,14 @@
               {
                 "id": "german.legacy.b1-02:2",
                 "title_ja": "関係代名詞の性と格",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:3",
+                  "german.legacy.a1-02:3",
+                  "german.dative-recipient",
+                  "german.legacy.b1-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "先行詞の性と節内の格"
               }
             ]
           }
@@ -2246,14 +2255,22 @@
               {
                 "id": "german.legacy.b1-03:2",
                 "title_ja": "könnte",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-02:3",
+                  "german.legacy.b1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "könnenの接続法"
               },
               {
                 "id": "german.legacy.b1-03:3",
                 "title_ja": "hätte/wäre",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-01:2",
+                  "german.legacy.b1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "助動詞の接続法"
               },
               {
                 "id": "german.legacy.b1-03:4",
@@ -4843,15 +4860,36 @@
                     "key": "antrag",
                     "display": "Antrag",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "anträge",
                     "display": "Anträge",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "masculine"
+                }
               },
               {
                 "id": "german.prüfen.inspect",
@@ -4864,21 +4902,50 @@
                     "key": "prüfen",
                     "display": "prüfen",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "prüft",
                     "display": "prüft",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "geprüft",
                     "display": "geprüft",
                     "features": "過去分詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "participle",
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.firma.company",
@@ -4891,15 +4958,36 @@
                     "key": "firma",
                     "display": "Firma",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "firmen",
                     "display": "Firmen",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "feminine"
+                }
               }
             ]
           }

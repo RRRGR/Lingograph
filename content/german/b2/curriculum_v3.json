@@ -741,20 +741,33 @@
               {
                 "id": "german.legacy.b2-01:1",
                 "title_ja": "Vorgangspassiv",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-01:3",
+                  "german.passive-intro"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "過去分詞と動作受動"
               },
               {
                 "id": "german.legacy.b2-01:2",
                 "title_ja": "Zustandspassiv",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-05:1",
+                  "german.legacy.a2-01:3",
+                  "german.legacy.b2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "状態受動と動作受動の区別"
               },
               {
                 "id": "german.legacy.b2-01:3",
                 "title_ja": "助動詞付き受動",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-02:3",
+                  "german.legacy.b2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "助動詞と受動の文枠"
               }
             ]
           }
@@ -2264,8 +2277,11 @@
               {
                 "id": "german.legacy.b2-03:2",
                 "title_ja": "Konjunktiv I",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.b2-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "間接話法で用いる接続法"
               },
               {
                 "id": "german.legacy.b2-03:3",
@@ -3505,14 +3521,20 @@
               {
                 "id": "german.legacy.b2-05:1",
                 "title_ja": "Konjunktiv IIの丁寧さ",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.b1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "接続法の丁寧な依頼"
               },
               {
                 "id": "german.legacy.b2-05:2",
                 "title_ja": "sich beziehen auf",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.reflexive-preposition"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "再帰動詞と前置詞支配"
               },
               {
                 "id": "german.legacy.b2-05:3",
@@ -5079,9 +5101,19 @@
                     "key": "soweit",
                     "display": "soweit",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.sofern.condition",
@@ -5094,9 +5126,19 @@
                     "key": "sofern",
                     "display": "sofern",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.allerdings.qualification",
@@ -5109,9 +5151,19 @@
                     "key": "allerdings",
                     "display": "allerdings",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.schlussfolgerung.conclusion",
@@ -5124,15 +5176,36 @@
                     "key": "schlussfolgerung",
                     "display": "Schlussfolgerung",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "schlussfolgerungen",
                     "display": "Schlussfolgerungen",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "feminine"
+                }
               },
               {
                 "id": "german.vorläufig.provisional",
@@ -5145,15 +5218,34 @@
                     "key": "vorläufig",
                     "display": "vorläufig",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "vorläufige",
                     "display": "vorläufige",
                     "features": "形容詞語尾-e",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "ending": "e"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.wissen.know",
@@ -5166,15 +5258,39 @@
                     "key": "weiß",
                     "display": "weiß",
                     "features": "1・3人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        },
+                        {
+                          "person": 3,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "wissen",
                     "display": "wissen",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.ergebnis.result",
@@ -5187,15 +5303,36 @@
                     "key": "ergebnis",
                     "display": "Ergebnis",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "ergebnisse",
                     "display": "Ergebnisse",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "neuter"
+                }
               },
               {
                 "id": "german.auswerten.evaluate",
@@ -5208,15 +5345,35 @@
                     "key": "auswerten",
                     "display": "auswerten",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "ausgewertet",
                     "display": "ausgewertet",
                     "features": "過去分詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "participle",
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }
