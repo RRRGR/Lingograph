@@ -662,8 +662,12 @@
               {
                 "id": "swedish.legacy.b1-01:3",
                 "title_ja": "pluskvamperfekt",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a2-01:3",
+                  "swedish.legacy.a2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "過去完了の助動詞とsupinum"
               }
             ]
           }
@@ -1935,14 +1939,21 @@
               {
                 "id": "swedish.legacy.b1-03:2",
                 "title_ja": "omの間接疑問",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-01:3",
+                  "swedish.legacy.a2-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "間接疑問の従属節語順"
               },
               {
                 "id": "swedish.legacy.b1-03:3",
                 "title_ja": "bisats",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a2-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "従属節語順の再利用"
               }
             ]
           }
@@ -2594,14 +2605,20 @@
               {
                 "id": "swedish.legacy.b1-04:2",
                 "title_ja": "vars",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.b1-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "関係詞の所有形"
               },
               {
                 "id": "swedish.legacy.b1-04:3",
                 "title_ja": "定形名詞",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "既習の定形"
               }
             ]
           }
@@ -3181,8 +3198,12 @@
               {
                 "id": "swedish.legacy.b1-05:1",
                 "title_ja": "skulle kunna",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.b1-02:2",
+                  "swedish.legacy.a2-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "仮定表現と助動詞"
               },
               {
                 "id": "swedish.legacy.b1-05:2",
@@ -4481,21 +4502,49 @@
                     "key": "tycka",
                     "display": "tycka",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "tycker",
                     "display": "tycker",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "tyckte",
                     "display": "tyckte",
                     "features": "過去",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "swedish.hålla.agree",
@@ -4508,15 +4557,34 @@
                     "key": "hålla",
                     "display": "hålla",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "håller",
                     "display": "håller",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "swedish.ta.find-out",
@@ -4529,15 +4597,34 @@
                     "key": "ta",
                     "display": "ta",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "tar",
                     "display": "tar",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

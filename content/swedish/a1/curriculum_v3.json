@@ -677,14 +677,20 @@
               {
                 "id": "swedish.legacy.a1-01:2",
                 "title_ja": "V2",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "定動詞のV2配置"
               },
               {
                 "id": "swedish.legacy.a1-01:3",
                 "title_ja": "ja/nej疑問文",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "疑問文と平叙文の語順"
               }
             ]
           }
@@ -1321,14 +1327,21 @@
               {
                 "id": "swedish.legacy.a1-02:2",
                 "title_ja": "定形語尾 -en/-et",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a0-02:2",
+                  "swedish.legacy.a0-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "性と定形語尾"
               },
               {
                 "id": "swedish.legacy.a1-02:3",
                 "title_ja": "inte",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "主節の否定語の位置"
               }
             ]
           }
@@ -2565,8 +2578,12 @@
               {
                 "id": "swedish.legacy.a1-04:2",
                 "title_ja": "min/mitt/mina",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a0-02:3",
+                  "swedish.legacy.a1-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "所有詞の性・数"
               },
               {
                 "id": "swedish.legacy.a1-04:3",
@@ -4422,27 +4439,70 @@
                     "key": "bok",
                     "display": "bok",
                     "features": "不定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "indefinite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "boken",
                     "display": "boken",
                     "features": "定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "definite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "böcker",
                     "display": "böcker",
                     "features": "不定複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "indefinite",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "böckerna",
                     "display": "böckerna",
                     "features": "定複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "definite",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "common"
+                }
               },
               {
                 "id": "swedish.stor.large",
@@ -4455,21 +4515,54 @@
                     "key": "stor",
                     "display": "stor",
                     "features": "en語",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "gender": "common",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "stort",
                     "display": "stort",
                     "features": "ett語",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "gender": "neuter",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "stora",
                     "display": "stora",
                     "features": "定形・複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "definite"
+                        },
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "swedish.bord.table",
@@ -4482,15 +4575,38 @@
                     "key": "bord",
                     "display": "bord",
                     "features": "不定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "indefinite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "bordet",
                     "display": "bordet",
                     "features": "定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "definite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "neuter"
+                }
               }
             ]
           }
