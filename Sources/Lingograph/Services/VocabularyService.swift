@@ -211,7 +211,7 @@ public struct VocabularyService: Sendable {
         return retained ? .retained : .learning
     }
 
-    public func suggestedWords(language: Language, level: CEFRLevel, catalog: VocabularyCatalog, lesson: Lesson?, cards: [Card], logs: [ReviewLog], options: StudyOptions, now: Date = Date(), calendar: Calendar = .current) -> [CoreWord] {
+    public func newWordCapacity(cards: [Card], logs: [ReviewLog], options: StudyOptions, now: Date = Date(), calendar: Calendar = .current) -> Int {
         let first = Dictionary(grouping: logs.filter { $0.reviewedAt <= now }, by: \.cardID).compactMapValues { $0.map(\.reviewedAt).min() }
         let today = calendar.startOfDay(for: now)
         let consumed = first.values.filter { $0 >= today }.count
@@ -221,7 +221,19 @@ public struct VocabularyService: Sendable {
         let remainingNew = max(0, min(options.dailyNewLimit, 10) - consumed - pending)
         let remainingReview = max(0, options.dailyReviewLimit - reviewed - overdue - pending)
         let limit = min(remainingNew, remainingReview)
-        guard limit > 0 else { return [] }
+        return limit
+    }
+
+    /// Recheck the current budget and existing recognition cards before committing a preview.
+    public func previewCandidates(_ words: [CoreWord], language: Language, cards: [Card], logs: [ReviewLog], options: StudyOptions, now: Date = Date(), calendar: Calendar = .current) -> [CoreWord] {
+        let limit = newWordCapacity(cards: cards, logs: logs, options: options, now: now, calendar: calendar)
+        var seen = Set<String>()
+        return Array(words.filter {
+            $0.language == language && seen.insert($0.id).inserted && self.cards(for: $0, in: cards).isEmpty
+        }.prefix(limit))
+    }
+
+    public func suggestedWords(language: Language, level: CEFRLevel, catalog: VocabularyCatalog, lesson: Lesson?, cards: [Card], logs: [ReviewLog], options: StudyOptions, now: Date = Date(), calendar: Calendar = .current) -> [CoreWord] {
         let standard = catalog.entries.filter { $0.language == language && $0.level.sortIndex <= level.sortIndex }
             .sorted { a,b in
                 if a.level != b.level { return a.level.sortIndex < b.level.sortIndex }
@@ -229,10 +241,7 @@ public struct VocabularyService: Sendable {
                 if ar != br { return ar < br }
                 return a.editorialOrder < b.editorialOrder
             }
-        let prep = lesson.map { lessonWords($0, catalog: catalog) } ?? []
-        var seen = Set<String>()
-        return Array((prep + standard).filter {
-            $0.language == language && seen.insert($0.id).inserted && self.cards(for: $0, in: cards).isEmpty
-        }.prefix(limit))
+        let prep = (lesson.map { lessonWords($0, catalog: catalog) } ?? []).filter { $0.level.sortIndex <= level.sortIndex }
+        return previewCandidates(prep + standard, language: language, cards: cards, logs: logs, options: options, now: now, calendar: calendar)
     }
 }

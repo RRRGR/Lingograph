@@ -137,20 +137,32 @@ struct DueReviewPanel: View {
                     if showingBack && (mode == .recognition || mode == .listening) {
                         SpeechButton(text: card.front, language: card.language)
                     }
-                    if !card.tags.isEmpty {
-                        Text(card.tags.joined(separator: "  #"))
+                    if let mode {
+                        Text("練習：\(mode.title)").font(.caption).foregroundStyle(.secondary)
+                    }
+                    let visibleTags = card.tags.filter { !$0.hasPrefix("vocab:") && !$0.hasPrefix("vocab-mode:") }
+                    if !visibleTags.isEmpty {
+                        Text(visibleTags.joined(separator: "  #"))
                             .font(.caption)
                             .foregroundStyle(.secondary)
                     }
                 }
 
                 if showingBack {
-                    HStack {
+                    Text("答えを見る前に、どの程度思い出せましたか？")
+                        .font(.subheadline)
+                    LazyVGrid(columns: [GridItem(.adaptive(minimum: 125))]) {
                         ForEach(ReviewRating.allCases) { rating in
-                            Button(rating.rawValue.capitalized) {
+                            Button {
                                 store.review(card: card, rating: rating)
                                 showingBack = false
                                 typed = ""
+                            } label: {
+                                VStack(spacing: 4) {
+                                    Text(rating.studyLabel).font(.subheadline.bold())
+                                    Text(rating.studyExplanation).font(.caption)
+                                }
+                                .frame(maxWidth: .infinity)
                             }
                             .buttonStyle(.bordered)
                         }
@@ -173,7 +185,7 @@ struct DueReviewPanel: View {
             ContentUnavailableView(
                 "復習はありません",
                 systemImage: "checkmark.circle",
-                description: Text("カード化した内容は「全カード」で確認できます。")
+                description: Text("今の条件で練習できるカードはありません。新しい単語はVocabで学び、登録済みカードはReviewの「全カード」で確認できます。日次上限や他言語の復習も確認してください。")
             )
         }
     }
@@ -554,5 +566,25 @@ private extension View {
         #else
         self
         #endif
+    }
+}
+
+extension ReviewRating {
+    var studyLabel: String {
+        switch self {
+        case .again: "Again・忘れた"
+        case .hard: "Hard・難しい"
+        case .good: "Good・正解"
+        case .easy: "Easy・簡単"
+        }
+    }
+
+    var studyExplanation: String {
+        switch self {
+        case .again: "誤答・思い出せない"
+        case .hard: "正しいが苦労した"
+        case .good: "自力で思い出せた"
+        case .easy: "すぐ正確に答えた"
+        }
     }
 }
