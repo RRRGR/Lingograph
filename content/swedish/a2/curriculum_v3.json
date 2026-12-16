@@ -4010,8 +4010,8 @@
               "term": "hennes",
               "reading": null,
               "meaning_ja": "彼女の",
-              "example": "Han kör sin bil.",
-              "example_translation_ja": "彼は自分の車を運転します。",
+              "example": "Hon läser hennes bok.",
+              "example_translation_ja": "彼女は別の女性の本を読みます。",
               "example_reading": null
             },
             {
@@ -4021,8 +4021,8 @@
               "term": "bil",
               "reading": null,
               "meaning_ja": "車",
-              "example": "Hon läser hennes bok.",
-              "example_translation_ja": "彼女は別の女性の本を読みます。",
+              "example": "Han kör sin bil.",
+              "example_translation_ja": "彼は自分の車を運転します。",
               "example_reading": null
             }
           ],

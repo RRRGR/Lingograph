@@ -4229,8 +4229,8 @@
               "term": "slutsats",
               "reading": null,
               "meaning_ja": "結論",
-              "example": "Vi kan fortsätta under förutsättning att vi har tid.",
-              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example": "Slutsatsen är dock preliminär.",
+              "example_translation_ja": "ただし結論は暫定的です。",
               "example_reading": null
             },
             {
@@ -4240,8 +4240,8 @@
               "term": "preliminär",
               "reading": null,
               "meaning_ja": "暫定的な",
-              "example": "Såvitt jag vet är projektet klart.",
-              "example_translation_ja": "私の知る限り、企画は完了しています。",
+              "example": "Slutsatsen är dock preliminär.",
+              "example_translation_ja": "ただし結論は暫定的です。",
               "example_reading": null
             },
             {
@@ -4251,8 +4251,8 @@
               "term": "veta",
               "reading": null,
               "meaning_ja": "知る",
-              "example": "Slutsatsen är dock preliminär.",
-              "example_translation_ja": "ただし結論は暫定的です。",
+              "example": "Såvitt jag vet är projektet klart.",
+              "example_translation_ja": "私の知る限り、企画は完了しています。",
               "example_reading": null
             },
             {
@@ -4262,8 +4262,8 @@
               "term": "resultat",
               "reading": null,
               "meaning_ja": "結果",
-              "example": "Vi kan fortsätta under förutsättning att vi har tid.",
-              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example": "Resultaten granskas i morgon.",
+              "example_translation_ja": "結果は明日審査されます。",
               "example_reading": null
             },
             {
@@ -4273,8 +4273,8 @@
               "term": "underlag",
               "reading": null,
               "meaning_ja": "判断材料",
-              "example": "Såvitt jag vet är projektet klart.",
-              "example_translation_ja": "私の知る限り、企画は完了しています。",
+              "example": "Vi behöver mer underlag.",
+              "example_translation_ja": "さらに判断材料が必要です。",
               "example_reading": null
             },
             {
@@ -4284,8 +4284,8 @@
               "term": "skriva",
               "reading": null,
               "meaning_ja": "書く",
-              "example": "Slutsatsen är dock preliminär.",
-              "example_translation_ja": "ただし結論は暫定的です。",
+              "example": "Jag skriver en rapport.",
+              "example_translation_ja": "報告書を書いています。",
               "example_reading": null
             },
             {
@@ -4296,7 +4296,7 @@
               "reading": null,
               "meaning_ja": "続ける",
               "example": "Vi kan fortsätta under förutsättning att vi har tid.",
-              "example_translation_ja": "時間があるという条件で続けられます。",
+              "example_translation_ja": "時間があることを条件に続けられます。",
               "example_reading": null
             }
           ],
