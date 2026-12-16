@@ -1,0 +1,822 @@
+{
+  "language": "finnish",
+  "review_status": "ai_draft",
+  "nodes": [
+    {
+      "key": "a0-01:1",
+      "lesson_id": "finnish-a0-v3-lesson-01",
+      "level": "a0",
+      "id": "finnish.legacy.a0-01:1",
+      "title_ja": "綴りと発音",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:2",
+      "lesson_id": "finnish-a0-v3-lesson-01",
+      "level": "a0",
+      "id": "finnish.legacy.a0-01:2",
+      "title_ja": "定型挨拶",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:1",
+      "lesson_id": "finnish-a0-v3-lesson-02",
+      "level": "a0",
+      "id": "finnish.legacy.a0-02:1",
+      "title_ja": "olla現在形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:2",
+      "lesson_id": "finnish-a0-v3-lesson-02",
+      "level": "a0",
+      "id": "finnish.legacy.a0-02:2",
+      "title_ja": "人称代名詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:3",
+      "lesson_id": "finnish-a0-v3-lesson-02",
+      "level": "a0",
+      "id": "finnish.legacy.a0-02:3",
+      "title_ja": "mikä",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:1",
+      "lesson_id": "finnish-a0-v3-lesson-03",
+      "level": "a0",
+      "id": "finnish.legacy.a0-03:1",
+      "title_ja": "tämä/tuo/se",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:2",
+      "lesson_id": "finnish-a0-v3-lesson-03",
+      "level": "a0",
+      "id": "finnish.legacy.a0-03:2",
+      "title_ja": "単数主格",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:3",
+      "lesson_id": "finnish-a0-v3-lesson-03",
+      "level": "a0",
+      "id": "finnish.legacy.a0-03:3",
+      "title_ja": "onko",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "ollaの疑問形"
+    },
+    {
+      "key": "a0-04:1",
+      "lesson_id": "finnish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "finnish.legacy.a0-04:1",
+      "title_ja": "数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:2",
+      "lesson_id": "finnish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "finnish.legacy.a0-04:2",
+      "title_ja": "定型注文",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:3",
+      "lesson_id": "finnish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "finnish.legacy.a0-04:3",
+      "title_ja": "部分格の導入",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-03:2",
+        "finnish.legacy.a0-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "主格と部分格を数詞で対照"
+    },
+    {
+      "key": "a0-05:1",
+      "lesson_id": "finnish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "finnish.legacy.a0-05:1",
+      "title_ja": "数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:2",
+      "lesson_id": "finnish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "finnish.legacy.a0-05:2",
+      "title_ja": "paljonko",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:3",
+      "lesson_id": "finnish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "finnish.legacy.a0-05:3",
+      "title_ja": "maksaa",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-07:1",
+      "lesson_id": "finnish-a0-v4-lesson-07",
+      "level": "a0",
+      "id": "finnish.vowel-harmony",
+      "title_ja": "母音調和を意識する",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-01:1",
+        "finnish.legacy.a0-03:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a1-01:1",
+      "lesson_id": "finnish-a1-v3-lesson-01",
+      "level": "a1",
+      "id": "finnish.legacy.a1-01:1",
+      "title_ja": "動詞タイプ1",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:2",
+      "lesson_id": "finnish-a1-v3-lesson-01",
+      "level": "a1",
+      "id": "finnish.legacy.a1-01:2",
+      "title_ja": "人称語尾",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "動詞語幹と人称語尾"
+    },
+    {
+      "key": "a1-01:3",
+      "lesson_id": "finnish-a1-v3-lesson-01",
+      "level": "a1",
+      "id": "finnish.legacy.a1-01:3",
+      "title_ja": "疑問接語",
+      "prerequisite_ids": [
+        "finnish.vowel-harmony",
+        "finnish.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "母音調和と疑問接語"
+    },
+    {
+      "key": "a1-02:1",
+      "lesson_id": "finnish-a1-v3-lesson-02",
+      "level": "a1",
+      "id": "finnish.legacy.a1-02:1",
+      "title_ja": "否定動詞 ei",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "否定動詞の人称"
+    },
+    {
+      "key": "a1-02:2",
+      "lesson_id": "finnish-a1-v3-lesson-02",
+      "level": "a1",
+      "id": "finnish.legacy.a1-02:2",
+      "title_ja": "人称",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-01:2",
+        "finnish.legacy.a1-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "否定動詞の人称一致"
+    },
+    {
+      "key": "a1-02:3",
+      "lesson_id": "finnish-a1-v3-lesson-02",
+      "level": "a1",
+      "id": "finnish.legacy.a1-02:3",
+      "title_ja": "疑問詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:1",
+      "lesson_id": "finnish-a1-v3-lesson-03",
+      "level": "a1",
+      "id": "finnish.legacy.a1-03:1",
+      "title_ja": "inessiivi -ssa",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:2",
+      "lesson_id": "finnish-a1-v3-lesson-03",
+      "level": "a1",
+      "id": "finnish.legacy.a1-03:2",
+      "title_ja": "elatiivi -sta",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "内部の位置と出所"
+    },
+    {
+      "key": "a1-03:3",
+      "lesson_id": "finnish-a1-v3-lesson-03",
+      "level": "a1",
+      "id": "finnish.legacy.a1-03:3",
+      "title_ja": "illatiivi",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "内部の位置と方向"
+    },
+    {
+      "key": "a1-04:1",
+      "lesson_id": "finnish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "finnish.legacy.a1-04:1",
+      "title_ja": "adessiivi -lla",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:2",
+      "lesson_id": "finnish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "finnish.legacy.a1-04:2",
+      "title_ja": "ablatiivi -lta",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "外部の位置と出所"
+    },
+    {
+      "key": "a1-04:3",
+      "lesson_id": "finnish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "finnish.legacy.a1-04:3",
+      "title_ja": "allatiivi -lle",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "外部の位置と方向"
+    },
+    {
+      "key": "a1-05:1",
+      "lesson_id": "finnish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "finnish.legacy.a1-05:1",
+      "title_ja": "kello",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:2",
+      "lesson_id": "finnish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "finnish.legacy.a1-05:2",
+      "title_ja": "時刻",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:3",
+      "lesson_id": "finnish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "finnish.legacy.a1-05:3",
+      "title_ja": "曜日のessive",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-07:1",
+      "lesson_id": "finnish-a1-v4-lesson-07",
+      "level": "a1",
+      "id": "finnish.consonant-gradation",
+      "title_ja": "子音階程交替と語幹",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-03:1",
+        "finnish.legacy.a1-04:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a2-01:1",
+      "lesson_id": "finnish-a2-v3-lesson-01",
+      "level": "a2",
+      "id": "finnish.legacy.a2-01:1",
+      "title_ja": "partitiivi",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-04:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "部分格の再利用と拡張"
+    },
+    {
+      "key": "a2-01:2",
+      "lesson_id": "finnish-a2-v3-lesson-01",
+      "level": "a2",
+      "id": "finnish.legacy.a2-01:2",
+      "title_ja": "全体目的語",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "部分目的語と全体目的語の対照"
+    },
+    {
+      "key": "a2-01:3",
+      "lesson_id": "finnish-a2-v3-lesson-01",
+      "level": "a2",
+      "id": "finnish.legacy.a2-01:3",
+      "title_ja": "genetiivi",
+      "prerequisite_ids": [
+        "finnish.consonant-gradation"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "語幹交替と属格"
+    },
+    {
+      "key": "a2-02:1",
+      "lesson_id": "finnish-a2-v3-lesson-02",
+      "level": "a2",
+      "id": "finnish.legacy.a2-02:1",
+      "title_ja": "imperfekti",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:2",
+      "lesson_id": "finnish-a2-v3-lesson-02",
+      "level": "a2",
+      "id": "finnish.legacy.a2-02:2",
+      "title_ja": "否定過去",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-02:1",
+        "finnish.legacy.a2-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "否定過去の構成"
+    },
+    {
+      "key": "a2-02:3",
+      "lesson_id": "finnish-a2-v3-lesson-02",
+      "level": "a2",
+      "id": "finnish.legacy.a2-02:3",
+      "title_ja": "過去分詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:1",
+      "lesson_id": "finnish-a2-v3-lesson-03",
+      "level": "a2",
+      "id": "finnish.legacy.a2-03:1",
+      "title_ja": "perfekti",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:2",
+      "lesson_id": "finnish-a2-v3-lesson-03",
+      "level": "a2",
+      "id": "finnish.legacy.a2-03:2",
+      "title_ja": "olla＋過去分詞",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-02:1",
+        "finnish.legacy.a2-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "ollaと過去分詞"
+    },
+    {
+      "key": "a2-03:3",
+      "lesson_id": "finnish-a2-v3-lesson-03",
+      "level": "a2",
+      "id": "finnish.legacy.a2-03:3",
+      "title_ja": "koskaan",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-03:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "経験を表す完了形"
+    },
+    {
+      "key": "a2-04:1",
+      "lesson_id": "finnish-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "finnish.legacy.a2-04:1",
+      "title_ja": "haluta/voida＋不定詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:2",
+      "lesson_id": "finnish-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "finnish.legacy.a2-04:2",
+      "title_ja": "täytyä",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:1",
+      "lesson_id": "finnish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "finnish.legacy.a2-05:1",
+      "title_ja": "komparatiivi -mpi",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:2",
+      "lesson_id": "finnish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "finnish.legacy.a2-05:2",
+      "title_ja": "kuin",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-05:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "比較対象"
+    },
+    {
+      "key": "a2-05:3",
+      "lesson_id": "finnish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "finnish.legacy.a2-05:3",
+      "title_ja": "形容詞の一致",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-01:1",
+        "finnish.legacy.a2-01:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "形容詞の格一致"
+    },
+    {
+      "key": "a2-07:1",
+      "lesson_id": "finnish-a2-v4-lesson-07",
+      "level": "a2",
+      "id": "finnish.plural-partitive",
+      "title_ja": "複数形の格変化",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-04:3",
+        "finnish.legacy.a2-01:1",
+        "finnish.legacy.a2-01:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b1-01:1",
+      "lesson_id": "finnish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "finnish.legacy.b1-01:1",
+      "title_ja": "koska",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:2",
+      "lesson_id": "finnish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "finnish.legacy.b1-01:2",
+      "title_ja": "siksi",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:3",
+      "lesson_id": "finnish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "finnish.legacy.b1-01:3",
+      "title_ja": "että",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:1",
+      "lesson_id": "finnish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "finnish.legacy.b1-02:1",
+      "title_ja": "jos",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:2",
+      "lesson_id": "finnish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "finnish.legacy.b1-02:2",
+      "title_ja": "konditionaali -isi",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:3",
+      "lesson_id": "finnish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "finnish.legacy.b1-02:3",
+      "title_ja": "voisitko",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-04:1",
+        "finnish.legacy.b1-02:2",
+        "finnish.legacy.a1-01:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "可能動詞の条件法疑問"
+    },
+    {
+      "key": "b1-03:1",
+      "lesson_id": "finnish-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "finnish.legacy.b1-03:1",
+      "title_ja": "joka/jonka/jossa",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:2",
+      "lesson_id": "finnish-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "finnish.legacy.b1-03:2",
+      "title_ja": "関係詞の格",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-01:3",
+        "finnish.legacy.a1-03:1",
+        "finnish.legacy.b1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "関係詞の格選択"
+    },
+    {
+      "key": "b1-04:1",
+      "lesson_id": "finnish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "finnish.legacy.b1-04:1",
+      "title_ja": "kun",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:2",
+      "lesson_id": "finnish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "finnish.legacy.b1-04:2",
+      "title_ja": "ennen kuin",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:3",
+      "lesson_id": "finnish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "finnish.legacy.b1-04:3",
+      "title_ja": "pluskvamperfekti",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-03:2",
+        "finnish.legacy.a2-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "過去完了の助動詞"
+    },
+    {
+      "key": "b1-05:1",
+      "lesson_id": "finnish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "finnish.legacy.b1-05:1",
+      "title_ja": "vaikka",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:2",
+      "lesson_id": "finnish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "finnish.legacy.b1-05:2",
+      "title_ja": "mutta",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:3",
+      "lesson_id": "finnish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "finnish.legacy.b1-05:3",
+      "title_ja": "mielestäni",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-07:1",
+      "lesson_id": "finnish-b1-v4-lesson-07",
+      "level": "b1",
+      "id": "finnish.possessive-suffix",
+      "title_ja": "所有接尾辞と名詞化",
+      "prerequisite_ids": [
+        "finnish.legacy.a0-02:2",
+        "finnish.legacy.a2-01:3",
+        "finnish.legacy.b1-03:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b2-01:1",
+      "lesson_id": "finnish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "finnish.legacy.b2-01:1",
+      "title_ja": "passiivi現在",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:2",
+      "lesson_id": "finnish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "finnish.legacy.b2-01:2",
+      "title_ja": "過去",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-02:1",
+        "finnish.legacy.b2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "受動の過去"
+    },
+    {
+      "key": "b2-01:3",
+      "lesson_id": "finnish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "finnish.legacy.b2-01:3",
+      "title_ja": "否定",
+      "prerequisite_ids": [
+        "finnish.legacy.a1-02:1",
+        "finnish.legacy.b2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "受動の否定"
+    },
+    {
+      "key": "b2-02:1",
+      "lesson_id": "finnish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "finnish.legacy.b2-02:1",
+      "title_ja": "mukaan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:2",
+      "lesson_id": "finnish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "finnish.legacy.b2-02:2",
+      "title_ja": "saattaa",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:3",
+      "lesson_id": "finnish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "finnish.legacy.b2-02:3",
+      "title_ja": "näyttää siltä että",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:1",
+      "lesson_id": "finnish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "finnish.legacy.b2-03:1",
+      "title_ja": "MA不定詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:2",
+      "lesson_id": "finnish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "finnish.legacy.b2-03:2",
+      "title_ja": "ESSA構文",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:3",
+      "lesson_id": "finnish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "finnish.legacy.b2-03:3",
+      "title_ja": "VA分詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:1",
+      "lesson_id": "finnish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "finnish.legacy.b2-04:1",
+      "title_ja": "pyytää",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:2",
+      "lesson_id": "finnish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "finnish.legacy.b2-04:2",
+      "title_ja": "koskien",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:3",
+      "lesson_id": "finnish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "finnish.legacy.b2-04:3",
+      "title_ja": "olisin kiitollinen jos",
+      "prerequisite_ids": [
+        "finnish.legacy.b1-02:1",
+        "finnish.legacy.b1-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "条件法による丁寧な依頼"
+    },
+    {
+      "key": "b2-05:1",
+      "lesson_id": "finnish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "finnish.legacy.b2-05:1",
+      "title_ja": "toisaalta",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:2",
+      "lesson_id": "finnish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "finnish.legacy.b2-05:2",
+      "title_ja": "siitä huolimatta",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:3",
+      "lesson_id": "finnish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "finnish.legacy.b2-05:3",
+      "title_ja": "edellyttäen että",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:4",
+      "lesson_id": "finnish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "finnish.legacy.b2-05:4",
+      "title_ja": "mitä...sitä",
+      "prerequisite_ids": [
+        "finnish.legacy.a2-05:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "比較表現を相関構文に拡張"
+    },
+    {
+      "key": "b2-07:1",
+      "lesson_id": "finnish-b2-v4-lesson-07",
+      "level": "b2",
+      "id": "finnish.argument-necessity",
+      "title_ja": "必要性と留保を論じる",
+      "prerequisite_ids": [
+        "finnish.legacy.b1-02:1",
+        "finnish.legacy.b2-02:2",
+        "finnish.legacy.b2-05:3"
+      ],
+      "dependency_status": "explicit"
+    }
+  ],
+  "report": {
+    "concepts": 78,
+    "editorial_draft": 25,
+    "explicit": 5,
+    "legacy_cluster": 48,
+    "edges": 52
+  }
+}

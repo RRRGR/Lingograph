@@ -751,8 +751,11 @@
               {
                 "id": "cantonese.legacy.b1-01:1",
                 "title_ja": "過",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "経験相を動詞につける"
               },
               {
                 "id": "cantonese.legacy.b1-01:2",
@@ -763,8 +766,11 @@
               {
                 "id": "cantonese.legacy.b1-01:3",
                 "title_ja": "咗",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "既習の完了相を再利用"
               },
               {
                 "id": "cantonese.legacy.b1-01:4",
@@ -1462,8 +1468,11 @@
               {
                 "id": "cantonese.legacy.b1-02:2",
                 "title_ja": "就",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.b1-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "条件と帰結を接続する"
               },
               {
                 "id": "cantonese.legacy.b1-02:3",
@@ -2190,14 +2199,21 @@
               {
                 "id": "cantonese.legacy.b1-03:3",
                 "title_ja": "唔到",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "否定可能補語を区別する"
               },
               {
                 "id": "cantonese.legacy.b1-03:4",
                 "title_ja": "得/唔得",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.b1-03:1",
+                  "cantonese.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "可能補語と否定"
               }
             ]
           }
@@ -4469,9 +4485,19 @@
                     "key": "入去",
                     "display": "入去",
                     "features": "方向補語",
-                    "reading": "jap6 heoi3"
+                    "reading": "jap6 heoi3",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "directional_complement"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.出嚟.come-out",
@@ -4484,9 +4510,19 @@
                     "key": "出嚟",
                     "display": "出嚟",
                     "features": "方向補語",
-                    "reading": "ceot1 lai4"
+                    "reading": "ceot1 lai4",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "directional_complement"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.完.finish",
@@ -4499,9 +4535,19 @@
                     "key": "完",
                     "display": "完",
                     "features": "結果補語",
-                    "reading": "jyun4"
+                    "reading": "jyun4",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "resultative_complement"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

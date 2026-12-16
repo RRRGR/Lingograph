@@ -10,15 +10,36 @@
         "key": "bröd",
         "display": "bröd",
         "features": "不定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "brödet",
         "display": "brödet",
         "features": "定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "swedish.mjölk.milk",
@@ -31,15 +52,36 @@
         "key": "mjölk",
         "display": "mjölk",
         "features": "不定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "mjölken",
         "display": "mjölken",
         "features": "定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "common"
+    }
   },
   {
     "id": "swedish.äpple.apple",
@@ -52,21 +94,51 @@
         "key": "äpple",
         "display": "äpple",
         "features": "不定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "äpplet",
         "display": "äpplet",
         "features": "定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "äpplen",
         "display": "äpplen",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "swedish.bok.book",
@@ -79,27 +151,70 @@
         "key": "bok",
         "display": "bok",
         "features": "不定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "boken",
         "display": "boken",
         "features": "定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "böcker",
         "display": "böcker",
         "features": "不定複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "böckerna",
         "display": "böckerna",
         "features": "定複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "common"
+    }
   },
   {
     "id": "swedish.stor.large",
@@ -112,21 +227,54 @@
         "key": "stor",
         "display": "stor",
         "features": "en語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "common",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "stort",
         "display": "stort",
         "features": "ett語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "stora",
         "display": "stora",
         "features": "定形・複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            },
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.bord.table",
@@ -139,15 +287,38 @@
         "key": "bord",
         "display": "bord",
         "features": "不定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "bordet",
         "display": "bordet",
         "features": "定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "swedish.sin.reflexive-possessive",
@@ -160,21 +331,51 @@
         "key": "sin",
         "display": "sin",
         "features": "en語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "common",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "sitt",
         "display": "sitt",
         "features": "ett語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "sina",
         "display": "sina",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.hennes.her",
@@ -187,9 +388,19 @@
         "key": "hennes",
         "display": "hennes",
         "features": "固定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "fixed"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.bil.car",
@@ -202,21 +413,54 @@
         "key": "bil",
         "display": "bil",
         "features": "不定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "bilen",
         "display": "bilen",
         "features": "定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "bilar",
         "display": "bilar",
         "features": "不定複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "common"
+    }
   },
   {
     "id": "swedish.tycka.like",
@@ -229,21 +473,49 @@
         "key": "tycka",
         "display": "tycka",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "tycker",
         "display": "tycker",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "tyckte",
         "display": "tyckte",
         "features": "過去",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.hålla.agree",
@@ -256,15 +528,34 @@
         "key": "hålla",
         "display": "hålla",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "håller",
         "display": "håller",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.ta.find-out",
@@ -277,15 +568,34 @@
         "key": "ta",
         "display": "ta",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "tar",
         "display": "tar",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.såvitt.extent",
@@ -298,9 +608,19 @@
         "key": "såvitt",
         "display": "såvitt",
         "features": "固定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "fixed"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.dock.qualification",
@@ -313,9 +633,19 @@
         "key": "dock",
         "display": "dock",
         "features": "固定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "fixed"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.slutsats.conclusion",
@@ -328,21 +658,53 @@
         "key": "slutsats",
         "display": "slutsats",
         "features": "不定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "slutsatsen",
         "display": "slutsatsen",
         "features": "定単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "slutsatser",
         "display": "slutsatser",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "common"
+    }
   },
   {
     "id": "swedish.preliminär.provisional",
@@ -355,21 +717,54 @@
         "key": "preliminär",
         "display": "preliminär",
         "features": "en語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "common",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "preliminärt",
         "display": "preliminärt",
         "features": "ett語",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "preliminära",
         "display": "preliminära",
         "features": "定形・複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            },
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.veta.know",
@@ -382,15 +777,34 @@
         "key": "vet",
         "display": "vet",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "veta",
         "display": "veta",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.resultat.result",
@@ -403,15 +817,37 @@
         "key": "resultat",
         "display": "resultat",
         "features": "不定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "resultaten",
         "display": "resultaten",
         "features": "定複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "swedish.underlag.evidence",
@@ -424,15 +860,36 @@
         "key": "underlag",
         "display": "underlag",
         "features": "不定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "underlaget",
         "display": "underlaget",
         "features": "定形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "swedish.skriva.write",
@@ -445,15 +902,34 @@
         "key": "skriva",
         "display": "skriva",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "skriver",
         "display": "skriver",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "swedish.fortsätta.continue",
@@ -466,14 +942,33 @@
         "key": "fortsätta",
         "display": "fortsätta",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "fortsätter",
         "display": "fortsätter",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   }
 ]

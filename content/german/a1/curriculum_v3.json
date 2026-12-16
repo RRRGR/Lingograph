@@ -671,14 +671,20 @@
               {
                 "id": "german.legacy.a1-01:2",
                 "title_ja": "定動詞第2位",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "定動詞の位置"
               },
               {
                 "id": "german.legacy.a1-01:3",
                 "title_ja": "疑問文",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "疑問文の語順を平叙文と対照"
               }
             ]
           }
@@ -1289,14 +1295,21 @@
               {
                 "id": "german.legacy.a1-02:3",
                 "title_ja": "対格",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-03:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "対格を目的語に使う"
               },
               {
                 "id": "german.legacy.a1-02:4",
                 "title_ja": "kein",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-02:3",
+                  "german.legacy.a0-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "否定冠詞の格と性"
               }
             ]
           }
@@ -1986,8 +1999,11 @@
               {
                 "id": "german.legacy.a1-03:3",
                 "title_ja": "分離動詞 ankommen",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "分離動詞の文枠"
               }
             ]
           }
@@ -2525,8 +2541,12 @@
               {
                 "id": "german.legacy.a1-04:2",
                 "title_ja": "mein/dein",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:3",
+                  "german.legacy.a1-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "所有冠詞の性と数"
               },
               {
                 "id": "german.legacy.a1-04:3",
@@ -3149,8 +3169,12 @@
               {
                 "id": "german.legacy.a1-05:2",
                 "title_ja": "Imperativ Sie",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-05:2",
+                  "german.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "Sie命令形と人称"
               },
               {
                 "id": "german.legacy.a1-05:3",
@@ -4381,27 +4405,67 @@
                     "key": "geben",
                     "display": "geben",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "gebe",
                     "display": "gebe",
                     "features": "1人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "gibt",
                     "display": "gibt",
                     "features": "3人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 3,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "gegeben",
                     "display": "gegeben",
                     "features": "過去分詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "participle",
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.kind.child",
@@ -4414,15 +4478,36 @@
                     "key": "kind",
                     "display": "Kind",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kinder",
                     "display": "Kinder",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "neuter"
+                }
               },
               {
                 "id": "german.freund.friend",
@@ -4435,15 +4520,36 @@
                     "key": "freund",
                     "display": "Freund",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "freunde",
                     "display": "Freunde",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "masculine"
+                }
               }
             ]
           }

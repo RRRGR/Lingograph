@@ -1519,8 +1519,11 @@
               {
                 "id": "finnish.legacy.a0-03:3",
                 "title_ja": "onko",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "ollaの疑問形"
               }
             ]
           }
@@ -2059,8 +2062,12 @@
               {
                 "id": "finnish.legacy.a0-04:3",
                 "title_ja": "部分格の導入",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-03:2",
+                  "finnish.legacy.a0-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "主格と部分格を数詞で対照"
               }
             ]
           }
@@ -3794,27 +3801,66 @@
                     "key": "syödä",
                     "display": "syödä",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "syön",
                     "display": "syön",
                     "features": "1人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "syöt",
                     "display": "syöt",
                     "features": "2人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 2,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "syötkö",
                     "display": "syötkö",
                     "features": "疑問",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "question_clitic"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.juoda.drink",
@@ -3827,27 +3873,66 @@
                     "key": "juoda",
                     "display": "juoda",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "juon",
                     "display": "juon",
                     "features": "1人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "juot",
                     "display": "juot",
                     "features": "2人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 2,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "juotko",
                     "display": "juotko",
                     "features": "疑問",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "question_clitic"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.olla.be",
@@ -3860,21 +3945,50 @@
                     "key": "olla",
                     "display": "olla",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "olet",
                     "display": "olet",
                     "features": "2人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 2,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "oletko",
                     "display": "oletko",
                     "features": "疑問",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "question_clitic"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

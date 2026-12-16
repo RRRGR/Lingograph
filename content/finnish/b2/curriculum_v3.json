@@ -612,14 +612,22 @@
               {
                 "id": "finnish.legacy.b2-01:2",
                 "title_ja": "過去",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-02:1",
+                  "finnish.legacy.b2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "受動の過去"
               },
               {
                 "id": "finnish.legacy.b2-01:3",
                 "title_ja": "否定",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-02:1",
+                  "finnish.legacy.b2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "受動の否定"
               }
             ]
           }
@@ -2458,8 +2466,12 @@
               {
                 "id": "finnish.legacy.b2-04:3",
                 "title_ja": "olisin kiitollinen jos",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.b1-02:1",
+                  "finnish.legacy.b1-02:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "条件法による丁寧な依頼"
               }
             ]
           }
@@ -3127,8 +3139,11 @@
               {
                 "id": "finnish.legacy.b2-05:4",
                 "title_ja": "mitä...sitä",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-05:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "比較表現を相関構文に拡張"
               }
             ]
           }
@@ -4612,9 +4627,19 @@
                     "key": "tarpeen",
                     "display": "tarpeen",
                     "features": "固定表現on tarpeen",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "fixed_expression"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.mahdollinen.possible",
@@ -4627,9 +4652,19 @@
                     "key": "mahdollista",
                     "display": "mahdollista",
                     "features": "部分格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "partitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.tarvita.need",
@@ -4642,9 +4677,20 @@
                     "key": "tarvitaan",
                     "display": "tarvitaan",
                     "features": "受動現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "voice": "passive",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.aineisto.data",
@@ -4657,21 +4703,49 @@
                     "key": "aineisto",
                     "display": "aineisto",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "aineistoa",
                     "display": "aineistoa",
                     "features": "部分格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "partitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "aineiston",
                     "display": "aineiston",
                     "features": "属格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "genitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.johtopäätös.conclusion",
@@ -4684,15 +4758,34 @@
                     "key": "johtopäätös",
                     "display": "johtopäätös",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "johtopäätöksen",
                     "display": "johtopäätöksen",
                     "features": "属格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "genitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.peruste.basis",
@@ -4705,9 +4798,19 @@
                     "key": "perusteella",
                     "display": "perusteella",
                     "features": "外格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "adessive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.nousta.rise",
@@ -4720,15 +4823,37 @@
                     "key": "nousevat",
                     "display": "nousevat",
                     "features": "3人称複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 3,
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "nousivat",
                     "display": "nousivat",
                     "features": "過去3人称複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past",
+                          "person": 3,
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.tarkistaa.check",
@@ -4741,15 +4866,35 @@
                     "key": "tarkistaa",
                     "display": "tarkistaa",
                     "features": "不定詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "verb_form": "infinitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "tarkistetaan",
                     "display": "tarkistetaan",
                     "features": "受動現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "voice": "passive",
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.hinta.price",
@@ -4762,15 +4907,36 @@
                     "key": "hinnat",
                     "display": "hinnat",
                     "features": "複数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "hinta",
                     "display": "hinta",
                     "features": "単数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.lisää.more",
@@ -4783,9 +4949,19 @@
                     "key": "lisää",
                     "display": "lisää",
                     "features": "副詞",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "part_of_speech": "adverb"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

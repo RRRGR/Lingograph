@@ -1,0 +1,877 @@
+{
+  "language": "german",
+  "review_status": "ai_draft",
+  "nodes": [
+    {
+      "key": "a0-01:1",
+      "lesson_id": "german-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "german.legacy.a0-01:1",
+      "title_ja": "ich heiße",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:2",
+      "lesson_id": "german-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "german.legacy.a0-01:2",
+      "title_ja": "Sie heißen",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:3",
+      "lesson_id": "german-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "german.legacy.a0-01:3",
+      "title_ja": "wie",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:4",
+      "lesson_id": "german-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "german.legacy.a0-01:4",
+      "title_ja": "aus",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:1",
+      "lesson_id": "german-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "german.legacy.a0-02:1",
+      "title_ja": "Das ist",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:2",
+      "lesson_id": "german-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "german.legacy.a0-02:2",
+      "title_ja": "ein/eine",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "不定冠詞を伴う同定文"
+    },
+    {
+      "key": "a0-02:3",
+      "lesson_id": "german-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "german.legacy.a0-02:3",
+      "title_ja": "名詞の性",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:1",
+      "lesson_id": "german-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "german.legacy.a0-03:1",
+      "title_ja": "ich möchte",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:2",
+      "lesson_id": "german-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "german.legacy.a0-03:2",
+      "title_ja": "対格の ein/einen/eine",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:2",
+        "german.legacy.a0-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "性と冠詞の対格変化"
+    },
+    {
+      "key": "a0-03:3",
+      "lesson_id": "german-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "german.legacy.a0-03:3",
+      "title_ja": "bitte",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:1",
+      "lesson_id": "german-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "german.legacy.a0-04:1",
+      "title_ja": "数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:2",
+      "lesson_id": "german-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "german.legacy.a0-04:2",
+      "title_ja": "wie viel",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:3",
+      "lesson_id": "german-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "german.legacy.a0-04:3",
+      "title_ja": "kosten",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:1",
+      "lesson_id": "german-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "german.legacy.a0-05:1",
+      "title_ja": "seinの現在形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:2",
+      "lesson_id": "german-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "german.legacy.a0-05:2",
+      "title_ja": "du/Sie",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:3",
+      "lesson_id": "german-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "german.legacy.a0-05:3",
+      "title_ja": "ja/nein",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-07:1",
+      "lesson_id": "german-a0-v4-lesson-07",
+      "level": "a0",
+      "id": "german.orthography-nouns",
+      "title_ja": "文字と綴りの区別",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a1-01:1",
+      "lesson_id": "german-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "german.legacy.a1-01:1",
+      "title_ja": "規則動詞の現在形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:2",
+      "lesson_id": "german-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "german.legacy.a1-01:2",
+      "title_ja": "定動詞第2位",
+      "prerequisite_ids": [
+        "german.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "定動詞の位置"
+    },
+    {
+      "key": "a1-01:3",
+      "lesson_id": "german-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "german.legacy.a1-01:3",
+      "title_ja": "疑問文",
+      "prerequisite_ids": [
+        "german.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "疑問文の語順を平叙文と対照"
+    },
+    {
+      "key": "a1-02:1",
+      "lesson_id": "german-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "german.legacy.a1-02:1",
+      "title_ja": "haben",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:2",
+      "lesson_id": "german-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "german.legacy.a1-02:2",
+      "title_ja": "brauchen",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:3",
+      "lesson_id": "german-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "german.legacy.a1-02:3",
+      "title_ja": "対格",
+      "prerequisite_ids": [
+        "german.legacy.a0-03:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "対格を目的語に使う"
+    },
+    {
+      "key": "a1-02:4",
+      "lesson_id": "german-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "german.legacy.a1-02:4",
+      "title_ja": "kein",
+      "prerequisite_ids": [
+        "german.legacy.a1-02:3",
+        "german.legacy.a0-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "否定冠詞の格と性"
+    },
+    {
+      "key": "a1-03:1",
+      "lesson_id": "german-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "german.legacy.a1-03:1",
+      "title_ja": "um＋時刻",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:2",
+      "lesson_id": "german-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "german.legacy.a1-03:2",
+      "title_ja": "zum/zur",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:3",
+      "lesson_id": "german-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "german.legacy.a1-03:3",
+      "title_ja": "分離動詞 ankommen",
+      "prerequisite_ids": [
+        "german.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "分離動詞の文枠"
+    },
+    {
+      "key": "a1-04:1",
+      "lesson_id": "german-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "german.legacy.a1-04:1",
+      "title_ja": "複数形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:2",
+      "lesson_id": "german-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "german.legacy.a1-04:2",
+      "title_ja": "mein/dein",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:3",
+        "german.legacy.a1-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "所有冠詞の性と数"
+    },
+    {
+      "key": "a1-04:3",
+      "lesson_id": "german-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "german.legacy.a1-04:3",
+      "title_ja": "主語の代名詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:1",
+      "lesson_id": "german-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "german.legacy.a1-05:1",
+      "title_ja": "wo",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:2",
+      "lesson_id": "german-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "german.legacy.a1-05:2",
+      "title_ja": "Imperativ Sie",
+      "prerequisite_ids": [
+        "german.legacy.a0-05:2",
+        "german.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "Sie命令形と人称"
+    },
+    {
+      "key": "a1-05:3",
+      "lesson_id": "german-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "german.legacy.a1-05:3",
+      "title_ja": "nach links/rechts",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-07:1",
+      "lesson_id": "german-a1-v4-lesson-07",
+      "level": "a1",
+      "id": "german.dative-recipient",
+      "title_ja": "与格と受け手",
+      "prerequisite_ids": [
+        "german.legacy.a1-02:3",
+        "german.legacy.a1-03:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a2-01:1",
+      "lesson_id": "german-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "german.legacy.a2-01:1",
+      "title_ja": "Perfekt",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:2",
+      "lesson_id": "german-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "german.legacy.a2-01:2",
+      "title_ja": "haben/sein",
+      "prerequisite_ids": [
+        "german.legacy.a0-05:1",
+        "german.legacy.a1-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "完了助動詞の活用"
+    },
+    {
+      "key": "a2-01:3",
+      "lesson_id": "german-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "german.legacy.a2-01:3",
+      "title_ja": "過去分詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:1",
+      "lesson_id": "german-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "german.legacy.a2-02:1",
+      "title_ja": "weil",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:2",
+      "lesson_id": "german-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "german.legacy.a2-02:2",
+      "title_ja": "従属節の動詞末尾",
+      "prerequisite_ids": [
+        "german.legacy.a1-01:2",
+        "german.legacy.a2-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "従属節と主節の語順"
+    },
+    {
+      "key": "a2-02:3",
+      "lesson_id": "german-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "german.legacy.a2-02:3",
+      "title_ja": "können",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:4",
+      "lesson_id": "german-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "german.legacy.a2-02:4",
+      "title_ja": "müssen",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:1",
+      "lesson_id": "german-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "german.legacy.a2-03:1",
+      "title_ja": "Wechselpräpositionen",
+      "prerequisite_ids": [
+        "german.legacy.a1-02:3",
+        "german.dative-recipient"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "二方向前置詞の対格・与格"
+    },
+    {
+      "key": "a2-03:2",
+      "lesson_id": "german-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "german.legacy.a2-03:2",
+      "title_ja": "wo/wohin",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:3",
+      "lesson_id": "german-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "german.legacy.a2-03:3",
+      "title_ja": "in/auf",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:1",
+      "lesson_id": "german-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "german.legacy.a2-04:1",
+      "title_ja": "Komparativ",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:2",
+      "lesson_id": "german-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "german.legacy.a2-04:2",
+      "title_ja": "als",
+      "prerequisite_ids": [
+        "german.legacy.a2-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "比較級の比較対象"
+    },
+    {
+      "key": "a2-04:3",
+      "lesson_id": "german-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "german.legacy.a2-04:3",
+      "title_ja": "Adjektivdeklination入門",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:3",
+        "german.legacy.a1-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "形容詞の性と格の一致"
+    },
+    {
+      "key": "a2-05:1",
+      "lesson_id": "german-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "german.legacy.a2-05:1",
+      "title_ja": "Dativ mir/dir",
+      "prerequisite_ids": [
+        "german.dative-recipient"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "与格の代名詞"
+    },
+    {
+      "key": "a2-05:2",
+      "lesson_id": "german-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "german.legacy.a2-05:2",
+      "title_ja": "sollen",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:3",
+      "lesson_id": "german-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "german.legacy.a2-05:3",
+      "title_ja": "seit",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-07:1",
+      "lesson_id": "german-a2-v4-lesson-07",
+      "level": "a2",
+      "id": "german.reflexive-preposition",
+      "title_ja": "再帰動詞と前置詞",
+      "prerequisite_ids": [
+        "german.legacy.a1-01:1",
+        "german.legacy.a1-02:3",
+        "german.legacy.a2-02:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b1-01:1",
+      "lesson_id": "german-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "german.legacy.b1-01:1",
+      "title_ja": "dass",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:2",
+      "lesson_id": "german-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "german.legacy.b1-01:2",
+      "title_ja": "obwohl",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:3",
+      "lesson_id": "german-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "german.legacy.b1-01:3",
+      "title_ja": "主節と従属節",
+      "prerequisite_ids": [
+        "german.legacy.a2-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "従属節を連結する"
+    },
+    {
+      "key": "b1-02:1",
+      "lesson_id": "german-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "german.legacy.b1-02:1",
+      "title_ja": "Relativsatz",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:2",
+      "lesson_id": "german-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "german.legacy.b1-02:2",
+      "title_ja": "関係代名詞の性と格",
+      "prerequisite_ids": [
+        "german.legacy.a0-02:3",
+        "german.legacy.a1-02:3",
+        "german.dative-recipient",
+        "german.legacy.b1-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "先行詞の性と節内の格"
+    },
+    {
+      "key": "b1-03:1",
+      "lesson_id": "german-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "german.legacy.b1-03:1",
+      "title_ja": "Konjunktiv II",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:2",
+      "lesson_id": "german-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "german.legacy.b1-03:2",
+      "title_ja": "könnte",
+      "prerequisite_ids": [
+        "german.legacy.a2-02:3",
+        "german.legacy.b1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "könnenの接続法"
+    },
+    {
+      "key": "b1-03:3",
+      "lesson_id": "german-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "german.legacy.b1-03:3",
+      "title_ja": "hätte/wäre",
+      "prerequisite_ids": [
+        "german.legacy.a2-01:2",
+        "german.legacy.b1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "助動詞の接続法"
+    },
+    {
+      "key": "b1-03:4",
+      "lesson_id": "german-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "german.legacy.b1-03:4",
+      "title_ja": "würde",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:1",
+      "lesson_id": "german-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "german.legacy.b1-04:1",
+      "title_ja": "Präteritum",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:2",
+      "lesson_id": "german-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "german.legacy.b1-04:2",
+      "title_ja": "als/wenn",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:3",
+      "lesson_id": "german-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "german.legacy.b1-04:3",
+      "title_ja": "nachdem",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:1",
+      "lesson_id": "german-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "german.legacy.b1-05:1",
+      "title_ja": "um...zu",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:2",
+      "lesson_id": "german-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "german.legacy.b1-05:2",
+      "title_ja": "damit",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:3",
+      "lesson_id": "german-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "german.legacy.b1-05:3",
+      "title_ja": "Infinitiv mit zu",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-07:1",
+      "lesson_id": "german-b1-v4-lesson-07",
+      "level": "b1",
+      "id": "german.passive-intro",
+      "title_ja": "受け身と能動の視点を選ぶ",
+      "prerequisite_ids": [
+        "german.legacy.a2-01:3",
+        "german.legacy.a1-01:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b2-01:1",
+      "lesson_id": "german-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "german.legacy.b2-01:1",
+      "title_ja": "Vorgangspassiv",
+      "prerequisite_ids": [
+        "german.legacy.a2-01:3",
+        "german.passive-intro"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "過去分詞と動作受動"
+    },
+    {
+      "key": "b2-01:2",
+      "lesson_id": "german-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "german.legacy.b2-01:2",
+      "title_ja": "Zustandspassiv",
+      "prerequisite_ids": [
+        "german.legacy.a0-05:1",
+        "german.legacy.a2-01:3",
+        "german.legacy.b2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "状態受動と動作受動の区別"
+    },
+    {
+      "key": "b2-01:3",
+      "lesson_id": "german-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "german.legacy.b2-01:3",
+      "title_ja": "助動詞付き受動",
+      "prerequisite_ids": [
+        "german.legacy.a2-02:3",
+        "german.legacy.b2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "助動詞と受動の文枠"
+    },
+    {
+      "key": "b2-02:1",
+      "lesson_id": "german-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "german.legacy.b2-02:1",
+      "title_ja": "einerseits/andererseits",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:2",
+      "lesson_id": "german-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "german.legacy.b2-02:2",
+      "title_ja": "zwar/aber",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:3",
+      "lesson_id": "german-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "german.legacy.b2-02:3",
+      "title_ja": "je/desto",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:1",
+      "lesson_id": "german-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "german.legacy.b2-03:1",
+      "title_ja": "indirekte Rede",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:2",
+      "lesson_id": "german-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "german.legacy.b2-03:2",
+      "title_ja": "Konjunktiv I",
+      "prerequisite_ids": [
+        "german.legacy.b2-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "間接話法で用いる接続法"
+    },
+    {
+      "key": "b2-03:3",
+      "lesson_id": "german-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "german.legacy.b2-03:3",
+      "title_ja": "soll",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:4",
+      "lesson_id": "german-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "german.legacy.b2-03:4",
+      "title_ja": "laut",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:1",
+      "lesson_id": "german-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "german.legacy.b2-04:1",
+      "title_ja": "wegen/trotz＋Genitiv",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:2",
+      "lesson_id": "german-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "german.legacy.b2-04:2",
+      "title_ja": "deshalb/dennoch",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:3",
+      "lesson_id": "german-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "german.legacy.b2-04:3",
+      "title_ja": "Nominalisierung",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:1",
+      "lesson_id": "german-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "german.legacy.b2-05:1",
+      "title_ja": "Konjunktiv IIの丁寧さ",
+      "prerequisite_ids": [
+        "german.legacy.b1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "接続法の丁寧な依頼"
+    },
+    {
+      "key": "b2-05:2",
+      "lesson_id": "german-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "german.legacy.b2-05:2",
+      "title_ja": "sich beziehen auf",
+      "prerequisite_ids": [
+        "german.reflexive-preposition"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "再帰動詞と前置詞支配"
+    },
+    {
+      "key": "b2-05:3",
+      "lesson_id": "german-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "german.legacy.b2-05:3",
+      "title_ja": "weder...noch",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-07:1",
+      "lesson_id": "german-b2-v4-lesson-07",
+      "level": "b2",
+      "id": "german.qualification",
+      "title_ja": "論証で限定・留保する",
+      "prerequisite_ids": [
+        "german.legacy.b1-01:1",
+        "german.legacy.b2-03:4",
+        "german.legacy.b2-02:1"
+      ],
+      "dependency_status": "explicit"
+    }
+  ],
+  "report": {
+    "concepts": 84,
+    "editorial_draft": 25,
+    "explicit": 5,
+    "legacy_cluster": 54,
+    "edges": 53
+  }
+}

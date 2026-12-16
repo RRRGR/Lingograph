@@ -89,3 +89,29 @@ for(const language of languages){
    assert.throws(()=>extendCurriculum(language,fresh().manifests,invalid,readers),/unknown concept prerequisite/);
  });
 }
+
+import {extendGrammarGraph} from "./grammar-graph.mjs";
+import {morphologyForForm} from "./morphology.mjs";
+for(const language of languages){
+ const fresh=()=>extendCurriculum(language,buildCurriculumV3(language,language==="finnish"?{}:buildCurriculum(language,read("v2/"+language+".txt")),read("v3/"+language+".txt"),read("v3/readers/"+language+".txt")).manifests,read("v4/"+language+".txt"),read("v4/readers/"+language+".txt")).manifests;
+ test(language+" - explicit draft prerequisites preserve IDs",()=>{
+   const m=fresh(),source=read("grammar/"+language+".txt");
+   const ids=x=>Object.values(x).flatMap(m=>m.units.flatMap(u=>u.lessons.flatMap(l=>[l.id,...l.exercises.map(e=>e.id),...l.learning_plan.grammar_concepts.map(c=>c.id)])));
+   const old=ids(m),graph=extendGrammarGraph(language,m,source);
+   assert.deepEqual(ids(m),old);
+   assert.ok(graph.report.editorial_draft>10);
+   assert.equal(graph.report.concepts,graph.report.editorial_draft+graph.report.explicit+graph.report.legacy_cluster);
+   assert.deepEqual(graph,extendGrammarGraph(language,fresh(),source));
+   const row=source.split("\n")[0].split("|");
+   assert.throws(()=>extendGrammarGraph(language,fresh(),row[0]+"|"+row[0]+"|self"),/forward grammar prerequisite/);
+   assert.throws(()=>extendGrammarGraph(language,fresh(),row[0]+"|no-such-key|unknown"),/forward grammar prerequisite/);
+ });
+}
+test("morphological projections retain alternative readings and unknown labels",()=>{
+ assert.deepEqual(morphologyForForm("german","1・3人称単数").analyses,[{person:1,number:"singular"},{person:3,number:"singular"}]);
+ assert.deepEqual(morphologyForForm("finnish","複数部分格").analyses,[{case:"partitive",number:"plural"}]);
+ assert.equal(morphologyForForm("swedish","スピーヌム（ha と完了時制を作る形）").analyses[0].verb_form,"supine");
+ assert.equal(morphologyForForm("korean","主題").analyses[0].discourse_role,"topic");
+ assert.equal(morphologyForForm("cantonese","方向補語").analyses[0].construction,"directional_complement");
+ assert.deepEqual(morphologyForForm("german","unknown").unmapped_labels,["unknown"]);
+});

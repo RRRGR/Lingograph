@@ -708,8 +708,11 @@
               {
                 "id": "korean.legacy.a1-01:2",
                 "title_ja": "해요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "해요体の하다活用"
               },
               {
                 "id": "korean.legacy.a1-01:3",
@@ -2016,14 +2019,21 @@
               {
                 "id": "korean.legacy.a1-03:1",
                 "title_ja": "았/었어요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "丁寧体の過去"
               },
               {
                 "id": "korean.legacy.a1-03:2",
                 "title_ja": "했어요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:2",
+                  "korean.legacy.a1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "하다の過去丁寧形"
               },
               {
                 "id": "korean.legacy.a1-03:3",
@@ -2617,8 +2627,12 @@
               {
                 "id": "korean.legacy.a1-04:3",
                 "title_ja": "께서",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-04:1",
+                  "korean.legacy.a1-04:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "主格助詞の尊敬形"
               }
             ]
           }
@@ -4364,15 +4378,34 @@
                     "key": "누구",
                     "display": "누구",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "누가",
                     "display": "누가",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.친구.friend",
@@ -4385,21 +4418,49 @@
                     "key": "친구",
                     "display": "친구",
                     "features": "基本形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "친구가",
                     "display": "친구가",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "친구는",
                     "display": "친구는",
                     "features": "主題",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "discourse_role": "topic"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.오다.come",
@@ -4412,21 +4473,49 @@
                     "key": "오다",
                     "display": "오다",
                     "features": "辞書形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "dictionary"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "와요",
                     "display": "와요",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "왔어요",
                     "display": "왔어요",
                     "features": "過去",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

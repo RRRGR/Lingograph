@@ -1,5 +1,6 @@
 // Editorial screening and a normalized, non-destructive vocabulary projection.
 // Exact snapshots prevent a review record silently surviving changed content.
+import {annotateLexeme} from "../curriculum/morphology.mjs";
 export function reviewSnapshot(entry) {
   return {
     meaning_ja: entry.meaning_ja, example: entry.example,
@@ -29,19 +30,20 @@ export function auditVocabulary(entries, ledger) {
   const lexemes = new Map();
   const output = entries.map(e => {
     const r = reviews.get(e.id);
+    const annotated=annotateLexeme(e.language,e);
     // A screening is not independent or native-speaker review; retain the published status.
     const editorial_review = r ? {status:r.status,date:r.date,fields:r.fields,changed_fields:r.changed_fields,note_ja:r.note_ja,references:r.references} : null;
     const lexeme_id = e.language+"."+encodeURIComponent(e.lemma)+"."+e.part_of_speech;
     let lex = lexemes.get(lexeme_id);
     if (!lex) {
-      lex={id:lexeme_id,language:e.language,lemma:e.lemma,part_of_speech:e.part_of_speech,senses:[]};
+      lex={id:lexeme_id,language:e.language,lemma:e.lemma,part_of_speech:e.part_of_speech,lexical_features:annotated.lexical_features,senses:[]};
       lexemes.set(lexeme_id,lex);
     }
     lex.senses.push({id:e.id,sense_slug:e.sense_id,meaning_ja:e.meaning_ja,usage_ja:e.usage_ja,level:e.level,level_status:"provisional",reading:e.reading,
-      forms:e.forms.map(f=>({display:f.display,features_label:f.features})),
+      forms:annotated.forms.map(f=>({display:f.display,features_label:f.features,morphology:f.morphology})),
       examples:[{id:e.id+".example.1",sense_id:e.id,text:e.example,translation_ja:e.example_translation_ja,reading:e.example_reading}],
       review_status:e.review_status,editorial_review});
-    return {...e,editorial_review};
+    return {...annotated,editorial_review};
   });
   const byLanguage={};
   for (const e of output) {

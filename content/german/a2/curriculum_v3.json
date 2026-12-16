@@ -718,8 +718,12 @@
               {
                 "id": "german.legacy.a2-01:2",
                 "title_ja": "haben/sein",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-05:1",
+                  "german.legacy.a1-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "完了助動詞の活用"
               },
               {
                 "id": "german.legacy.a2-01:3",
@@ -1392,8 +1396,12 @@
               {
                 "id": "german.legacy.a2-02:2",
                 "title_ja": "従属節の動詞末尾",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-01:2",
+                  "german.legacy.a2-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "従属節と主節の語順"
               },
               {
                 "id": "german.legacy.a2-02:3",
@@ -2034,8 +2042,12 @@
               {
                 "id": "german.legacy.a2-03:1",
                 "title_ja": "Wechselpräpositionen",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a1-02:3",
+                  "german.dative-recipient"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "二方向前置詞の対格・与格"
               },
               {
                 "id": "german.legacy.a2-03:2",
@@ -2591,14 +2603,21 @@
               {
                 "id": "german.legacy.a2-04:2",
                 "title_ja": "als",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a2-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "比較級の比較対象"
               },
               {
                 "id": "german.legacy.a2-04:3",
                 "title_ja": "Adjektivdeklination入門",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:3",
+                  "german.legacy.a1-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "形容詞の性と格の一致"
               }
             ]
           }
@@ -3246,8 +3265,11 @@
               {
                 "id": "german.legacy.a2-05:1",
                 "title_ja": "Dativ mir/dir",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.dative-recipient"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "与格の代名詞"
               },
               {
                 "id": "german.legacy.a2-05:2",
@@ -4548,21 +4570,52 @@
                     "key": "freue",
                     "display": "freue",
                     "features": "1人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "freust",
                     "display": "freust",
                     "features": "2人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 2,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "freut",
                     "display": "freut",
                     "features": "3人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 3,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.interessieren.interest",
@@ -4575,15 +4628,36 @@
                     "key": "interessiere",
                     "display": "interessiere",
                     "features": "1人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 1,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "interessiert",
                     "display": "interessiert",
                     "features": "3人称単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "person": 3,
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "german.geschenk.gift",
@@ -4596,15 +4670,36 @@
                     "key": "geschenk",
                     "display": "Geschenk",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "geschenke",
                     "display": "Geschenke",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "neuter"
+                }
               }
             ]
           }

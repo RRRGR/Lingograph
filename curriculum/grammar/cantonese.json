@@ -1,0 +1,945 @@
+{
+  "language": "cantonese",
+  "review_status": "ai_draft",
+  "nodes": [
+    {
+      "key": "a0-01:1",
+      "lesson_id": "cantonese-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-01:1",
+      "title_ja": "Jyutping",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:2",
+      "lesson_id": "cantonese-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-01:2",
+      "title_ja": "6声調",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "声調をJyutping表記と結び付ける"
+    },
+    {
+      "key": "a0-01:3",
+      "lesson_id": "cantonese-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-01:3",
+      "title_ja": "定型挨拶",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:1",
+      "lesson_id": "cantonese-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-02:1",
+      "title_ja": "我/你",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:2",
+      "lesson_id": "cantonese-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-02:2",
+      "title_ja": "係",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:3",
+      "lesson_id": "cantonese-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-02:3",
+      "title_ja": "叫",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:4",
+      "lesson_id": "cantonese-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-02:4",
+      "title_ja": "咩",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:1",
+      "lesson_id": "cantonese-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-03:1",
+      "title_ja": "要",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:2",
+      "lesson_id": "cantonese-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-03:2",
+      "title_ja": "一杯",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:3",
+      "lesson_id": "cantonese-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-03:3",
+      "title_ja": "唔該",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:4",
+      "lesson_id": "cantonese-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-03:4",
+      "title_ja": "量詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:1",
+      "lesson_id": "cantonese-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-04:1",
+      "title_ja": "幾多錢",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:2",
+      "lesson_id": "cantonese-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-04:2",
+      "title_ja": "数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:3",
+      "lesson_id": "cantonese-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-04:3",
+      "title_ja": "量詞",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-03:4",
+        "cantonese.legacy.a0-04:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "数詞と量詞を組み合わせる"
+    },
+    {
+      "key": "a0-05:1",
+      "lesson_id": "cantonese-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-05:1",
+      "title_ja": "呢/嗰",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:2",
+      "lesson_id": "cantonese-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-05:2",
+      "title_ja": "個/本",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-03:4"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "量詞を名詞に合わせる"
+    },
+    {
+      "key": "a0-05:3",
+      "lesson_id": "cantonese-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "cantonese.legacy.a0-05:3",
+      "title_ja": "係咪",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-07:1",
+      "lesson_id": "cantonese-a0-v4-lesson-07",
+      "level": "a0",
+      "id": "cantonese.classifier-choice",
+      "title_ja": "量詞と名詞を組み合わせる",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-03:4",
+        "cantonese.legacy.a0-05:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a1-01:1",
+      "lesson_id": "cantonese-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-01:1",
+      "title_ja": "主語＋動詞＋目的語",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:2",
+      "lesson_id": "cantonese-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-01:2",
+      "title_ja": "唔",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:3",
+      "lesson_id": "cantonese-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-01:3",
+      "title_ja": "時間語",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:1",
+      "lesson_id": "cantonese-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-02:1",
+      "title_ja": "喺",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:2",
+      "lesson_id": "cantonese-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-02:2",
+      "title_ja": "去",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "移動動詞を基本語順で使う"
+    },
+    {
+      "key": "a1-02:3",
+      "lesson_id": "cantonese-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-02:3",
+      "title_ja": "邊度",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:4",
+      "lesson_id": "cantonese-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-02:4",
+      "title_ja": "有/冇",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:1",
+      "lesson_id": "cantonese-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-03:1",
+      "title_ja": "咗",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "動詞に完了相標識を添える"
+    },
+    {
+      "key": "a1-03:2",
+      "lesson_id": "cantonese-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-03:2",
+      "title_ja": "未",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:3",
+      "lesson_id": "cantonese-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-03:3",
+      "title_ja": "尋日",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:4",
+      "lesson_id": "cantonese-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-03:4",
+      "title_ja": "未呀",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-03:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "未を終助詞と組み合わせる"
+    },
+    {
+      "key": "a1-04:1",
+      "lesson_id": "cantonese-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-04:1",
+      "title_ja": "嘅",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:2",
+      "lesson_id": "cantonese-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-04:2",
+      "title_ja": "有/冇",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:3",
+      "lesson_id": "cantonese-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-04:3",
+      "title_ja": "人の量詞個",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-03:4"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "人を数える量詞"
+    },
+    {
+      "key": "a1-05:1",
+      "lesson_id": "cantonese-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-05:1",
+      "title_ja": "幾點",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:2",
+      "lesson_id": "cantonese-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-05:2",
+      "title_ja": "點鐘",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:3",
+      "lesson_id": "cantonese-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "cantonese.legacy.a1-05:3",
+      "title_ja": "時間語",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-07:1",
+      "lesson_id": "cantonese-a1-v4-lesson-07",
+      "level": "a1",
+      "id": "cantonese.a-not-a",
+      "title_ja": "正反疑問の組み立て",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:2",
+        "cantonese.legacy.a0-05:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a2-01:1",
+      "lesson_id": "cantonese-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-01:1",
+      "title_ja": "聽日",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:2",
+      "lesson_id": "cantonese-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-01:2",
+      "title_ja": "會",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:3",
+      "lesson_id": "cantonese-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-01:3",
+      "title_ja": "可以",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:4",
+      "lesson_id": "cantonese-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-01:4",
+      "title_ja": "唔可以",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:2",
+        "cantonese.legacy.a2-01:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "可能を否定する"
+    },
+    {
+      "key": "a2-02:1",
+      "lesson_id": "cantonese-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-02:1",
+      "title_ja": "因為",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:2",
+      "lesson_id": "cantonese-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-02:2",
+      "title_ja": "所以",
+      "prerequisite_ids": [
+        "cantonese.legacy.a2-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "原因と結果を接続する"
+    },
+    {
+      "key": "a2-02:3",
+      "lesson_id": "cantonese-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-02:3",
+      "title_ja": "但係",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:4",
+      "lesson_id": "cantonese-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-02:4",
+      "title_ja": "得閒",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:1",
+      "lesson_id": "cantonese-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-03:1",
+      "title_ja": "比",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:2",
+      "lesson_id": "cantonese-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-03:2",
+      "title_ja": "啲",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:3",
+      "lesson_id": "cantonese-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-03:3",
+      "title_ja": "最",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:4",
+      "lesson_id": "cantonese-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-03:4",
+      "title_ja": "平/貴",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:1",
+      "lesson_id": "cantonese-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-04:1",
+      "title_ja": "可唔可以",
+      "prerequisite_ids": [
+        "cantonese.legacy.a2-01:3",
+        "cantonese.a-not-a"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "可能表現の正反疑問"
+    },
+    {
+      "key": "a2-04:2",
+      "lesson_id": "cantonese-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-04:2",
+      "title_ja": "唔該",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:3",
+      "lesson_id": "cantonese-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-04:3",
+      "title_ja": "慢啲/多次",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:1",
+      "lesson_id": "cantonese-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-05:1",
+      "title_ja": "點去",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:2",
+      "lesson_id": "cantonese-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-05:2",
+      "title_ja": "搭",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:3",
+      "lesson_id": "cantonese-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-05:3",
+      "title_ja": "行",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:4",
+      "lesson_id": "cantonese-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "cantonese.legacy.a2-05:4",
+      "title_ja": "轉",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-07:1",
+      "lesson_id": "cantonese-a2-v4-lesson-07",
+      "level": "a2",
+      "id": "cantonese.double-object",
+      "title_ja": "授受と二つの目的語",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:1",
+        "cantonese.legacy.a1-04:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b1-01:1",
+      "lesson_id": "cantonese-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-01:1",
+      "title_ja": "過",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "経験相を動詞につける"
+    },
+    {
+      "key": "b1-01:2",
+      "lesson_id": "cantonese-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-01:2",
+      "title_ja": "緊",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:3",
+      "lesson_id": "cantonese-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-01:3",
+      "title_ja": "咗",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "既習の完了相を再利用"
+    },
+    {
+      "key": "b1-01:4",
+      "lesson_id": "cantonese-b1-v2-lesson-01",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-01:4",
+      "title_ja": "仲",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:1",
+      "lesson_id": "cantonese-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-02:1",
+      "title_ja": "如果",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:2",
+      "lesson_id": "cantonese-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-02:2",
+      "title_ja": "就",
+      "prerequisite_ids": [
+        "cantonese.legacy.b1-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "条件と帰結を接続する"
+    },
+    {
+      "key": "b1-02:3",
+      "lesson_id": "cantonese-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-02:3",
+      "title_ja": "不如",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:4",
+      "lesson_id": "cantonese-b1-v2-lesson-02",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-02:4",
+      "title_ja": "啦",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:1",
+      "lesson_id": "cantonese-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-03:1",
+      "title_ja": "得",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:2",
+      "lesson_id": "cantonese-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-03:2",
+      "title_ja": "唔切",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:3",
+      "lesson_id": "cantonese-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-03:3",
+      "title_ja": "唔到",
+      "prerequisite_ids": [
+        "cantonese.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "否定可能補語を区別する"
+    },
+    {
+      "key": "b1-03:4",
+      "lesson_id": "cantonese-b1-v2-lesson-03",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-03:4",
+      "title_ja": "得/唔得",
+      "prerequisite_ids": [
+        "cantonese.legacy.b1-03:1",
+        "cantonese.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "可能補語と否定"
+    },
+    {
+      "key": "b1-04:1",
+      "lesson_id": "cantonese-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-04:1",
+      "title_ja": "以前/而家",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:2",
+      "lesson_id": "cantonese-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-04:2",
+      "title_ja": "變得",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:3",
+      "lesson_id": "cantonese-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-04:3",
+      "title_ja": "越嚟越",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:1",
+      "lesson_id": "cantonese-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-05:1",
+      "title_ja": "嗰陣",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:2",
+      "lesson_id": "cantonese-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-05:2",
+      "title_ja": "一邊...一邊",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:3",
+      "lesson_id": "cantonese-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "cantonese.legacy.b1-05:3",
+      "title_ja": "突然",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-07:1",
+      "lesson_id": "cantonese-b1-v4-lesson-07",
+      "level": "b1",
+      "id": "cantonese.result-direction",
+      "title_ja": "方向・結果の補語",
+      "prerequisite_ids": [
+        "cantonese.legacy.b1-03:2",
+        "cantonese.legacy.b1-03:3",
+        "cantonese.legacy.a2-05:1"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b2-01:1",
+      "lesson_id": "cantonese-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-01:1",
+      "title_ja": "雖然",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:2",
+      "lesson_id": "cantonese-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-01:2",
+      "title_ja": "但係",
+      "prerequisite_ids": [
+        "cantonese.legacy.a2-02:3",
+        "cantonese.legacy.b2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "譲歩と対比を接続する"
+    },
+    {
+      "key": "b2-01:3",
+      "lesson_id": "cantonese-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-01:3",
+      "title_ja": "反而",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:4",
+      "lesson_id": "cantonese-b2-v2-lesson-01",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-01:4",
+      "title_ja": "我覺得",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:1",
+      "lesson_id": "cantonese-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-02:1",
+      "title_ja": "聽講",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:2",
+      "lesson_id": "cantonese-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-02:2",
+      "title_ja": "據我所知",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:3",
+      "lesson_id": "cantonese-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-02:3",
+      "title_ja": "可能",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:4",
+      "lesson_id": "cantonese-b2-v2-lesson-02",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-02:4",
+      "title_ja": "未必",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:1",
+      "lesson_id": "cantonese-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-03:1",
+      "title_ja": "其實",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:2",
+      "lesson_id": "cantonese-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-03:2",
+      "title_ja": "唔係...而係",
+      "prerequisite_ids": [
+        "cantonese.legacy.a0-02:2",
+        "cantonese.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "コピュラを否定し対比する"
+    },
+    {
+      "key": "b2-03:3",
+      "lesson_id": "cantonese-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-03:3",
+      "title_ja": "與其...不如",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:4",
+      "lesson_id": "cantonese-b2-v2-lesson-03",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-03:4",
+      "title_ja": "語用論",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:1",
+      "lesson_id": "cantonese-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-04:1",
+      "title_ja": "大約",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:2",
+      "lesson_id": "cantonese-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-04:2",
+      "title_ja": "增加/減少",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:3",
+      "lesson_id": "cantonese-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-04:3",
+      "title_ja": "比起",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:1",
+      "lesson_id": "cantonese-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-05:1",
+      "title_ja": "只要...就",
+      "prerequisite_ids": [
+        "cantonese.legacy.b1-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "条件と帰結を表す"
+    },
+    {
+      "key": "b2-05:2",
+      "lesson_id": "cantonese-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-05:2",
+      "title_ja": "除非",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:3",
+      "lesson_id": "cantonese-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-05:3",
+      "title_ja": "前提",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:4",
+      "lesson_id": "cantonese-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "cantonese.legacy.b2-05:4",
+      "title_ja": "未必",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-07:1",
+      "lesson_id": "cantonese-b2-v4-lesson-07",
+      "level": "b2",
+      "id": "cantonese.evidence-limits",
+      "title_ja": "情報の限界と判断",
+      "prerequisite_ids": [
+        "cantonese.legacy.b2-02:1",
+        "cantonese.legacy.b2-02:3",
+        "cantonese.legacy.b2-05:1"
+      ],
+      "dependency_status": "explicit"
+    }
+  ],
+  "report": {
+    "concepts": 95,
+    "editorial_draft": 18,
+    "explicit": 5,
+    "legacy_cluster": 72,
+    "edges": 36
+  }
+}

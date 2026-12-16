@@ -696,14 +696,20 @@
               {
                 "id": "swedish.legacy.a2-01:2",
                 "title_ja": "perfekt",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "完了助動詞har"
               },
               {
                 "id": "swedish.legacy.a2-01:3",
                 "title_ja": "har＋supinum",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a2-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "supinumによる完了時制"
               }
             ]
           }
@@ -1345,8 +1351,12 @@
               {
                 "id": "swedish.legacy.a2-02:2",
                 "title_ja": "bisatsのinte",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a1-01:2",
+                  "swedish.legacy.a1-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "主節と従属節の否定語順"
               },
               {
                 "id": "swedish.legacy.a2-02:3",
@@ -1982,8 +1992,13 @@
               {
                 "id": "swedish.legacy.a2-03:1",
                 "title_ja": "形容詞の一致",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a0-02:3",
+                  "swedish.legacy.a1-04:1",
+                  "swedish.double-definiteness"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "性・数・定性と形容詞"
               },
               {
                 "id": "swedish.legacy.a2-03:2",
@@ -1994,8 +2009,11 @@
               {
                 "id": "swedish.legacy.a2-03:3",
                 "title_ja": "än",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a2-03:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "比較の対象"
               }
             ]
           }
@@ -3226,8 +3244,11 @@
               {
                 "id": "swedish.legacy.a2-05:3",
                 "title_ja": "för att＋不定詞",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "swedish.legacy.a2-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "目的の不定詞構文"
               }
             ]
           }
@@ -4490,21 +4511,51 @@
                     "key": "sin",
                     "display": "sin",
                     "features": "en語",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "gender": "common",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "sitt",
                     "display": "sitt",
                     "features": "ett語",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "gender": "neuter",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "sina",
                     "display": "sina",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "swedish.hennes.her",
@@ -4517,9 +4568,19 @@
                     "key": "hennes",
                     "display": "hennes",
                     "features": "固定形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "fixed"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "swedish.bil.car",
@@ -4532,21 +4593,54 @@
                     "key": "bil",
                     "display": "bil",
                     "features": "不定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "indefinite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "bilen",
                     "display": "bilen",
                     "features": "定単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "definite",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "bilar",
                     "display": "bilar",
                     "features": "不定複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "definiteness": "indefinite",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "common"
+                }
               }
             ]
           }

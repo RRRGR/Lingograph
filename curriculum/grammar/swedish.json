@@ -1,0 +1,825 @@
+{
+  "language": "swedish",
+  "review_status": "ai_draft",
+  "nodes": [
+    {
+      "key": "a0-01:1",
+      "lesson_id": "swedish-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "swedish.legacy.a0-01:1",
+      "title_ja": "jag heter",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:2",
+      "lesson_id": "swedish-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "swedish.legacy.a0-01:2",
+      "title_ja": "du heter",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-01:3",
+      "lesson_id": "swedish-a0-v2-lesson-01",
+      "level": "a0",
+      "id": "swedish.legacy.a0-01:3",
+      "title_ja": "vad",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:1",
+      "lesson_id": "swedish-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "swedish.legacy.a0-02:1",
+      "title_ja": "det är",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:2",
+      "lesson_id": "swedish-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "swedish.legacy.a0-02:2",
+      "title_ja": "en/ett",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-02:3",
+      "lesson_id": "swedish-a0-v2-lesson-02",
+      "level": "a0",
+      "id": "swedish.legacy.a0-02:3",
+      "title_ja": "名詞の性",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:1",
+      "lesson_id": "swedish-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "swedish.legacy.a0-03:1",
+      "title_ja": "vill ha",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:2",
+      "lesson_id": "swedish-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "swedish.legacy.a0-03:2",
+      "title_ja": "en/ett",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-03:3",
+      "lesson_id": "swedish-a0-v2-lesson-03",
+      "level": "a0",
+      "id": "swedish.legacy.a0-03:3",
+      "title_ja": "tack",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:1",
+      "lesson_id": "swedish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "swedish.legacy.a0-04:1",
+      "title_ja": "数詞",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:2",
+      "lesson_id": "swedish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "swedish.legacy.a0-04:2",
+      "title_ja": "hur mycket",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-04:3",
+      "lesson_id": "swedish-a0-v3-lesson-04",
+      "level": "a0",
+      "id": "swedish.legacy.a0-04:3",
+      "title_ja": "kostar",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:1",
+      "lesson_id": "swedish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "swedish.legacy.a0-05:1",
+      "title_ja": "kommer från",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:2",
+      "lesson_id": "swedish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "swedish.legacy.a0-05:2",
+      "title_ja": "bor i",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-05:3",
+      "lesson_id": "swedish-a0-v3-lesson-05",
+      "level": "a0",
+      "id": "swedish.legacy.a0-05:3",
+      "title_ja": "han/hon",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a0-07:1",
+      "lesson_id": "swedish-a0-v4-lesson-07",
+      "level": "a0",
+      "id": "swedish.vowel-letters",
+      "title_ja": "母音と語の綴り",
+      "prerequisite_ids": [
+        "swedish.legacy.a0-02:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a1-01:1",
+      "lesson_id": "swedish-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "swedish.legacy.a1-01:1",
+      "title_ja": "現在形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-01:2",
+      "lesson_id": "swedish-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "swedish.legacy.a1-01:2",
+      "title_ja": "V2",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "定動詞のV2配置"
+    },
+    {
+      "key": "a1-01:3",
+      "lesson_id": "swedish-a1-v2-lesson-01",
+      "level": "a1",
+      "id": "swedish.legacy.a1-01:3",
+      "title_ja": "ja/nej疑問文",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "疑問文と平叙文の語順"
+    },
+    {
+      "key": "a1-02:1",
+      "lesson_id": "swedish-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "swedish.legacy.a1-02:1",
+      "title_ja": "har",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-02:2",
+      "lesson_id": "swedish-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "swedish.legacy.a1-02:2",
+      "title_ja": "定形語尾 -en/-et",
+      "prerequisite_ids": [
+        "swedish.legacy.a0-02:2",
+        "swedish.legacy.a0-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "性と定形語尾"
+    },
+    {
+      "key": "a1-02:3",
+      "lesson_id": "swedish-a1-v2-lesson-02",
+      "level": "a1",
+      "id": "swedish.legacy.a1-02:3",
+      "title_ja": "inte",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "主節の否定語の位置"
+    },
+    {
+      "key": "a1-03:1",
+      "lesson_id": "swedish-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "swedish.legacy.a1-03:1",
+      "title_ja": "klockan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:2",
+      "lesson_id": "swedish-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "swedish.legacy.a1-03:2",
+      "title_ja": "till",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-03:3",
+      "lesson_id": "swedish-a1-v2-lesson-03",
+      "level": "a1",
+      "id": "swedish.legacy.a1-03:3",
+      "title_ja": "på/i",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:1",
+      "lesson_id": "swedish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "swedish.legacy.a1-04:1",
+      "title_ja": "複数形",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-04:2",
+      "lesson_id": "swedish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "swedish.legacy.a1-04:2",
+      "title_ja": "min/mitt/mina",
+      "prerequisite_ids": [
+        "swedish.legacy.a0-02:3",
+        "swedish.legacy.a1-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "所有詞の性・数"
+    },
+    {
+      "key": "a1-04:3",
+      "lesson_id": "swedish-a1-v3-lesson-04",
+      "level": "a1",
+      "id": "swedish.legacy.a1-04:3",
+      "title_ja": "har",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:1",
+      "lesson_id": "swedish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "swedish.legacy.a1-05:1",
+      "title_ja": "imperativ",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:2",
+      "lesson_id": "swedish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "swedish.legacy.a1-05:2",
+      "title_ja": "var/hur",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-05:3",
+      "lesson_id": "swedish-a1-v3-lesson-05",
+      "level": "a1",
+      "id": "swedish.legacy.a1-05:3",
+      "title_ja": "till",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a1-07:1",
+      "lesson_id": "swedish-a1-v4-lesson-07",
+      "level": "a1",
+      "id": "swedish.double-definiteness",
+      "title_ja": "形容詞の定形と指示詞",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-02:2",
+        "swedish.legacy.a0-02:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "a2-01:1",
+      "lesson_id": "swedish-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "swedish.legacy.a2-01:1",
+      "title_ja": "preteritum",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-01:2",
+      "lesson_id": "swedish-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "swedish.legacy.a2-01:2",
+      "title_ja": "perfekt",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "完了助動詞har"
+    },
+    {
+      "key": "a2-01:3",
+      "lesson_id": "swedish-a2-v2-lesson-01",
+      "level": "a2",
+      "id": "swedish.legacy.a2-01:3",
+      "title_ja": "har＋supinum",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-01:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "supinumによる完了時制"
+    },
+    {
+      "key": "a2-02:1",
+      "lesson_id": "swedish-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "swedish.legacy.a2-02:1",
+      "title_ja": "för att",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-02:2",
+      "lesson_id": "swedish-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "swedish.legacy.a2-02:2",
+      "title_ja": "bisatsのinte",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:2",
+        "swedish.legacy.a1-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "主節と従属節の否定語順"
+    },
+    {
+      "key": "a2-02:3",
+      "lesson_id": "swedish-a2-v2-lesson-02",
+      "level": "a2",
+      "id": "swedish.legacy.a2-02:3",
+      "title_ja": "kan/ska",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:1",
+      "lesson_id": "swedish-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "swedish.legacy.a2-03:1",
+      "title_ja": "形容詞の一致",
+      "prerequisite_ids": [
+        "swedish.legacy.a0-02:3",
+        "swedish.legacy.a1-04:1",
+        "swedish.double-definiteness"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "性・数・定性と形容詞"
+    },
+    {
+      "key": "a2-03:2",
+      "lesson_id": "swedish-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "swedish.legacy.a2-03:2",
+      "title_ja": "komparativ",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-03:3",
+      "lesson_id": "swedish-a2-v2-lesson-03",
+      "level": "a2",
+      "id": "swedish.legacy.a2-03:3",
+      "title_ja": "än",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-03:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "比較の対象"
+    },
+    {
+      "key": "a2-04:1",
+      "lesson_id": "swedish-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "swedish.legacy.a2-04:1",
+      "title_ja": "ha ont i",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:2",
+      "lesson_id": "swedish-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "swedish.legacy.a2-04:2",
+      "title_ja": "bör",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-04:3",
+      "lesson_id": "swedish-a2-v3-lesson-04",
+      "level": "a2",
+      "id": "swedish.legacy.a2-04:3",
+      "title_ja": "sedan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:1",
+      "lesson_id": "swedish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "swedish.legacy.a2-05:1",
+      "title_ja": "först/sedan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:2",
+      "lesson_id": "swedish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "swedish.legacy.a2-05:2",
+      "title_ja": "måste",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "a2-05:3",
+      "lesson_id": "swedish-a2-v3-lesson-05",
+      "level": "a2",
+      "id": "swedish.legacy.a2-05:3",
+      "title_ja": "för att＋不定詞",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-02:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "目的の不定詞構文"
+    },
+    {
+      "key": "a2-07:1",
+      "lesson_id": "swedish-a2-v4-lesson-07",
+      "level": "a2",
+      "id": "swedish.reflexive-possessive",
+      "title_ja": "再帰所有詞",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-04:2",
+        "swedish.legacy.a1-02:2"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b1-01:1",
+      "lesson_id": "swedish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "swedish.legacy.b1-01:1",
+      "title_ja": "när",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:2",
+      "lesson_id": "swedish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "swedish.legacy.b1-01:2",
+      "title_ja": "medan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-01:3",
+      "lesson_id": "swedish-b1-v3-lesson-01",
+      "level": "b1",
+      "id": "swedish.legacy.b1-01:3",
+      "title_ja": "pluskvamperfekt",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-01:3",
+        "swedish.legacy.a2-01:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "過去完了の助動詞とsupinum"
+    },
+    {
+      "key": "b1-02:1",
+      "lesson_id": "swedish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "swedish.legacy.b1-02:1",
+      "title_ja": "om",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:2",
+      "lesson_id": "swedish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "swedish.legacy.b1-02:2",
+      "title_ja": "skulle",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-02:3",
+      "lesson_id": "swedish-b1-v3-lesson-02",
+      "level": "b1",
+      "id": "swedish.legacy.b1-02:3",
+      "title_ja": "kunde",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:1",
+      "lesson_id": "swedish-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "swedish.legacy.b1-03:1",
+      "title_ja": "att",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-03:2",
+      "lesson_id": "swedish-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "swedish.legacy.b1-03:2",
+      "title_ja": "omの間接疑問",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:3",
+        "swedish.legacy.a2-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "間接疑問の従属節語順"
+    },
+    {
+      "key": "b1-03:3",
+      "lesson_id": "swedish-b1-v3-lesson-03",
+      "level": "b1",
+      "id": "swedish.legacy.b1-03:3",
+      "title_ja": "bisats",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "従属節語順の再利用"
+    },
+    {
+      "key": "b1-04:1",
+      "lesson_id": "swedish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "swedish.legacy.b1-04:1",
+      "title_ja": "som",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-04:2",
+      "lesson_id": "swedish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "swedish.legacy.b1-04:2",
+      "title_ja": "vars",
+      "prerequisite_ids": [
+        "swedish.legacy.b1-04:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "関係詞の所有形"
+    },
+    {
+      "key": "b1-04:3",
+      "lesson_id": "swedish-b1-v3-lesson-04",
+      "level": "b1",
+      "id": "swedish.legacy.b1-04:3",
+      "title_ja": "定形名詞",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "既習の定形"
+    },
+    {
+      "key": "b1-05:1",
+      "lesson_id": "swedish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "swedish.legacy.b1-05:1",
+      "title_ja": "skulle kunna",
+      "prerequisite_ids": [
+        "swedish.legacy.b1-02:2",
+        "swedish.legacy.a2-02:3"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "仮定表現と助動詞"
+    },
+    {
+      "key": "b1-05:2",
+      "lesson_id": "swedish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "swedish.legacy.b1-05:2",
+      "title_ja": "behöva",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-05:3",
+      "lesson_id": "swedish-b1-v3-lesson-05",
+      "level": "b1",
+      "id": "swedish.legacy.b1-05:3",
+      "title_ja": "så att",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b1-07:1",
+      "lesson_id": "swedish-b1-v4-lesson-07",
+      "level": "b1",
+      "id": "swedish.particle-verbs",
+      "title_ja": "動詞の小辞と意味",
+      "prerequisite_ids": [
+        "swedish.legacy.a1-01:2",
+        "swedish.legacy.a1-02:3"
+      ],
+      "dependency_status": "explicit"
+    },
+    {
+      "key": "b2-01:1",
+      "lesson_id": "swedish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "swedish.legacy.b2-01:1",
+      "title_ja": "s-passiv",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-01:2",
+      "lesson_id": "swedish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "swedish.legacy.b2-01:2",
+      "title_ja": "bli＋particip",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-03:1"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "分詞の一致"
+    },
+    {
+      "key": "b2-01:3",
+      "lesson_id": "swedish-b2-v3-lesson-01",
+      "level": "b2",
+      "id": "swedish.legacy.b2-01:3",
+      "title_ja": "man",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:1",
+      "lesson_id": "swedish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "swedish.legacy.b2-02:1",
+      "title_ja": "även om",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:2",
+      "lesson_id": "swedish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "swedish.legacy.b2-02:2",
+      "title_ja": "trots att",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-02:3",
+      "lesson_id": "swedish-b2-v3-lesson-02",
+      "level": "b2",
+      "id": "swedish.legacy.b2-02:3",
+      "title_ja": "å ena sidan",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:1",
+      "lesson_id": "swedish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "swedish.legacy.b2-03:1",
+      "title_ja": "enligt",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:2",
+      "lesson_id": "swedish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "swedish.legacy.b2-03:2",
+      "title_ja": "uppges",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:3",
+      "lesson_id": "swedish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "swedish.legacy.b2-03:3",
+      "title_ja": "troligen",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-03:4",
+      "lesson_id": "swedish-b2-v3-lesson-03",
+      "level": "b2",
+      "id": "swedish.legacy.b2-03:4",
+      "title_ja": "verkar",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:1",
+      "lesson_id": "swedish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "swedish.legacy.b2-04:1",
+      "title_ja": "angående",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-04:2",
+      "lesson_id": "swedish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "swedish.legacy.b2-04:2",
+      "title_ja": "vore tacksam",
+      "prerequisite_ids": [
+        "swedish.legacy.b1-02:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "仮定・丁寧さ"
+    },
+    {
+      "key": "b2-04:3",
+      "lesson_id": "swedish-b2-v3-lesson-04",
+      "level": "b2",
+      "id": "swedish.legacy.b2-04:3",
+      "title_ja": "varken...eller",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:1",
+      "lesson_id": "swedish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "swedish.legacy.b2-05:1",
+      "title_ja": "ju...desto",
+      "prerequisite_ids": [
+        "swedish.legacy.a2-03:2"
+      ],
+      "dependency_status": "editorial_draft",
+      "dependency_reason_ja": "相関比較構文"
+    },
+    {
+      "key": "b2-05:2",
+      "lesson_id": "swedish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "swedish.legacy.b2-05:2",
+      "title_ja": "däremot",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-05:3",
+      "lesson_id": "swedish-b2-v3-lesson-05",
+      "level": "b2",
+      "id": "swedish.legacy.b2-05:3",
+      "title_ja": "förutsatt att",
+      "prerequisite_ids": [],
+      "dependency_status": "legacy_cluster"
+    },
+    {
+      "key": "b2-07:1",
+      "lesson_id": "swedish-b2-v4-lesson-07",
+      "level": "b2",
+      "id": "swedish.qualification",
+      "title_ja": "留保と根拠を述べる",
+      "prerequisite_ids": [
+        "swedish.legacy.b2-03:1",
+        "swedish.legacy.b2-02:3",
+        "swedish.legacy.b2-05:3"
+      ],
+      "dependency_status": "explicit"
+    }
+  ],
+  "report": {
+    "concepts": 81,
+    "editorial_draft": 20,
+    "explicit": 5,
+    "legacy_cluster": 56,
+    "edges": 38
+  }
+}

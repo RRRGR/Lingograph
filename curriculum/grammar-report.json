@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "languages": [
+    {
+      "language": "cantonese",
+      "concepts": 95,
+      "editorial_draft": 18,
+      "explicit": 5,
+      "legacy_cluster": 72,
+      "edges": 36
+    },
+    {
+      "language": "german",
+      "concepts": 84,
+      "editorial_draft": 25,
+      "explicit": 5,
+      "legacy_cluster": 54,
+      "edges": 53
+    },
+    {
+      "language": "korean",
+      "concepts": 80,
+      "editorial_draft": 21,
+      "explicit": 5,
+      "legacy_cluster": 54,
+      "edges": 39
+    },
+    {
+      "language": "swedish",
+      "concepts": 81,
+      "editorial_draft": 20,
+      "explicit": 5,
+      "legacy_cluster": 56,
+      "edges": 38
+    },
+    {
+      "language": "finnish",
+      "concepts": 78,
+      "editorial_draft": 25,
+      "explicit": 5,
+      "legacy_cluster": 48,
+      "edges": 52
+    }
+  ]
+}

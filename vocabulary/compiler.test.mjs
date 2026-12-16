@@ -56,3 +56,14 @@ test("review ledger rejects stale and orphaned reviews",()=>{
  const duplicate=structuredClone(ledger);duplicate.records.push(duplicate.records[0]);
  assert.throws(()=>auditVocabulary(entries,duplicate),/unknown or duplicate review ID/);
 });
+
+test("structured morphology preserves source labels and review snapshots",()=>{
+ const raw=compile(sources,evidence).entries;
+ const r=auditVocabulary(raw,ledger);
+ assert.deepEqual(r.entries.map(e=>e.id),raw.map(e=>e.id));
+ const book=r.entries.find(e=>e.id==="german.buch.book");
+ assert.equal(book.lexical_features.gender,"neuter");
+ assert.equal(book.forms[0].features,"複数");
+ assert.equal(book.forms[0].morphology.analyses[0].number,"plural");
+ assert.ok(r.entries.flatMap(e=>e.forms).every(f=>f.morphology.status==="mapped"));
+});

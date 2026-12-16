@@ -1250,8 +1250,11 @@
               {
                 "id": "cantonese.legacy.a1-02:2",
                 "title_ja": "去",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "移動動詞を基本語順で使う"
               },
               {
                 "id": "cantonese.legacy.a1-02:3",
@@ -1915,8 +1918,11 @@
               {
                 "id": "cantonese.legacy.a1-03:1",
                 "title_ja": "咗",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "動詞に完了相標識を添える"
               },
               {
                 "id": "cantonese.legacy.a1-03:2",
@@ -1933,8 +1939,11 @@
               {
                 "id": "cantonese.legacy.a1-03:4",
                 "title_ja": "未呀",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a1-03:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "未を終助詞と組み合わせる"
               }
             ]
           }
@@ -2485,8 +2494,11 @@
               {
                 "id": "cantonese.legacy.a1-04:3",
                 "title_ja": "人の量詞個",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "cantonese.legacy.a0-03:4"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "人を数える量詞"
               }
             ]
           }
@@ -3959,9 +3971,19 @@
                     "key": "忙",
                     "display": "忙",
                     "features": "基本形",
-                    "reading": "mong4"
+                    "reading": "mong4",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.食.eat",
@@ -3974,9 +3996,19 @@
                     "key": "食",
                     "display": "食",
                     "features": "基本形",
-                    "reading": "sik6"
+                    "reading": "sik6",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "base"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "cantonese.有冇.whether-have",
@@ -3989,9 +4021,19 @@
                     "key": "有冇",
                     "display": "有冇",
                     "features": "正反疑問",
-                    "reading": "jau5 mou5"
+                    "reading": "jau5 mou5",
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "construction": "a_not_a_question"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

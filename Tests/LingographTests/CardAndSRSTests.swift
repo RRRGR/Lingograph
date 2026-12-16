@@ -361,6 +361,11 @@ extension CardAndSRSTests {
         XCTAssertTrue(catalog.entries.allSatisfy { $0.reviewStatus == "ai_draft" && $0.editorialReview?.status == "ai_editorial_screening" })
         XCTAssertEqual(catalog.entries.filter { !($0.editorialReview?.references.isEmpty ?? true) }.count, 9)
         XCTAssertNil(sampleCoreWord().editorialReview)
+        XCTAssertNil(sampleCoreWord().forms.first?.morphology)
+        let book = try XCTUnwrap(catalog.entries.first { $0.id == "german.buch.book" })
+        XCTAssertEqual(book.lexicalFeatures?["gender"], "neuter")
+        XCTAssertEqual(book.forms.first?.morphology?.analyses.first?.number, "plural")
+        XCTAssertEqual(catalog.entries.flatMap(\.forms).filter { $0.morphology?.status == "mapped" }.count, 352)
         XCTAssertEqual(Set(catalog.entries.map(\.language)), Set(Language.courseLanguages))
         XCTAssertTrue(catalog.entries.filter { $0.language == .cantonese }.allSatisfy { $0.reading != nil })
     }

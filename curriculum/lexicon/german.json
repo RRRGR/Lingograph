@@ -10,15 +10,36 @@
         "key": "buch",
         "display": "Buch",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "bücher",
         "display": "Bücher",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "german.tisch.table",
@@ -31,15 +52,36 @@
         "key": "tisch",
         "display": "Tisch",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "tische",
         "display": "Tische",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "masculine"
+    }
   },
   {
     "id": "german.tasche.bag",
@@ -52,15 +94,36 @@
         "key": "tasche",
         "display": "Tasche",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "taschen",
         "display": "Taschen",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "feminine"
+    }
   },
   {
     "id": "german.geben.give",
@@ -73,27 +136,67 @@
         "key": "geben",
         "display": "geben",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "gebe",
         "display": "gebe",
         "features": "1人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "gibt",
         "display": "gibt",
         "features": "3人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "gegeben",
         "display": "gegeben",
         "features": "過去分詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.kind.child",
@@ -106,15 +209,36 @@
         "key": "kind",
         "display": "Kind",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "kinder",
         "display": "Kinder",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "german.freund.friend",
@@ -127,15 +251,36 @@
         "key": "freund",
         "display": "Freund",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "freunde",
         "display": "Freunde",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "masculine"
+    }
   },
   {
     "id": "german.freuen.look-forward",
@@ -148,21 +293,52 @@
         "key": "freue",
         "display": "freue",
         "features": "1人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "freust",
         "display": "freust",
         "features": "2人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "freut",
         "display": "freut",
         "features": "3人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.interessieren.interest",
@@ -175,15 +351,36 @@
         "key": "interessiere",
         "display": "interessiere",
         "features": "1人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "interessiert",
         "display": "interessiert",
         "features": "3人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.geschenk.gift",
@@ -196,15 +393,36 @@
         "key": "geschenk",
         "display": "Geschenk",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "geschenke",
         "display": "Geschenke",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "german.antrag.application",
@@ -217,15 +435,36 @@
         "key": "antrag",
         "display": "Antrag",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "anträge",
         "display": "Anträge",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "masculine"
+    }
   },
   {
     "id": "german.prüfen.inspect",
@@ -238,21 +477,50 @@
         "key": "prüfen",
         "display": "prüfen",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "prüft",
         "display": "prüft",
         "features": "現在",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "geprüft",
         "display": "geprüft",
         "features": "過去分詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.firma.company",
@@ -265,15 +533,36 @@
         "key": "firma",
         "display": "Firma",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "firmen",
         "display": "Firmen",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "feminine"
+    }
   },
   {
     "id": "german.soweit.extent",
@@ -286,9 +575,19 @@
         "key": "soweit",
         "display": "soweit",
         "features": "基本形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "base"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.sofern.condition",
@@ -301,9 +600,19 @@
         "key": "sofern",
         "display": "sofern",
         "features": "基本形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "base"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.allerdings.qualification",
@@ -316,9 +625,19 @@
         "key": "allerdings",
         "display": "allerdings",
         "features": "基本形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "base"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.schlussfolgerung.conclusion",
@@ -331,15 +650,36 @@
         "key": "schlussfolgerung",
         "display": "Schlussfolgerung",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "schlussfolgerungen",
         "display": "Schlussfolgerungen",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "feminine"
+    }
   },
   {
     "id": "german.vorläufig.provisional",
@@ -352,15 +692,34 @@
         "key": "vorläufig",
         "display": "vorläufig",
         "features": "基本形",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "base"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "vorläufige",
         "display": "vorläufige",
         "features": "形容詞語尾-e",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "ending": "e"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.wissen.know",
@@ -373,15 +732,39 @@
         "key": "weiß",
         "display": "weiß",
         "features": "1・3人称単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            },
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "wissen",
         "display": "wissen",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   },
   {
     "id": "german.ergebnis.result",
@@ -394,15 +777,36 @@
         "key": "ergebnis",
         "display": "Ergebnis",
         "features": "単数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "ergebnisse",
         "display": "Ergebnisse",
         "features": "複数",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {
+      "gender": "neuter"
+    }
   },
   {
     "id": "german.auswerten.evaluate",
@@ -415,14 +819,34 @@
         "key": "auswerten",
         "display": "auswerten",
         "features": "不定詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "infinitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "key": "ausgewertet",
         "display": "ausgewertet",
         "features": "過去分詞",
-        "reading": null
+        "reading": null,
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
-    ]
+    ],
+    "lexical_features": {}
   }
 ]

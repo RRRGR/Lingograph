@@ -54,3 +54,7 @@ swift test
 ## PRで残す記録
 
 対象Can-do・言語・レベル、出典一覧、追加／変更項目、語彙・文法の制約と検査結果、独立査読の実施有無・残課題。品質判断は [品質基準](QUALITY_STANDARDS.md)、生成・査読の入力例は [prompts](../prompts/README.md)。
+
+## V5 第3段階：文法前提の編集草稿
+
+`curriculum/grammar/<language>.txt` の各行は `課のgrammar_key:項目番号|前提キーをカンマ区切り|日本語の理由`。旧課の項目に限定した手作業の前提候補であり、現在の教材順で先に出る概念のみ許可する。既存のV4明示前提・課ID・問題IDは変更しない。未設定項目はlegacy_clusterとして保持する。生成された各言語graphとgrammar-reportは編集用、manifest内の前提はアプリの表示にも使う。教材順を変更する場合はキーと語義を再確認し、機械検査だけで妥当と判断しない。

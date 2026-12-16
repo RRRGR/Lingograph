@@ -1393,8 +1393,11 @@
               {
                 "id": "korean.legacy.a2-02:1",
                 "title_ja": "아서/어서",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "아/어系語尾の連結"
               },
               {
                 "id": "korean.legacy.a2-02:2",
@@ -1405,8 +1408,11 @@
               {
                 "id": "korean.legacy.a2-02:3",
                 "title_ja": "(으)ㄹ 수 있다/없다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-02:4"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "存在動詞を含む可能構文"
               }
             ]
           }
@@ -2029,14 +2035,20 @@
               {
                 "id": "korean.legacy.a2-03:1",
                 "title_ja": "아/어 주세요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "아/어系依頼"
               },
               {
                 "id": "korean.legacy.a2-03:2",
                 "title_ja": "아/어 보다",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "아/어系試行"
               },
               {
                 "id": "korean.legacy.a2-03:3",
@@ -2656,8 +2668,11 @@
               {
                 "id": "korean.legacy.a2-04:3",
                 "title_ja": "-(으)세요",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a1-04:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "尊敬語幹を用いた依頼"
               }
             ]
           }
@@ -3296,8 +3311,11 @@
               {
                 "id": "korean.legacy.a2-05:3",
                 "title_ja": "제일",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "korean.legacy.a2-05:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "比較と最上級"
               },
               {
                 "id": "korean.legacy.a2-05:4",
@@ -4563,21 +4581,49 @@
                     "key": "덥다",
                     "display": "덥다",
                     "features": "辞書形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "dictionary"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "더워요",
                     "display": "더워요",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "더웠어요",
                     "display": "더웠어요",
                     "features": "過去",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.듣다.listen",
@@ -4590,21 +4636,49 @@
                     "key": "듣다",
                     "display": "듣다",
                     "features": "辞書形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "dictionary"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "들어요",
                     "display": "들어요",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "들었어요",
                     "display": "들었어요",
                     "features": "過去",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "korean.모르다.not-know",
@@ -4617,21 +4691,49 @@
                     "key": "모르다",
                     "display": "모르다",
                     "features": "辞書形",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "form_role": "dictionary"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "몰라요",
                     "display": "몰라요",
                     "features": "現在",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "present"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "몰랐어요",
                     "display": "몰랐어요",
                     "features": "過去",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "tense": "past"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

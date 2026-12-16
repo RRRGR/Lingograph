@@ -1062,8 +1062,11 @@
               {
                 "id": "german.legacy.a0-02:2",
                 "title_ja": "ein/eine",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "不定冠詞を伴う同定文"
               },
               {
                 "id": "german.legacy.a0-02:3",
@@ -1640,8 +1643,12 @@
               {
                 "id": "german.legacy.a0-03:2",
                 "title_ja": "対格の ein/einen/eine",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "german.legacy.a0-02:2",
+                  "german.legacy.a0-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "性と冠詞の対格変化"
               },
               {
                 "id": "german.legacy.a0-03:3",
@@ -3821,15 +3828,36 @@
                     "key": "buch",
                     "display": "Buch",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "bücher",
                     "display": "Bücher",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "neuter"
+                }
               },
               {
                 "id": "german.tisch.table",
@@ -3842,15 +3870,36 @@
                     "key": "tisch",
                     "display": "Tisch",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "tische",
                     "display": "Tische",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "masculine"
+                }
               },
               {
                 "id": "german.tasche.bag",
@@ -3863,15 +3912,36 @@
                     "key": "tasche",
                     "display": "Tasche",
                     "features": "単数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "taschen",
                     "display": "Taschen",
                     "features": "複数",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {
+                  "gender": "feminine"
+                }
               }
             ]
           }

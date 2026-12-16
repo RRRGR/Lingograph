@@ -174,6 +174,47 @@ public struct GrammarConcept: Identifiable, Codable, Equatable, Sendable {
     public var titleJa: String
     public var prerequisiteIds: [String]
     public var dependencyStatus: String
+    public var dependencyReasonJa: String? = nil
+}
+
+/// Draft teaching metadata. Missing attributes are unknown, not inferred negatives.
+public struct MorphologicalAnalysis: Codable, Equatable, Sendable {
+    public var grammaticalCase: String?
+    public var number: String?
+    public var gender: String?
+    public var person: Int?
+    public var tense: String?
+    public var verbForm: String?
+    public var mood: String?
+    public var voice: String?
+    public var degree: String?
+    public var definiteness: String?
+    public var speechLevel: String?
+    public var politeness: String?
+    public var relativeTime: String?
+    public var formRole: String?
+    public var construction: String?
+    public var discourseRole: String?
+    public var precedingSound: String?
+    public var ending: String?
+    public var agreementPerson: Int?
+    public var agreementNumber: String?
+    public var possessorPerson: Int?
+    public var possessorNumber: String?
+    public var partOfSpeech: String?
+
+    private enum CodingKeys: String, CodingKey {
+        case grammaticalCase = "case"
+        case number, gender, person, tense, verbForm, mood, voice, degree, definiteness
+        case speechLevel, politeness, relativeTime, formRole, construction, discourseRole
+        case precedingSound, ending, agreementPerson, agreementNumber, possessorPerson, possessorNumber, partOfSpeech
+    }
+}
+
+public struct FormMorphology: Codable, Equatable, Sendable {
+    public var analyses: [MorphologicalAnalysis]
+    public var unmappedLabels: [String]
+    public var status: String
 }
 
 public struct LexicalForm: Identifiable, Codable, Equatable, Sendable {
@@ -181,6 +222,7 @@ public struct LexicalForm: Identifiable, Codable, Equatable, Sendable {
     public var display: String
     public var features: String
     public var reading: String?
+    public var morphology: FormMorphology? = nil
     public var id: String { key }
 }
 
@@ -191,6 +233,7 @@ public struct Lexeme: Identifiable, Codable, Equatable, Sendable {
     public var senseId: String
     public var meaningJa: String
     public var forms: [LexicalForm]
+    public var lexicalFeatures: [String: String]? = nil
 }
 
 public struct LessonLearningPlan: Codable, Equatable, Sendable {

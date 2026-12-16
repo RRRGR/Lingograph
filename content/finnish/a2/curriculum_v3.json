@@ -569,20 +569,29 @@
               {
                 "id": "finnish.legacy.a2-01:1",
                 "title_ja": "partitiivi",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-04:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "部分格の再利用と拡張"
               },
               {
                 "id": "finnish.legacy.a2-01:2",
                 "title_ja": "全体目的語",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "部分目的語と全体目的語の対照"
               },
               {
                 "id": "finnish.legacy.a2-01:3",
                 "title_ja": "genetiivi",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.consonant-gradation"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "語幹交替と属格"
               }
             ]
           }
@@ -1119,8 +1128,12 @@
               {
                 "id": "finnish.legacy.a2-02:2",
                 "title_ja": "否定過去",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-02:1",
+                  "finnish.legacy.a2-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "否定過去の構成"
               },
               {
                 "id": "finnish.legacy.a2-02:3",
@@ -1779,14 +1792,21 @@
               {
                 "id": "finnish.legacy.a2-03:2",
                 "title_ja": "olla＋過去分詞",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a0-02:1",
+                  "finnish.legacy.a2-02:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "ollaと過去分詞"
               },
               {
                 "id": "finnish.legacy.a2-03:3",
                 "title_ja": "koskaan",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-03:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "経験を表す完了形"
               }
             ]
           }
@@ -2997,14 +3017,21 @@
               {
                 "id": "finnish.legacy.a2-05:2",
                 "title_ja": "kuin",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-05:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "比較対象"
               },
               {
                 "id": "finnish.legacy.a2-05:3",
                 "title_ja": "形容詞の一致",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-01:1",
+                  "finnish.legacy.a2-01:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "形容詞の格一致"
               }
             ]
           }
@@ -4261,21 +4288,52 @@
                     "key": "kirja",
                     "display": "kirja",
                     "features": "単数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kirjat",
                     "display": "kirjat",
                     "features": "複数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kirjoja",
                     "display": "kirjoja",
                     "features": "複数部分格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "partitive",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.talo.house",
@@ -4288,21 +4346,52 @@
                     "key": "talo",
                     "display": "talo",
                     "features": "単数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "talot",
                     "display": "talot",
                     "features": "複数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "taloja",
                     "display": "taloja",
                     "features": "複数部分格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "partitive",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.omena.apple",
@@ -4315,21 +4404,52 @@
                     "key": "omena",
                     "display": "omena",
                     "features": "単数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "omenat",
                     "display": "omenat",
                     "features": "複数主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "omenoita",
                     "display": "omenoita",
                     "features": "複数部分格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "partitive",
+                          "number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }
