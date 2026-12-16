@@ -4466,8 +4466,8 @@
               "term": "Schlussfolgerung",
               "reading": null,
               "meaning_ja": "結論",
-              "example": "Soweit ich weiß, fehlen noch Daten.",
-              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
+              "example": "Die Schlussfolgerung ist allerdings vorläufig.",
+              "example_translation_ja": "ただしその結論は暫定的です。",
               "example_reading": null
             },
             {
@@ -4477,8 +4477,8 @@
               "term": "vorläufig",
               "reading": null,
               "meaning_ja": "暫定的な",
-              "example": "Wir können entscheiden, sofern wir mehr Daten haben.",
-              "example_translation_ja": "より多くのデータがあれば判断できます。",
+              "example": "Die Schlussfolgerung ist allerdings vorläufig.",
+              "example_translation_ja": "ただしその結論は暫定的です。",
               "example_reading": null
             },
             {
@@ -4488,8 +4488,8 @@
               "term": "wissen",
               "reading": null,
               "meaning_ja": "知る",
-              "example": "Die Schlussfolgerung ist allerdings vorläufig.",
-              "example_translation_ja": "ただしその結論は暫定的です。",
+              "example": "Soweit ich weiß, fehlen noch Daten.",
+              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
               "example_reading": null
             },
             {
@@ -4499,8 +4499,8 @@
               "term": "Ergebnis",
               "reading": null,
               "meaning_ja": "結果",
-              "example": "Soweit ich weiß, fehlen noch Daten.",
-              "example_translation_ja": "私の知る限り、まだデータが不足しています。",
+              "example": "Das Ergebnis ist vorläufig.",
+              "example_translation_ja": "結果は暫定的です。",
               "example_reading": null
             },
             {
@@ -4510,8 +4510,8 @@
               "term": "auswerten",
               "reading": null,
               "meaning_ja": "評価・分析する",
-              "example": "Wir können entscheiden, sofern wir mehr Daten haben.",
-              "example_translation_ja": "より多くのデータがあれば判断できます。",
+              "example": "Wir müssen die Daten auswerten.",
+              "example_translation_ja": "データを分析する必要があります。",
               "example_reading": null
             }
           ],

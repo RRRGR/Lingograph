@@ -27,7 +27,7 @@ a2|tärkeä|adjective|important|重要な|tärkeää=部分格;tärkeän=属格;
 a2|oikeastaan|adverb|actually|実は、本当は||説明・訂正を加える。|Mitä oikeastaan tarkoitat?|本当は何を意味しているのですか。
 a2|koska|conjunction|because|～なので||原因節を導く。|Jään kotiin, koska sataa.|雨なので家にいます。
 a2|silti|adverb|nevertheless|それでも||予想に反する結果。|Sataa, mutta lähden silti.|雨ですが、それでも出かけます。
-a2|parempi|adjective|better|より良い|parempaa=部分格;paremmin=より良く（副詞）|hyvä の比較級。|Tämä on parempi.|こちらのほうが良いです。
+a2|parempi|adjective|better|より良い|parempaa=部分格;paremman=属格|hyvä の比較級。副詞 hyvin の比較級 paremmin は別の語形系列。|Tämä on parempi.|こちらのほうが良いです。
 b1|päättää|verb|decide|決める|päätän=1人称単数;päättää=3人称単数;päätti=過去|päättää tehdä jotakin。|Päätin opiskella suomea.|フィンランド語を勉強すると決めました。
 b1|päätös|noun|decision|決定|päätöksen=属格;päätöksiä=複数部分格|tehdä päätös。|Meidän täytyy tehdä päätös.|決定を下す必要があります。
 b1|saavuttaa|verb|achieve|達成する|saavutan=1人称単数;saavuttaa=3人称単数;saavutti=過去|saavuttaa tavoite。|Hän saavutti tavoitteensa.|その人は目標を達成しました。

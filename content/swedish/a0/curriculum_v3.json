@@ -3345,8 +3345,8 @@
               "term": "bröd",
               "reading": null,
               "meaning_ja": "パン",
-              "example": "Jag vill ha ett äpple.",
-              "example_translation_ja": "りんごを一つ欲しいです。",
+              "example": "Jag vill ha bröd.",
+              "example_translation_ja": "パンが欲しいです。",
               "example_reading": null
             },
             {
@@ -3367,8 +3367,8 @@
               "term": "äpple",
               "reading": null,
               "meaning_ja": "りんご",
-              "example": "Jag vill ha bröd.",
-              "example_translation_ja": "パンが欲しいです。",
+              "example": "Jag vill ha ett äpple.",
+              "example_translation_ja": "りんごを一つ欲しいです。",
               "example_reading": null
             }
           ],

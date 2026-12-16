@@ -40,6 +40,11 @@ for(const language of languages){
 }
 
 import {extendCurriculum} from "./v4.mjs";
+import {validJyutping} from "./jyutping.mjs";
+test("Jyutping checks finals and checked tones without claiming lexical verification",()=>{
+ for(const s of ["ngo5","m4","ng5","jyut6","sik1","aa3","oet6","gwong2"])assert.ok(validJyutping(s),s);
+ for(const s of ["xyz3","ngqq5","sik2","jyut9","ngoo5",""])assert.ok(!validJyutping(s),s);
+});
 for(const language of languages){
  const fresh=()=>buildCurriculumV3(language,language==="finnish"?{}:buildCurriculum(language,read("v2/"+language+".txt")),read("v3/"+language+".txt"),read("v3/readers/"+language+".txt"));
  const source=read("v4/"+language+".txt"), readers=read("v4/readers/"+language+".txt");
@@ -51,6 +56,8 @@ for(const language of languages){
    assert.equal(result.stats.dictations,90);
    assert.ok(result.stats.explicitNewGrammarEdges>0);
    assert.ok(result.stats.lexemes>15);
+   assert.ok(result.stats.explicitVocabularyExamples>=result.stats.lexemes);
+   assert.equal(result.stats.coverageMetric,"planned_surface_tokens_not_learner_mastery");
    assert.ok(result.stats.readerCoverage.every(r=>r.known===r.tokens));
    const seen=new Set(),words=new Set();
    for(const manifest of Object.values(result.manifests))for(const unit of manifest.units)for(const lesson of unit.lessons){
@@ -67,6 +74,11 @@ for(const language of languages){
    }
    const twice=extendCurriculum(language,fresh().manifests,source,readers);
    assert.deepEqual(result,twice);
+ });
+ test(language+" - v4 rejects missing and unrelated vocabulary examples",()=>{
+   assert.throws(()=>extendCurriculum(language,fresh().manifests,source.replace(/^X\|.*\n/m,""),readers),/missing explicit vocabulary example/);
+   const wrong=source.replace(/^X\|[^|\n]+\|/m,"X|"+(language==="cantonese"?"我":"ZZZ unrelated")+"|");
+   assert.throws(()=>extendCurriculum(language,fresh().manifests,wrong,readers),/vocabulary example|Jyutping/);
  });
  test(language+" - v4 rejects unlisted advanced reading tokens",()=>{
    const invalid=readers.replace(/R\|([^|\n]+)\|/,(_,s)=>"R|"+s+" "+(language==="cantonese"?"𠮶":"zzunknown")+"|");

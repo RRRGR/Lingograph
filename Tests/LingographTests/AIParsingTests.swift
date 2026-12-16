@@ -164,6 +164,21 @@ final class AIParsingTests: XCTestCase {
         XCTAssertEqual(requestedModelIDs, GeminiAIClient.chatModelIDs)
     }
 
+    func testGuidedWritingRejectsLocalGrading() async throws {
+        let exercise = Exercise(
+            id: "writing", type: .guidedWriting, language: .german, level: .b2,
+            promptJa: "意見を書いてください。", expectedAnswers: ["Ich lerne heute Deutsch."],
+            acceptableAnswers: [], grading: GradingSpec(checks: ["意味"], allowMinorTypos: false),
+            targetVocab: [], targetGrammar: []
+        )
+        do {
+            _ = try await OCRGradingService().grade(exercise: exercise, answerText: "Heute lerne ich Deutsch.", drawingData: nil)
+            XCTFail("Free writing must not be scored by local exact matching")
+        } catch let error as OCRGradingError {
+            XCTAssertEqual(error, .guidedWritingRequiresAI)
+        }
+    }
+
     func testOCRLocalGradingMatchesAcceptableAnswer() async throws {
         let exercise = Exercise(
             id: "ex",

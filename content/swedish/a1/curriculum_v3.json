@@ -3890,8 +3890,8 @@
               "term": "stor",
               "reading": null,
               "meaning_ja": "大きな",
-              "example": "Det stora bordet är här.",
-              "example_translation_ja": "その大きな机はここにあります。",
+              "example": "Den stora boken ligger här.",
+              "example_translation_ja": "その大きな本はここにあります。",
               "example_reading": null
             },
             {
@@ -3901,8 +3901,8 @@
               "term": "bord",
               "reading": null,
               "meaning_ja": "机",
-              "example": "Min stora bok är här.",
-              "example_translation_ja": "私の大きな本はここにあります。",
+              "example": "Det stora bordet är här.",
+              "example_translation_ja": "その大きな机はここにあります。",
               "example_reading": null
             }
           ],

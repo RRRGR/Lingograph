@@ -43,7 +43,7 @@ b2|影響|noun|effect|影響||有影響 / 對 ... 有影響。|對環境有影�
 b2|考慮|verb|consider|考慮する||考慮成本。|要考慮成本。|費用を考慮する必要があります。|haau2 leoi6|jiu3 haau2 leoi6 sing4 bun2
 b2|證明|verb|demonstrate|証明する||證明＋内容。|呢啲資料唔足以證明呢點。|これらの資料ではこの点を証明するには不十分です。|zing3 ming4|ni1 di1 zi1 liu2 m4 zuk1 ji5 zing3 ming4 ni1 dim2
 b2|範圍|noun|extent|範囲||研究範圍。|研究範圍有限。|研究範囲は限られています。|faan6 wai4|jin4 gau3 faan6 wai4 jau5 haan6
-b2|不過|conjunction|however|ただし、でも||口語の留保・対比。|得，不過要等。|大丈夫です。ただし待つ必要があります。|bat1 gwo3|dak1 bat1 gwo3 jiu3 dang2
+b2|不過|conjunction|however|ただし、でも||口語の留保・対比。日常会話でも使うためB2専用の表現ではない。|得，不過要等。|大丈夫です。ただし待つ必要があります。|bat1 gwo3|dak1 bat1 gwo3 jiu3 dang2
 b2|確保|verb|ensure|確保する||確保安全。|要確保安全。|安全を確保する必要があります。|kok3 bou2|jiu3 kok3 bou2 on1 cyun4
 b2|結論|noun|conclusion|結論||得出結論。|而家未有結論。|今はまだ結論が出ていません。|git3 leon6|ji4 gaa1 mei6 jau5 git3 leon6
 b2|說服|verb|convince|説得する||說服＋人。|好難說服佢。|彼を説得するのは難しいです。|syut3 fuk6|hou2 naan4 syut3 fuk6 keoi5

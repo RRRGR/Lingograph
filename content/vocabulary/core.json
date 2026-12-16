@@ -818,7 +818,7 @@
     "sense_id": "however",
     "meaning_ja": "ただし、でも",
     "forms": [],
-    "usage_ja": "口語の留保・対比。",
+    "usage_ja": "口語の留保・対比。日常会話でも使うためB2専用の表現ではない。",
     "example": "得，不過要等。",
     "example_translation_ja": "大丈夫です。ただし待つ必要があります。",
     "reading": "bat1 gwo3",
@@ -1040,7 +1040,7 @@
     "sense_id": "negation",
     "meaning_ja": "～ない",
     "forms": [],
-    "usage_ja": "動詞・形容詞などを否定。名詞の不定数量には kein。",
+    "usage_ja": "動詞・形容詞などを否定。不定冠詞付き・無冠詞の名詞を否定する場合は通常 kein。",
     "example": "Ich komme nicht.",
     "example_translation_ja": "私は来ません。",
     "reading": null,
@@ -1641,7 +1641,7 @@
     "sense_id": "better",
     "meaning_ja": "より良い",
     "forms": [],
-    "usage_ja": "gut の比較級。",
+    "usage_ja": "gut の比較級。形容詞だけでなく副詞的にも使う。",
     "example": "Heute geht es mir besser.",
     "example_translation_ja": "今日は体調が良くなりました。",
     "reading": null,
@@ -3174,7 +3174,7 @@
       },
       {
         "display": "고려해야",
-        "features": "必要"
+        "features": "義務構文 -아/어야 하다 の接続形"
       }
     ],
     "usage_ja": "비용을 고려하다。",
@@ -3404,7 +3404,7 @@
       },
       {
         "display": "varit",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "人称で変化しない。",
@@ -3435,7 +3435,7 @@
       },
       {
         "display": "haft",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "har + 名詞。",
@@ -3556,7 +3556,7 @@
       },
       {
         "display": "kommit",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "komma från は出身。",
@@ -3575,7 +3575,7 @@
     "lemma": "gå",
     "part_of_speech": "verb",
     "sense_id": "go",
-    "meaning_ja": "歩いて行く",
+    "meaning_ja": "行く、歩く",
     "forms": [
       {
         "display": "går",
@@ -3587,7 +3587,7 @@
       },
       {
         "display": "gått",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "乗り物では åka がよく使われる。",
@@ -3618,7 +3618,7 @@
       },
       {
         "display": "gjort",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "Vad gör du? は何をしていますか。",
@@ -3649,7 +3649,7 @@
       },
       {
         "display": "bott",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "bo i + 場所。",
@@ -3680,7 +3680,7 @@
       },
       {
         "display": "behövt",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "behöver + 名詞・不定詞。",
@@ -3711,7 +3711,7 @@
       },
       {
         "display": "kunnat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "kan + 動詞原形。",
@@ -3860,7 +3860,7 @@
       },
       {
         "display": "berättat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "berätta om något。",
@@ -3891,7 +3891,7 @@
       },
       {
         "display": "förstått",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "förstå frågan。",
@@ -3922,7 +3922,7 @@
       },
       {
         "display": "glömt",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "glömma att + 原形。",
@@ -3953,7 +3953,7 @@
       },
       {
         "display": "bokat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "boka en tid。",
@@ -4110,7 +4110,7 @@
       },
       {
         "display": "bestämt",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "bestämma sig för。",
@@ -4168,7 +4168,7 @@
       },
       {
         "display": "uppnått",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "uppnå ett mål。",
@@ -4253,7 +4253,7 @@
       },
       {
         "display": "jämfört",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "jämföra A med B。",
@@ -4274,7 +4274,7 @@
     "sense_id": "although",
     "meaning_ja": "～にもかかわらず",
     "forms": [],
-    "usage_ja": "事実に反する結果。",
+    "usage_ja": "予想に反する結果を示す譲歩節。",
     "example": "Hon kom trots att hon var sjuk.",
     "example_translation_ja": "具合が悪いのに彼女は来ました。",
     "reading": null,
@@ -4329,7 +4329,7 @@
       },
       {
         "display": "undvikit",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "undvika misstag。",
@@ -4441,7 +4441,7 @@
       },
       {
         "display": "beaktat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "beakta riskerna。",
@@ -4472,7 +4472,7 @@
       },
       {
         "display": "påvisat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "påvisa ett samband。",
@@ -4544,7 +4544,7 @@
       },
       {
         "display": "säkerställt",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "säkerställa kvaliteten。",
@@ -4602,7 +4602,7 @@
       },
       {
         "display": "övertygat",
-        "features": "完了分詞"
+        "features": "スピーヌム（ha と完了時制を作る形）"
       }
     ],
     "usage_ja": "övertyga någon om något。",
@@ -5482,11 +5482,11 @@
         "features": "部分格"
       },
       {
-        "display": "paremmin",
-        "features": "より良く（副詞）"
+        "display": "paremman",
+        "features": "属格"
       }
     ],
-    "usage_ja": "hyvä の比較級。",
+    "usage_ja": "hyvä の比較級。副詞 hyvin の比較級 paremmin は別の語形系列。",
     "example": "Tämä on parempi.",
     "example_translation_ja": "こちらのほうが良いです。",
     "reading": null,

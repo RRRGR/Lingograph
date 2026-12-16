@@ -3531,8 +3531,8 @@
               "term": "kukka",
               "reading": null,
               "meaning_ja": "花",
-              "example": "Olen kaupassa.",
-              "example_translation_ja": "店にいます。",
+              "example": "Kukka on pöydällä.",
+              "example_translation_ja": "花は机の上にあります。",
               "example_reading": null
             },
             {
@@ -3542,8 +3542,8 @@
               "term": "kauppa",
               "reading": null,
               "meaning_ja": "店",
-              "example": "Menen kauppaan.",
-              "example_translation_ja": "店へ行きます。",
+              "example": "Olen kaupassa.",
+              "example_translation_ja": "店にいます。",
               "example_reading": null
             },
             {

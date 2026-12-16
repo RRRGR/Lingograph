@@ -1,10 +1,10 @@
+import {validJyutping} from "../curriculum/jyutping.mjs";
 export const languages=["cantonese","german","korean","swedish","finnish"];
 export const levels=["a0","a1","a2","b1","b2"];
 const assert=(ok,message)=>{if(!ok)throw Error(message)};
 const normalized=s=>s.normalize("NFC").trim();
-const jyut=/^[a-z]+[1-6](?: [a-z]+[1-6])*$/;
 function checkJyut(text,reading){
- assert(jyut.test(reading),"bad Jyutping: "+text);
+ assert(validJyutping(reading),"bad Jyutping: "+text);
  assert((text.match(/\p{Script=Han}/gu)||[]).length===reading.split(" ").length,"Jyutping length: "+text);
 }
 export function compile(sources,evidence) {
@@ -37,5 +37,6 @@ export function compile(sources,evidence) {
   }
   assert(levels.every(l=>entries.some(e=>e.language===language&&e.level===l)),"missing level "+language);
  }
- return {entries,report:{version:1,counts,matched,total:entries.length,review_status:"ai_draft",corpus_match_kind:"subtitle surface form, not lemma rank; Cantonese not bundled"}};
+ const levelCounts=Object.fromEntries(languages.map(language=>[language,Object.fromEntries(levels.map(level=>[level,entries.filter(e=>e.language===language&&e.level===level).length]))]));
+ return {entries,report:{version:1,counts,matched,total:entries.length,review_status:"ai_draft",corpus_match_kind:"subtitle surface form, not lemma rank; Cantonese not bundled",level_counts:levelCounts,review_status_counts:{ai_draft:entries.length},independently_reviewed_entries:0,pronunciation_check:"Jyutping spelling and syllable count only; lexical readings not verified"}};
 }

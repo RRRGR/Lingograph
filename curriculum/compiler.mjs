@@ -1,4 +1,5 @@
 // Deterministic authoring and validation; no network or AI calls.
+import {validJyutping} from "./jyutping.mjs";
 export function buildCurriculumV3(language, baseManifests, additions, readerSource) {
   const levels=["a0","a1","a2","b1","b2"];
   const label={a0:"入門",a1:"日常の基礎",a2:"生活と経験",b1:"経験と意見",b2:"情報・議論・書面"};
@@ -11,7 +12,7 @@ export function buildCurriculumV3(language, baseManifests, additions, readerSour
   const readingText=s=>isYue?s.replace(/\s+/gu,""):s;
   const deps=s=>s?s.split(",").map(x=>x.trim()):[];
   function checkReading(s,r) {
-    assert(jyutping.test(r),"invalid Jyutping: "+s+" / "+r);
+    assert(validJyutping(r),"invalid Jyutping: "+s+" / "+r);
     assert((s.match(/\p{Script=Han}/gu)||[]).length===r.split(" ").length,"Jyutping syllable count: "+s+" / "+r);
   }
   function parseQuestion(a,where) {

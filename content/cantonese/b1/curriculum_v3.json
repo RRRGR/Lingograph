@@ -4184,9 +4184,9 @@
               "term": "入去",
               "reading": "jap6 heoi3",
               "meaning_ja": "中へ入っていく",
-              "example": "我未睇完本書。",
-              "example_translation_ja": "まだ本を読み終えていません。",
-              "example_reading": "ngo5 mei6 tai2 jyun4 bun2 syu1"
+              "example": "你可唔可以入去呀？",
+              "example_translation_ja": "中へ入れますか。",
+              "example_reading": "nei5 ho2 m4 ho2 ji5 jap6 heoi3 aa3"
             },
             {
               "id": "cantonese-b1-v4-lesson-07-vocab-2",
@@ -4195,9 +4195,9 @@
               "term": "出嚟",
               "reading": "ceot1 lai4",
               "meaning_ja": "出てくる",
-              "example": "你可唔可以入去呀？",
-              "example_translation_ja": "中へ入れますか。",
-              "example_reading": "nei5 ho2 m4 ho2 ji5 jap6 heoi3 aa3"
+              "example": "你出嚟啦。",
+              "example_translation_ja": "出てきてください。",
+              "example_reading": "nei5 ceot1 lai4 laa1"
             },
             {
               "id": "cantonese-b1-v4-lesson-07-vocab-3",
@@ -4206,9 +4206,9 @@
               "term": "完",
               "reading": "jyun4",
               "meaning_ja": "完了する",
-              "example": "佢出咗嚟。",
-              "example_translation_ja": "彼は出てきました。",
-              "example_reading": "keoi5 ceot1 zo2 lai4"
+              "example": "我未睇完本書。",
+              "example_translation_ja": "まだ本を読み終えていません。",
+              "example_reading": "ngo5 mei6 tai2 jyun4 bun2 syu1"
             }
           ],
           "exercises": [

@@ -54,7 +54,7 @@ public struct ExerciseView: View {
                     }
                 }
                 if exercise.type == .guidedWriting {
-                    Text("自由記述はAI採点を推奨します。ローカル採点は模範解答との一致のみ判定します。")
+                    Text("自由作文はAI採点が必要です。AI採点が使えない場合は採点せず、模範解答を参考にしてください。")
                         .font(.caption).foregroundStyle(.secondary)
                 }
 
@@ -65,12 +65,22 @@ public struct ExerciseView: View {
                 }
                 .pickerStyle(.segmented)
 
-                Picker("採点", selection: $gradingMode) {
-                    ForEach(GradingMode.allCases) { mode in
-                        Text(mode.titleJa).tag(mode)
+                if exercise.type == .guidedWriting {
+                    if !store.hasGeminiAPIKey {
+                        Text("設定からAI採点用のAPIキーを登録できます。採点なしの練習は学習履歴に記録されません。")
+                            .font(.caption).foregroundStyle(.secondary)
                     }
+                    DisclosureGroup("模範解答（書いた後に確認）") {
+                        Text(exercise.expectedAnswers.first ?? "").textSelection(.enabled)
+                    }
+                } else {
+                    Picker("採点", selection: $gradingMode) {
+                        ForEach(GradingMode.allCases) { mode in
+                            Text(mode.titleJa).tag(mode)
+                        }
+                    }
+                    .pickerStyle(.segmented)
                 }
-                .pickerStyle(.segmented)
 
                 if inputMode == .handwriting {
                     HandwritingAnswerView(recognizedText: $recognizedText, drawingData: $drawingData)
@@ -90,7 +100,7 @@ public struct ExerciseView: View {
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
-                .disabled(isSubmitting || (inputMode == .keyboard ? typedAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty : (drawingData == nil && recognizedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)))
+                .disabled(isSubmitting || (exercise.type == .guidedWriting && !store.hasGeminiAPIKey) || (inputMode == .keyboard ? typedAnswer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty : (drawingData == nil && recognizedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)))
 
                 if let errorMessage {
                     Text(errorMessage)
@@ -139,7 +149,7 @@ public struct ExerciseView: View {
                 lesson: lesson,
                 exercise: exercise,
                 inputMode: inputMode,
-                gradingMode: gradingMode,
+                gradingMode: exercise.type == .guidedWriting ? .ai : gradingMode,
                 answerText: inputMode == .keyboard ? typedAnswer : recognizedText,
                 drawingData: inputMode == .handwriting ? drawingData : nil
             )
