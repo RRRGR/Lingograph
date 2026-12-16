@@ -566,14 +566,21 @@
               {
                 "id": "finnish.legacy.a1-01:2",
                 "title_ja": "人称語尾",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-01:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "動詞語幹と人称語尾"
               },
               {
                 "id": "finnish.legacy.a1-01:3",
                 "title_ja": "疑問接語",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.vowel-harmony",
+                  "finnish.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "母音調和と疑問接語"
               }
             ]
           }
@@ -1106,14 +1113,21 @@
               {
                 "id": "finnish.legacy.a1-02:1",
                 "title_ja": "否定動詞 ei",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-01:2"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "否定動詞の人称"
               },
               {
                 "id": "finnish.legacy.a1-02:2",
                 "title_ja": "人称",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-01:2",
+                  "finnish.legacy.a1-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "否定動詞の人称一致"
               },
               {
                 "id": "finnish.legacy.a1-02:3",
@@ -1715,14 +1729,20 @@
               {
                 "id": "finnish.legacy.a1-03:2",
                 "title_ja": "elatiivi -sta",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "内部の位置と出所"
               },
               {
                 "id": "finnish.legacy.a1-03:3",
                 "title_ja": "illatiivi",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "内部の位置と方向"
               }
             ]
           }
@@ -2325,14 +2345,20 @@
               {
                 "id": "finnish.legacy.a1-04:2",
                 "title_ja": "ablatiivi -lta",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "外部の位置と出所"
               },
               {
                 "id": "finnish.legacy.a1-04:3",
                 "title_ja": "allatiivi -lle",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a1-04:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "外部の位置と方向"
               }
             ]
           }
@@ -4118,21 +4144,49 @@
                     "key": "kukka",
                     "display": "kukka",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kukan",
                     "display": "kukan",
                     "features": "属格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "genitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kukassa",
                     "display": "kukassa",
                     "features": "内格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "inessive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.kauppa.shop",
@@ -4145,27 +4199,64 @@
                     "key": "kauppa",
                     "display": "kauppa",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kaupan",
                     "display": "kaupan",
                     "features": "属格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "genitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kaupassa",
                     "display": "kaupassa",
                     "features": "内格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "inessive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kauppaan",
                     "display": "kauppaan",
                     "features": "入格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "illative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.pöytä.table",
@@ -4178,21 +4269,49 @@
                     "key": "pöytä",
                     "display": "pöytä",
                     "features": "主格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "nominative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "pöydän",
                     "display": "pöydän",
                     "features": "属格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "genitive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "pöydällä",
                     "display": "pöydällä",
                     "features": "外格",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "case": "adessive"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }

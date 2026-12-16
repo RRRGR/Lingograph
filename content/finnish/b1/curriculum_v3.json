@@ -1347,8 +1347,13 @@
               {
                 "id": "finnish.legacy.b1-02:3",
                 "title_ja": "voisitko",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-04:1",
+                  "finnish.legacy.b1-02:2",
+                  "finnish.legacy.a1-01:3"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "可能動詞の条件法疑問"
               }
             ]
           }
@@ -1936,8 +1941,13 @@
               {
                 "id": "finnish.legacy.b1-03:2",
                 "title_ja": "関係詞の格",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-01:3",
+                  "finnish.legacy.a1-03:1",
+                  "finnish.legacy.b1-03:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "関係詞の格選択"
               }
             ]
           }
@@ -2487,8 +2497,12 @@
               {
                 "id": "finnish.legacy.b1-04:3",
                 "title_ja": "pluskvamperfekti",
-                "prerequisite_ids": [],
-                "dependency_status": "legacy_cluster"
+                "prerequisite_ids": [
+                  "finnish.legacy.a2-03:2",
+                  "finnish.legacy.a2-02:1"
+                ],
+                "dependency_status": "editorial_draft",
+                "dependency_reason_ja": "過去完了の助動詞"
               }
             ]
           }
@@ -4335,21 +4349,52 @@
                     "key": "kirjani",
                     "display": "kirjani",
                     "features": "私の本",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 1,
+                          "possessor_number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kirjasi",
                     "display": "kirjasi",
                     "features": "あなたの本",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 2,
+                          "possessor_number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "kirjamme",
                     "display": "kirjamme",
                     "features": "私たちの本",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 1,
+                          "possessor_number": "plural"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.ystävä.friend",
@@ -4362,15 +4407,36 @@
                     "key": "ystäväni",
                     "display": "ystäväni",
                     "features": "私の友人",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 1,
+                          "possessor_number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "ystäväsi",
                     "display": "ystäväsi",
                     "features": "あなたの友人",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 2,
+                          "possessor_number": "singular"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               },
               {
                 "id": "finnish.mieli.mind",
@@ -4383,15 +4449,38 @@
                     "key": "mielestäni",
                     "display": "mielestäni",
                     "features": "私の考えでは",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 1,
+                          "possessor_number": "singular",
+                          "case": "elative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   },
                   {
                     "key": "mielestäsi",
                     "display": "mielestäsi",
                     "features": "あなたの考えでは",
-                    "reading": null
+                    "reading": null,
+                    "morphology": {
+                      "analyses": [
+                        {
+                          "possessor_person": 2,
+                          "possessor_number": "singular",
+                          "case": "elative"
+                        }
+                      ],
+                      "unmapped_labels": [],
+                      "status": "mapped"
+                    }
                   }
-                ]
+                ],
+                "lexical_features": {}
               }
             ]
           }
