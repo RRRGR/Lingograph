@@ -4034,7 +4034,7 @@
               "reading": "lai5 mat6",
               "meaning_ja": "贈り物",
               "example": "我畀份禮物佢。",
-              "example_translation_ja": "私は彼に贈り物を渡します。",
+              "example_translation_ja": "彼に贈り物を渡します。",
               "example_reading": "ngo5 bei2 fan6 lai5 mat6 keoi5"
             },
             {
@@ -4044,9 +4044,9 @@
               "term": "朋友",
               "reading": "pang4 jau5",
               "meaning_ja": "友人",
-              "example": "畀我睇，唔該。",
-              "example_translation_ja": "見せてください。",
-              "example_reading": "bei2 ngo5 tai2 m4 goi1"
+              "example": "佢係我朋友。",
+              "example_translation_ja": "その人は私の友人です。",
+              "example_reading": "keoi5 hai6 ngo5 pang4 jau5"
             }
           ],
           "exercises": [

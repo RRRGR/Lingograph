@@ -2994,9 +2994,9 @@
               "term": "書",
               "reading": "syu1",
               "meaning_ja": "本",
-              "example": "一本書。",
-              "example_translation_ja": "本一冊。",
-              "example_reading": "jat1 bun2 syu1"
+              "example": "我睇書。",
+              "example_translation_ja": "本を読みます。",
+              "example_reading": "ngo5 tai2 syu1"
             },
             {
               "id": "cantonese-a0-v4-lesson-07-vocab-2",
@@ -3016,9 +3016,9 @@
               "term": "紙",
               "reading": "zi2",
               "meaning_ja": "紙",
-              "example": "兩本書，唔該。",
-              "example_translation_ja": "本を二冊お願いします。",
-              "example_reading": "loeng5 bun2 syu1 m4 goi1"
+              "example": "一張紙。",
+              "example_translation_ja": "紙一枚。",
+              "example_reading": "jat1 zoeng1 zi2"
             }
           ],
           "exercises": [

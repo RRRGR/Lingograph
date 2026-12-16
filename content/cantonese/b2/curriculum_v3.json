@@ -4217,9 +4217,9 @@
               "term": "資料",
               "reading": "zi1 liu2",
               "meaning_ja": "資料",
-              "example": "我哋未有足夠證據。",
-              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
-              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+              "example": "暫時未有足夠資料。",
+              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
+              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-3",
@@ -4228,9 +4228,9 @@
               "term": "證據",
               "reading": "zing3 geoi3",
               "meaning_ja": "証拠",
-              "example": "呢個結論未必啱。",
-              "example_translation_ja": "この結論は正しいとは限りません。",
-              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+              "example": "我哋未有足夠證據。",
+              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
+              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-4",
@@ -4239,9 +4239,9 @@
               "term": "足夠",
               "reading": "zuk1 gau3",
               "meaning_ja": "十分な",
-              "example": "暫時未有足夠資料。",
-              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
-              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+              "example": "我哋未有足夠證據。",
+              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
+              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-5",
@@ -4250,9 +4250,9 @@
               "term": "結論",
               "reading": "git3 leon6",
               "meaning_ja": "結論",
-              "example": "我哋未有足夠證據。",
-              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
-              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+              "example": "呢個結論未必啱。",
+              "example_translation_ja": "この結論は正しいとは限りません。",
+              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-6",
@@ -4272,9 +4272,9 @@
               "term": "再",
               "reading": "zoi3",
               "meaning_ja": "再び・さらに",
-              "example": "暫時未有足夠資料。",
-              "example_translation_ja": "現時点ではまだ十分な資料がありません。",
-              "example_reading": "zaam6 si4 mei6 jau5 zuk1 gau3 zi1 liu2"
+              "example": "我哋要再確認結果。",
+              "example_translation_ja": "結果を再確認する必要があります。",
+              "example_reading": "ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-8",
@@ -4283,9 +4283,9 @@
               "term": "確認",
               "reading": "kok3 jing6",
               "meaning_ja": "確認する",
-              "example": "我哋未有足夠證據。",
-              "example_translation_ja": "私たちにはまだ十分な証拠がありません。",
-              "example_reading": "ngo5 dei6 mei6 jau5 zuk1 gau3 zing3 geoi3"
+              "example": "我哋要再確認結果。",
+              "example_translation_ja": "結果を再確認する必要があります。",
+              "example_reading": "ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2"
             },
             {
               "id": "cantonese-b2-v4-lesson-07-vocab-9",
@@ -4294,9 +4294,9 @@
               "term": "結果",
               "reading": "git3 gwo2",
               "meaning_ja": "結果",
-              "example": "呢個結論未必啱。",
-              "example_translation_ja": "この結論は正しいとは限りません。",
-              "example_reading": "ni1 go3 git3 leon6 mei6 bit1 ngaam1"
+              "example": "我哋要再確認結果。",
+              "example_translation_ja": "結果を再確認する必要があります。",
+              "example_reading": "ngo5 dei6 jiu3 zoi3 kok3 jing6 git3 gwo2"
             }
           ],
           "exercises": [
