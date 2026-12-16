@@ -669,7 +669,55 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "過去完了の助動詞とsupinum"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "時系列と背景を説明し、経験を話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-01-v3-question-01",
+                    "swedish-b1-v3-lesson-01-v3-question-02",
+                    "swedish-b1-v3-lesson-01-v3-question-03",
+                    "swedish-b1-v3-lesson-01-v3-recall-04",
+                    "swedish-b1-v3-lesson-01-v3-recall-05",
+                    "swedish-b1-v3-lesson-01-v3-review-03",
+                    "swedish-b1-v3-lesson-01-v3-review-07",
+                    "swedish-b1-v3-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-01-v4-dictation-1",
+                    "swedish-b1-v3-lesson-01-v4-dictation-2",
+                    "swedish-b1-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-01-v4-cloze-1",
+                    "swedish-b1-v3-lesson-01-v4-cloze-2",
+                    "swedish-b1-v3-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1338,7 +1386,56 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "条件を示して提案や仮定を述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-02-v3-question-01",
+                    "swedish-b1-v3-lesson-02-v3-question-02",
+                    "swedish-b1-v3-lesson-02-v3-question-03",
+                    "swedish-b1-v3-lesson-02-v3-recall-04",
+                    "swedish-b1-v3-lesson-02-v3-recall-05",
+                    "swedish-b1-v3-lesson-02-v3-recall-06",
+                    "swedish-b1-v3-lesson-02-v3-review-01",
+                    "swedish-b1-v3-lesson-02-v3-review-03",
+                    "swedish-b1-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-02-v4-dictation-1",
+                    "swedish-b1-v3-lesson-02-v4-dictation-2",
+                    "swedish-b1-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-02-v4-cloze-1",
+                    "swedish-b1-v3-lesson-02-v4-cloze-2",
+                    "swedish-b1-v3-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1955,7 +2052,54 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "従属節語順の再利用"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "発言や質問を間接話法で伝えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-03-v3-question-01",
+                    "swedish-b1-v3-lesson-03-v3-question-02",
+                    "swedish-b1-v3-lesson-03-v3-question-03",
+                    "swedish-b1-v3-lesson-03-v3-recall-04",
+                    "swedish-b1-v3-lesson-03-v3-recall-05",
+                    "swedish-b1-v3-lesson-03-v3-recall-06",
+                    "swedish-b1-v3-lesson-03-v3-review-01",
+                    "swedish-b1-v3-lesson-03-v3-review-07",
+                    "swedish-b1-v3-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-03-v4-dictation-1",
+                    "swedish-b1-v3-lesson-03-v4-dictation-2",
+                    "swedish-b1-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-03-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2620,7 +2764,51 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "既習の定形"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "人物や物の特徴を追加して説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-04-v3-question-01",
+                    "swedish-b1-v3-lesson-04-v3-question-02",
+                    "swedish-b1-v3-lesson-04-v3-question-03",
+                    "swedish-b1-v3-lesson-04-v3-recall-04",
+                    "swedish-b1-v3-lesson-04-v3-recall-05",
+                    "swedish-b1-v3-lesson-04-v3-recall-06",
+                    "swedish-b1-v3-lesson-04-v3-review-01",
+                    "swedish-b1-v3-lesson-04-v3-review-03",
+                    "swedish-b1-v3-lesson-04-v3-review-07",
+                    "swedish-b1-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-04-v4-dictation-1",
+                    "swedish-b1-v3-lesson-04-v4-dictation-2",
+                    "swedish-b1-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-04-v4-cloze-1",
+                    "swedish-b1-v3-lesson-04-v4-cloze-2",
+                    "swedish-b1-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3217,7 +3405,49 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "不都合を伝え、丁寧な解決策を依頼できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-05-v3-question-01",
+                    "swedish-b1-v3-lesson-05-v3-question-02",
+                    "swedish-b1-v3-lesson-05-v3-question-03",
+                    "swedish-b1-v3-lesson-05-v3-recall-04",
+                    "swedish-b1-v3-lesson-05-v3-recall-05",
+                    "swedish-b1-v3-lesson-05-v3-recall-06",
+                    "swedish-b1-v3-lesson-05-v3-review-01",
+                    "swedish-b1-v3-lesson-05-v3-review-03",
+                    "swedish-b1-v3-lesson-05-v3-review-07",
+                    "swedish-b1-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-05-v4-dictation-1",
+                    "swedish-b1-v3-lesson-05-v4-dictation-2",
+                    "swedish-b1-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-05-v4-cloze-1"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3971,7 +4201,37 @@
                 "before_prep_known_tokens": 18
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "時系列と仮定、発言を理解できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-06-v3-question-01",
+                    "swedish-b1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v3-lesson-06-v3-question-03",
+                    "swedish-b1-v3-lesson-06-v3-review-01",
+                    "swedish-b1-v3-lesson-06-v3-review-03",
+                    "swedish-b1-v3-lesson-06-v3-review-07",
+                    "swedish-b1-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4626,7 +4886,53 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "小辞による意味の変化を理解して使える",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-b1-v4-lesson-07-v4-question-1",
+                    "swedish-b1-v4-lesson-07-v4-question-2",
+                    "swedish-b1-v4-lesson-07-v4-question-3",
+                    "swedish-b1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-b1-v4-lesson-07-v4-form-1-2",
+                    "swedish-b1-v4-lesson-07-v4-form-1-3",
+                    "swedish-b1-v4-lesson-07-v4-form-2-2",
+                    "swedish-b1-v4-lesson-07-v4-form-3-2",
+                    "swedish-b1-v4-lesson-07-v4-cloze-1",
+                    "swedish-b1-v4-lesson-07-v4-cloze-2"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-b1-v4-lesson-07-v4-dictation-1",
+                    "swedish-b1-v4-lesson-07-v4-dictation-2",
+                    "swedish-b1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "swedish.transfer.b1",
+                "prompt_ja": "好きな活動を述べ、相手の意見に反対し、さらに調べたいと言う。",
+                "criteria_ja": "動詞小辞を含む表現を適切に使う。",
+                "sample_answer": "Jag tycker om att läsa. Jag håller inte med. Jag vill ta reda på mer."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
