@@ -22,7 +22,7 @@
       "id": "cantonese.transfer.a2",
       "prompt_ja": "友人に本を渡し、相手に水を一杯頼む。",
       "criteria_ja": "受け手と物が明確で、依頼の表現を使う。",
-      "sample_answer": "我畀本書朋友。畀杯水我，唔該。"
+      "sample_answer": "我畀本書我個朋友。畀杯水我，唔該。"
     },
     {
       "lesson_key": "b1-07",

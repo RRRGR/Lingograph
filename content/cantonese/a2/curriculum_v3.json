@@ -734,7 +734,50 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "可能を否定する"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "明日の予定と可能・不可能を話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-01-ex-review-01",
+                    "cantonese-a2-v2-lesson-01-ex-review-03",
+                    "cantonese-a2-v2-lesson-01-ex-01",
+                    "cantonese-a2-v2-lesson-01-ex-02",
+                    "cantonese-a2-v2-lesson-01-ex-03",
+                    "cantonese-a2-v2-lesson-01-ex-04",
+                    "cantonese-a2-v2-lesson-01-v3-recall-07",
+                    "cantonese-a2-v2-lesson-01-v3-recall-08",
+                    "cantonese-a2-v2-lesson-01-v3-recall-09",
+                    "cantonese-a2-v2-lesson-01-v3-review-03",
+                    "cantonese-a2-v2-lesson-01-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-01-v4-dictation-1",
+                    "cantonese-a2-v2-lesson-01-v4-dictation-2",
+                    "cantonese-a2-v2-lesson-01-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1384,7 +1427,44 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "誘いを理由付きで断り、別の日を提案できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-02-ex-review-01",
+                    "cantonese-a2-v2-lesson-02-ex-review-03",
+                    "cantonese-a2-v2-lesson-02-ex-01",
+                    "cantonese-a2-v2-lesson-02-ex-02",
+                    "cantonese-a2-v2-lesson-02-ex-03",
+                    "cantonese-a2-v2-lesson-02-ex-04",
+                    "cantonese-a2-v2-lesson-02-v3-recall-07",
+                    "cantonese-a2-v2-lesson-02-v3-recall-08",
+                    "cantonese-a2-v2-lesson-02-v3-recall-09",
+                    "cantonese-a2-v2-lesson-02-v3-review-03",
+                    "cantonese-a2-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-02-v4-dictation-1",
+                    "cantonese-a2-v2-lesson-02-v4-dictation-2",
+                    "cantonese-a2-v2-lesson-02-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2084,7 +2164,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "値段と好みを比較して注文できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-03-ex-review-01",
+                    "cantonese-a2-v2-lesson-03-ex-review-03",
+                    "cantonese-a2-v2-lesson-03-ex-01",
+                    "cantonese-a2-v2-lesson-03-ex-02",
+                    "cantonese-a2-v2-lesson-03-ex-03",
+                    "cantonese-a2-v2-lesson-03-ex-04",
+                    "cantonese-a2-v2-lesson-03-v3-recall-07",
+                    "cantonese-a2-v2-lesson-03-v3-recall-08",
+                    "cantonese-a2-v2-lesson-03-v3-recall-09",
+                    "cantonese-a2-v2-lesson-03-v3-review-07",
+                    "cantonese-a2-v2-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v2-lesson-03-v4-dictation-1",
+                    "cantonese-a2-v2-lesson-03-v4-dictation-2",
+                    "cantonese-a2-v2-lesson-03-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2689,7 +2812,43 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "聞き取れないとき丁寧に依頼できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-04-v3-question-01",
+                    "cantonese-a2-v3-lesson-04-v3-question-02",
+                    "cantonese-a2-v3-lesson-04-v3-question-03",
+                    "cantonese-a2-v3-lesson-04-v3-recall-04",
+                    "cantonese-a2-v3-lesson-04-v3-recall-05",
+                    "cantonese-a2-v3-lesson-04-v3-recall-06",
+                    "cantonese-a2-v3-lesson-04-v3-review-01",
+                    "cantonese-a2-v3-lesson-04-v3-review-03",
+                    "cantonese-a2-v3-lesson-04-v3-review-07",
+                    "cantonese-a2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-04-v4-dictation-1",
+                    "cantonese-a2-v3-lesson-04-v4-dictation-2",
+                    "cantonese-a2-v3-lesson-04-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3268,7 +3427,42 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "目的地への行き方を尋ねられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-05-v3-question-01",
+                    "cantonese-a2-v3-lesson-05-v3-question-02",
+                    "cantonese-a2-v3-lesson-05-v3-question-03",
+                    "cantonese-a2-v3-lesson-05-v3-recall-04",
+                    "cantonese-a2-v3-lesson-05-v3-recall-05",
+                    "cantonese-a2-v3-lesson-05-v3-review-01",
+                    "cantonese-a2-v3-lesson-05-v3-review-03",
+                    "cantonese-a2-v3-lesson-05-v3-review-07",
+                    "cantonese-a2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-05-v4-dictation-1",
+                    "cantonese-a2-v3-lesson-05-v4-dictation-2",
+                    "cantonese-a2-v3-lesson-05-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3967,7 +4161,37 @@
                 "before_prep_known_tokens": 15
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "理由、比較、移動手段を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-06-v3-question-01",
+                    "cantonese-a2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v3-lesson-06-v3-question-03",
+                    "cantonese-a2-v3-lesson-06-v3-review-01",
+                    "cantonese-a2-v3-lesson-06-v3-review-03",
+                    "cantonese-a2-v3-lesson-06-v3-review-07",
+                    "cantonese-a2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4383,7 +4607,42 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "誰に何を渡すか伝えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a2-v4-lesson-07-v4-question-1",
+                    "cantonese-a2-v4-lesson-07-v4-question-2",
+                    "cantonese-a2-v4-lesson-07-v4-question-3",
+                    "cantonese-a2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a2-v4-lesson-07-v4-dictation-1",
+                    "cantonese-a2-v4-lesson-07-v4-dictation-2",
+                    "cantonese-a2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "cantonese.transfer.a2",
+                "prompt_ja": "友人に本を渡し、相手に水を一杯頼む。",
+                "criteria_ja": "受け手と物が明確で、依頼の表現を使う。",
+                "sample_answer": "我畀本書我個朋友。畀杯水我，唔該。"
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

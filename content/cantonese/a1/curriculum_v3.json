@@ -621,7 +621,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "日常の行動を述べ、行動を否定できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-01-ex-review-01",
+                    "cantonese-a1-v2-lesson-01-ex-review-03",
+                    "cantonese-a1-v2-lesson-01-ex-01",
+                    "cantonese-a1-v2-lesson-01-ex-02",
+                    "cantonese-a1-v2-lesson-01-ex-03",
+                    "cantonese-a1-v2-lesson-01-ex-04",
+                    "cantonese-a1-v2-lesson-01-v3-recall-07",
+                    "cantonese-a1-v2-lesson-01-v3-recall-08",
+                    "cantonese-a1-v2-lesson-01-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-01-v4-dictation-1",
+                    "cantonese-a1-v2-lesson-01-v4-dictation-2",
+                    "cantonese-a1-v2-lesson-01-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1268,7 +1309,44 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "どこにいるか、どこへ行くかを質問できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-02-ex-review-01",
+                    "cantonese-a1-v2-lesson-02-ex-review-03",
+                    "cantonese-a1-v2-lesson-02-ex-01",
+                    "cantonese-a1-v2-lesson-02-ex-02",
+                    "cantonese-a1-v2-lesson-02-ex-03",
+                    "cantonese-a1-v2-lesson-02-ex-04",
+                    "cantonese-a1-v2-lesson-02-v3-recall-07",
+                    "cantonese-a1-v2-lesson-02-v3-recall-08",
+                    "cantonese-a1-v2-lesson-02-v3-recall-09",
+                    "cantonese-a1-v2-lesson-02-v3-review-03",
+                    "cantonese-a1-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-02-v4-dictation-1",
+                    "cantonese-a1-v2-lesson-02-v4-dictation-2",
+                    "cantonese-a1-v2-lesson-02-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1945,7 +2023,49 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "未を終助詞と組み合わせる"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "昨日の出来事が完了したことを述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-03-ex-review-01",
+                    "cantonese-a1-v2-lesson-03-ex-review-03",
+                    "cantonese-a1-v2-lesson-03-ex-01",
+                    "cantonese-a1-v2-lesson-03-ex-02",
+                    "cantonese-a1-v2-lesson-03-ex-03",
+                    "cantonese-a1-v2-lesson-03-ex-04",
+                    "cantonese-a1-v2-lesson-03-v3-recall-07",
+                    "cantonese-a1-v2-lesson-03-v3-recall-08",
+                    "cantonese-a1-v2-lesson-03-v3-recall-09",
+                    "cantonese-a1-v2-lesson-03-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v2-lesson-03-v4-dictation-1",
+                    "cantonese-a1-v2-lesson-03-v4-dictation-2",
+                    "cantonese-a1-v2-lesson-03-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2500,7 +2620,42 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "人を数える量詞"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "家族の人数と所属を話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-04-v3-question-01",
+                    "cantonese-a1-v3-lesson-04-v3-question-02",
+                    "cantonese-a1-v3-lesson-04-v3-question-03",
+                    "cantonese-a1-v3-lesson-04-v3-recall-04",
+                    "cantonese-a1-v3-lesson-04-v3-recall-05",
+                    "cantonese-a1-v3-lesson-04-v3-recall-06",
+                    "cantonese-a1-v3-lesson-04-v3-review-01",
+                    "cantonese-a1-v3-lesson-04-v3-review-03",
+                    "cantonese-a1-v3-lesson-04-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-04-v4-dictation-1",
+                    "cantonese-a1-v3-lesson-04-v4-dictation-2",
+                    "cantonese-a1-v3-lesson-04-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3041,7 +3196,42 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "何時に来るか尋ね、時刻を答えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-05-v3-question-01",
+                    "cantonese-a1-v3-lesson-05-v3-question-02",
+                    "cantonese-a1-v3-lesson-05-v3-question-03",
+                    "cantonese-a1-v3-lesson-05-v3-recall-04",
+                    "cantonese-a1-v3-lesson-05-v3-recall-05",
+                    "cantonese-a1-v3-lesson-05-v3-recall-06",
+                    "cantonese-a1-v3-lesson-05-v3-review-01",
+                    "cantonese-a1-v3-lesson-05-v3-review-03",
+                    "cantonese-a1-v3-lesson-05-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-05-v4-dictation-1",
+                    "cantonese-a1-v3-lesson-05-v4-dictation-2",
+                    "cantonese-a1-v3-lesson-05-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3630,7 +3820,36 @@
                 "before_prep_known_tokens": 11
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "場所、日課、時刻を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-06-v3-question-01",
+                    "cantonese-a1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v3-lesson-06-v3-question-03",
+                    "cantonese-a1-v3-lesson-06-v3-review-01",
+                    "cantonese-a1-v3-lesson-06-v3-review-03",
+                    "cantonese-a1-v3-lesson-06-v3-review-07"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4035,7 +4254,42 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "動詞・形容詞の正反疑問を作れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-a1-v4-lesson-07-v4-question-1",
+                    "cantonese-a1-v4-lesson-07-v4-question-2",
+                    "cantonese-a1-v4-lesson-07-v4-question-3",
+                    "cantonese-a1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-a1-v4-lesson-07-v4-dictation-1",
+                    "cantonese-a1-v4-lesson-07-v4-dictation-2",
+                    "cantonese-a1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "cantonese.transfer.a1",
+                "prompt_ja": "友人に今日忙しいか、明日来るかを正反疑問で尋ねる。",
+                "criteria_ja": "二つの正反疑問、時を示す語。",
+                "sample_answer": "你今日忙唔忙呀？你聽日嚟唔嚟呀？"
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
