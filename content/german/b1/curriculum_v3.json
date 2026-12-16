@@ -4352,8 +4352,8 @@
               "term": "Antrag",
               "reading": null,
               "meaning_ja": "申請",
-              "example": "Die Firma prüft den Antrag.",
-              "example_translation_ja": "会社は申請を審査します。",
+              "example": "Der Antrag wird geprüft.",
+              "example_translation_ja": "申請は審査されます。",
               "example_reading": null
             },
             {
@@ -4374,8 +4374,8 @@
               "term": "Firma",
               "reading": null,
               "meaning_ja": "会社",
-              "example": "Die Anträge werden heute geprüft.",
-              "example_translation_ja": "申請は今日審査されます。",
+              "example": "Die Firma prüft den Antrag.",
+              "example_translation_ja": "会社は申請を審査します。",
               "example_reading": null
             }
           ],

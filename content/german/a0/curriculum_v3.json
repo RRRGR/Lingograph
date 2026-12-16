@@ -3378,8 +3378,8 @@
               "term": "Tisch",
               "reading": null,
               "meaning_ja": "机",
-              "example": "Das ist eine Tasche.",
-              "example_translation_ja": "これはかばんです。",
+              "example": "Das ist ein Tisch.",
+              "example_translation_ja": "これは机です。",
               "example_reading": null
             },
             {
@@ -3389,8 +3389,8 @@
               "term": "Tasche",
               "reading": null,
               "meaning_ja": "かばん",
-              "example": "Das ist ein Tisch.",
-              "example_translation_ja": "これは机です。",
+              "example": "Das ist eine Tasche.",
+              "example_translation_ja": "これはかばんです。",
               "example_reading": null
             }
           ],
