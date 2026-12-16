@@ -50,3 +50,7 @@ The catalog now includes 375 entries (75 per language; 45 cumulative A0–A1). T
 ## V6 batch 02
 
 The catalog now contains 525 entries (105 per language, 75 through A1). Batch 02 adds 30 per language: numbers 3–10, weekdays, telling time, family, body parts, daily routines and basic connective words. All 150 are original AI drafts; frequency and independent review remain unverified. Batch counts are generated automatically. All 375 previous entries are preserved except editorial order. Existing 188 surface-rank matches and 250 review records are unchanged.
+
+## V6 batch 03
+
+The catalog now contains 775 entries (155 per language, 125 cumulative through A1). Batch 03 adds 50 per language: language-specific numbers and calendar/time expressions, food, places, transport, descriptions, routine actions, requests and connectors. All 250 entries are original AI drafts, with frequency and independent review unverified. All 525 earlier entries are preserved except editorial order. Existing 188 surface-rank matches and 250 editorial screening records remain unchanged.

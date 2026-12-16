@@ -356,14 +356,15 @@ extension CardAndSRSTests {
         let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
             .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("content")
         let catalog = try VocabularyCatalog.load(root: root)
-        XCTAssertEqual(catalog.entries.count, 525)
+        XCTAssertEqual(catalog.entries.count, 775)
         XCTAssertEqual(catalog.ranks.count, 188)
         XCTAssertTrue(catalog.entries.allSatisfy { $0.reviewStatus == "ai_draft" })
         XCTAssertEqual(catalog.entries.filter { $0.editorialReview?.status == "ai_editorial_screening" }.count, 250)
         XCTAssertEqual(catalog.entries.filter { $0.selection?.batch == "v6-01" && $0.editorialReview == nil }.count, 125)
         XCTAssertEqual(catalog.entries.filter { $0.selection?.batch == "v6-02" && $0.editorialReview == nil }.count, 150)
+        XCTAssertEqual(catalog.entries.filter { $0.selection?.batch == "v6-03" && $0.editorialReview == nil }.count, 250)
         for language in Language.courseLanguages {
-            XCTAssertEqual(catalog.entries.filter { $0.language == language && $0.level.sortIndex <= CEFRLevel.a1.sortIndex }.count, 75)
+            XCTAssertEqual(catalog.entries.filter { $0.language == language && $0.level.sortIndex <= CEFRLevel.a1.sortIndex }.count, 125)
         }
         XCTAssertEqual(catalog.entries.filter { !($0.editorialReview?.references.isEmpty ?? true) }.count, 9)
         XCTAssertNil(sampleCoreWord().editorialReview)

@@ -33,3 +33,11 @@
 参照した範囲: 香港広東語の曜日の形成とJyutping（https://cantowords.com/dictionary/%E6%98%9F%E6%9C%9F 、https://cantoneseworkbook.com/lesson/L1-U4-01?step=vocab）、ドイツ語のA1での時刻・曜日の学習範囲（https://www.goethe.de/pro/relaunch/prf/sl/A1_SD1_Wortliste_02.pdf の検索結果）、韓国語の월요일の用法（https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=70069&nation=eng）。スウェーデン語の辞書SAOLの概要（https://www.svenskaakademien.se/litteraturen/bokutgivning/bocker-om-svenska-spraket/svenska-akademiens-ordlista）は今後の照合用。これらは限定的な参考情報であり150項目の辞書照合済みという意味ではない。
 
 検証: 前375項目の生成済み内容から原稿形式を再構成し、新バッチとコンパイラをJS環境で実行。前375項目の本文・ID・形態論・採用情報・査読記録との一致（editorial_orderを除く）を検査。生成を2回実行し一致。全バッチの実原稿を読み込むNode CLIとSwiftテストはCIで確認。次の優先事項: 未収録の0・二/漢数詞体系、時刻・日付の詳細、食事、形容詞、場所、移動・依頼といった語彙、および全新規語彙の頻度・辞書照合。
+
+## Batch 03（2026-12-16）
+
+各言語50項目、A0 20（数詞と時間・暦）、A1 30（食事、場所、交通、形容詞、依頼、日常動作、疑問詞、機能語）。正確なカテゴリ別件数は生成レポートを参照。累積775項目、各155項目、A1まで125項目。追加語形219件。韓国語では漢数詞1〜10、0、百・千・万、月・分・年などを収録し、固有語数詞と用途を区別する。欧州3言語は12か月の月名を収録し、フィンランド語では日付の部分格と月内の内格を明示。広東語では数の組み立て、月・日・号、時間の長さと時刻を区別する。ドイツ語・スウェーデン語の新規名詞の性も一部構造化。
+
+限定的な参照資料：韓国語の数詞体系と時刻の用途（https://koreankorea.com/korean-numbers-1-100/）、フィンランド語の月名と格（https://uusikielemme.fi/finnish-vocabulary/vocabulary-lists/the-months-kuukaudet 、https://jkorpela.fi/finnish/Expressions_of_time.html）。外部の例文・定義・語彙表を転載していない。個々の全項目を辞書照合したわけではなく、250項目すべて頻度未照合・独立校閲前の草稿。広東語の発音は引き続き音節形式・数の機械検査のみ。
+
+検証：前の生成済み525項目から原稿形式を復元して新規原稿とコンパイラを実行し、既存の生成内容・ID・語形・採用情報・編集確認記録の一致（editorial_orderを除く）と再現性を確認。全原稿の直接読み込みとNode CLI全スイート・Swiftテスト・実機検証はCI/Apple環境で確認する。次は移動・方向・場所、買い物、衣類、天気、体調、依頼と機能語を拡充し、既存の初級語彙の辞書・頻度照合を進める。

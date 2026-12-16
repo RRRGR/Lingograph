@@ -1,0 +1,50 @@
+a0|numbers|零|numeral|zero|ゼロ||温度や番号などに用いる。|今日零度。|今日は0度です。|ling4|gam1 jat6 ling4 dou6
+a0|numbers|二|numeral|two-number|二||番号や曜日などでは二。量詞の前では通常兩。|星期二我返工。|火曜日は仕事に行きます。|ji6|sing1 kei4 ji6 ngo5 faan1 gung1
+a0|numbers|百|numeral|hundred|百||一百で100。|一百蚊。|100ドルです。|baak3|jat1 baak3 man1
+a0|numbers|千|numeral|thousand|千||一千で1000。|一千蚊。|1000ドルです。|cin1|jat1 cin1 man1
+a0|numbers|萬|numeral|ten-thousand|万||一萬で10000。|一萬蚊。|1万ドルです。|maan6|jat1 maan6 man1
+a0|numbers|十一|numeral|eleven|十一||十＋一で11。|十一本書。|本11冊。|sap6 jat1|sap6 jat1 bun2 syu1
+a0|numbers|十二|numeral|twelve|十二||十＋二で12。|十二本書。|本12冊。|sap6 ji6|sap6 ji6 bun2 syu1
+a0|numbers|二十|numeral|twenty|二十||二＋十で20。|二十蚊。|20ドルです。|ji6 sap6|ji6 sap6 man1
+a0|numbers|三十|numeral|thirty|三十||三＋十で30。|三十蚊。|30ドルです。|saam1 sap6|saam1 sap6 man1
+a0|time|年|noun|year|年||年数には数詞＋年。|我住咗三年。|3年間住みました。|nin4|ngo5 zyu6 zo2 saam1 nin4
+a0|time|月|noun|month|月||月名は数詞＋月。期間には個月も使う。|我五月去。|5月に行きます。|jyut6|ngo5 ng5 jyut6 heoi3
+a0|time|日|noun|day|日||日数・日付に使う。|我等咗三日。|3日待ちました。|jat6|ngo5 dang2 zo2 saam1 jat6
+a0|time|號|noun|date-number|〜日（日付）||日付の数詞の後に置く。|今日五號。|今日は5日です。|hou6|gam1 jat6 ng5 hou6
+a0|time|分鐘|noun|minute|分||時間の長さを表す。|等五分鐘。|5分待ちます。|fan1 zung1|dang2 ng5 fan1 zung1
+a0|time|個鐘|expression|hour-duration|〜時間||数詞と組み合わせる口語の時間表現。|等兩個鐘。|2時間待ちます。|go3 zung1|dang2 loeng5 go3 zung1
+a0|time|星期|noun|week|週、曜日||一個星期で1週間。|我等咗一個星期。|1週間待ちました。|sing1 kei4|ngo5 dang2 zo2 jat1 go3 sing1 kei4
+a0|time|朝早|noun|morning|朝||口語の時間表現。|我朝早返工。|朝に仕事に行きます。|ziu1 zou2|ngo5 ziu1 zou2 faan1 gung1
+a0|time|晏晝|noun|afternoon|昼、午後||香港口語の時間表現。|我晏晝食飯。|昼に食事をします。|aan3 zau3|ngo5 aan3 zau3 sik6 faan6
+a0|time|夜晚|noun|evening|夜||夜の時間帯。|我夜晚睇書。|夜に本を読みます。|je6 maan5|ngo5 je6 maan5 tai2 syu1
+a0|time|半|numeral|half|半分||時刻では三點半で3時半。|而家三點半。|今は3時半です。|bun3|ji4 gaa1 saam1 dim2 bun3
+a1|food|雞蛋|noun|egg|卵||卵を数えるときは隻などを使う。|我食雞蛋。|卵を食べます。|gai1 daan2|ngo5 sik6 gai1 daan2
+a1|food|牛奶|noun|milk|牛乳||飲牛奶で牛乳を飲む。|我飲牛奶。|牛乳を飲みます。|ngau4 naai5|ngo5 jam2 ngau4 naai5
+a1|food|茶|noun|tea|お茶||杯などの量詞で数える。|一杯茶，唔該。|お茶を一杯お願いします。|caa4|jat1 bui1 caa4 m4 goi1
+a1|food|咖啡|noun|coffee|コーヒー||飲咖啡でコーヒーを飲む。|我想飲咖啡。|コーヒーが飲みたいです。|gaa3 fe1|ngo5 soeng2 jam2 gaa3 fe1
+a1|food|肉|noun|meat|肉||食肉で肉を食べる。|我唔食肉。|肉は食べません。|juk6|ngo5 m4 sik6 juk6
+a1|food|魚|noun|fish|魚||魚を数える量詞は條など。|我買魚。|魚を買います。|jyu4|ngo5 maai5 jyu4
+a1|food|菜|noun|vegetables|野菜、料理||文脈により料理も指す。|我想食菜。|野菜を食べたいです。|coi3|ngo5 soeng2 sik6 coi3
+a1|food|生果|noun|fruit|果物||香港口語の一般的な語。|我買生果。|果物を買います。|saang1 gwo2|ngo5 maai5 saang1 gwo2
+a1|food|麵包|noun|bread|パン||食麵包でパンを食べる。|我食麵包。|パンを食べます。|min6 baau1|ngo5 sik6 min6 baau1
+a1|places|餐廳|noun|restaurant|レストラン||場所を表す名詞。|餐廳喺邊度呀？|レストランはどこですか。|caan1 teng1|caan1 teng1 hai2 bin1 dou6 aa3
+a1|places|超級市場|noun|supermarket|スーパーマーケット||口語では超市とも言う。|我去超級市場。|スーパーへ行きます。|ciu1 kap1 si5 coeng4|ngo5 heoi3 ciu1 kap1 si5 coeng4
+a1|places|醫院|noun|hospital|病院||去醫院で病院に行く。|我要去醫院。|病院に行く必要があります。|ji1 jyun2|ngo5 jiu3 heoi3 ji1 jyun2
+a1|places|廁所|noun|toilet|トイレ||場所を尋ねる表現で使う。|廁所喺邊度呀？|トイレはどこですか。|ci3 so2|ci3 so2 hai2 bin1 dou6 aa3
+a1|transport|車票|noun|ticket|乗車券||張などの量詞で数える。|我要買車票。|乗車券を買いたいです。|ce1 piu3|ngo5 jiu3 maai5 ce1 piu3
+a1|transport|地鐵|noun|metro|地下鉄||搭地鐵で地下鉄に乗る。香港では港鐵とも呼ぶ。|我搭地鐵。|地下鉄に乗ります。|dei6 tit3|ngo5 daap3 dei6 tit3
+a1|transport|機場|noun|airport|空港||去機場で空港へ行く。|我去機場。|空港へ行きます。|gei1 coeng4|ngo5 heoi3 gei1 coeng4
+a1|description|大|adjective|big|大きい||程度副詞好と組み合わせる。|呢間屋好大。|この家はとても大きいです。|daai6|ni1 gaan1 uk1 hou2 daai6
+a1|description|細|adjective|small|小さい||香港口語で小さいことを表す。|呢個好細。|これはとても小さいです。|sai3|ni1 go3 hou2 sai3
+a1|description|好|adjective|good|良い||程度副詞としての好とは用法を区別する。|呢個方法好。|この方法は良いです。|hou2|ni1 go3 fong1 faat3 hou2
+a1|interaction|幫|verb|help|手伝う、助ける||幫＋人＋動詞の形を使える。|你可唔可以幫我呀？|手伝ってもらえますか。|bong1|nei5 ho2 m4 ho2 ji5 bong1 ngo5 aa3
+a1|description|貴|adjective|expensive|高い（価格）||値段が高いことを表す。|呢個太貴喇。|これは高すぎます。|gwai3|ni1 go3 taai3 gwai3 laa3
+a1|description|熱|adjective|hot|暑い、熱い||気温や物の温度に使う。|今日好熱。|今日はとても暑いです。|jit6|gam1 jat6 hou2 jit6
+a1|description|凍|adjective|cold|寒い、冷たい||温度が低いことを表す。|今日好凍。|今日はとても寒いです。|dung3|gam1 jat6 hou2 dung3
+a1|routine|開|verb|open|開ける||開門でドアを開ける。|唔該開門。|ドアを開けてください。|hoi1|m4 goi1 hoi1 mun4
+a1|routine|閂|verb|close|閉める||閂門でドアを閉める。|唔該閂門。|ドアを閉めてください。|saan1|m4 goi1 saan1 mun4
+a1|places|呢度|noun|here|ここ||近い場所を指す。|我喺呢度。|ここにいます。|ni1 dou6|ngo5 hai2 ni1 dou6
+a1|places|嗰度|noun|there|あそこ、そこ||離れた場所を指す。|佢喺嗰度。|その人はあそこにいます。|go2 dou6|keoi5 hai2 go2 dou6
+a1|interaction|畀|verb|give|与える||畀＋物＋人などで使う。|畀杯水我，唔該。|水を一杯ください。|bei2|bei2 bui1 seoi2 ngo5 m4 goi1
+a1|questions|幾時|adverb|when|いつ||時点を尋ねる口語表現。|你幾時嚟呀？|いつ来ますか。|gei2 si4|nei5 gei2 si4 lai4 aa3
+a1|function|仲|adverb|still|まだ、さらに||継続や追加を表す。|我仲喺屋企。|まだ家にいます。|zung6|ngo5 zung6 hai2 uk1 kei2

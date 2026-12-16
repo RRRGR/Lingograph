@@ -125,3 +125,36 @@ test("V6 rejects a duplicate from a previously published batch",()=>{
  const duplicate={...batch2,sources:{...batch2.sources,german:batch2.sources.german+"\n"+batch.sources.german.trim().split("\n")[0]}};
  assert.throws(()=>mergeExpansion(sources,[batch,duplicate]),/duplicate batch lemma/);
 });
+
+const batch3={id:"v6-03",sources:Object.fromEntries(languages.map(l=>[l,read("batches/v6-03/"+l+".txt")]))};
+test("V6 batch 03 extends calendar, numbers and daily-life vocabulary without replacing prior entries",()=>{
+ const first=mergeExpansion(sources,[batch,batch2]),second=mergeExpansion(sources,[batch,batch2,batch3]);
+ const old=auditVocabulary(compile(first.sources,evidence).entries,ledger),raw=compile(second.sources,evidence);
+ annotateExpansion(old,first.selections);
+ const next=auditVocabulary(raw.entries,ledger),report=annotateExpansion(next,second.selections);
+ assert.equal(next.entries.length,775);
+ assert.equal(report.batches["v6-01"].total,125);
+ assert.equal(report.batches["v6-02"].total,150);
+ assert.equal(report.batches["v6-03"].total,250);
+ assert.equal(next.review_report.screened,250);
+ assert.equal(next.review_report.unscreened,525);
+ assert.equal(Object.values(raw.report.matched).reduce((a,b)=>a+b,0),188);
+ const byId=new Map(next.entries.map(e=>[e.id,e]));
+ for(const e of old.entries)assert.deepEqual({...byId.get(e.id),editorial_order:e.editorial_order},e);
+ for(const l of languages)assert.deepEqual(raw.report.level_counts[l],{a0:55,a1:70,a2:10,b1:10,b2:10});
+ const added=next.entries.filter(e=>e.selection?.batch==="v6-03");
+ assert.equal(added.length,250);
+ assert.ok(added.every(e=>e.review_status==="ai_draft"&&!e.editorial_review&&e.selection.frequency_status==="not_checked"));
+ assert.ok(added.flatMap(e=>e.forms).every(f=>f.morphology.status==="mapped"));
+ for(const l of ["german","swedish","finnish"])assert.equal(added.filter(e=>e.language===l&&e.sense_id==="month-name").length,12);
+ assert.equal(added.filter(e=>e.language==="korean"&&e.sense_id.startsWith("sino-")).length,10);
+ assert.equal(byId.get("finnish.tammikuu.month-name").forms[0].morphology.analyses[0].case,"partitive");
+ assert.equal(byId.get("german.flughafen.airport").lexical_features.gender,"masculine");
+ const again=auditVocabulary(compile(second.sources,evidence).entries,ledger);
+ assert.deepEqual(annotateExpansion(again,second.selections),report);
+ assert.deepEqual(again,next);
+});
+test("V6 batch 03 rejects a duplicate from batch 02",()=>{
+ const duplicate={...batch3,sources:{...batch3.sources,german:batch3.sources.german+"\n"+batch2.sources.german.trim().split("\n")[0]}};
+ assert.throws(()=>mergeExpansion(sources,[batch,batch2,duplicate]),/duplicate batch lemma/);
+});

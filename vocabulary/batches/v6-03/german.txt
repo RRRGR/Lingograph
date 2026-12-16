@@ -1,0 +1,50 @@
+a0|numbers|null|numeral|zero|ゼロ||数値の0。|Es sind null Grad.|0度です。
+a0|numbers|zwanzig|numeral|twenty|二十||21はeinundzwanzig。|Das kostet zwanzig Euro.|20ユーロです。
+a0|numbers|hundert|numeral|hundred|百||einhundertとも言える。|Das kostet hundert Euro.|100ユーロです。
+a0|numbers|tausend|numeral|thousand|千||eintausendとも言える。|Das kostet tausend Euro.|1000ユーロです。
+a0|time|Januar|noun|month-name|1月||derで受ける月名。im＋月名でその月に。|Ich komme im Januar.|1月に来ます。
+a0|time|Februar|noun|month-name|2月||derで受ける月名。im＋月名でその月に。|Ich komme im Februar.|2月に来ます。
+a0|time|März|noun|month-name|3月||derで受ける月名。im＋月名でその月に。|Ich komme im März.|3月に来ます。
+a0|time|April|noun|month-name|4月||derで受ける月名。im＋月名でその月に。|Ich komme im April.|4月に来ます。
+a0|time|Mai|noun|month-name|5月||derで受ける月名。im＋月名でその月に。|Ich komme im Mai.|5月に来ます。
+a0|time|Juni|noun|month-name|6月||derで受ける月名。im＋月名でその月に。|Ich komme im Juni.|6月に来ます。
+a0|time|Juli|noun|month-name|7月||derで受ける月名。im＋月名でその月に。|Ich komme im Juli.|7月に来ます。
+a0|time|August|noun|month-name|8月||derで受ける月名。im＋月名でその月に。|Ich komme im August.|8月に来ます。
+a0|time|September|noun|month-name|9月||derで受ける月名。im＋月名でその月に。|Ich komme im September.|9月に来ます。
+a0|time|Oktober|noun|month-name|10月||derで受ける月名。im＋月名でその月に。|Ich komme im Oktober.|10月に来ます。
+a0|time|November|noun|month-name|11月||derで受ける月名。im＋月名でその月に。|Ich komme im November.|11月に来ます。
+a0|time|Dezember|noun|month-name|12月||derで受ける月名。im＋月名でその月に。|Ich komme im Dezember.|12月に来ます。
+a0|time|Minute|noun|minute|分|Minuten=複数|die Minute。|Warte bitte fünf Minuten.|5分待ってください。
+a0|time|Stunde|noun|hour|時間|Stunden=複数|die Stunde。時刻はUhr、時間の長さはStunde。|Ich warte eine Stunde.|1時間待ちます。
+a0|time|Woche|noun|week|週|Wochen=複数|die Woche。|Ich bleibe eine Woche.|1週間滞在します。
+a0|time|Jahr|noun|year|年|Jahre=複数|das Jahr。|Ich wohne seit einem Jahr hier.|1年前からここに住んでいます。
+a1|food|Reis|noun|rice|米、ご飯||der Reis。食材の意味では通常不可算。|Ich esse Reis.|ご飯を食べます。
+a1|food|Ei|noun|egg|卵|Eier=複数|das Ei。|Ich esse ein Ei.|卵を一つ食べます。
+a1|food|Milch|noun|milk|牛乳||die Milch。通常不可算。|Ich trinke Milch.|牛乳を飲みます。
+a1|food|Tee|noun|tea|お茶|Tees=複数|der Tee。複数は種類など。|Einen Tee, bitte.|お茶を一杯お願いします。
+a1|food|Kaffee|noun|coffee|コーヒー|Kaffees=複数|der Kaffee。複数は種類や杯数。|Ich trinke Kaffee.|コーヒーを飲みます。
+a1|food|Fleisch|noun|meat|肉||das Fleisch。通常不可算。|Ich esse kein Fleisch.|肉は食べません。
+a1|food|Fisch|noun|fish|魚|Fische=複数|der Fisch。食材としても用いる。|Ich kaufe Fisch.|魚を買います。
+a1|food|Gemüse|noun|vegetables|野菜||das Gemüse。通常集合的に使う。|Ich esse Gemüse.|野菜を食べます。
+a1|food|Obst|noun|fruit|果物||das Obst。通常集合的に使う。|Ich kaufe Obst.|果物を買います。
+a1|places|Restaurant|noun|restaurant|レストラン|Restaurants=複数|das Restaurant。|Wo ist das Restaurant?|レストランはどこですか。
+a1|places|Supermarkt|noun|supermarket|スーパー|Supermärkte=複数|der Supermarkt。|Ich gehe zum Supermarkt.|スーパーに行きます。
+a1|places|Krankenhaus|noun|hospital|病院|Krankenhäuser=複数|das Krankenhaus。|Ich muss ins Krankenhaus.|病院に行かなければなりません。
+a1|places|Toilette|noun|toilet|トイレ|Toiletten=複数|die Toilette。|Wo ist die Toilette?|トイレはどこですか。
+a1|transport|Fahrkarte|noun|ticket|乗車券|Fahrkarten=複数|die Fahrkarte。|Ich kaufe eine Fahrkarte.|乗車券を買います。
+a1|transport|Zug|noun|train|列車|Züge=複数|der Zug。mit dem Zugで列車で。|Ich fahre mit dem Zug.|列車で行きます。
+a1|transport|Flughafen|noun|airport|空港|Flughäfen=複数|der Flughafen。|Ich fahre zum Flughafen.|空港へ行きます。
+a1|description|groß|adjective|big|大きい|größer=比較級|人の身長や物の大きさなど。|Das Haus ist groß.|その家は大きいです。
+a1|description|klein|adjective|small|小さい|kleiner=比較級|人や物の大きさなど。|Das Zimmer ist klein.|その部屋は小さいです。
+a1|description|gut|adjective|good|良い|besser=比較級|副詞的にも使う。besserの原級。|Das ist gut.|それは良いです。
+a1|interaction|helfen|verb|help|助ける|helfe=ich;hilfst=du;hilft=er/sie/es;geholfen=過去分詞|助ける相手は与格。|Kannst du mir helfen?|手伝ってくれますか。
+a1|description|billig|adjective|cheap|安い|billiger=比較級|価格が安い。品質が低いという含みを持つ場合もある。|Das Buch ist billig.|その本は安いです。
+a1|description|heiß|adjective|hot|熱い、暑い|heißer=比較級|温度が高い。天気にも使う。|Der Tee ist heiß.|お茶は熱いです。
+a1|description|kalt|adjective|cold|冷たい、寒い|kälter=比較級|温度が低い。|Das Wasser ist kalt.|水は冷たいです。
+a1|routine|öffnen|verb|open|開ける|öffne=ich;öffnest=du;öffnet=er/sie/es;geöffnet=過去分詞|öffnenは他動詞として使える。|Öffnen Sie bitte die Tür.|ドアを開けてください。
+a1|routine|schließen|verb|close|閉める|schließe=ich;schließt=du;schließt=er/sie/es;geschlossen=過去分詞|扉などを閉める。|Schließen Sie bitte die Tür.|ドアを閉めてください。
+a1|places|hier|adverb|here|ここ||近い場所を表す。|Ich bin hier.|ここにいます。
+a1|places|dort|adverb|there|そこ、あそこ||離れた場所を指す。|Er ist dort.|彼はあそこにいます。
+a1|interaction|geben|verb|give|与える|gebe=ich;gibst=du;gibt=er/sie/es;gegeben=過去分詞|人に与える場合は受け手が与格、物が対格。|Gib mir bitte das Buch.|本をください。
+a1|questions|wann|adverb|when|いつ||時点を尋ねる。|Wann kommst du?|いつ来ますか。
+a1|function|noch|adverb|still|まだ、さらに||継続や追加を表す。|Ich bin noch zu Hause.|まだ家にいます。
