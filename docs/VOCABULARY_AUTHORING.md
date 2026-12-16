@@ -70,3 +70,7 @@ ID: 言語.原形.語義slug
 ## V5 第3段階：語形特徴
 
 `curriculum/morphology.mjs` は既存の語形ラベルを言語別の機械可読な候補に射影する。原稿、表示ラベル、カードID、語義IDを維持し、`morphology.analyses` は代替分析の配列、`unmapped_labels` は未対応ラベル。未知の特徴は補完しない。名詞の性は明示した語に限定。これはUDを参考にしたローカルの学習特徴であり、UD準拠の形態素解析・全活用の生成・辞書校閲ではない。語形特徴の変更はコンパイラと回帰テストで確認する。
+
+## V6 初級語彙追加バッチ
+
+`vocabulary/batches/v6-01/<language>.txt` は既存原稿のlevelの直後にtopicを追加した形式。採用場面は interaction/questions/numbers/food/shopping/time/people/places/transport。既存見出し語と重複する原稿、未知topic、初級以外のレベルは拒否する。現在のバッチ一覧はbuild.mjsで明示し、今後の追加も新しいIDで管理する。旧原稿は保持し、同じレベル内では既存項目の後に追加。語義IDや旧原稿の内容は変更しない。頻度を未照合のまま新規収録する場合はselection.frequency_statusをnot_checkedとし、独立査読済みとはしない。採用理由は場面カテゴリに基づく編集判断である。
