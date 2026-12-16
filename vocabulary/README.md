@@ -38,3 +38,7 @@ CI extends the existing Node checks; Swift tests cover catalog decoding, stable 
 ## Reliability patch
 
 The 250 stable entry IDs and 188 exact-form frequency matches remain unchanged. Corrections to Swedish supinum labels, Finnish comparative forms and selected usage notes do not constitute independent review. The report now explicitly records the number of draft and independently reviewed entries and the provisional per-level counts. Existing user-created SRS cards are retained; edits to source metadata do not automatically rewrite saved cards.
+
+## Editorial screening (V5 phase 2)
+
+All 250 entries received a preliminary AI editorial screen of central gloss, example and Japanese translation; 38 entries were adjusted and 9 have scoped external reference records. This is not independent dictionary/native review. All entries remain ai_draft. The input ledger is vocabulary/review/records.json; vocabulary/audit.mjs validates IDs and exact snapshots, and build.mjs emits a normalized lexicon and a review report. The app continues reading the flat, backwards-compatible core.json; optional editorial_review metadata is shown in word details. No existing card is overwritten. See docs/VOCABULARY_REVIEW_PHASE2.md for residual gaps and tests.

@@ -7,6 +7,20 @@ public struct CoreWordForm: Codable, Equatable, Sendable, Identifiable {
     public var id: String { display }
 }
 
+public struct CoreWordEditorialReview: Codable, Equatable, Sendable {
+    public struct Reference: Codable, Equatable, Sendable {
+        public var url: String
+        public var scope: String
+    }
+
+    public var status: String
+    public var date: String
+    public var fields: [String]
+    public var changedFields: [String]
+    public var noteJa: String
+    public var references: [Reference]
+}
+
 public struct CoreWord: Codable, Equatable, Sendable, Identifiable {
     public var id: String
     public var language: Language
@@ -24,6 +38,7 @@ public struct CoreWord: Codable, Equatable, Sendable, Identifiable {
     public var editorialOrder: Int
     public var reviewStatus: String
     public var origin: String
+    public var editorialReview: CoreWordEditorialReview? = nil
 }
 
 public struct CorpusRank: Codable, Equatable, Sendable {

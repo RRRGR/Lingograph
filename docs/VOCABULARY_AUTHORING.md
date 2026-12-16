@@ -60,3 +60,9 @@ ID: 言語.原形.語義slug
 ```
 
 現行v1にこの項目別記録が完備されているわけではない。今後のPRで記録を蓄積し、学習語彙と辞書データを分けて発展させる。
+
+## V5 第2段階：編集確認台帳
+
+`vocabulary/review/records.json` は項目ID単位の編集確認原稿。status は `ai_editorial_screening`、fields は実際に確認した範囲、changed_fields は当該変更、references は参照URLと確認箇所。snapshot は確認対象とした版を識別するための完全な項目スナップショットで、すべてのフィールドを校閲済みと主張するものではない。原稿の変更で古い記録が残るとビルドが失敗する。再確認できない場合は台帳から該当記録を外し、未確認として扱う。新規項目は台帳がなくても草稿として生成可能。
+
+`node vocabulary/build.mjs` は既存core.jsonと別に `vocabulary/lexicon.json`（見出し語→語義→語形・例文・参照情報）および `vocabulary/review-report.json` を生成する。既存SRSの語義IDは変更しない。語形特徴は現状まだ文字列ラベルで、形態素・格・人称などの機械可読属性は別段階。編集確認は独立校閲でなく、review_status は ai_draft のまま。

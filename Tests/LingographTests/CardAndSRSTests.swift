@@ -358,6 +358,9 @@ extension CardAndSRSTests {
         let catalog = try VocabularyCatalog.load(root: root)
         XCTAssertEqual(catalog.entries.count, 250)
         XCTAssertEqual(catalog.ranks.count, 188)
+        XCTAssertTrue(catalog.entries.allSatisfy { $0.reviewStatus == "ai_draft" && $0.editorialReview?.status == "ai_editorial_screening" })
+        XCTAssertEqual(catalog.entries.filter { !($0.editorialReview?.references.isEmpty ?? true) }.count, 9)
+        XCTAssertNil(sampleCoreWord().editorialReview)
         XCTAssertEqual(Set(catalog.entries.map(\.language)), Set(Language.courseLanguages))
         XCTAssertTrue(catalog.entries.filter { $0.language == .cantonese }.allSatisfy { $0.reading != nil })
     }
