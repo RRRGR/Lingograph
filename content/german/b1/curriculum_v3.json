@@ -820,7 +820,59 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "従属節を連結する"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "経験に基づく意見を理由と対比で説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-01-ex-review-01",
+                    "german-b1-v2-lesson-01-ex-review-03",
+                    "german-b1-v2-lesson-01-ex-01",
+                    "german-b1-v2-lesson-01-ex-02",
+                    "german-b1-v2-lesson-01-ex-03",
+                    "german-b1-v2-lesson-01-ex-04",
+                    "german-b1-v2-lesson-01-v3-recall-07",
+                    "german-b1-v2-lesson-01-v3-recall-08",
+                    "german-b1-v2-lesson-01-v3-recall-09",
+                    "german-b1-v2-lesson-01-v3-review-03",
+                    "german-b1-v2-lesson-01-v3-review-07",
+                    "german-b1-v2-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-01-v4-dictation-1",
+                    "german-b1-v2-lesson-01-v4-dictation-2",
+                    "german-b1-v2-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-01-v4-cloze-1",
+                    "german-b1-v2-lesson-01-v4-cloze-2",
+                    "german-b1-v2-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1489,7 +1541,57 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "先行詞の性と節内の格"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "関係節で人物や物を詳しく特定できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-02-ex-review-01",
+                    "german-b1-v2-lesson-02-ex-review-03",
+                    "german-b1-v2-lesson-02-ex-01",
+                    "german-b1-v2-lesson-02-ex-02",
+                    "german-b1-v2-lesson-02-ex-03",
+                    "german-b1-v2-lesson-02-ex-04",
+                    "german-b1-v2-lesson-02-v3-recall-07",
+                    "german-b1-v2-lesson-02-v3-recall-08",
+                    "german-b1-v2-lesson-02-v3-recall-09",
+                    "german-b1-v2-lesson-02-v3-review-03",
+                    "german-b1-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-02-v4-dictation-1",
+                    "german-b1-v2-lesson-02-v4-dictation-2",
+                    "german-b1-v2-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-02-v4-cloze-1",
+                    "german-b1-v2-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2278,7 +2380,58 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "依頼や現実と異なる仮定を穏やかに述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-03-ex-review-01",
+                    "german-b1-v2-lesson-03-ex-review-03",
+                    "german-b1-v2-lesson-03-ex-01",
+                    "german-b1-v2-lesson-03-ex-02",
+                    "german-b1-v2-lesson-03-ex-03",
+                    "german-b1-v2-lesson-03-ex-04",
+                    "german-b1-v2-lesson-03-v3-recall-07",
+                    "german-b1-v2-lesson-03-v3-recall-08",
+                    "german-b1-v2-lesson-03-v3-recall-09",
+                    "german-b1-v2-lesson-03-v3-review-07",
+                    "german-b1-v2-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-03-v4-dictation-1",
+                    "german-b1-v2-lesson-03-v4-dictation-2",
+                    "german-b1-v2-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v2-lesson-03-v4-cloze-1",
+                    "german-b1-v2-lesson-03-v4-cloze-2",
+                    "german-b1-v2-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2924,7 +3077,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "過去の出来事を背景・順序・結果に分けて語れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-04-v3-question-01",
+                    "german-b1-v3-lesson-04-v3-question-02",
+                    "german-b1-v3-lesson-04-v3-question-03",
+                    "german-b1-v3-lesson-04-v3-recall-04",
+                    "german-b1-v3-lesson-04-v3-recall-05",
+                    "german-b1-v3-lesson-04-v3-recall-06",
+                    "german-b1-v3-lesson-04-v3-review-01",
+                    "german-b1-v3-lesson-04-v3-review-03",
+                    "german-b1-v3-lesson-04-v3-review-07",
+                    "german-b1-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-04-v4-dictation-1",
+                    "german-b1-v3-lesson-04-v4-dictation-2",
+                    "german-b1-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-04-v4-cloze-1",
+                    "german-b1-v3-lesson-04-v4-cloze-2",
+                    "german-b1-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3528,7 +3725,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "誤解を説明し、具体的な対応を依頼できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-05-v3-question-01",
+                    "german-b1-v3-lesson-05-v3-question-02",
+                    "german-b1-v3-lesson-05-v3-question-03",
+                    "german-b1-v3-lesson-05-v3-recall-04",
+                    "german-b1-v3-lesson-05-v3-recall-05",
+                    "german-b1-v3-lesson-05-v3-recall-06",
+                    "german-b1-v3-lesson-05-v3-review-01",
+                    "german-b1-v3-lesson-05-v3-review-03",
+                    "german-b1-v3-lesson-05-v3-review-07",
+                    "german-b1-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-05-v4-dictation-1",
+                    "german-b1-v3-lesson-05-v4-dictation-2",
+                    "german-b1-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-05-v4-cloze-2",
+                    "german-b1-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4303,7 +4543,37 @@
                 "before_prep_known_tokens": 16
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "経験と希望をつなげて選択理由を述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-06-v3-question-01",
+                    "german-b1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v3-lesson-06-v3-question-03",
+                    "german-b1-v3-lesson-06-v3-review-01",
+                    "german-b1-v3-lesson-06-v3-review-03",
+                    "german-b1-v3-lesson-06-v3-review-07",
+                    "german-b1-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4989,7 +5259,54 @@
                   "gender": "feminine"
                 }
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "日常の作業を動作受動で説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-b1-v4-lesson-07-v4-question-1",
+                    "german-b1-v4-lesson-07-v4-question-2",
+                    "german-b1-v4-lesson-07-v4-question-3",
+                    "german-b1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-b1-v4-lesson-07-v4-form-1-2",
+                    "german-b1-v4-lesson-07-v4-form-2-2",
+                    "german-b1-v4-lesson-07-v4-form-2-3",
+                    "german-b1-v4-lesson-07-v4-form-3-2",
+                    "german-b1-v4-lesson-07-v4-cloze-1",
+                    "german-b1-v4-lesson-07-v4-cloze-2",
+                    "german-b1-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-b1-v4-lesson-07-v4-dictation-1",
+                    "german-b1-v4-lesson-07-v4-dictation-2",
+                    "german-b1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "german.transfer.b1",
+                "prompt_ja": "図書館で本が返却され、整理される流れを説明する。",
+                "criteria_ja": "動作受動、過去分詞、主語の選択。",
+                "sample_answer": "Die Bücher werden zurückgegeben. Danach werden sie sortiert."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

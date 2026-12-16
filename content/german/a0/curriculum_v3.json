@@ -555,7 +555,93 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "丁寧に名乗り、相手の名前を尋ねられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-01-ex-01",
+                    "german-a0-v2-lesson-01-ex-02",
+                    "german-a0-v2-lesson-01-ex-03",
+                    "german-a0-v2-lesson-01-ex-04",
+                    "german-a0-v2-lesson-01-v3-recall-05",
+                    "german-a0-v2-lesson-01-v3-recall-06"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-01-v4-dictation-1",
+                    "german-a0-v2-lesson-01-v4-dictation-2",
+                    "german-a0-v2-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-01-v4-cloze-1",
+                    "german-a0-v2-lesson-01-v4-cloze-2",
+                    "german-a0-v2-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": [
+                {
+                  "id": "german.pronunciation.vowel-length",
+                  "title_ja": "母音の長短",
+                  "instruction_ja": "長母音と短母音は長さだけでなく音質も異なることがある。音を聞いて比べる。",
+                  "examples": [
+                    {
+                      "text": "bieten",
+                      "note_ja": "提供する"
+                    },
+                    {
+                      "text": "bitten",
+                      "note_ja": "頼む"
+                    }
+                  ]
+                },
+                {
+                  "id": "german.pronunciation.umlaut",
+                  "title_ja": "ウムラウト",
+                  "instruction_ja": "üは舌をiの位置に保ち唇を丸める。uとの違いを聞いてまねる。",
+                  "examples": [
+                    {
+                      "text": "Mutter",
+                      "note_ja": "母"
+                    },
+                    {
+                      "text": "Mütter",
+                      "note_ja": "母たち"
+                    }
+                  ]
+                },
+                {
+                  "id": "german.pronunciation.ch",
+                  "title_ja": "chの二つの音",
+                  "instruction_ja": "ichのchとachのchは調音位置が異なる。前の母音との関係に注意する。",
+                  "examples": [
+                    {
+                      "text": "ich",
+                      "note_ja": "私"
+                    },
+                    {
+                      "text": "Buch",
+                      "note_ja": "本"
+                    }
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -1074,7 +1160,47 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "身近な物を不定冠詞付きで紹介できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-02-ex-review-01",
+                    "german-a0-v2-lesson-02-ex-01",
+                    "german-a0-v2-lesson-02-ex-02",
+                    "german-a0-v2-lesson-02-ex-03",
+                    "german-a0-v2-lesson-02-ex-04",
+                    "german-a0-v2-lesson-02-v3-recall-06"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-02-v4-dictation-1",
+                    "german-a0-v2-lesson-02-v4-dictation-2",
+                    "german-a0-v2-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-02-v4-cloze-1",
+                    "german-a0-v2-lesson-02-v4-cloze-2",
+                    "german-a0-v2-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1656,7 +1782,49 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "飲み物を一つ丁寧に注文できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-03-ex-review-01",
+                    "german-a0-v2-lesson-03-ex-01",
+                    "german-a0-v2-lesson-03-ex-02",
+                    "german-a0-v2-lesson-03-ex-03",
+                    "german-a0-v2-lesson-03-ex-04",
+                    "german-a0-v2-lesson-03-v3-recall-06",
+                    "german-a0-v2-lesson-03-v3-recall-07",
+                    "german-a0-v2-lesson-03-v3-recall-08"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-03-v4-dictation-1",
+                    "german-a0-v2-lesson-03-v4-dictation-2",
+                    "german-a0-v2-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v2-lesson-03-v4-cloze-1",
+                    "german-a0-v2-lesson-03-v4-cloze-2",
+                    "german-a0-v2-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2244,7 +2412,49 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "1〜10の数字と値段を尋ねる表現を使える",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-04-v3-question-01",
+                    "german-a0-v3-lesson-04-v3-question-02",
+                    "german-a0-v3-lesson-04-v3-question-03",
+                    "german-a0-v3-lesson-04-v3-recall-04",
+                    "german-a0-v3-lesson-04-v3-recall-05",
+                    "german-a0-v3-lesson-04-v3-recall-06",
+                    "german-a0-v3-lesson-04-v3-review-01",
+                    "german-a0-v3-lesson-04-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-04-v4-dictation-1",
+                    "german-a0-v3-lesson-04-v4-dictation-2",
+                    "german-a0-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-04-v4-cloze-1",
+                    "german-a0-v3-lesson-04-v4-cloze-2",
+                    "german-a0-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2785,7 +2995,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "人称と sein の基本形で自己紹介できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-05-v3-question-01",
+                    "german-a0-v3-lesson-05-v3-question-02",
+                    "german-a0-v3-lesson-05-v3-question-03",
+                    "german-a0-v3-lesson-05-v3-recall-04",
+                    "german-a0-v3-lesson-05-v3-recall-05",
+                    "german-a0-v3-lesson-05-v3-recall-06",
+                    "german-a0-v3-lesson-05-v3-review-01",
+                    "german-a0-v3-lesson-05-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-05-v4-dictation-1",
+                    "german-a0-v3-lesson-05-v4-dictation-2",
+                    "german-a0-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-05-v4-cloze-1",
+                    "german-a0-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3308,7 +3559,35 @@
                 "before_prep_known_tokens": 1
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "値段と注文内容を短い会話から読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-06-v3-question-01",
+                    "german-a0-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v3-lesson-06-v3-question-03",
+                    "german-a0-v3-lesson-06-v3-review-01",
+                    "german-a0-v3-lesson-06-v3-review-03"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3943,7 +4222,53 @@
                   "gender": "feminine"
                 }
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "名前や物の綴りを正確に書ける",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "german-a0-v4-lesson-07-v4-question-1",
+                    "german-a0-v4-lesson-07-v4-question-2",
+                    "german-a0-v4-lesson-07-v4-question-3",
+                    "german-a0-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "german-a0-v4-lesson-07-v4-form-1-2",
+                    "german-a0-v4-lesson-07-v4-form-2-2",
+                    "german-a0-v4-lesson-07-v4-form-3-2",
+                    "german-a0-v4-lesson-07-v4-cloze-1",
+                    "german-a0-v4-lesson-07-v4-cloze-2",
+                    "german-a0-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "german-a0-v4-lesson-07-v4-dictation-1",
+                    "german-a0-v4-lesson-07-v4-dictation-2",
+                    "german-a0-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "german.transfer.a0",
+                "prompt_ja": "部屋にある物を三つ選び、冠詞と名詞を書いて大文字を確認する。",
+                "criteria_ja": "名詞の大文字、正しい冠詞、綴り。",
+                "sample_answer": "der Tisch, die Tasche, das Buch"
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "language": "swedish",
+  "review_status": "ai_draft",
+  "tasks": [
+    {
+      "lesson_key": "a0-07",
+      "id": "swedish.transfer.a0",
+      "prompt_ja": "å・ä・öを含む単語を一つずつ書き、読みを確認する。",
+      "criteria_ja": "三種類の母音字を混同しない。",
+      "sample_answer": "år, äpple, ö"
+    },
+    {
+      "lesson_key": "a1-07",
+      "id": "swedish.transfer.a1",
+      "prompt_ja": "大きな本と小さな机を指して、どちらが欲しいか伝える。",
+      "criteria_ja": "指示詞、形容詞、名詞の定形の一致。",
+      "sample_answer": "Jag vill ha den stora boken och det lilla bordet."
+    },
+    {
+      "lesson_key": "a2-07",
+      "id": "swedish.transfer.a2",
+      "prompt_ja": "女性が自分の本を読む場合と別の女性の本を読む場合を対比する。",
+      "criteria_ja": "sinとhennesの違いを明確にする。",
+      "sample_answer": "Hon läser sin bok. Hon läser hennes bok."
+    },
+    {
+      "lesson_key": "b1-07",
+      "id": "swedish.transfer.b1",
+      "prompt_ja": "好きな活動を述べ、相手の意見に反対し、さらに調べたいと言う。",
+      "criteria_ja": "動詞小辞を含む表現を適切に使う。",
+      "sample_answer": "Jag tycker om att läsa. Jag håller inte med. Jag vill ta reda på mer."
+    },
+    {
+      "lesson_key": "b2-07",
+      "id": "swedish.transfer.b2",
+      "prompt_ja": "報告の結論が暫定的であると説明し、次の調査が必要だと述べる。",
+      "criteria_ja": "根拠と評価を区別し、留保する。",
+      "sample_answer": "Såvitt jag vet behöver vi mer underlag. Slutsatsen är dock preliminär."
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": "swedish.pronunciation.quantity",
+      "title_ja": "母音と子音の長さ",
+      "instruction_ja": "強勢のある音節で母音と後続子音の長さを比べる。音質の違いにも注意する。",
+      "examples": [
+        {
+          "text": "tak",
+          "note_ja": "屋根"
+        },
+        {
+          "text": "tack",
+          "note_ja": "ありがとう"
+        }
+      ]
+    },
+    {
+      "id": "swedish.pronunciation.vowels",
+      "title_ja": "å・ä・ö",
+      "instruction_ja": "文字を見て音を聞き、口の形を比べる。日本語の母音に完全には対応しない。",
+      "examples": [
+        {
+          "text": "år",
+          "note_ja": "年"
+        },
+        {
+          "text": "äta",
+          "note_ja": "食べる"
+        },
+        {
+          "text": "öl",
+          "note_ja": "ビール"
+        }
+      ]
+    },
+    {
+      "id": "swedish.pronunciation.stress",
+      "title_ja": "強勢と動詞小辞",
+      "instruction_ja": "動詞小辞の強勢を文中で聞く。方言差があり、合成音声で正確なピッチアクセントの評価はできない。",
+      "examples": [
+        {
+          "text": "Jag tycker om musik.",
+          "note_ja": "音楽が好きです"
+        },
+        {
+          "text": "Jag tar reda på det.",
+          "note_ja": "それを調べます"
+        }
+      ]
+    }
+  ]
+}

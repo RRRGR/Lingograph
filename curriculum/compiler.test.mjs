@@ -115,3 +115,25 @@ test("morphological projections retain alternative readings and unknown labels",
  assert.equal(morphologyForForm("cantonese","方向補語").analyses[0].construction,"directional_complement");
  assert.deepEqual(morphologyForForm("german","unknown").unmapped_labels,["unknown"]);
 });
+
+import {attachSkills} from "./skills.mjs";
+for(const language of languages){
+ test(language+" - skill plan and self-check tasks preserve exercise IDs",()=>{
+   const fresh=()=>extendCurriculum(language,buildCurriculumV3(language,language==="finnish"?{}:buildCurriculum(language,read("v2/"+language+".txt")),read("v3/"+language+".txt"),read("v3/readers/"+language+".txt")).manifests,read("v4/"+language+".txt"),read("v4/readers/"+language+".txt")).manifests;
+   const source=JSON.parse(read("skills/"+language+".json"));
+   const m=fresh(),lessons=Object.values(m).flatMap(m=>m.units.flatMap(u=>u.lessons));
+   const before=lessons.map(l=>l.exercises.map(e=>e.id));
+   const report=attachSkills(language,m,source);
+   assert.equal(report.lessons,36);assert.equal(report.transfer_tasks,5);assert.equal(report.pronunciation_activities,3);
+   assert.deepEqual(lessons.map(l=>l.exercises.map(e=>e.id)),before);
+   for(const lesson of lessons){
+     const plan=lesson.learning_plan.skill_plan;
+     assert.deepEqual(plan.practice_groups.flatMap(g=>g.exercise_ids).sort(),lesson.exercises.map(e=>e.id).sort());
+     assert.ok(plan.unassessed_skills.includes("spoken_interaction"));
+   }
+   const bad=structuredClone(source);bad.tasks[0].lesson_key="unknown";
+   assert.throws(()=>attachSkills(language,fresh(),bad),/invalid transfer task/);
+   const duplicate=structuredClone(source);duplicate.pronunciation.push(duplicate.pronunciation[0]);
+   assert.throws(()=>attachSkills(language,fresh(),duplicate),/invalid skills ID/);
+ });
+}

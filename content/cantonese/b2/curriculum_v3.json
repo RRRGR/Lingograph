@@ -799,7 +799,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "利点と欠点を整理し、自分の意見を説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-01-ex-review-01",
+                    "cantonese-b2-v2-lesson-01-ex-review-03",
+                    "cantonese-b2-v2-lesson-01-ex-01",
+                    "cantonese-b2-v2-lesson-01-ex-02",
+                    "cantonese-b2-v2-lesson-01-ex-03",
+                    "cantonese-b2-v2-lesson-01-ex-04",
+                    "cantonese-b2-v2-lesson-01-v3-recall-07",
+                    "cantonese-b2-v2-lesson-01-v3-recall-08",
+                    "cantonese-b2-v2-lesson-01-v3-recall-09",
+                    "cantonese-b2-v2-lesson-01-v3-review-03",
+                    "cantonese-b2-v2-lesson-01-v3-review-07",
+                    "cantonese-b2-v2-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-01-v4-dictation-1",
+                    "cantonese-b2-v2-lesson-01-v4-dictation-2",
+                    "cantonese-b2-v2-lesson-01-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1499,7 +1543,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "伝聞・推測・自身の判断を分けて説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-02-ex-review-01",
+                    "cantonese-b2-v2-lesson-02-ex-review-03",
+                    "cantonese-b2-v2-lesson-02-ex-01",
+                    "cantonese-b2-v2-lesson-02-ex-02",
+                    "cantonese-b2-v2-lesson-02-ex-03",
+                    "cantonese-b2-v2-lesson-02-ex-04",
+                    "cantonese-b2-v2-lesson-02-v3-recall-07",
+                    "cantonese-b2-v2-lesson-02-v3-recall-08",
+                    "cantonese-b2-v2-lesson-02-v3-recall-09",
+                    "cantonese-b2-v2-lesson-02-v3-review-03",
+                    "cantonese-b2-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-02-v4-dictation-1",
+                    "cantonese-b2-v2-lesson-02-v4-dictation-2",
+                    "cantonese-b2-v2-lesson-02-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2221,7 +2308,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "相手の意見を認めつつ、自分の提案を根拠付きで述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-03-ex-review-01",
+                    "cantonese-b2-v2-lesson-03-ex-review-03",
+                    "cantonese-b2-v2-lesson-03-ex-01",
+                    "cantonese-b2-v2-lesson-03-ex-02",
+                    "cantonese-b2-v2-lesson-03-ex-03",
+                    "cantonese-b2-v2-lesson-03-ex-04",
+                    "cantonese-b2-v2-lesson-03-v3-recall-07",
+                    "cantonese-b2-v2-lesson-03-v3-recall-08",
+                    "cantonese-b2-v2-lesson-03-v3-recall-09",
+                    "cantonese-b2-v2-lesson-03-v3-review-07",
+                    "cantonese-b2-v2-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v2-lesson-03-v4-dictation-1",
+                    "cantonese-b2-v2-lesson-03-v4-dictation-2",
+                    "cantonese-b2-v2-lesson-03-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2805,7 +2935,43 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "調査結果の増減を慎重に説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-04-v3-question-01",
+                    "cantonese-b2-v3-lesson-04-v3-question-02",
+                    "cantonese-b2-v3-lesson-04-v3-question-03",
+                    "cantonese-b2-v3-lesson-04-v3-recall-04",
+                    "cantonese-b2-v3-lesson-04-v3-recall-05",
+                    "cantonese-b2-v3-lesson-04-v3-recall-06",
+                    "cantonese-b2-v3-lesson-04-v3-review-01",
+                    "cantonese-b2-v3-lesson-04-v3-review-03",
+                    "cantonese-b2-v3-lesson-04-v3-review-07",
+                    "cantonese-b2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-04-v4-dictation-1",
+                    "cantonese-b2-v3-lesson-04-v4-dictation-2",
+                    "cantonese-b2-v3-lesson-04-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3414,7 +3580,43 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "留保付きの賛成と条件を説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-05-v3-question-01",
+                    "cantonese-b2-v3-lesson-05-v3-question-02",
+                    "cantonese-b2-v3-lesson-05-v3-question-03",
+                    "cantonese-b2-v3-lesson-05-v3-recall-04",
+                    "cantonese-b2-v3-lesson-05-v3-recall-05",
+                    "cantonese-b2-v3-lesson-05-v3-recall-06",
+                    "cantonese-b2-v3-lesson-05-v3-review-01",
+                    "cantonese-b2-v3-lesson-05-v3-review-03",
+                    "cantonese-b2-v3-lesson-05-v3-review-07",
+                    "cantonese-b2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-05-v4-dictation-1",
+                    "cantonese-b2-v3-lesson-05-v4-dictation-2",
+                    "cantonese-b2-v3-lesson-05-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4151,7 +4353,37 @@
                 "before_prep_known_tokens": 22
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "伝聞と自分の判断、条件を読み分けられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-06-v3-question-01",
+                    "cantonese-b2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v3-lesson-06-v3-question-03",
+                    "cantonese-b2-v3-lesson-06-v3-review-01",
+                    "cantonese-b2-v3-lesson-06-v3-review-03",
+                    "cantonese-b2-v3-lesson-06-v3-review-07",
+                    "cantonese-b2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4867,7 +5099,48 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "資料不足を明示し暫定的な結論を述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-07-v4-question-1",
+                    "cantonese-b2-v4-lesson-07-v4-question-2",
+                    "cantonese-b2-v4-lesson-07-v4-question-3",
+                    "cantonese-b2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "guided_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-07-v4-question-4"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-07-v4-dictation-1",
+                    "cantonese-b2-v4-lesson-07-v4-dictation-2",
+                    "cantonese-b2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "cantonese.transfer.b2",
+                "prompt_ja": "調査資料が不足していると伝え、結論を急がないよう提案する。",
+                "criteria_ja": "資料不足、判断の留保、次の行動。",
+                "sample_answer": "而家資料未夠，未可以落結論。我哋要再確認。"
+              },
+              "pronunciation": []
+            }
           }
         },
         {
@@ -5557,7 +5830,39 @@
               }
             ],
             "grammar_concepts": [],
-            "lexemes": []
+            "lexemes": [],
+            "skill_plan": {
+              "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-08-v4-question-1",
+                    "cantonese-b2-v4-lesson-08-v4-question-2"
+                  ]
+                },
+                {
+                  "skill": "guided_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-08-v4-question-3"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "cantonese-b2-v4-lesson-08-v4-review"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         }
       ]

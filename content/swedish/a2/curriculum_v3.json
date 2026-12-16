@@ -711,7 +711,57 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "supinumによる完了時制"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "昨日したことと現在につながる経験を話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-01-ex-review-01",
+                    "swedish-a2-v2-lesson-01-ex-review-03",
+                    "swedish-a2-v2-lesson-01-ex-01",
+                    "swedish-a2-v2-lesson-01-ex-02",
+                    "swedish-a2-v2-lesson-01-ex-03",
+                    "swedish-a2-v2-lesson-01-ex-04",
+                    "swedish-a2-v2-lesson-01-v3-recall-07",
+                    "swedish-a2-v2-lesson-01-v3-recall-08",
+                    "swedish-a2-v2-lesson-01-v3-recall-09",
+                    "swedish-a2-v2-lesson-01-v3-review-03",
+                    "swedish-a2-v2-lesson-01-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-01-v4-dictation-1",
+                    "swedish-a2-v2-lesson-01-v4-dictation-2",
+                    "swedish-a2-v2-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-01-v4-cloze-1",
+                    "swedish-a2-v2-lesson-01-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1364,7 +1414,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "理由を添えて誘いを断り、代替案を出せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-02-ex-review-01",
+                    "swedish-a2-v2-lesson-02-ex-review-03",
+                    "swedish-a2-v2-lesson-02-ex-01",
+                    "swedish-a2-v2-lesson-02-ex-02",
+                    "swedish-a2-v2-lesson-02-ex-03",
+                    "swedish-a2-v2-lesson-02-ex-04",
+                    "swedish-a2-v2-lesson-02-v3-recall-07",
+                    "swedish-a2-v2-lesson-02-v3-recall-08",
+                    "swedish-a2-v2-lesson-02-v3-recall-09",
+                    "swedish-a2-v2-lesson-02-v3-review-03",
+                    "swedish-a2-v2-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-02-v4-dictation-1",
+                    "swedish-a2-v2-lesson-02-v4-dictation-2",
+                    "swedish-a2-v2-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-02-v4-cloze-1",
+                    "swedish-a2-v2-lesson-02-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2015,7 +2109,56 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "比較の対象"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "形容詞を名詞に一致させ、比較して選べる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-03-ex-review-01",
+                    "swedish-a2-v2-lesson-03-ex-review-03",
+                    "swedish-a2-v2-lesson-03-ex-01",
+                    "swedish-a2-v2-lesson-03-ex-02",
+                    "swedish-a2-v2-lesson-03-ex-03",
+                    "swedish-a2-v2-lesson-03-ex-04",
+                    "swedish-a2-v2-lesson-03-v3-recall-07",
+                    "swedish-a2-v2-lesson-03-v3-recall-08",
+                    "swedish-a2-v2-lesson-03-v3-recall-09",
+                    "swedish-a2-v2-lesson-03-v3-review-07",
+                    "swedish-a2-v2-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-03-v4-dictation-1",
+                    "swedish-a2-v2-lesson-03-v4-dictation-2",
+                    "swedish-a2-v2-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v2-lesson-03-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2619,7 +2762,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "症状を伝え、助言を理解できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-04-v3-question-01",
+                    "swedish-a2-v3-lesson-04-v3-question-02",
+                    "swedish-a2-v3-lesson-04-v3-question-03",
+                    "swedish-a2-v3-lesson-04-v3-recall-04",
+                    "swedish-a2-v3-lesson-04-v3-recall-05",
+                    "swedish-a2-v3-lesson-04-v3-recall-06",
+                    "swedish-a2-v3-lesson-04-v3-review-01",
+                    "swedish-a2-v3-lesson-04-v3-review-03",
+                    "swedish-a2-v3-lesson-04-v3-review-07",
+                    "swedish-a2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-04-v4-dictation-1",
+                    "swedish-a2-v3-lesson-04-v4-dictation-2",
+                    "swedish-a2-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-04-v4-cloze-1",
+                    "swedish-a2-v3-lesson-04-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3250,7 +3436,51 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "目的の不定詞構文"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "時刻と目的、優先事項をまとめて話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-05-v3-question-01",
+                    "swedish-a2-v3-lesson-05-v3-question-02",
+                    "swedish-a2-v3-lesson-05-v3-question-03",
+                    "swedish-a2-v3-lesson-05-v3-recall-04",
+                    "swedish-a2-v3-lesson-05-v3-recall-05",
+                    "swedish-a2-v3-lesson-05-v3-recall-06",
+                    "swedish-a2-v3-lesson-05-v3-review-01",
+                    "swedish-a2-v3-lesson-05-v3-review-03",
+                    "swedish-a2-v3-lesson-05-v3-review-07",
+                    "swedish-a2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-05-v4-dictation-1",
+                    "swedish-a2-v3-lesson-05-v4-dictation-2",
+                    "swedish-a2-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-05-v4-cloze-1",
+                    "swedish-a2-v3-lesson-05-v4-cloze-2",
+                    "swedish-a2-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3954,7 +4184,37 @@
                 "before_prep_known_tokens": 18
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "過去の状態と助言、代替案を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-06-v3-question-01",
+                    "swedish-a2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v3-lesson-06-v3-question-03",
+                    "swedish-a2-v3-lesson-06-v3-review-01",
+                    "swedish-a2-v3-lesson-06-v3-review-03",
+                    "swedish-a2-v3-lesson-06-v3-review-07",
+                    "swedish-a2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4642,7 +4902,54 @@
                   "gender": "common"
                 }
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "主語自身の所有と他者の所有を区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "swedish-a2-v4-lesson-07-v4-question-1",
+                    "swedish-a2-v4-lesson-07-v4-question-2",
+                    "swedish-a2-v4-lesson-07-v4-question-3",
+                    "swedish-a2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "swedish-a2-v4-lesson-07-v4-form-1-2",
+                    "swedish-a2-v4-lesson-07-v4-form-1-3",
+                    "swedish-a2-v4-lesson-07-v4-form-3-2",
+                    "swedish-a2-v4-lesson-07-v4-form-3-3",
+                    "swedish-a2-v4-lesson-07-v4-cloze-1",
+                    "swedish-a2-v4-lesson-07-v4-cloze-2",
+                    "swedish-a2-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "swedish-a2-v4-lesson-07-v4-dictation-1",
+                    "swedish-a2-v4-lesson-07-v4-dictation-2",
+                    "swedish-a2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "swedish.transfer.a2",
+                "prompt_ja": "女性が自分の本を読む場合と別の女性の本を読む場合を対比する。",
+                "criteria_ja": "sinとhennesの違いを明確にする。",
+                "sample_answer": "Hon läser sin bok. Hon läser hennes bok."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
