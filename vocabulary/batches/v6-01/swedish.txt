@@ -1,0 +1,25 @@
+a0|interaction|vi|pronoun|we|私たち|oss=目的格|主語にvi、目的語にossを使う。|Vi bor här.|私たちはここに住んでいます。
+a0|interaction|ni|pronoun|you-plural|あなたたち|er=目的格|複数の相手を指す。現代では単数の相手には通常du。|Var bor ni?|皆さんはどこに住んでいますか。
+a0|questions|vem|pronoun|who|誰||人を尋ねる。|Vem är det?|それは誰ですか。
+a0|questions|vad|pronoun|what|何||物や事柄を尋ねる。|Vad är det?|それは何ですか。
+a0|questions|var|adverb|where|どこ||場所を尋ねる。方向にはvartも使う。|Var bor du?|どこに住んでいますか。
+a0|questions|hur|adverb|how|どのように||様子や方法を尋ねる。|Hur mår du?|元気ですか。
+a0|interaction|det här|expression|this|これ||近くの物を指す。|Vad är det här?|これは何ですか。
+a0|interaction|förlåt|interjection|sorry|ごめんなさい||謝罪に使う。|Förlåt, jag är sen.|ごめんなさい、遅れました。
+a0|numbers|en|numeral|one|一|ett=ett語|ett語の前ではett。|En bok, tack.|本を一冊お願いします。
+a0|numbers|två|numeral|two|二||複数名詞と組み合わせる。|Två böcker, tack.|本を二冊お願いします。
+a1|food|äta|verb|eat|食べる|äter=現在;åt=過去;ätit=スピーヌム（ha と完了時制を作る形）|不規則動詞。|Jag äter bröd.|パンを食べます。
+a1|food|dricka|verb|drink|飲む|dricker=現在;drack=過去;druckit=スピーヌム（ha と完了時制を作る形）|不規則動詞。|Jag dricker vatten.|水を飲みます。
+a1|shopping|köpa|verb|buy|買う|köper=現在;köpte=過去;köpt=スピーヌム（ha と完了時制を作る形）|買う物を後ろに置く。|Jag köper en bok.|本を一冊買います。
+a1|shopping|pengar|noun|money|お金|pengarna=定複数|通常は複数形pengarでお金を表す。|Jag har inga pengar.|お金がありません。
+a1|food|bröd|noun|bread|パン|brödet=定単数|ett bröd。物質としては通常無冠詞。|Jag vill ha bröd.|パンが欲しいです。
+a1|interaction|vilja|verb|want|〜したい、欲しい|vill=現在;ville=過去;velat=スピーヌム（ha と完了時制を作る形）|villの後の動詞は通常attなしの不定詞。|Jag vill gå hem.|家に帰りたいです。
+a1|interaction|läsa|verb|read|読む|läser=現在;läste=過去;läst=スピーヌム（ha と完了時制を作る形）|読む物を後ろに置く。|Jag läser en bok.|本を読みます。
+a1|interaction|tala|verb|speak|話す|talar=現在;talade=過去;talat=スピーヌム（ha と完了時制を作る形）|言語名とともに使える。|Jag talar svenska.|スウェーデン語を話します。
+a1|time|imorgon|adverb|tomorrow|明日|i morgon=別表記|二語表記も使われる。|Jag kommer imorgon.|明日来ます。
+a1|time|igår|adverb|yesterday|昨日|i går=別表記|二語表記も使われる。|Jag var här igår.|昨日ここにいました。
+a1|time|nu|adverb|now|今||現在の時点。|Jag går nu.|今行きます。
+a1|people|familj|noun|family|家族|familjen=定単数;familjer=不定複数|en familj。|Min familj bor här.|私の家族はここに住んでいます。
+a1|places|station|noun|station|駅|stationen=定単数;stationer=不定複数|en station。|Var ligger stationen?|駅はどこですか。
+a1|transport|buss|noun|bus|バス|bussen=定単数;bussar=不定複数|en buss。åka bussでバスに乗る。|Jag åker buss.|バスで行きます。
+a1|shopping|dyr|adjective|expensive|高い|dyrt=ett語;dyra=定形・複数|価格について使う形容詞。|Boken är dyr.|その本は高いです。

@@ -70,7 +70,7 @@ public struct VocabularyView: View {
                     ProgressView(value: Double(retained), total: Double(max(1, core.count)))
                     Text("定着目安 \(retained)/\(core.count) 項目（意味カードの間隔・最終評価による目安）")
                         .font(.caption)
-                    Text("独自編集の試作版。各言語50項目、レベルは暫定。頻度は字幕の語形順位で、CEFRの認定ではありません。")
+                    Text("独自編集の草稿。選択中の言語は全レベル合計\(store.vocabularyCatalog.entries.filter { $0.language == language }.count)項目。レベルは暫定で、CEFRの認定ではありません。")
                         .font(.caption).foregroundStyle(.secondary)
                 }
                 Section("今日の単語学習") {
@@ -315,6 +315,11 @@ struct CoreWordDetail: View {
             }
             Section("編集情報") {
                 Text(word.origin == "lesson" ? "既存教材の語彙・語形（校閲前）" : "Lingograph 独自編集草稿（母語話者校閲前）")
+                if let selection = word.selection {
+                    Text("採用理由：\(selection.reasonJa)").font(.caption)
+                    Text("追加バッチ：\(selection.batch)・頻度未照合・独立校閲前")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
                 if let review = word.editorialReview, review.status == "ai_editorial_screening" {
                     Text("AI編集確認：\(review.date)（中心義・例文・日本語訳）")
                         .font(.caption)
@@ -391,7 +396,7 @@ private struct VocabularyGuideView: View {
                         .font(.subheadline)
                 }
                 Section("教材について") {
-                    Text("標準語彙帳は各言語50項目のAI編集草稿です。レベルは暫定、字幕の頻度は語形の順位です。広東語頻度は未収録で、母語話者校閲も未実施です。")
+                    Text("標準語彙帳はAI編集草稿です。レベルは暫定、字幕の頻度は照合済みの語形の順位です。未照合の項目に順位を付けていません。母語話者校閲は未実施です。")
                         .font(.caption)
                 }
             }

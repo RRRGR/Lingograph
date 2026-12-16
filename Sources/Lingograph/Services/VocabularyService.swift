@@ -22,6 +22,16 @@ public struct CoreWordEditorialReview: Codable, Equatable, Sendable {
     public var references: [Reference]
 }
 
+public struct CoreWordSelection: Codable, Equatable, Sendable {
+    public var batch: String
+    public var topic: String
+    public var reasonJa: String
+    public var selectionMethod: String
+    public var frequencyStatus: String
+    public var levelStatus: String
+    public var reviewStatus: String
+}
+
 public struct CoreWord: Codable, Equatable, Sendable, Identifiable {
     public var id: String
     public var language: Language
@@ -41,6 +51,7 @@ public struct CoreWord: Codable, Equatable, Sendable, Identifiable {
     public var origin: String
     public var editorialReview: CoreWordEditorialReview? = nil
     public var lexicalFeatures: [String: String]? = nil
+    public var selection: CoreWordSelection? = nil
 }
 
 public struct CorpusRank: Codable, Equatable, Sendable {

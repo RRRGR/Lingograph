@@ -312,6 +312,296 @@
     }
   },
   {
+    "id": "cantonese.佢.third-person",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "佢",
+    "part_of_speech": "pronoun",
+    "sense_id": "third-person",
+    "meaning_ja": "その人、彼・彼女",
+    "forms": [],
+    "usage_ja": "性別を区別しない三人称。",
+    "example": "佢係我朋友。",
+    "example_translation_ja": "その人は私の友人です。",
+    "reading": "keoi5",
+    "example_reading": "keoi5 hai6 ngo5 pang4 jau5",
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.我哋.we",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "我哋",
+    "part_of_speech": "pronoun",
+    "sense_id": "we",
+    "meaning_ja": "私たち",
+    "forms": [],
+    "usage_ja": "哋は人称代名詞の複数標識。",
+    "example": "我哋去。",
+    "example_translation_ja": "私たちは行きます。",
+    "reading": "ngo5 dei6",
+    "example_reading": "ngo5 dei6 heoi3",
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.咩.what",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "咩",
+    "part_of_speech": "pronoun",
+    "sense_id": "what",
+    "meaning_ja": "何",
+    "forms": [],
+    "usage_ja": "口語の疑問詞。",
+    "example": "呢個係咩呀？",
+    "example_translation_ja": "これは何ですか。",
+    "reading": "me1",
+    "example_reading": "ni1 go3 hai6 me1 aa3",
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.邊度.where",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "邊度",
+    "part_of_speech": "adverb",
+    "sense_id": "where",
+    "meaning_ja": "どこ",
+    "forms": [],
+    "usage_ja": "場所を尋ねる。",
+    "example": "你住邊度呀？",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": "bin1 dou6",
+    "example_reading": "nei5 zyu6 bin1 dou6 aa3",
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.幾多.how-many",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "幾多",
+    "part_of_speech": "pronoun",
+    "sense_id": "how-many",
+    "meaning_ja": "いくつ、いくら",
+    "forms": [],
+    "usage_ja": "数量や価格を尋ねる。",
+    "example": "幾多錢呀？",
+    "example_translation_ja": "いくらですか。",
+    "reading": "gei2 do1",
+    "example_reading": "gei2 do1 cin2 aa3",
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.呢個.this",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "呢個",
+    "part_of_speech": "expression",
+    "sense_id": "this",
+    "meaning_ja": "これ",
+    "forms": [],
+    "usage_ja": "呢＋量詞個。",
+    "example": "我要呢個。",
+    "example_translation_ja": "これが欲しいです。",
+    "reading": "ni1 go3",
+    "example_reading": "ngo5 jiu3 ni1 go3",
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.嗰個.that",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "嗰個",
+    "part_of_speech": "expression",
+    "sense_id": "that",
+    "meaning_ja": "あれ、それ",
+    "forms": [],
+    "usage_ja": "離れた対象を指す。",
+    "example": "嗰個係咩呀？",
+    "example_translation_ja": "あれは何ですか。",
+    "reading": "go2 go3",
+    "example_reading": "go2 go3 hai6 me1 aa3",
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.一.one",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "一",
+    "part_of_speech": "numeral",
+    "sense_id": "one",
+    "meaning_ja": "一",
+    "forms": [],
+    "usage_ja": "量詞の前に置く。",
+    "example": "一本書。",
+    "example_translation_ja": "本一冊。",
+    "reading": "jat1",
+    "example_reading": "jat1 bun2 syu1",
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.兩.two",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "兩",
+    "part_of_speech": "numeral",
+    "sense_id": "two",
+    "meaning_ja": "二、二つ",
+    "forms": [],
+    "usage_ja": "量詞の前の二。番号などの二とは使い分ける。",
+    "example": "兩本書。",
+    "example_translation_ja": "本二冊。",
+    "reading": "loeng5",
+    "example_reading": "loeng5 bun2 syu1",
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.對唔住.sorry",
+    "language": "cantonese",
+    "level": "a0",
+    "lemma": "對唔住",
+    "part_of_speech": "expression",
+    "sense_id": "sorry",
+    "meaning_ja": "すみません",
+    "forms": [],
+    "usage_ja": "謝罪の表現。",
+    "example": "對唔住呀。",
+    "example_translation_ja": "ごめんなさい。",
+    "reading": "deoi3 m4 zyu6",
+    "example_reading": "deoi3 m4 zyu6 aa3",
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "cantonese.去.go",
     "language": "cantonese",
     "level": "a1",
@@ -325,7 +615,7 @@
     "example_translation_ja": "学校へ行きます。",
     "reading": "heoi3",
     "example_reading": "ngo5 heoi3 hok6 haau6",
-    "editorial_order": 11,
+    "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -358,7 +648,7 @@
     "example_translation_ja": "何をしていますか。",
     "reading": "zou6",
     "example_reading": "nei5 zou6 gan2 me1 aa3",
-    "editorial_order": 12,
+    "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -391,7 +681,7 @@
     "example_translation_ja": "香港に住んでいます。",
     "reading": "zyu6",
     "example_reading": "ngo5 zyu6 hai2 hoeng1 gong2",
-    "editorial_order": 13,
+    "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -422,7 +712,7 @@
     "example_translation_ja": "水を一杯ください。",
     "reading": "jiu3",
     "example_reading": "ngo5 jiu3 jat1 bui1 seoi2",
-    "editorial_order": 14,
+    "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -453,7 +743,7 @@
     "example_translation_ja": "日本語が話せます。",
     "reading": "sik1",
     "example_reading": "ngo5 sik1 gong2 jat6 man4",
-    "editorial_order": 15,
+    "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -484,7 +774,7 @@
     "example_translation_ja": "入ってもいいですか。",
     "reading": "ho2 ji5",
     "example_reading": "ngo5 ho2 m4 ho2 ji5 jap6 heoi3 aa3",
-    "editorial_order": 16,
+    "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -518,7 +808,7 @@
     "example_translation_ja": "時間はありますか。",
     "reading": "si4 gaan3",
     "example_reading": "nei5 jau5 mou5 si4 gaan3 aa3",
-    "editorial_order": 17,
+    "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -549,7 +839,7 @@
     "example_translation_ja": "本を読みます。",
     "reading": "syu1",
     "example_reading": "ngo5 tai2 syu1",
-    "editorial_order": 18,
+    "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -580,7 +870,7 @@
     "example_translation_ja": "水を飲みます。",
     "reading": "seoi2",
     "example_reading": "ngo5 jam2 seoi2",
-    "editorial_order": 19,
+    "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -611,7 +901,7 @@
     "example_translation_ja": "今日は仕事に行きます。",
     "reading": "gam1 jat6",
     "example_reading": "ngo5 gam1 jat6 faan1 gung1",
-    "editorial_order": 20,
+    "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -629,6 +919,441 @@
     }
   },
   {
+    "id": "cantonese.食.eat",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "食",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [],
+    "usage_ja": "食飯で食事をする。",
+    "example": "我食飯。",
+    "example_translation_ja": "ご飯を食べます。",
+    "reading": "sik6",
+    "example_reading": "ngo5 sik6 faan6",
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.飲.drink",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "飲",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [],
+    "usage_ja": "飲水で水を飲む。",
+    "example": "我飲水。",
+    "example_translation_ja": "水を飲みます。",
+    "reading": "jam2",
+    "example_reading": "ngo5 jam2 seoi2",
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.買.buy",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "買",
+    "part_of_speech": "verb",
+    "sense_id": "buy",
+    "meaning_ja": "買う",
+    "forms": [],
+    "usage_ja": "目的語を後ろに置く。",
+    "example": "我買書。",
+    "example_translation_ja": "本を買います。",
+    "reading": "maai5",
+    "example_reading": "ngo5 maai5 syu1",
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.錢.money",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "錢",
+    "part_of_speech": "noun",
+    "sense_id": "money",
+    "meaning_ja": "お金",
+    "forms": [],
+    "usage_ja": "幾多錢で価格を尋ねる。",
+    "example": "我冇錢。",
+    "example_translation_ja": "お金がありません。",
+    "reading": "cin2",
+    "example_reading": "ngo5 mou5 cin2",
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.飯.rice-meal",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "飯",
+    "part_of_speech": "noun",
+    "sense_id": "rice-meal",
+    "meaning_ja": "ご飯、食事",
+    "forms": [],
+    "usage_ja": "食飯は食事をするという意味でも使う。",
+    "example": "我想食飯。",
+    "example_translation_ja": "食事をしたいです。",
+    "reading": "faan6",
+    "example_reading": "ngo5 soeng2 sik6 faan6",
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.想.want",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "想",
+    "part_of_speech": "verb",
+    "sense_id": "want",
+    "meaning_ja": "〜したい",
+    "forms": [],
+    "usage_ja": "想＋動詞。",
+    "example": "我想去。",
+    "example_translation_ja": "行きたいです。",
+    "reading": "soeng2",
+    "example_reading": "ngo5 soeng2 heoi3",
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.睇.look",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "睇",
+    "part_of_speech": "verb",
+    "sense_id": "look",
+    "meaning_ja": "見る、読む",
+    "forms": [],
+    "usage_ja": "睇書で本を読む。",
+    "example": "我睇書。",
+    "example_translation_ja": "本を読みます。",
+    "reading": "tai2",
+    "example_reading": "ngo5 tai2 syu1",
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.聽.listen",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "聽",
+    "part_of_speech": "verb",
+    "sense_id": "listen",
+    "meaning_ja": "聞く",
+    "forms": [],
+    "usage_ja": "聽＋音や話など。",
+    "example": "我聽歌。",
+    "example_translation_ja": "歌を聴きます。",
+    "reading": "teng1",
+    "example_reading": "ngo5 teng1 go1",
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.聽日.tomorrow",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "聽日",
+    "part_of_speech": "noun",
+    "sense_id": "tomorrow",
+    "meaning_ja": "明日",
+    "forms": [],
+    "usage_ja": "香港口語で使う。",
+    "example": "我聽日去。",
+    "example_translation_ja": "明日行きます。",
+    "reading": "ting1 jat6",
+    "example_reading": "ngo5 ting1 jat6 heoi3",
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.噚日.yesterday",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "噚日",
+    "part_of_speech": "noun",
+    "sense_id": "yesterday",
+    "meaning_ja": "昨日",
+    "forms": [],
+    "usage_ja": "香港口語の時間表現。",
+    "example": "我噚日買書。",
+    "example_translation_ja": "昨日本を買いました。",
+    "reading": "cam4 jat6",
+    "example_reading": "ngo5 cam4 jat6 maai5 syu1",
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.而家.now",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "而家",
+    "part_of_speech": "adverb",
+    "sense_id": "now",
+    "meaning_ja": "今",
+    "forms": [],
+    "usage_ja": "動作の時点を示す。",
+    "example": "我而家去。",
+    "example_translation_ja": "今行きます。",
+    "reading": "ji4 gaa1",
+    "example_reading": "ngo5 ji4 gaa1 heoi3",
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.朋友.friend",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "朋友",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人",
+    "forms": [],
+    "usage_ja": "人を表す名詞。",
+    "example": "佢係我朋友。",
+    "example_translation_ja": "その人は私の友人です。",
+    "reading": "pang4 jau5",
+    "example_reading": "keoi5 hai6 ngo5 pang4 jau5",
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "people",
+      "reason_ja": "家族・友人について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.屋企.home",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "屋企",
+    "part_of_speech": "noun",
+    "sense_id": "home",
+    "meaning_ja": "家、自宅",
+    "forms": [],
+    "usage_ja": "返屋企で家に帰る。",
+    "example": "我返屋企。",
+    "example_translation_ja": "家に帰ります。",
+    "reading": "uk1 kei2",
+    "example_reading": "ngo5 faan1 uk1 kei2",
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "places",
+      "reason_ja": "身近な場所を尋ねる・伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.巴士.bus",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "巴士",
+    "part_of_speech": "noun",
+    "sense_id": "bus",
+    "meaning_ja": "バス",
+    "forms": [],
+    "usage_ja": "搭巴士でバスに乗る。",
+    "example": "我搭巴士。",
+    "example_translation_ja": "バスに乗ります。",
+    "reading": "baa1 si2",
+    "example_reading": "ngo5 daap3 baa1 si2",
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "transport",
+      "reason_ja": "移動手段を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "cantonese.平.cheap",
+    "language": "cantonese",
+    "level": "a1",
+    "lemma": "平",
+    "part_of_speech": "adjective",
+    "sense_id": "cheap",
+    "meaning_ja": "安い",
+    "forms": [],
+    "usage_ja": "価格が低いという口語の語義。",
+    "example": "呢個好平。",
+    "example_translation_ja": "これはとても安いです。",
+    "reading": "peng4",
+    "example_reading": "ni1 go3 hou2 peng4",
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "cantonese.講.tell",
     "language": "cantonese",
     "level": "a2",
@@ -642,7 +1367,7 @@
     "example_translation_ja": "その人は物語を話しました。",
     "reading": "gong2",
     "example_reading": "keoi5 gong2 zo2 go3 gu3 si6",
-    "editorial_order": 21,
+    "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -681,7 +1406,7 @@
     "example_translation_ja": "分かりません。",
     "reading": "ming4",
     "example_reading": "ngo5 m4 ming4 aa3",
-    "editorial_order": 22,
+    "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -712,7 +1437,7 @@
     "example_translation_ja": "忘れてしまいました。",
     "reading": "m4 gei3 dak1",
     "example_reading": "ngo5 m4 gei3 dak1 zo2",
-    "editorial_order": 23,
+    "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -751,7 +1476,7 @@
     "example_translation_ja": "予約したいです。",
     "reading": "jyu6 joek3",
     "example_reading": "ngo5 soeng2 jyu6 joek3",
-    "editorial_order": 24,
+    "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -782,7 +1507,7 @@
     "example_translation_ja": "その人は経験豊富です。",
     "reading": "ging1 jim6",
     "example_reading": "keoi5 hou2 jau5 ging1 jim6",
-    "editorial_order": 25,
+    "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -815,7 +1540,7 @@
     "example_translation_ja": "このことはとても大切です。",
     "reading": "zung6 jiu3",
     "example_reading": "ni1 gin6 si6 hou2 zung6 jiu3",
-    "editorial_order": 26,
+    "editorial_order": 51,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -846,7 +1571,7 @@
     "example_translation_ja": "実は知りません。",
     "reading": "kei4 sat6",
     "example_reading": "kei4 sat6 ngo5 m4 zi1",
-    "editorial_order": 27,
+    "editorial_order": 52,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -877,7 +1602,7 @@
     "example_translation_ja": "雨なので行きません。",
     "reading": "jan1 wai6",
     "example_reading": "jan1 wai6 lok6 jyu5 ngo5 m4 heoi3",
-    "editorial_order": 28,
+    "editorial_order": 53,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -908,7 +1633,7 @@
     "example_translation_ja": "行きたいですが時間がありません。",
     "reading": "daan6 hai6",
     "example_reading": "ngo5 soeng2 heoi3 daan6 hai6 mou5 si4 gaan3",
-    "editorial_order": 29,
+    "editorial_order": 54,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -939,7 +1664,7 @@
     "example_translation_ja": "価格を比べたいです。",
     "reading": "bei2 gaau3",
     "example_reading": "ngo5 soeng2 bei2 gaau3 haa5 gaa3 cin2",
-    "editorial_order": 30,
+    "editorial_order": 55,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -970,7 +1695,7 @@
     "example_translation_ja": "広東語を学ぶことに決めました。",
     "reading": "kyut3 ding6",
     "example_reading": "ngo5 kyut3 ding6 hok6 gwong2 dung1 waa2",
-    "editorial_order": 31,
+    "editorial_order": 56,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1001,7 +1726,7 @@
     "example_translation_ja": "目標を達成しました。",
     "reading": "daat6 dou3",
     "example_reading": "ngo5 dei6 daat6 dou3 zo2 muk6 biu1",
-    "editorial_order": 32,
+    "editorial_order": 57,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1032,7 +1757,7 @@
     "example_translation_ja": "提案があります。",
     "reading": "gin3 ji5",
     "example_reading": "ngo5 jau5 go3 gin3 ji5",
-    "editorial_order": 33,
+    "editorial_order": 58,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1063,7 +1788,7 @@
     "example_translation_ja": "どんな意見がありますか。",
     "reading": "ji3 gin3",
     "example_reading": "nei5 jau5 me1 ji3 gin3 aa3",
-    "editorial_order": 34,
+    "editorial_order": 59,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1094,7 +1819,7 @@
     "example_translation_ja": "疲れていますが続けます。",
     "reading": "seoi1 jin4",
     "example_reading": "seoi1 jin4 hou2 gui6 daan6 hai6 ngo5 wui5 gai3 zuk6",
-    "editorial_order": 35,
+    "editorial_order": 60,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1125,7 +1850,7 @@
     "example_translation_ja": "状況次第です。",
     "reading": "si6 fu4",
     "example_reading": "jiu3 si6 fu4 cing4 fong3",
-    "editorial_order": 36,
+    "editorial_order": 61,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1156,7 +1881,7 @@
     "example_translation_ja": "誤りを犯すのを避けたいです。",
     "reading": "bei6 min5",
     "example_reading": "ngo5 soeng2 bei6 min5 faan6 co3",
-    "editorial_order": 37,
+    "editorial_order": 62,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1187,7 +1912,7 @@
     "example_translation_ja": "明日は雨が降るかもしれません。",
     "reading": "ho2 nang4",
     "example_reading": "ting1 jat6 ho2 nang4 lok6 jyu5",
-    "editorial_order": 38,
+    "editorial_order": 63,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1218,7 +1943,7 @@
     "example_translation_ja": "状況を見て決めます。",
     "reading": "cing4 fong3",
     "example_reading": "jiu3 tai2 cing4 fong3",
-    "editorial_order": 39,
+    "editorial_order": 64,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1249,7 +1974,7 @@
     "example_translation_ja": "勉強を続けます。",
     "reading": "gai3 zuk6",
     "example_reading": "ngo5 wui5 gai3 zuk6 hok6",
-    "editorial_order": 40,
+    "editorial_order": 65,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1280,7 +2005,7 @@
     "example_translation_ja": "これが前提です。",
     "reading": "cin4 tai4",
     "example_reading": "ni1 go3 hai6 cin4 tai4",
-    "editorial_order": 41,
+    "editorial_order": 66,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1311,7 +2036,7 @@
     "example_translation_ja": "環境に影響があります。",
     "reading": "jing2 hoeng2",
     "example_reading": "deoi3 waan4 ging2 jau5 jing2 hoeng2",
-    "editorial_order": 42,
+    "editorial_order": 67,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1342,7 +2067,7 @@
     "example_translation_ja": "費用を考慮する必要があります。",
     "reading": "haau2 leoi6",
     "example_reading": "jiu3 haau2 leoi6 sing4 bun2",
-    "editorial_order": 43,
+    "editorial_order": 68,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1373,7 +2098,7 @@
     "example_translation_ja": "これらの資料ではこの点を証明するには不十分です。",
     "reading": "zing3 ming4",
     "example_reading": "ni1 di1 zi1 liu2 m4 zuk1 ji5 zing3 ming4 ni1 dim2",
-    "editorial_order": 44,
+    "editorial_order": 69,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1404,7 +2129,7 @@
     "example_translation_ja": "研究範囲は限られています。",
     "reading": "faan6 wai4",
     "example_reading": "jin4 gau3 faan6 wai4 jau5 haan6",
-    "editorial_order": 45,
+    "editorial_order": 70,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1435,7 +2160,7 @@
     "example_translation_ja": "大丈夫です。ただし待つ必要があります。",
     "reading": "bat1 gwo3",
     "example_reading": "dak1 bat1 gwo3 jiu3 dang2",
-    "editorial_order": 46,
+    "editorial_order": 71,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1471,7 +2196,7 @@
     "example_translation_ja": "安全を確保する必要があります。",
     "reading": "kok3 bou2",
     "example_reading": "jiu3 kok3 bou2 on1 cyun4",
-    "editorial_order": 47,
+    "editorial_order": 72,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1502,7 +2227,7 @@
     "example_translation_ja": "今はまだ結論が出ていません。",
     "reading": "git3 leon6",
     "example_reading": "ji4 gaa1 mei6 jau5 git3 leon6",
-    "editorial_order": 48,
+    "editorial_order": 73,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1533,7 +2258,7 @@
     "example_translation_ja": "その人を説得するのは難しいです。",
     "reading": "syut3 fuk6",
     "example_reading": "hou2 naan4 syut3 fuk6 keoi5",
-    "editorial_order": 49,
+    "editorial_order": 74,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -1566,7 +2291,7 @@
     "example_translation_ja": "二つの事柄は関連があります。",
     "reading": "gwaan1 hai6",
     "example_reading": "loeng5 gin6 si6 jau5 gwaan1 hai6",
-    "editorial_order": 50,
+    "editorial_order": 75,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2149,6 +2874,370 @@
     }
   },
   {
+    "id": "german.sie.you-formal",
+    "language": "german",
+    "level": "a0",
+    "lemma": "Sie",
+    "part_of_speech": "pronoun",
+    "sense_id": "you-formal",
+    "meaning_ja": "あなた、あなた方（敬称）",
+    "forms": [
+      {
+        "display": "Ihnen",
+        "features": "与格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "dative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "敬称のSieは大文字で動詞は三人称複数形。",
+    "example": "Wo wohnen Sie?",
+    "example_translation_ja": "どこにお住まいですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.wir.we",
+    "language": "german",
+    "level": "a0",
+    "lemma": "wir",
+    "part_of_speech": "pronoun",
+    "sense_id": "we",
+    "meaning_ja": "私たち",
+    "forms": [
+      {
+        "display": "uns",
+        "features": "対格 / 与格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            },
+            {
+              "case": "dative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "wirに対応する動詞は一人称複数形。",
+    "example": "Wir lernen Deutsch.",
+    "example_translation_ja": "私たちはドイツ語を学びます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.wer.who",
+    "language": "german",
+    "level": "a0",
+    "lemma": "wer",
+    "part_of_speech": "pronoun",
+    "sense_id": "who",
+    "meaning_ja": "誰",
+    "forms": [
+      {
+        "display": "wen",
+        "features": "対格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "wem",
+        "features": "与格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "dative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "尋ねる人の文中の役割で形が変わる。",
+    "example": "Wer ist das?",
+    "example_translation_ja": "それは誰ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.was.what",
+    "language": "german",
+    "level": "a0",
+    "lemma": "was",
+    "part_of_speech": "pronoun",
+    "sense_id": "what",
+    "meaning_ja": "何",
+    "forms": [],
+    "usage_ja": "物や事柄を尋ねる。",
+    "example": "Was ist das?",
+    "example_translation_ja": "これは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.wo.where",
+    "language": "german",
+    "level": "a0",
+    "lemma": "wo",
+    "part_of_speech": "adverb",
+    "sense_id": "where",
+    "meaning_ja": "どこ",
+    "forms": [],
+    "usage_ja": "場所を尋ねる。移動先にはwohin。",
+    "example": "Wo wohnst du?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.wie.how",
+    "language": "german",
+    "level": "a0",
+    "lemma": "wie",
+    "part_of_speech": "adverb",
+    "sense_id": "how",
+    "meaning_ja": "どのように",
+    "forms": [],
+    "usage_ja": "名前や様子を尋ねる定型表現にも使う。",
+    "example": "Wie heißen Sie?",
+    "example_translation_ja": "お名前は何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.hallo.hello",
+    "language": "german",
+    "level": "a0",
+    "lemma": "hallo",
+    "part_of_speech": "interjection",
+    "sense_id": "hello",
+    "meaning_ja": "こんにちは",
+    "forms": [],
+    "usage_ja": "日常の挨拶。",
+    "example": "Hallo, wie geht es dir?",
+    "example_translation_ja": "こんにちは、元気ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.entschuldigung.apology",
+    "language": "german",
+    "level": "a0",
+    "lemma": "Entschuldigung",
+    "part_of_speech": "noun",
+    "sense_id": "apology",
+    "meaning_ja": "すみません、謝罪",
+    "forms": [
+      {
+        "display": "Entschuldigungen",
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "die Entschuldigung。呼びかけでは単独でも使う。",
+    "example": "Entschuldigung, wo ist der Bahnhof?",
+    "example_translation_ja": "すみません、駅はどこですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.eins.one",
+    "language": "german",
+    "level": "a0",
+    "lemma": "eins",
+    "part_of_speech": "numeral",
+    "sense_id": "one",
+    "meaning_ja": "一",
+    "forms": [],
+    "usage_ja": "数えるときの形。名詞の前では冠詞einなどを使う。",
+    "example": "Eins, zwei, drei.",
+    "example_translation_ja": "一、二、三。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.zwei.two",
+    "language": "german",
+    "level": "a0",
+    "lemma": "zwei",
+    "part_of_speech": "numeral",
+    "sense_id": "two",
+    "meaning_ja": "二",
+    "forms": [],
+    "usage_ja": "数詞の後に複数名詞。",
+    "example": "Zwei Bücher, bitte.",
+    "example_translation_ja": "本を二冊お願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "german.gehen.go",
     "language": "german",
     "level": "a1",
@@ -2205,7 +3294,7 @@
     "example_translation_ja": "学校へ行きます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 11,
+    "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2281,7 +3370,7 @@
     "example_translation_ja": "今日は何をするの？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 12,
+    "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2355,7 +3444,7 @@
     "example_translation_ja": "ベルリンに住んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 13,
+    "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2429,7 +3518,7 @@
     "example_translation_ja": "助けが必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 14,
+    "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2507,7 +3596,7 @@
     "example_translation_ja": "手伝ってくれる？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 15,
+    "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2585,7 +3674,7 @@
     "example_translation_ja": "働かなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 16,
+    "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2630,7 +3719,7 @@
     "example_translation_ja": "時間はある？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 17,
+    "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -2679,7 +3768,7 @@
     "example_translation_ja": "本を読んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 18,
+    "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -2712,7 +3801,7 @@
     "example_translation_ja": "水を飲みます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 19,
+    "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -2745,7 +3834,7 @@
     "example_translation_ja": "今日はドイツ語を勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 20,
+    "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2760,6 +3849,819 @@
       "changed_fields": [],
       "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
       "references": []
+    }
+  },
+  {
+    "id": "german.essen.eat",
+    "language": "german",
+    "level": "a1",
+    "lemma": "essen",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "display": "esse",
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "isst",
+        "features": "du / er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "gegessen",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "完了形はhabenを使う。",
+    "example": "Ich esse Brot.",
+    "example_translation_ja": "パンを食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.trinken.drink",
+    "language": "german",
+    "level": "a1",
+    "lemma": "trinken",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [
+      {
+        "display": "trinke",
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "trinkst",
+        "features": "du",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "trinkt",
+        "features": "er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "getrunken",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "完了形はhabenを使う。",
+    "example": "Sie trinkt Wasser.",
+    "example_translation_ja": "彼女は水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.kaufen.buy",
+    "language": "german",
+    "level": "a1",
+    "lemma": "kaufen",
+    "part_of_speech": "verb",
+    "sense_id": "buy",
+    "meaning_ja": "買う",
+    "forms": [
+      {
+        "display": "kaufe",
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "kauft",
+        "features": "er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "gekauft",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "買う物は対格。",
+    "example": "Ich kaufe ein Buch.",
+    "example_translation_ja": "本を一冊買います。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.geld.money",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Geld",
+    "part_of_speech": "noun",
+    "sense_id": "money",
+    "meaning_ja": "お金",
+    "forms": [],
+    "usage_ja": "das Geld。通常は不可算。",
+    "example": "Ich habe kein Geld.",
+    "example_translation_ja": "お金がありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.brot.bread",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Brot",
+    "part_of_speech": "noun",
+    "sense_id": "bread",
+    "meaning_ja": "パン",
+    "forms": [
+      {
+        "display": "Brote",
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "das Brot。種類や個数を表す場合は複数も使う。",
+    "example": "Ich möchte Brot.",
+    "example_translation_ja": "パンが欲しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.mögen.like",
+    "language": "german",
+    "level": "a1",
+    "lemma": "mögen",
+    "part_of_speech": "verb",
+    "sense_id": "like",
+    "meaning_ja": "好む、好きである",
+    "forms": [
+      {
+        "display": "mag",
+        "features": "1・3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            },
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "magst",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "gemocht",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "magは直説法。möchteは接続法IIで丁寧な希望を表す。",
+    "example": "Ich mag Musik.",
+    "example_translation_ja": "音楽が好きです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.lesen.read",
+    "language": "german",
+    "level": "a1",
+    "lemma": "lesen",
+    "part_of_speech": "verb",
+    "sense_id": "read",
+    "meaning_ja": "読む",
+    "forms": [
+      {
+        "display": "lese",
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "liest",
+        "features": "du / er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "gelesen",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "目的語は対格。",
+    "example": "Wir lesen ein Buch.",
+    "example_translation_ja": "私たちは本を読みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.sprechen.speak",
+    "language": "german",
+    "level": "a1",
+    "lemma": "sprechen",
+    "part_of_speech": "verb",
+    "sense_id": "speak",
+    "meaning_ja": "話す",
+    "forms": [
+      {
+        "display": "spreche",
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "sprichst",
+        "features": "du",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "spricht",
+        "features": "er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "gesprochen",
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "言語名とともに使える。",
+    "example": "Ich spreche Deutsch.",
+    "example_translation_ja": "ドイツ語を話します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.morgen.tomorrow",
+    "language": "german",
+    "level": "a1",
+    "lemma": "morgen",
+    "part_of_speech": "adverb",
+    "sense_id": "tomorrow",
+    "meaning_ja": "明日",
+    "forms": [],
+    "usage_ja": "副詞morgenは小文字。名詞Morgenとは区別。",
+    "example": "Ich komme morgen.",
+    "example_translation_ja": "明日来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.gestern.yesterday",
+    "language": "german",
+    "level": "a1",
+    "lemma": "gestern",
+    "part_of_speech": "adverb",
+    "sense_id": "yesterday",
+    "meaning_ja": "昨日",
+    "forms": [],
+    "usage_ja": "過去の時点。",
+    "example": "Gestern war ich hier.",
+    "example_translation_ja": "昨日ここにいました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.jetzt.now",
+    "language": "german",
+    "level": "a1",
+    "lemma": "jetzt",
+    "part_of_speech": "adverb",
+    "sense_id": "now",
+    "meaning_ja": "今",
+    "forms": [],
+    "usage_ja": "現在の時点。",
+    "example": "Ich gehe jetzt.",
+    "example_translation_ja": "今行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.familie.family",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Familie",
+    "part_of_speech": "noun",
+    "sense_id": "family",
+    "meaning_ja": "家族",
+    "forms": [
+      {
+        "display": "Familien",
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "die Familie。",
+    "example": "Meine Familie wohnt hier.",
+    "example_translation_ja": "私の家族はここに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "people",
+      "reason_ja": "家族・友人について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.bahnhof.station",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Bahnhof",
+    "part_of_speech": "noun",
+    "sense_id": "station",
+    "meaning_ja": "鉄道駅",
+    "forms": [
+      {
+        "display": "Bahnhöfe",
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "der Bahnhof。zum Bahnhofは駅へ。",
+    "example": "Wo ist der Bahnhof?",
+    "example_translation_ja": "駅はどこですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "places",
+      "reason_ja": "身近な場所を尋ねる・伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.bus.bus",
+    "language": "german",
+    "level": "a1",
+    "lemma": "Bus",
+    "part_of_speech": "noun",
+    "sense_id": "bus",
+    "meaning_ja": "バス",
+    "forms": [
+      {
+        "display": "Busse",
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "der Bus。mit dem Busでバスで。",
+    "example": "Ich fahre mit dem Bus.",
+    "example_translation_ja": "バスで行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "transport",
+      "reason_ja": "移動手段を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "german.teuer.expensive",
+    "language": "german",
+    "level": "a1",
+    "lemma": "teuer",
+    "part_of_speech": "adjective",
+    "sense_id": "expensive",
+    "meaning_ja": "高い",
+    "forms": [],
+    "usage_ja": "価格について使う形容詞。",
+    "example": "Das ist zu teuer.",
+    "example_translation_ja": "それは高すぎます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
     }
   },
   {
@@ -2809,7 +4711,7 @@
     "example_translation_ja": "彼女は私に話を聞かせます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 21,
+    "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2883,7 +4785,7 @@
     "example_translation_ja": "質問が分かりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 22,
+    "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -2957,7 +4859,7 @@
     "example_translation_ja": "鍵を忘れました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 23,
+    "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3002,7 +4904,7 @@
     "example_translation_ja": "明日、約束の予定があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 24,
+    "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3051,7 +4953,7 @@
     "example_translation_ja": "それについて経験があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 25,
+    "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3098,7 +5000,7 @@
     "example_translation_ja": "それは私にとって大切です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 26,
+    "editorial_order": 51,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3129,7 +5031,7 @@
     "example_translation_ja": "本当は何がしたいの？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 27,
+    "editorial_order": 52,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3160,7 +5062,7 @@
     "example_translation_ja": "雨なのでここにいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 28,
+    "editorial_order": 53,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3191,7 +5093,7 @@
     "example_translation_ja": "雨です。それでも外に出ます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 29,
+    "editorial_order": 54,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3222,7 +5124,7 @@
     "example_translation_ja": "今日は体調が前より良いです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 30,
+    "editorial_order": 55,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3299,7 +5201,7 @@
     "example_translation_ja": "その講座に決めました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 31,
+    "editorial_order": 56,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3344,7 +5246,7 @@
     "example_translation_ja": "決断を下さなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 32,
+    "editorial_order": 57,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3410,7 +5312,7 @@
     "example_translation_ja": "彼女は目標を達成しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 33,
+    "editorial_order": 58,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3455,7 +5357,7 @@
     "example_translation_ja": "提案があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 34,
+    "editorial_order": 59,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3502,7 +5404,7 @@
     "example_translation_ja": "それについてどう思う？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 35,
+    "editorial_order": 60,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3578,7 +5480,7 @@
     "example_translation_ja": "値段を比較します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 36,
+    "editorial_order": 61,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3609,7 +5511,7 @@
     "example_translation_ja": "疲れていますが勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 37,
+    "editorial_order": 62,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3683,7 +5585,7 @@
     "example_translation_ja": "天気次第です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 38,
+    "editorial_order": 63,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3764,7 +5666,7 @@
     "example_translation_ja": "誤りを避けたいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 39,
+    "editorial_order": 64,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3795,7 +5697,7 @@
     "example_translation_ja": "それは可能ですか？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 40,
+    "editorial_order": 65,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -3840,7 +5742,7 @@
     "example_translation_ja": "時間は重要な前提条件です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 41,
+    "editorial_order": 66,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3887,7 +5789,7 @@
     "example_translation_ja": "それは環境に影響します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 42,
+    "editorial_order": 67,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -3953,7 +5855,7 @@
     "example_translation_ja": "費用を考慮する必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 43,
+    "editorial_order": 68,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -4027,7 +5929,7 @@
     "example_translation_ja": "その関連は証明されませんでした。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 44,
+    "editorial_order": 69,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -4072,7 +5974,7 @@
     "example_translation_ja": "研究の範囲は限られています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 45,
+    "editorial_order": 70,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -4105,7 +6007,7 @@
     "example_translation_ja": "可能ですが、非常に高価です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 46,
+    "editorial_order": 71,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -4169,7 +6071,7 @@
     "example_translation_ja": "安全を確保したいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 47,
+    "editorial_order": 72,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -4214,7 +6116,7 @@
     "example_translation_ja": "この結論は暫定的です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 48,
+    "editorial_order": 73,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -4280,7 +6182,7 @@
     "example_translation_ja": "その論拠に納得しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 49,
+    "editorial_order": 74,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -4325,7 +6227,7 @@
     "example_translation_ja": "二つの要因には関連があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 50,
+    "editorial_order": 75,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -4916,6 +6818,310 @@
     }
   },
   {
+    "id": "korean.우리.we",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "우리",
+    "part_of_speech": "pronoun",
+    "sense_id": "we",
+    "meaning_ja": "私たち、私たちの",
+    "forms": [],
+    "usage_ja": "家族や所属を表すとき日本語の「私の」に相当する場合もある。",
+    "example": "우리 집이에요.",
+    "example_translation_ja": "私たちの家です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.이것.this",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "이것",
+    "part_of_speech": "pronoun",
+    "sense_id": "this",
+    "meaning_ja": "これ",
+    "forms": [],
+    "usage_ja": "이것이の口語形は이게。",
+    "example": "이것은 책이에요.",
+    "example_translation_ja": "これは本です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.그것.that",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "그것",
+    "part_of_speech": "pronoun",
+    "sense_id": "that",
+    "meaning_ja": "それ",
+    "forms": [],
+    "usage_ja": "相手側や既出の対象を指す。",
+    "example": "그것은 뭐예요?",
+    "example_translation_ja": "それは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.누구.who",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "누구",
+    "part_of_speech": "pronoun",
+    "sense_id": "who",
+    "meaning_ja": "誰",
+    "forms": [
+      {
+        "display": "누가",
+        "features": "主格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "nominative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "누구に主格助詞が付くと누가になる。",
+    "example": "누가 왔어요?",
+    "example_translation_ja": "誰が来ましたか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.어디.where",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "어디",
+    "part_of_speech": "pronoun",
+    "sense_id": "where",
+    "meaning_ja": "どこ",
+    "forms": [],
+    "usage_ja": "場所を尋ねる。",
+    "example": "어디에 가요?",
+    "example_translation_ja": "どこへ行きますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.얼마.how-much",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "얼마",
+    "part_of_speech": "pronoun",
+    "sense_id": "how-much",
+    "meaning_ja": "いくら",
+    "forms": [],
+    "usage_ja": "金額や量を尋ねる。",
+    "example": "얼마예요?",
+    "example_translation_ja": "いくらですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.네.yes",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "네",
+    "part_of_speech": "interjection",
+    "sense_id": "yes",
+    "meaning_ja": "はい",
+    "forms": [],
+    "usage_ja": "丁寧な肯定応答。",
+    "example": "네, 알아요.",
+    "example_translation_ja": "はい、分かります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.아니요.no",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "아니요",
+    "part_of_speech": "interjection",
+    "sense_id": "no",
+    "meaning_ja": "いいえ",
+    "forms": [],
+    "usage_ja": "丁寧な否定応答。",
+    "example": "아니요, 없어요.",
+    "example_translation_ja": "いいえ、ありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.하나.one",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "하나",
+    "part_of_speech": "numeral",
+    "sense_id": "one",
+    "meaning_ja": "一、ひとつ",
+    "forms": [],
+    "usage_ja": "固有語数詞。助数詞の前では한。",
+    "example": "하나 주세요.",
+    "example_translation_ja": "一つください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.둘.two",
+    "language": "korean",
+    "level": "a0",
+    "lemma": "둘",
+    "part_of_speech": "numeral",
+    "sense_id": "two",
+    "meaning_ja": "二、ふたつ",
+    "forms": [],
+    "usage_ja": "固有語数詞。助数詞の前では두。",
+    "example": "둘 주세요.",
+    "example_translation_ja": "二つください。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "korean.가다.go",
     "language": "korean",
     "level": "a1",
@@ -4970,7 +7176,7 @@
     "example_translation_ja": "学校へ行きます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 11,
+    "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5042,7 +7248,7 @@
     "example_translation_ja": "何をしていますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 12,
+    "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5114,7 +7320,7 @@
     "example_translation_ja": "ソウルに住んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 13,
+    "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5172,7 +7378,7 @@
     "example_translation_ja": "時間が必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 14,
+    "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5244,7 +7450,7 @@
     "example_translation_ja": "ご飯を食べます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 15,
+    "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5316,7 +7522,7 @@
     "example_translation_ja": "水を飲みます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 16,
+    "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5347,7 +7553,7 @@
     "example_translation_ja": "時間はありますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 17,
+    "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5378,7 +7584,7 @@
     "example_translation_ja": "本を読みます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 18,
+    "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5409,7 +7615,7 @@
     "example_translation_ja": "水を一杯ください。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 19,
+    "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5440,7 +7646,7 @@
     "example_translation_ja": "今日は勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 20,
+    "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5455,6 +7661,637 @@
       "changed_fields": [],
       "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
       "references": []
+    }
+  },
+  {
+    "id": "korean.보다.see",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "보다",
+    "part_of_speech": "verb",
+    "sense_id": "see",
+    "meaning_ja": "見る",
+    "forms": [
+      {
+        "display": "봐요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "봤어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "보아요の縮約形は봐요。",
+    "example": "영화를 봐요.",
+    "example_translation_ja": "映画を見ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.듣다.listen",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "듣다",
+    "part_of_speech": "verb",
+    "sense_id": "listen",
+    "meaning_ja": "聞く",
+    "forms": [
+      {
+        "display": "들어요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "들었어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "母音で始まる語尾の前でㄷがㄹになる不規則活用。",
+    "example": "음악을 들어요.",
+    "example_translation_ja": "音楽を聴きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.사다.buy",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "사다",
+    "part_of_speech": "verb",
+    "sense_id": "buy",
+    "meaning_ja": "買う",
+    "forms": [
+      {
+        "display": "사요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "샀어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "買う物に을/를を付ける。",
+    "example": "책을 사요.",
+    "example_translation_ja": "本を買います。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.돈.money",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "돈",
+    "part_of_speech": "noun",
+    "sense_id": "money",
+    "meaning_ja": "お金",
+    "forms": [],
+    "usage_ja": "돈이 있다でお金がある。",
+    "example": "돈이 없어요.",
+    "example_translation_ja": "お金がありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.밥.rice-meal",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "밥",
+    "part_of_speech": "noun",
+    "sense_id": "rice-meal",
+    "meaning_ja": "ご飯、食事",
+    "forms": [],
+    "usage_ja": "밥을 먹다で食事をする。",
+    "example": "밥을 먹어요.",
+    "example_translation_ja": "ご飯を食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.좋아하다.like",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "좋아하다",
+    "part_of_speech": "verb",
+    "sense_id": "like",
+    "meaning_ja": "好む",
+    "forms": [
+      {
+        "display": "좋아해요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "좋아했어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "好む対象に을/를を付ける。",
+    "example": "음악을 좋아해요.",
+    "example_translation_ja": "音楽が好きです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.읽다.read",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "읽다",
+    "part_of_speech": "verb",
+    "sense_id": "read",
+    "meaning_ja": "読む",
+    "forms": [
+      {
+        "display": "읽어요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "읽었어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "読む対象に을/를を付ける。",
+    "example": "책을 읽어요.",
+    "example_translation_ja": "本を読みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.말하다.speak",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "말하다",
+    "part_of_speech": "verb",
+    "sense_id": "speak",
+    "meaning_ja": "話す",
+    "forms": [
+      {
+        "display": "말해요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "말했어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "하다動詞の活用。",
+    "example": "한국어로 말해요.",
+    "example_translation_ja": "韓国語で話します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.내일.tomorrow",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "내일",
+    "part_of_speech": "adverb",
+    "sense_id": "tomorrow",
+    "meaning_ja": "明日",
+    "forms": [],
+    "usage_ja": "時間を表す。",
+    "example": "내일 가요.",
+    "example_translation_ja": "明日行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.어제.yesterday",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "어제",
+    "part_of_speech": "adverb",
+    "sense_id": "yesterday",
+    "meaning_ja": "昨日",
+    "forms": [],
+    "usage_ja": "過去の出来事とともに使う。",
+    "example": "어제 왔어요.",
+    "example_translation_ja": "昨日来ました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.지금.now",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "지금",
+    "part_of_speech": "adverb",
+    "sense_id": "now",
+    "meaning_ja": "今",
+    "forms": [],
+    "usage_ja": "現在の時点。",
+    "example": "지금 가요.",
+    "example_translation_ja": "今行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.친구.friend",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "친구",
+    "part_of_speech": "noun",
+    "sense_id": "friend",
+    "meaning_ja": "友人",
+    "forms": [],
+    "usage_ja": "친구와/친구하고で友人と。",
+    "example": "친구를 만나요.",
+    "example_translation_ja": "友人に会います。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "people",
+      "reason_ja": "家族・友人について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.집.home",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "집",
+    "part_of_speech": "noun",
+    "sense_id": "home",
+    "meaning_ja": "家、自宅",
+    "forms": [],
+    "usage_ja": "집에 가다で家に帰る。",
+    "example": "집에 가요.",
+    "example_translation_ja": "家に帰ります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "places",
+      "reason_ja": "身近な場所を尋ねる・伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.버스.bus",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "버스",
+    "part_of_speech": "noun",
+    "sense_id": "bus",
+    "meaning_ja": "バス",
+    "forms": [],
+    "usage_ja": "버스를 타다でバスに乗る。",
+    "example": "버스를 타요.",
+    "example_translation_ja": "バスに乗ります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "transport",
+      "reason_ja": "移動手段を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "korean.비싸다.expensive",
+    "language": "korean",
+    "level": "a1",
+    "lemma": "비싸다",
+    "part_of_speech": "adjective",
+    "sense_id": "expensive",
+    "meaning_ja": "高い",
+    "forms": [
+      {
+        "display": "비싸요",
+        "features": "丁寧現在",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "비쌌어요",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "値段が高いことを表す。",
+    "example": "너무 비싸요.",
+    "example_translation_ja": "高すぎます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
     }
   },
   {
@@ -5498,7 +8335,7 @@
     "example_translation_ja": "旅行について話します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 21,
+    "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5556,7 +8393,7 @@
     "example_translation_ja": "質問を理解できませんでした。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 22,
+    "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5628,7 +8465,7 @@
     "example_translation_ja": "約束を忘れました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 23,
+    "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5686,7 +8523,7 @@
     "example_translation_ja": "ホテルを予約したいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 24,
+    "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5717,7 +8554,7 @@
     "example_translation_ja": "そのような経験があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 25,
+    "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5775,7 +8612,7 @@
     "example_translation_ja": "このことは大切です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 26,
+    "editorial_order": 51,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5808,7 +8645,7 @@
     "example_translation_ja": "実はよく分かりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 27,
+    "editorial_order": 52,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5839,7 +8676,7 @@
     "example_translation_ja": "雨です。だから家にいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 28,
+    "editorial_order": 53,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5870,7 +8707,7 @@
     "example_translation_ja": "疲れています。それでも勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 29,
+    "editorial_order": 54,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5901,7 +8738,7 @@
     "example_translation_ja": "もっと大きなかばんが必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 30,
+    "editorial_order": 55,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5959,7 +8796,7 @@
     "example_translation_ja": "明日行くことに決めました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 31,
+    "editorial_order": 56,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -5990,7 +8827,7 @@
     "example_translation_ja": "決断を下さなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 32,
+    "editorial_order": 57,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6048,7 +8885,7 @@
     "example_translation_ja": "目標を達成しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 33,
+    "editorial_order": 58,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6079,7 +8916,7 @@
     "example_translation_ja": "提案が一つあります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 34,
+    "editorial_order": 59,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6110,7 +8947,7 @@
     "example_translation_ja": "意見を聞かせてください。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 35,
+    "editorial_order": 60,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6168,7 +9005,7 @@
     "example_translation_ja": "価格を比較します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 36,
+    "editorial_order": 61,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6199,7 +9036,7 @@
     "example_translation_ja": "難しいですが続けるつもりです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 37,
+    "editorial_order": 62,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6252,7 +9089,7 @@
     "example_translation_ja": "選択は状況次第です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 38,
+    "editorial_order": 63,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6310,7 +9147,7 @@
     "example_translation_ja": "誤りを避けたいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 39,
+    "editorial_order": 64,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6368,7 +9205,7 @@
     "example_translation_ja": "都合のつく時間に会いましょう。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 40,
+    "editorial_order": 65,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6401,7 +9238,7 @@
     "example_translation_ja": "この条件を前提に議論します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 41,
+    "editorial_order": 66,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6432,7 +9269,7 @@
     "example_translation_ja": "環境に影響を与えます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 42,
+    "editorial_order": 67,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6490,7 +9327,7 @@
     "example_translation_ja": "費用を考慮する必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 43,
+    "editorial_order": 68,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6548,7 +9385,7 @@
     "example_translation_ja": "この資料だけでは立証が難しいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 44,
+    "editorial_order": 69,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6579,7 +9416,7 @@
     "example_translation_ja": "調査範囲は限られています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 45,
+    "editorial_order": 70,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6610,7 +9447,7 @@
     "example_translation_ja": "可能です。ただし時間が必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 46,
+    "editorial_order": 71,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6668,7 +9505,7 @@
     "example_translation_ja": "安全を確保しなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 47,
+    "editorial_order": 72,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6699,7 +9536,7 @@
     "example_translation_ja": "まだ結論を出すのは難しいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 48,
+    "editorial_order": 73,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6757,7 +9594,7 @@
     "example_translation_ja": "相手を説得するのは難しいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 49,
+    "editorial_order": 74,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -6788,7 +9625,7 @@
     "example_translation_ja": "二つの事件は関連があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 50,
+    "editorial_order": 75,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7264,6 +10101,339 @@
     }
   },
   {
+    "id": "swedish.vi.we",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "vi",
+    "part_of_speech": "pronoun",
+    "sense_id": "we",
+    "meaning_ja": "私たち",
+    "forms": [
+      {
+        "display": "oss",
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "objective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "主語にvi、目的語にossを使う。",
+    "example": "Vi bor här.",
+    "example_translation_ja": "私たちはここに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.ni.you-plural",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "ni",
+    "part_of_speech": "pronoun",
+    "sense_id": "you-plural",
+    "meaning_ja": "あなたたち",
+    "forms": [
+      {
+        "display": "er",
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "objective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "複数の相手を指す。現代では単数の相手には通常du。",
+    "example": "Var bor ni?",
+    "example_translation_ja": "皆さんはどこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.vem.who",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "vem",
+    "part_of_speech": "pronoun",
+    "sense_id": "who",
+    "meaning_ja": "誰",
+    "forms": [],
+    "usage_ja": "人を尋ねる。",
+    "example": "Vem är det?",
+    "example_translation_ja": "それは誰ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.vad.what",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "vad",
+    "part_of_speech": "pronoun",
+    "sense_id": "what",
+    "meaning_ja": "何",
+    "forms": [],
+    "usage_ja": "物や事柄を尋ねる。",
+    "example": "Vad är det?",
+    "example_translation_ja": "それは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.var.where",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "var",
+    "part_of_speech": "adverb",
+    "sense_id": "where",
+    "meaning_ja": "どこ",
+    "forms": [],
+    "usage_ja": "場所を尋ねる。方向にはvartも使う。",
+    "example": "Var bor du?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.hur.how",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "hur",
+    "part_of_speech": "adverb",
+    "sense_id": "how",
+    "meaning_ja": "どのように",
+    "forms": [],
+    "usage_ja": "様子や方法を尋ねる。",
+    "example": "Hur mår du?",
+    "example_translation_ja": "元気ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.det-här.this",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "det här",
+    "part_of_speech": "expression",
+    "sense_id": "this",
+    "meaning_ja": "これ",
+    "forms": [],
+    "usage_ja": "近くの物を指す。",
+    "example": "Vad är det här?",
+    "example_translation_ja": "これは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.förlåt.sorry",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "förlåt",
+    "part_of_speech": "interjection",
+    "sense_id": "sorry",
+    "meaning_ja": "ごめんなさい",
+    "forms": [],
+    "usage_ja": "謝罪に使う。",
+    "example": "Förlåt, jag är sen.",
+    "example_translation_ja": "ごめんなさい、遅れました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.en.one",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "en",
+    "part_of_speech": "numeral",
+    "sense_id": "one",
+    "meaning_ja": "一",
+    "forms": [
+      {
+        "display": "ett",
+        "features": "ett語",
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "ett語の前ではett。",
+    "example": "En bok, tack.",
+    "example_translation_ja": "本を一冊お願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.två.two",
+    "language": "swedish",
+    "level": "a0",
+    "lemma": "två",
+    "part_of_speech": "numeral",
+    "sense_id": "two",
+    "meaning_ja": "二",
+    "forms": [],
+    "usage_ja": "複数名詞と組み合わせる。",
+    "example": "Två böcker, tack.",
+    "example_translation_ja": "本を二冊お願いします。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "swedish.gå.go",
     "language": "swedish",
     "level": "a1",
@@ -7317,7 +10487,7 @@
     "example_translation_ja": "歩いて学校へ行きます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 11,
+    "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7388,7 +10558,7 @@
     "example_translation_ja": "宿題をします。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 12,
+    "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7459,7 +10629,7 @@
     "example_translation_ja": "ストックホルムに住んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 13,
+    "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7530,7 +10700,7 @@
     "example_translation_ja": "助けが必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 14,
+    "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7601,7 +10771,7 @@
     "example_translation_ja": "手伝ってくれますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 15,
+    "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7632,7 +10802,7 @@
     "example_translation_ja": "働かなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 16,
+    "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7690,7 +10860,7 @@
     "example_translation_ja": "時間はありますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 17,
+    "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -7752,7 +10922,7 @@
     "example_translation_ja": "本を読んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 18,
+    "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -7799,7 +10969,7 @@
     "example_translation_ja": "水を飲みます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 19,
+    "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -7848,7 +11018,7 @@
     "example_translation_ja": "今日はスウェーデン語を勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 20,
+    "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7863,6 +11033,865 @@
       "changed_fields": [],
       "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
       "references": []
+    }
+  },
+  {
+    "id": "swedish.äta.eat",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "äta",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "display": "äter",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "åt",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "ätit",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "不規則動詞。",
+    "example": "Jag äter bröd.",
+    "example_translation_ja": "パンを食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.dricka.drink",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "dricka",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [
+      {
+        "display": "dricker",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "drack",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "druckit",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "不規則動詞。",
+    "example": "Jag dricker vatten.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.köpa.buy",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "köpa",
+    "part_of_speech": "verb",
+    "sense_id": "buy",
+    "meaning_ja": "買う",
+    "forms": [
+      {
+        "display": "köper",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "köpte",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "köpt",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "買う物を後ろに置く。",
+    "example": "Jag köper en bok.",
+    "example_translation_ja": "本を一冊買います。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.pengar.money",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "pengar",
+    "part_of_speech": "noun",
+    "sense_id": "money",
+    "meaning_ja": "お金",
+    "forms": [
+      {
+        "display": "pengarna",
+        "features": "定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "通常は複数形pengarでお金を表す。",
+    "example": "Jag har inga pengar.",
+    "example_translation_ja": "お金がありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.bröd.bread",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "bröd",
+    "part_of_speech": "noun",
+    "sense_id": "bread",
+    "meaning_ja": "パン",
+    "forms": [
+      {
+        "display": "brödet",
+        "features": "定単数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "ett bröd。物質としては通常無冠詞。",
+    "example": "Jag vill ha bröd.",
+    "example_translation_ja": "パンが欲しいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.vilja.want",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "vilja",
+    "part_of_speech": "verb",
+    "sense_id": "want",
+    "meaning_ja": "〜したい、欲しい",
+    "forms": [
+      {
+        "display": "vill",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "ville",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "velat",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "villの後の動詞は通常attなしの不定詞。",
+    "example": "Jag vill gå hem.",
+    "example_translation_ja": "家に帰りたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.läsa.read",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "läsa",
+    "part_of_speech": "verb",
+    "sense_id": "read",
+    "meaning_ja": "読む",
+    "forms": [
+      {
+        "display": "läser",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "läste",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "läst",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "読む物を後ろに置く。",
+    "example": "Jag läser en bok.",
+    "example_translation_ja": "本を読みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.tala.speak",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "tala",
+    "part_of_speech": "verb",
+    "sense_id": "speak",
+    "meaning_ja": "話す",
+    "forms": [
+      {
+        "display": "talar",
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "talade",
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "talat",
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "言語名とともに使える。",
+    "example": "Jag talar svenska.",
+    "example_translation_ja": "スウェーデン語を話します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.imorgon.tomorrow",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "imorgon",
+    "part_of_speech": "adverb",
+    "sense_id": "tomorrow",
+    "meaning_ja": "明日",
+    "forms": [
+      {
+        "display": "i morgon",
+        "features": "別表記",
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "orthographic_variant"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "二語表記も使われる。",
+    "example": "Jag kommer imorgon.",
+    "example_translation_ja": "明日来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.igår.yesterday",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "igår",
+    "part_of_speech": "adverb",
+    "sense_id": "yesterday",
+    "meaning_ja": "昨日",
+    "forms": [
+      {
+        "display": "i går",
+        "features": "別表記",
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "orthographic_variant"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "二語表記も使われる。",
+    "example": "Jag var här igår.",
+    "example_translation_ja": "昨日ここにいました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.nu.now",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "nu",
+    "part_of_speech": "adverb",
+    "sense_id": "now",
+    "meaning_ja": "今",
+    "forms": [],
+    "usage_ja": "現在の時点。",
+    "example": "Jag går nu.",
+    "example_translation_ja": "今行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.familj.family",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "familj",
+    "part_of_speech": "noun",
+    "sense_id": "family",
+    "meaning_ja": "家族",
+    "forms": [
+      {
+        "display": "familjen",
+        "features": "定単数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "familjer",
+        "features": "不定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "en familj。",
+    "example": "Min familj bor här.",
+    "example_translation_ja": "私の家族はここに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "people",
+      "reason_ja": "家族・友人について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.station.station",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "station",
+    "part_of_speech": "noun",
+    "sense_id": "station",
+    "meaning_ja": "駅",
+    "forms": [
+      {
+        "display": "stationen",
+        "features": "定単数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "stationer",
+        "features": "不定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "en station。",
+    "example": "Var ligger stationen?",
+    "example_translation_ja": "駅はどこですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "places",
+      "reason_ja": "身近な場所を尋ねる・伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.buss.bus",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "buss",
+    "part_of_speech": "noun",
+    "sense_id": "bus",
+    "meaning_ja": "バス",
+    "forms": [
+      {
+        "display": "bussen",
+        "features": "定単数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "bussar",
+        "features": "不定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "indefinite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "en buss。åka bussでバスに乗る。",
+    "example": "Jag åker buss.",
+    "example_translation_ja": "バスで行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "transport",
+      "reason_ja": "移動手段を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "swedish.dyr.expensive",
+    "language": "swedish",
+    "level": "a1",
+    "lemma": "dyr",
+    "part_of_speech": "adjective",
+    "sense_id": "expensive",
+    "meaning_ja": "高い",
+    "forms": [
+      {
+        "display": "dyrt",
+        "features": "ett語",
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "dyra",
+        "features": "定形・複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            },
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "価格について使う形容詞。",
+    "example": "Boken är dyr.",
+    "example_translation_ja": "その本は高いです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
     }
   },
   {
@@ -7919,7 +11948,7 @@
     "example_translation_ja": "旅行について話してください。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 21,
+    "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -7990,7 +12019,7 @@
     "example_translation_ja": "質問が分かりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 22,
+    "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8061,7 +12090,7 @@
     "example_translation_ja": "鍵を忘れました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 23,
+    "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8132,7 +12161,7 @@
     "example_translation_ja": "予約したいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 24,
+    "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8190,7 +12219,7 @@
     "example_translation_ja": "彼女にはその経験があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 25,
+    "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -8254,7 +12283,7 @@
     "example_translation_ja": "私にとって大切です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 26,
+    "editorial_order": 51,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8285,7 +12314,7 @@
     "example_translation_ja": "本当は何がしたいの？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 27,
+    "editorial_order": 52,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8316,7 +12345,7 @@
     "example_translation_ja": "雨なので家にいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 28,
+    "editorial_order": 53,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8347,7 +12376,7 @@
     "example_translation_ja": "雨ですがそれでも行きます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 29,
+    "editorial_order": 54,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8378,7 +12407,7 @@
     "example_translation_ja": "今日は前より体調が良いです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 30,
+    "editorial_order": 55,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8458,7 +12487,7 @@
     "example_translation_ja": "行くことに決めました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 31,
+    "editorial_order": 56,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8517,7 +12546,7 @@
     "example_translation_ja": "決定を下す必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 32,
+    "editorial_order": 57,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -8592,7 +12621,7 @@
     "example_translation_ja": "彼女は目標を達成しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 33,
+    "editorial_order": 58,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8651,7 +12680,7 @@
     "example_translation_ja": "提案があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 34,
+    "editorial_order": 59,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -8713,7 +12742,7 @@
     "example_translation_ja": "あなたの意見は？",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 35,
+    "editorial_order": 60,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -8786,7 +12815,7 @@
     "example_translation_ja": "値段を比較します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 36,
+    "editorial_order": 61,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8817,7 +12846,7 @@
     "example_translation_ja": "具合が悪いのに彼女は来ました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 37,
+    "editorial_order": 62,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8877,7 +12906,7 @@
     "example_translation_ja": "天気次第です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 38,
+    "editorial_order": 63,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -8950,7 +12979,7 @@
     "example_translation_ja": "誤りを避けたいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 39,
+    "editorial_order": 64,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9012,7 +13041,7 @@
     "example_translation_ja": "可能ですか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 40,
+    "editorial_order": 65,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9070,7 +13099,7 @@
     "example_translation_ja": "時間は重要な前提条件です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 41,
+    "editorial_order": 66,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -9130,7 +13159,7 @@
     "example_translation_ja": "決定は影響を及ぼします。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 42,
+    "editorial_order": 67,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -9203,7 +13232,7 @@
     "example_translation_ja": "リスクを考慮する必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 43,
+    "editorial_order": 68,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9274,7 +13303,7 @@
     "example_translation_ja": "研究は関連を実証しています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 44,
+    "editorial_order": 69,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9319,7 +13348,7 @@
     "example_translation_ja": "研究の範囲は限られています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 45,
+    "editorial_order": 70,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -9352,7 +13381,7 @@
     "example_translation_ja": "ただし結論は暫定的です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 46,
+    "editorial_order": 71,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9423,7 +13452,7 @@
     "example_translation_ja": "品質を確保しなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 47,
+    "editorial_order": 72,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9481,7 +13510,7 @@
     "example_translation_ja": "結論を出すのは難しいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 48,
+    "editorial_order": 73,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -9554,7 +13583,7 @@
     "example_translation_ja": "その論拠に納得しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 49,
+    "editorial_order": 74,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -9613,7 +13642,7 @@
     "example_translation_ja": "要因間には関連があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 50,
+    "editorial_order": 75,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {
@@ -10237,6 +14266,485 @@
     }
   },
   {
+    "id": "finnish.me.we",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "me",
+    "part_of_speech": "pronoun",
+    "sense_id": "we",
+    "meaning_ja": "私たち",
+    "forms": [
+      {
+        "display": "meidän",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "meitä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "一人称複数の代名詞。",
+    "example": "Me asumme täällä.",
+    "example_translation_ja": "私たちはここに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 11,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.te.you-plural",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "te",
+    "part_of_speech": "pronoun",
+    "sense_id": "you-plural",
+    "meaning_ja": "あなたたち、あなた（丁寧）",
+    "forms": [
+      {
+        "display": "teidän",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "teitä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "複数の相手、または丁寧な単数の呼びかけ。",
+    "example": "Missä te asutte?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 12,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.kuka.who",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "kuka",
+    "part_of_speech": "pronoun",
+    "sense_id": "who",
+    "meaning_ja": "誰",
+    "forms": [
+      {
+        "display": "kenen",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "ketä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "人を尋ねる。",
+    "example": "Kuka hän on?",
+    "example_translation_ja": "その人は誰ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 13,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.missä.where",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "missä",
+    "part_of_speech": "adverb",
+    "sense_id": "where",
+    "meaning_ja": "どこで、どこに",
+    "forms": [],
+    "usage_ja": "場所を尋ねる。方向にはmihinなどを使う。",
+    "example": "Missä sinä asut?",
+    "example_translation_ja": "どこに住んでいますか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 14,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.miten.how",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "miten",
+    "part_of_speech": "adverb",
+    "sense_id": "how",
+    "meaning_ja": "どのように",
+    "forms": [],
+    "usage_ja": "方法や状態を尋ねる。",
+    "example": "Miten voit?",
+    "example_translation_ja": "元気ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 15,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "questions",
+      "reason_ja": "身近な人・物・場所・量の質問",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.tämä.this",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "tämä",
+    "part_of_speech": "pronoun",
+    "sense_id": "this",
+    "meaning_ja": "これ、この",
+    "forms": [
+      {
+        "display": "tämän",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "tätä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "近くの対象を指す。",
+    "example": "Tämä on kirja.",
+    "example_translation_ja": "これは本です。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 16,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.tuo.that",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "tuo",
+    "part_of_speech": "pronoun",
+    "sense_id": "that",
+    "meaning_ja": "あれ、あの",
+    "forms": [
+      {
+        "display": "tuon",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "tuota",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "離れた対象を指す。",
+    "example": "Mikä tuo on?",
+    "example_translation_ja": "あれは何ですか。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 17,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.näkemiin.goodbye",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "näkemiin",
+    "part_of_speech": "interjection",
+    "sense_id": "goodbye",
+    "meaning_ja": "さようなら",
+    "forms": [],
+    "usage_ja": "別れの挨拶。",
+    "example": "Näkemiin ja kiitos!",
+    "example_translation_ja": "さようなら、ありがとう。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 18,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.yksi.one",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "yksi",
+    "part_of_speech": "numeral",
+    "sense_id": "one",
+    "meaning_ja": "一",
+    "forms": [
+      {
+        "display": "yhden",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "yhtä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "数詞として活用する。",
+    "example": "Yksi kirja.",
+    "example_translation_ja": "本一冊。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 19,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.kaksi.two",
+    "language": "finnish",
+    "level": "a0",
+    "lemma": "kaksi",
+    "part_of_speech": "numeral",
+    "sense_id": "two",
+    "meaning_ja": "二",
+    "forms": [
+      {
+        "display": "kahden",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "kahta",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "二以上の数詞の後の可算名詞は通常単数部分格。",
+    "example": "Kaksi kirjaa.",
+    "example_translation_ja": "本二冊。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 20,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "numbers",
+      "reason_ja": "数量を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
     "id": "finnish.mennä.go",
     "language": "finnish",
     "level": "a1",
@@ -10306,7 +14814,7 @@
     "example_translation_ja": "学校へ行きます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 11,
+    "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10393,7 +14901,7 @@
     "example_translation_ja": "今日は何をしますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 12,
+    "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10480,7 +14988,7 @@
     "example_translation_ja": "ヘルシンキに住んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 13,
+    "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10568,7 +15076,7 @@
     "example_translation_ja": "助けが必要です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 14,
+    "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10641,7 +15149,7 @@
     "example_translation_ja": "手伝ってくれますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 15,
+    "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10699,7 +15207,7 @@
     "example_translation_ja": "勉強しなければなりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 16,
+    "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10771,7 +15279,7 @@
     "example_translation_ja": "時間はありますか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 17,
+    "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10857,7 +15365,7 @@
     "example_translation_ja": "本を読んでいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 18,
+    "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10928,7 +15436,7 @@
     "example_translation_ja": "水を飲みます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 19,
+    "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10959,7 +15467,7 @@
     "example_translation_ja": "今日はフィンランド語を勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 20,
+    "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -10974,6 +15482,887 @@
       "changed_fields": [],
       "note_ja": "中心義と例文・日本語訳を目視確認。独立辞書照合・発音・レベル確認は未実施。",
       "references": []
+    }
+  },
+  {
+    "id": "finnish.syödä.eat",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "syödä",
+    "part_of_speech": "verb",
+    "sense_id": "eat",
+    "meaning_ja": "食べる",
+    "forms": [
+      {
+        "display": "syön",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "syöt",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "syö",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "部分目的語の例を覚える。",
+    "example": "Syön leipää.",
+    "example_translation_ja": "パンを食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 31,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.juoda.drink",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "juoda",
+    "part_of_speech": "verb",
+    "sense_id": "drink",
+    "meaning_ja": "飲む",
+    "forms": [
+      {
+        "display": "juon",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "juot",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "juo",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "水など物質を表す目的語は通常部分格。",
+    "example": "Juon vettä.",
+    "example_translation_ja": "水を飲みます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 32,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.ostaa.buy",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "ostaa",
+    "part_of_speech": "verb",
+    "sense_id": "buy",
+    "meaning_ja": "買う",
+    "forms": [
+      {
+        "display": "ostan",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "ostat",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "ostaa",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "目的語の格は文脈によって変わる。",
+    "example": "Ostan kirjan.",
+    "example_translation_ja": "本を一冊買います。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 33,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.raha.money",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "raha",
+    "part_of_speech": "noun",
+    "sense_id": "money",
+    "meaning_ja": "お金",
+    "forms": [
+      {
+        "display": "rahan",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "rahaa",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "お金の量を表すときは部分格をよく使う。",
+    "example": "Minulla ei ole rahaa.",
+    "example_translation_ja": "お金がありません。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 34,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.leipä.bread",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "leipä",
+    "part_of_speech": "noun",
+    "sense_id": "bread",
+    "meaning_ja": "パン",
+    "forms": [
+      {
+        "display": "leivän",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "leipää",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "子音階程交替に注意。",
+    "example": "Syön leipää.",
+    "example_translation_ja": "パンを食べます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 35,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "food",
+      "reason_ja": "食事・飲み物の選択",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.haluta.want",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "haluta",
+    "part_of_speech": "verb",
+    "sense_id": "want",
+    "meaning_ja": "欲しい、〜したい",
+    "forms": [
+      {
+        "display": "haluan",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "haluat",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "haluaa",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "haluta＋不定詞で希望を述べる。",
+    "example": "Haluan mennä kotiin.",
+    "example_translation_ja": "家に帰りたいです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 36,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.lukea.read",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "lukea",
+    "part_of_speech": "verb",
+    "sense_id": "read",
+    "meaning_ja": "読む",
+    "forms": [
+      {
+        "display": "luen",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "luet",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "lukee",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "語幹のkの交替に注意。",
+    "example": "Luen kirjaa.",
+    "example_translation_ja": "本を読んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 37,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.puhua.speak",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "puhua",
+    "part_of_speech": "verb",
+    "sense_id": "speak",
+    "meaning_ja": "話す",
+    "forms": [
+      {
+        "display": "puhun",
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "puhut",
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "puhuu",
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "言語名は通常部分格。",
+    "example": "Puhun suomea.",
+    "example_translation_ja": "フィンランド語を話します。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 38,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "interaction",
+      "reason_ja": "日常の挨拶・自己紹介・意思の伝達",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.huomenna.tomorrow",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "huomenna",
+    "part_of_speech": "adverb",
+    "sense_id": "tomorrow",
+    "meaning_ja": "明日",
+    "forms": [],
+    "usage_ja": "未来の時点を表す。",
+    "example": "Tulen huomenna.",
+    "example_translation_ja": "明日来ます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 39,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.eilen.yesterday",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "eilen",
+    "part_of_speech": "adverb",
+    "sense_id": "yesterday",
+    "meaning_ja": "昨日",
+    "forms": [],
+    "usage_ja": "過去の時点を表す。",
+    "example": "Olin täällä eilen.",
+    "example_translation_ja": "昨日ここにいました。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 40,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.nyt.now",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "nyt",
+    "part_of_speech": "adverb",
+    "sense_id": "now",
+    "meaning_ja": "今",
+    "forms": [],
+    "usage_ja": "現在の時点。",
+    "example": "Menen nyt.",
+    "example_translation_ja": "今行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 41,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "time",
+      "reason_ja": "日付や時点について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.perhe.family",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "perhe",
+    "part_of_speech": "noun",
+    "sense_id": "family",
+    "meaning_ja": "家族",
+    "forms": [
+      {
+        "display": "perheen",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "perhettä",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "語幹の変化に注意。",
+    "example": "Perheeni asuu täällä.",
+    "example_translation_ja": "私の家族はここに住んでいます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 42,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "people",
+      "reason_ja": "家族・友人について話す",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.koti.home",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "koti",
+    "part_of_speech": "noun",
+    "sense_id": "home",
+    "meaning_ja": "家、自宅",
+    "forms": [
+      {
+        "display": "kodin",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "kotia",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "kotiin",
+        "features": "入格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "illative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "mennä kotiinで家に帰る。",
+    "example": "Menen kotiin.",
+    "example_translation_ja": "家に帰ります。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 43,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "places",
+      "reason_ja": "身近な場所を尋ねる・伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.bussi.bus",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "bussi",
+    "part_of_speech": "noun",
+    "sense_id": "bus",
+    "meaning_ja": "バス",
+    "forms": [
+      {
+        "display": "bussin",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "bussia",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "bussilla",
+        "features": "外格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "adessive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "bussillaでバスで。",
+    "example": "Menen bussilla.",
+    "example_translation_ja": "バスで行きます。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 44,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "transport",
+      "reason_ja": "移動手段を伝える",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
+    }
+  },
+  {
+    "id": "finnish.kallis.expensive",
+    "language": "finnish",
+    "level": "a1",
+    "lemma": "kallis",
+    "part_of_speech": "adjective",
+    "sense_id": "expensive",
+    "meaning_ja": "高い",
+    "forms": [
+      {
+        "display": "kalliin",
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      },
+      {
+        "display": "kallista",
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
+      }
+    ],
+    "usage_ja": "価格が高いことを表す。",
+    "example": "Tämä on kallis.",
+    "example_translation_ja": "これは高いです。",
+    "reading": null,
+    "example_reading": null,
+    "editorial_order": 45,
+    "review_status": "ai_draft",
+    "origin": "original",
+    "lexical_features": {},
+    "editorial_review": null,
+    "selection": {
+      "batch": "v6-01",
+      "topic": "shopping",
+      "reason_ja": "値段・買い物・注文",
+      "selection_method": "editorial_can_do",
+      "frequency_status": "not_checked",
+      "level_status": "provisional",
+      "review_status": "ai_draft"
     }
   },
   {
@@ -11032,7 +16421,7 @@
     "example_translation_ja": "旅行について話してください。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 21,
+    "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11105,7 +16494,7 @@
     "example_translation_ja": "質問が分かりません。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 22,
+    "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11192,7 +16581,7 @@
     "example_translation_ja": "鍵を忘れました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 23,
+    "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11272,7 +16661,7 @@
     "example_translation_ja": "予約したいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 24,
+    "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11351,7 +16740,7 @@
     "example_translation_ja": "それについて経験があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 25,
+    "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11422,7 +16811,7 @@
     "example_translation_ja": "これは重要なことです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 26,
+    "editorial_order": 51,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11453,7 +16842,7 @@
     "example_translation_ja": "本当は何を意味しているのですか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 27,
+    "editorial_order": 52,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11484,7 +16873,7 @@
     "example_translation_ja": "雨なので家にいます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 28,
+    "editorial_order": 53,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11515,7 +16904,7 @@
     "example_translation_ja": "雨ですが、それでも出かけます。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 29,
+    "editorial_order": 54,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11573,7 +16962,7 @@
     "example_translation_ja": "こちらのほうが良いです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 30,
+    "editorial_order": 55,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11646,7 +17035,7 @@
     "example_translation_ja": "フィンランド語を勉強すると決めました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 31,
+    "editorial_order": 56,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11705,7 +17094,7 @@
     "example_translation_ja": "決定を下す必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 32,
+    "editorial_order": 57,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11778,7 +17167,7 @@
     "example_translation_ja": "その人は目標を達成しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 33,
+    "editorial_order": 58,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11839,7 +17228,7 @@
     "example_translation_ja": "提案があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 34,
+    "editorial_order": 59,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11897,7 +17286,7 @@
     "example_translation_ja": "あなたの意見は何ですか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 35,
+    "editorial_order": 60,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -11970,7 +17359,7 @@
     "example_translation_ja": "価格を比較します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 36,
+    "editorial_order": 61,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12001,7 +17390,7 @@
     "example_translation_ja": "疲れていますが勉強します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 37,
+    "editorial_order": 62,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12060,7 +17449,7 @@
     "example_translation_ja": "天気次第です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 38,
+    "editorial_order": 63,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12133,7 +17522,7 @@
     "example_translation_ja": "誤りを避けたいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 39,
+    "editorial_order": 64,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12191,7 +17580,7 @@
     "example_translation_ja": "それは可能ですか。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 40,
+    "editorial_order": 65,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12250,7 +17639,7 @@
     "example_translation_ja": "時間は重要な前提条件です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 41,
+    "editorial_order": 66,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12309,7 +17698,7 @@
     "example_translation_ja": "それは環境に影響します。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 42,
+    "editorial_order": 67,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12384,7 +17773,7 @@
     "example_translation_ja": "費用を考慮する必要があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 43,
+    "editorial_order": 68,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12457,7 +17846,7 @@
     "example_translation_ja": "研究は価格が上昇したことを示しています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 44,
+    "editorial_order": 69,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12515,7 +17904,7 @@
     "example_translation_ja": "研究の範囲は限られています。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 45,
+    "editorial_order": 70,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12546,7 +17935,7 @@
     "example_translation_ja": "可能です。しかし、費用がかかります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 46,
+    "editorial_order": 71,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12622,7 +18011,7 @@
     "example_translation_ja": "安全を確保したいです。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 47,
+    "editorial_order": 72,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12681,7 +18070,7 @@
     "example_translation_ja": "結論は暫定的です。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 48,
+    "editorial_order": 73,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12754,7 +18143,7 @@
     "example_translation_ja": "その理由に納得しました。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 49,
+    "editorial_order": 74,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},
@@ -12813,7 +18202,7 @@
     "example_translation_ja": "それらの間には関連があります。",
     "reading": null,
     "example_reading": null,
-    "editorial_order": 50,
+    "editorial_order": 75,
     "review_status": "ai_draft",
     "origin": "original",
     "lexical_features": {},

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "scope": "original editorial beginner vocabulary; frequency and independent review not verified",
+  "added": 125,
+  "languages": {
+    "cantonese": {
+      "added": 25,
+      "a0": 10,
+      "a1": 15
+    },
+    "german": {
+      "added": 25,
+      "a0": 10,
+      "a1": 15
+    },
+    "korean": {
+      "added": 25,
+      "a0": 10,
+      "a1": 15
+    },
+    "swedish": {
+      "added": 25,
+      "a0": 10,
+      "a1": 15
+    },
+    "finnish": {
+      "added": 25,
+      "a0": 10,
+      "a1": 15
+    }
+  },
+  "topics": {
+    "interaction": 40,
+    "questions": 17,
+    "numbers": 10,
+    "food": 13,
+    "shopping": 15,
+    "time": 15,
+    "people": 5,
+    "places": 5,
+    "transport": 5
+  }
+}

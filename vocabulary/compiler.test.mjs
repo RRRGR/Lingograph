@@ -67,3 +67,31 @@ test("structured morphology preserves source labels and review snapshots",()=>{
  assert.equal(book.forms[0].morphology.analyses[0].number,"plural");
  assert.ok(r.entries.flatMap(e=>e.forms).every(f=>f.morphology.status==="mapped"));
 });
+
+import {mergeExpansion,annotateExpansion} from "./expansion.mjs";
+const batch={id:"v6-01",sources:Object.fromEntries(languages.map(l=>[l,read("batches/v6-01/"+l+".txt")]))};
+test("V6 batch adds 125 distinct beginner entries and preserves published content",()=>{
+ const old=compile(sources,evidence),expansion=mergeExpansion(sources,[batch]),raw=compile(expansion.sources,evidence);
+ assert.equal(raw.entries.length,375);
+ assert.deepEqual(raw.report.matched,old.report.matched);
+ const nextById=new Map(raw.entries.map(e=>[e.id,e]));
+ for(const e of old.entries){const next=nextById.get(e.id);assert.ok(next);assert.deepEqual({...next,editorial_order:e.editorial_order},e);}
+ for(const l of languages){assert.deepEqual(raw.report.level_counts[l],{a0:20,a1:25,a2:10,b1:10,b2:10});}
+ const audited=auditVocabulary(raw.entries,ledger),report=annotateExpansion(audited,expansion.selections);
+ assert.equal(report.added,125);
+ assert.equal(audited.review_report.screened,250);
+ assert.equal(audited.review_report.unscreened,125);
+ const newEntries=audited.entries.filter(e=>e.selection);
+ assert.equal(newEntries.length,125);
+ assert.ok(newEntries.every(e=>e.editorial_review===null&&e.review_status==="ai_draft"&&e.selection.frequency_status==="not_checked"));
+ assert.ok(newEntries.flatMap(e=>e.forms).every(f=>f.morphology.status==="mapped"));
+ assert.equal(newEntries.find(e=>e.id==="german.bahnhof.station").lexical_features.gender,"masculine");
+ const again=auditVocabulary(compile(mergeExpansion(sources,[batch]).sources,evidence).entries,ledger);
+ assert.deepEqual(report,annotateExpansion(again,expansion.selections));assert.deepEqual(again,audited);
+});
+test("V6 rejects duplicates and invalid selection topics",()=>{
+ const duplicate={...batch,sources:{...batch.sources,german:batch.sources.german+"\n"+batch.sources.german.trim().split("\n")[0]}};
+ assert.throws(()=>mergeExpansion(sources,[duplicate]),/duplicate batch lemma/);
+ const invalid={...batch,sources:{...batch.sources,german:batch.sources.german.replace("|interaction|","|unknown|")}};
+ assert.throws(()=>mergeExpansion(sources,[invalid]),/invalid beginner batch row/);
+});

@@ -42,3 +42,7 @@ The 250 stable entry IDs and 188 exact-form frequency matches remain unchanged. 
 ## Editorial screening (V5 phase 2)
 
 All 250 entries received a preliminary AI editorial screen of central gloss, example and Japanese translation; 38 entries were adjusted and 9 have scoped external reference records. This is not independent dictionary/native review. All entries remain ai_draft. The input ledger is vocabulary/review/records.json; vocabulary/audit.mjs validates IDs and exact snapshots, and build.mjs emits a normalized lexicon and a review report. The app continues reading the flat, backwards-compatible core.json; optional editorial_review metadata is shown in word details. No existing card is overwritten. See docs/VOCABULARY_REVIEW_PHASE2.md for residual gaps and tests.
+
+## V6 batch 01
+
+The catalog now includes 375 entries (75 per language; 45 cumulative A0–A1). The original 250 are unchanged except for editorial order. New entries are in `batches/v6-01/` with a topic and educational selection reason. The compiler rejects duplicate lemmas in beginner batches, invalid topics and invalid levels, and generates `expansion-report.json`. The new 125 entries are original AI-authored drafts, not frequency-checked or independently reviewed. Existing evidence (188 surface matches) is unchanged. See [V6 plan](../docs/V6_BEGINNER_VOCABULARY.md).

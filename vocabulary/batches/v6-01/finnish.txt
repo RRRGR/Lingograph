@@ -1,0 +1,25 @@
+a0|interaction|me|pronoun|we|私たち|meidän=属格;meitä=部分格|一人称複数の代名詞。|Me asumme täällä.|私たちはここに住んでいます。
+a0|interaction|te|pronoun|you-plural|あなたたち、あなた（丁寧）|teidän=属格;teitä=部分格|複数の相手、または丁寧な単数の呼びかけ。|Missä te asutte?|どこに住んでいますか。
+a0|questions|kuka|pronoun|who|誰|kenen=属格;ketä=部分格|人を尋ねる。|Kuka hän on?|その人は誰ですか。
+a0|questions|missä|adverb|where|どこで、どこに||場所を尋ねる。方向にはmihinなどを使う。|Missä sinä asut?|どこに住んでいますか。
+a0|questions|miten|adverb|how|どのように||方法や状態を尋ねる。|Miten voit?|元気ですか。
+a0|interaction|tämä|pronoun|this|これ、この|tämän=属格;tätä=部分格|近くの対象を指す。|Tämä on kirja.|これは本です。
+a0|interaction|tuo|pronoun|that|あれ、あの|tuon=属格;tuota=部分格|離れた対象を指す。|Mikä tuo on?|あれは何ですか。
+a0|interaction|näkemiin|interjection|goodbye|さようなら||別れの挨拶。|Näkemiin ja kiitos!|さようなら、ありがとう。
+a0|numbers|yksi|numeral|one|一|yhden=属格;yhtä=部分格|数詞として活用する。|Yksi kirja.|本一冊。
+a0|numbers|kaksi|numeral|two|二|kahden=属格;kahta=部分格|二以上の数詞の後の可算名詞は通常単数部分格。|Kaksi kirjaa.|本二冊。
+a1|food|syödä|verb|eat|食べる|syön=1人称単数;syöt=2人称単数;syö=3人称単数|部分目的語の例を覚える。|Syön leipää.|パンを食べます。
+a1|food|juoda|verb|drink|飲む|juon=1人称単数;juot=2人称単数;juo=3人称単数|水など物質を表す目的語は通常部分格。|Juon vettä.|水を飲みます。
+a1|shopping|ostaa|verb|buy|買う|ostan=1人称単数;ostat=2人称単数;ostaa=3人称単数|目的語の格は文脈によって変わる。|Ostan kirjan.|本を一冊買います。
+a1|shopping|raha|noun|money|お金|rahan=属格;rahaa=部分格|お金の量を表すときは部分格をよく使う。|Minulla ei ole rahaa.|お金がありません。
+a1|food|leipä|noun|bread|パン|leivän=属格;leipää=部分格|子音階程交替に注意。|Syön leipää.|パンを食べます。
+a1|interaction|haluta|verb|want|欲しい、〜したい|haluan=1人称単数;haluat=2人称単数;haluaa=3人称単数|haluta＋不定詞で希望を述べる。|Haluan mennä kotiin.|家に帰りたいです。
+a1|interaction|lukea|verb|read|読む|luen=1人称単数;luet=2人称単数;lukee=3人称単数|語幹のkの交替に注意。|Luen kirjaa.|本を読んでいます。
+a1|interaction|puhua|verb|speak|話す|puhun=1人称単数;puhut=2人称単数;puhuu=3人称単数|言語名は通常部分格。|Puhun suomea.|フィンランド語を話します。
+a1|time|huomenna|adverb|tomorrow|明日||未来の時点を表す。|Tulen huomenna.|明日来ます。
+a1|time|eilen|adverb|yesterday|昨日||過去の時点を表す。|Olin täällä eilen.|昨日ここにいました。
+a1|time|nyt|adverb|now|今||現在の時点。|Menen nyt.|今行きます。
+a1|people|perhe|noun|family|家族|perheen=属格;perhettä=部分格|語幹の変化に注意。|Perheeni asuu täällä.|私の家族はここに住んでいます。
+a1|places|koti|noun|home|家、自宅|kodin=属格;kotia=部分格;kotiin=入格|mennä kotiinで家に帰る。|Menen kotiin.|家に帰ります。
+a1|transport|bussi|noun|bus|バス|bussin=属格;bussia=部分格;bussilla=外格|bussillaでバスで。|Menen bussilla.|バスで行きます。
+a1|shopping|kallis|adjective|expensive|高い|kalliin=属格;kallista=部分格|価格が高いことを表す。|Tämä on kallis.|これは高いです。
