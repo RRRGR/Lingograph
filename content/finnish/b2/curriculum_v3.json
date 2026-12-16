@@ -3896,8 +3896,8 @@
               "term": "tarpeen",
               "reading": null,
               "meaning_ja": "必要な",
-              "example": "Tarvitaan enemmän aineistoa.",
-              "example_translation_ja": "もっと資料が必要です。",
+              "example": "On tarpeen tarkistaa tiedot.",
+              "example_translation_ja": "情報を確認する必要があります。",
               "example_reading": null
             },
             {
@@ -3918,8 +3918,8 @@
               "term": "tarvita",
               "reading": null,
               "meaning_ja": "必要とする",
-              "example": "Tämän aineiston perusteella johtopäätös on mahdollinen.",
-              "example_translation_ja": "この資料に基づいて結論を出すことは可能です。",
+              "example": "Tarvitaan enemmän aineistoa.",
+              "example_translation_ja": "もっと資料が必要です。",
               "example_reading": null
             },
             {
@@ -3940,8 +3940,8 @@
               "term": "johtopäätös",
               "reading": null,
               "meaning_ja": "結論",
-              "example": "On mahdollista, että hinnat nousevat.",
-              "example_translation_ja": "価格が上がる可能性があります。",
+              "example": "Johtopäätös on alustava.",
+              "example_translation_ja": "結論は暫定的です。",
               "example_reading": null
             },
             {
@@ -3951,8 +3951,8 @@
               "term": "peruste",
               "reading": null,
               "meaning_ja": "根拠",
-              "example": "Tämän aineiston perusteella johtopäätös on mahdollinen.",
-              "example_translation_ja": "この資料に基づいて結論を出すことは可能です。",
+              "example": "Tämän perusteella voimme jatkaa.",
+              "example_translation_ja": "これを根拠として続けることができます。",
               "example_reading": null
             },
             {
@@ -3962,8 +3962,8 @@
               "term": "nousta",
               "reading": null,
               "meaning_ja": "上昇する",
-              "example": "Tarvitaan enemmän aineistoa.",
-              "example_translation_ja": "もっと資料が必要です。",
+              "example": "Raportin mukaan hinnat nousivat.",
+              "example_translation_ja": "報告によると価格が上昇しました。",
               "example_reading": null
             },
             {
@@ -3973,8 +3973,8 @@
               "term": "tarkistaa",
               "reading": null,
               "meaning_ja": "確認する",
-              "example": "On mahdollista, että hinnat nousevat.",
-              "example_translation_ja": "価格が上がる可能性があります。",
+              "example": "On tarpeen tarkistaa tiedot.",
+              "example_translation_ja": "情報を確認する必要があります。",
               "example_reading": null
             },
             {
@@ -3984,8 +3984,8 @@
               "term": "hinta",
               "reading": null,
               "meaning_ja": "価格",
-              "example": "Tämän aineiston perusteella johtopäätös on mahdollinen.",
-              "example_translation_ja": "この資料に基づいて結論を出すことは可能です。",
+              "example": "Raportin mukaan hinnat nousivat.",
+              "example_translation_ja": "報告によると価格が上昇しました。",
               "example_reading": null
             },
             {
@@ -3995,8 +3995,8 @@
               "term": "lisää",
               "reading": null,
               "meaning_ja": "さらに",
-              "example": "Tarvitaan enemmän aineistoa.",
-              "example_translation_ja": "もっと資料が必要です。",
+              "example": "Tarvitaan lisää aineistoa.",
+              "example_translation_ja": "追加の資料が必要です。",
               "example_reading": null
             }
           ],

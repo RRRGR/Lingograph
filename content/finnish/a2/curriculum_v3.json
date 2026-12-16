@@ -3719,8 +3719,8 @@
               "term": "talo",
               "reading": null,
               "meaning_ja": "家",
-              "example": "Minulla on omenoita.",
-              "example_translation_ja": "りんごをいくつか持っています。",
+              "example": "Täällä on taloja.",
+              "example_translation_ja": "ここには家が何軒かあります。",
               "example_reading": null
             },
             {
@@ -3730,8 +3730,8 @@
               "term": "omena",
               "reading": null,
               "meaning_ja": "りんご",
-              "example": "Kirjat ovat pöydällä.",
-              "example_translation_ja": "その本（複数）は机の上にあります。",
+              "example": "Minulla on omenoita.",
+              "example_translation_ja": "りんごをいくつか持っています。",
               "example_reading": null
             }
           ],
