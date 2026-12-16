@@ -8,11 +8,14 @@ const topics = {
  time:"日付や時点について話す",
  people:"家族・友人について話す",
  places:"身近な場所を尋ねる・伝える",
- transport:"移動手段を伝える"
+ transport:"移動手段を伝える",
+ body:"体の部位・体調を伝える",
+ routine:"毎日の動作・生活習慣を伝える",
+ function:"基本文をつなぐ・関係を表す"
 };
 const gender = {
- german:{Entschuldigung:"feminine",Geld:"neuter",Brot:"neuter",Familie:"feminine",Bahnhof:"masculine",Bus:"masculine"},
- swedish:{bröd:"neuter",familj:"common",station:"common",buss:"common"}
+ german:{Entschuldigung:"feminine",Geld:"neuter",Brot:"neuter",Familie:"feminine",Bahnhof:"masculine",Bus:"masculine",Montag:"masculine",Dienstag:"masculine",Mittwoch:"masculine",Donnerstag:"masculine",Freitag:"masculine",Samstag:"masculine",Sonntag:"masculine",Uhr:"feminine",Vater:"masculine",Mutter:"feminine",Bruder:"masculine",Schwester:"feminine",Hand:"feminine",Auge:"neuter",Kopf:"masculine"},
+ swedish:{bröd:"neuter",familj:"common",station:"common",buss:"common",måndag:"common",tisdag:"common",onsdag:"common",torsdag:"common",fredag:"common",lördag:"common",söndag:"common",klocka:"common",pappa:"common",mamma:"common",bror:"common",syster:"common",hand:"common",öga:"neuter",huvud:"neuter"}
 };
 const levels=["a0","a1","a2","b1","b2"];
 const nonempty=s=>typeof s==="string"&&s.trim().length>0;
@@ -44,7 +47,7 @@ export function mergeExpansion(core, batches) {
 }
 export function annotateExpansion(audited,selections){
  const byId=new Map(audited.entries.map(e=>[e.id,e]));
- const counts={},topicCounts={};
+ const counts={},topicCounts={},batchCounts={};
  for(const [id,selection] of Object.entries(selections)){
   const e=byId.get(id);
   if(!e||e.review_status!=="ai_draft")throw Error("unknown expansion entry "+id);
@@ -54,10 +57,12 @@ export function annotateExpansion(audited,selections){
   const c=counts[e.language]??={added:0,a0:0,a1:0};
   c.added++;c[e.level]++;
   topicCounts[selection.topic]=(topicCounts[selection.topic]??0)+1;
+  const batch=batchCounts[selection.batch]??={total:0,languages:{}};
+  batch.total++;batch.languages[e.language]=(batch.languages[e.language]??0)+1;
  }
  for(const lex of audited.lexicon.lexemes)for(const sense of lex.senses){
   const e=byId.get(sense.id);
   if(e.selection){sense.selection=e.selection;lex.lexical_features=e.lexical_features;}
  }
- return {version:1,scope:"original editorial beginner vocabulary; frequency and independent review not verified",added:Object.keys(selections).length,languages:counts,topics:topicCounts};
+ return {version:1,scope:"original editorial beginner vocabulary; frequency and independent review not verified",added:Object.keys(selections).length,languages:counts,topics:topicCounts,batches:batchCounts};
 }

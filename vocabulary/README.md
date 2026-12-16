@@ -46,3 +46,7 @@ All 250 entries received a preliminary AI editorial screen of central gloss, exa
 ## V6 batch 01
 
 The catalog now includes 375 entries (75 per language; 45 cumulative A0–A1). The original 250 are unchanged except for editorial order. New entries are in `batches/v6-01/` with a topic and educational selection reason. The compiler rejects duplicate lemmas in beginner batches, invalid topics and invalid levels, and generates `expansion-report.json`. The new 125 entries are original AI-authored drafts, not frequency-checked or independently reviewed. Existing evidence (188 surface matches) is unchanged. See [V6 plan](../docs/V6_BEGINNER_VOCABULARY.md).
+
+## V6 batch 02
+
+The catalog now contains 525 entries (105 per language, 75 through A1). Batch 02 adds 30 per language: numbers 3–10, weekdays, telling time, family, body parts, daily routines and basic connective words. All 150 are original AI drafts; frequency and independent review remain unverified. Batch counts are generated automatically. All 375 previous entries are preserved except editorial order. Existing 188 surface-rank matches and 250 review records are unchanged.

@@ -1,0 +1,30 @@
+a0|numbers|kolme|numeral|number|三||二以上の数詞の後の可算名詞は通常単数部分格。|Kolme kirjaa.|本3冊。
+a0|numbers|neljä|numeral|number|四||二以上の数詞の後の可算名詞は通常単数部分格。|Neljä kirjaa.|本4冊。
+a0|numbers|viisi|numeral|number|五||二以上の数詞の後の可算名詞は通常単数部分格。|Viisi kirjaa.|本5冊。
+a0|numbers|kuusi|numeral|number|六||二以上の数詞の後の可算名詞は通常単数部分格。|Kuusi kirjaa.|本6冊。
+a0|numbers|seitsemän|numeral|number|七||二以上の数詞の後の可算名詞は通常単数部分格。|Seitsemän kirjaa.|本7冊。
+a0|numbers|kahdeksan|numeral|number|八||二以上の数詞の後の可算名詞は通常単数部分格。|Kahdeksan kirjaa.|本8冊。
+a0|numbers|yhdeksän|numeral|number|九||二以上の数詞の後の可算名詞は通常単数部分格。|Yhdeksän kirjaa.|本9冊。
+a0|numbers|kymmenen|numeral|number|十||二以上の数詞の後の可算名詞は通常単数部分格。|Kymmenen kirjaa.|本10冊。
+a0|time|maanantai|noun|weekday|月曜日|maanantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä maanantaina.|月曜日は働きます。
+a0|time|tiistai|noun|weekday|火曜日|tiistaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä tiistaina.|火曜日は働きます。
+a0|time|keskiviikko|noun|weekday|水曜日|keskiviikkona=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä keskiviikkona.|水曜日は働きます。
+a0|time|torstai|noun|weekday|木曜日|torstaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä torstaina.|木曜日は働きます。
+a0|time|perjantai|noun|weekday|金曜日|perjantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä perjantaina.|金曜日は働きます。
+a0|time|lauantai|noun|weekday|土曜日|lauantaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä lauantaina.|土曜日は働きます。
+a0|time|sunnuntai|noun|weekday|日曜日|sunnuntaina=様格|曜日の時点を表すときは様格（-na/-nä）を使う。|Olen töissä sunnuntaina.|日曜日は働きます。
+a1|time|kello|noun|clock|時計、〜時|kellon=属格;kelloa=部分格|時刻はkello＋数詞。|Kello on kolme.|3時です。
+a1|people|isä|noun|father|父|isän=属格;isää=部分格|家族の呼称。|Isä on töissä.|父は仕事中です。
+a1|people|äiti|noun|mother|母|äidin=属格;äitiä=部分格|子音階程交替に注意。|Äiti lukee kirjaa.|母は本を読んでいます。
+a1|people|veli|noun|brother|兄、弟|veljen=属格;veljeä=部分格|語幹の変化に注意。|Minulla on veli.|兄弟が一人います。
+a1|people|sisko|noun|sister|姉、妹|siskon=属格;siskoa=部分格|sisarも姉妹を意味する。|Siskoni asuu täällä.|姉（妹）はここに住んでいます。
+a1|body|käsi|noun|hand|手|käden=属格;kättä=部分格|語幹の変化に注意。|Käteeni sattuu.|手が痛いです。
+a1|body|silmä|noun|eye|目|silmän=属格;silmää=部分格|複数主格はsilmät。|Silmääni sattuu.|目が痛いです。
+a1|body|pää|noun|head|頭|pään=属格;päätä=部分格|長母音に注意。|Päätäni särkee.|頭が痛いです。
+a1|routine|nukkua|verb|sleep|眠る|nukun=1人称単数;nukut=2人称単数;nukkuu=3人称単数|子音階程交替に注意。|Nukun hyvin.|よく眠ります。
+a1|routine|työskennellä|verb|work|働く|työskentelen=1人称単数;työskentelet=2人称単数;työskentelee=3人称単数|olla töissäも日常的な表現。|Työskentelen tänään.|今日は働きます。
+a1|routine|pestä|verb|wash|洗う|pesen=1人称単数;peset=2人称単数;pesee=3人称単数|語幹の変化に注意。|Pesen käteni.|手を洗います。
+a1|routine|odottaa|verb|wait|待つ|odotan=1人称単数;odotat=2人称単数;odottaa=3人称単数|待つ対象は通常部分格。|Odotan bussia.|バスを待ちます。
+a1|function|ja|conjunction|and|そして、〜と||等位接続詞。|Luen ja kirjoitan.|読み書きします。
+a1|function|kanssa|postposition|with|〜と一緒に||属格の後に置く。|Menen ystävän kanssa.|友人と行きます。
+a1|function|myös|adverb|also|〜も||追加する対象とともに使う。|Tulen myös huomenna.|明日も来ます。

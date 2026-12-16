@@ -7,7 +7,7 @@ import {mergeExpansion,annotateExpansion} from "./expansion.mjs";
 const root=dirname(dirname(fileURLToPath(import.meta.url))),check=process.argv.includes("--check");
 const sources=Object.fromEntries(languages.map(l=>[l,readFileSync(join(root,"vocabulary","core",l+".txt"),"utf8")]));
 const evidence=JSON.parse(readFileSync(join(root,"vocabulary","evidence","subtitle-ranks.json"),"utf8"));
-const batchIds=["v6-01"];
+const batchIds=["v6-01","v6-02"];
 const batches=batchIds.map(id=>({id,sources:Object.fromEntries(languages.map(l=>[l,readFileSync(join(root,"vocabulary","batches",id,l+".txt"),"utf8")]))}));
 const expansion=mergeExpansion(sources,batches);
 const {entries,report}=compile(expansion.sources,evidence);

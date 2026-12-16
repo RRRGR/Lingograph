@@ -1,0 +1,30 @@
+a0|numbers|drei|numeral|number|三||数詞の後に複数名詞。|Drei Bücher, bitte.|本3冊お願いします。
+a0|numbers|vier|numeral|number|四||数詞の後に複数名詞。|Vier Bücher, bitte.|本4冊お願いします。
+a0|numbers|fünf|numeral|number|五||数詞の後に複数名詞。|Fünf Bücher, bitte.|本5冊お願いします。
+a0|numbers|sechs|numeral|number|六||数詞の後に複数名詞。|Sechs Bücher, bitte.|本6冊お願いします。
+a0|numbers|sieben|numeral|number|七||数詞の後に複数名詞。|Sieben Bücher, bitte.|本7冊お願いします。
+a0|numbers|acht|numeral|number|八||数詞の後に複数名詞。|Acht Bücher, bitte.|本8冊お願いします。
+a0|numbers|neun|numeral|number|九||数詞の後に複数名詞。|Neun Bücher, bitte.|本9冊お願いします。
+a0|numbers|zehn|numeral|number|十||数詞の後に複数名詞。|Zehn Bücher, bitte.|本10冊お願いします。
+a0|time|Montag|noun|weekday|月曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Montag arbeite ich.|月曜日は働きます。
+a0|time|Dienstag|noun|weekday|火曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Dienstag arbeite ich.|火曜日は働きます。
+a0|time|Mittwoch|noun|weekday|水曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Mittwoch arbeite ich.|水曜日は働きます。
+a0|time|Donnerstag|noun|weekday|木曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Donnerstag arbeite ich.|木曜日は働きます。
+a0|time|Freitag|noun|weekday|金曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Freitag arbeite ich.|金曜日は働きます。
+a0|time|Samstag|noun|weekday|土曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Samstag arbeite ich.|土曜日は働きます。
+a0|time|Sonntag|noun|weekday|日曜日||derで受ける曜日名。am＋曜日でその曜日に。|Am Sonntag arbeite ich.|日曜日は働きます。
+a1|time|Uhr|noun|clock|時計、〜時|Uhren=複数|die Uhr。時刻を表す数詞の後では単数形Uhr。|Es ist drei Uhr.|3時です。
+a1|people|Vater|noun|father|父|Väter=複数|der Vater。|Mein Vater arbeitet.|父は働いています。
+a1|people|Mutter|noun|mother|母|Mütter=複数|die Mutter。|Meine Mutter liest.|母は読書しています。
+a1|people|Bruder|noun|brother|兄、弟|Brüder=複数|der Bruder。年齢差は語自体では表さない。|Ich habe einen Bruder.|兄弟が一人います。
+a1|people|Schwester|noun|sister|姉、妹|Schwestern=複数|die Schwester。|Meine Schwester wohnt hier.|姉（妹）はここに住んでいます。
+a1|body|Hand|noun|hand|手|Hände=複数|die Hand。|Meine Hand tut weh.|手が痛いです。
+a1|body|Auge|noun|eye|目|Augen=複数|das Auge。|Mein Auge tut weh.|目が痛いです。
+a1|body|Kopf|noun|head|頭|Köpfe=複数|der Kopf。|Mein Kopf tut weh.|頭が痛いです。
+a1|routine|schlafen|verb|sleep|眠る|schlafe=ich;schläfst=du;schläft=er/sie/es;geschlafen=過去分詞|完了形はhaben。|Ich schlafe gut.|よく眠ります。
+a1|routine|arbeiten|verb|work|働く|arbeite=ich;arbeitest=du;arbeitet=er/sie/es;gearbeitet=過去分詞|語幹末のtのため語尾の前にeを入れる形がある。|Ich arbeite heute.|今日は働きます。
+a1|routine|waschen|verb|wash|洗う|wasche=ich;wäschst=du;wäscht=er/sie/es;gewaschen=過去分詞|sich die Hände waschenで自分の手を洗う。|Ich wasche mir die Hände.|手を洗います。
+a1|routine|warten|verb|wait|待つ|warte=ich;wartest=du;wartet=er/sie/es;gewartet=過去分詞|auf＋対格で待つ対象を示す。|Ich warte auf den Bus.|バスを待ちます。
+a1|function|und|conjunction|and|そして、〜と||等位接続詞。|Ich lese und schreibe.|読み書きします。
+a1|function|mit|preposition|with|〜と、〜で||与格を要求する前置詞。|Ich fahre mit dem Bus.|バスで行きます。
+a1|function|auch|adverb|also|〜も||何を追加するかで文中の位置や強勢が変わる。|Ich komme auch.|私も来ます。

@@ -95,3 +95,33 @@ test("V6 rejects duplicates and invalid selection topics",()=>{
  const invalid={...batch,sources:{...batch.sources,german:batch.sources.german.replace("|interaction|","|unknown|")}};
  assert.throws(()=>mergeExpansion(sources,[invalid]),/invalid beginner batch row/);
 });
+
+const batch2={id:"v6-02",sources:Object.fromEntries(languages.map(l=>[l,read("batches/v6-02/"+l+".txt")]))};
+test("V6 batch 02 adds 150 entries without changing prior content or review records",()=>{
+ const first=mergeExpansion(sources,[batch]),second=mergeExpansion(sources,[batch,batch2]);
+ const old=auditVocabulary(compile(first.sources,evidence).entries,ledger),raw=compile(second.sources,evidence);
+ annotateExpansion(old,first.selections);
+ const next=auditVocabulary(raw.entries,ledger),report=annotateExpansion(next,second.selections);
+ assert.equal(next.entries.length,525);
+ assert.equal(report.batches["v6-01"].total,125);
+ assert.equal(report.batches["v6-02"].total,150);
+ assert.equal(next.review_report.screened,250);
+ assert.equal(next.review_report.unscreened,275);
+ assert.equal(Object.values(raw.report.matched).reduce((a,b)=>a+b,0),188);
+ const byId=new Map(next.entries.map(e=>[e.id,e]));
+ for(const e of old.entries)assert.deepEqual({...byId.get(e.id),editorial_order:e.editorial_order},e);
+ for(const l of languages)assert.deepEqual(raw.report.level_counts[l],{a0:35,a1:40,a2:10,b1:10,b2:10});
+ const added=next.entries.filter(e=>e.selection?.batch==="v6-02");
+ assert.equal(added.length,150);
+ assert.ok(added.every(e=>e.review_status==="ai_draft"&&!e.editorial_review&&e.selection.frequency_status==="not_checked"));
+ assert.ok(added.flatMap(e=>e.forms).every(f=>f.morphology.status==="mapped"));
+ assert.equal(byId.get("finnish.maanantai.weekday").forms[0].morphology.analyses[0].case,"essive");
+ assert.equal(byId.get("korean.셋.number").forms[0].display,"세");
+ const again=auditVocabulary(compile(second.sources,evidence).entries,ledger);
+ assert.deepEqual(annotateExpansion(again,second.selections),report);
+ assert.deepEqual(again,next);
+});
+test("V6 rejects a duplicate from a previously published batch",()=>{
+ const duplicate={...batch2,sources:{...batch2.sources,german:batch2.sources.german+"\n"+batch.sources.german.trim().split("\n")[0]}};
+ assert.throws(()=>mergeExpansion(sources,[batch,duplicate]),/duplicate batch lemma/);
+});

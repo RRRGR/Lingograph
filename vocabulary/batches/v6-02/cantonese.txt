@@ -1,0 +1,30 @@
+a0|numbers|三|numeral|number|三||数詞。物を数えるときは量詞と組み合わせる。|三本書。|本3冊。|saam1|saam1 bun2 syu1
+a0|numbers|四|numeral|number|四||数詞。物を数えるときは量詞と組み合わせる。|四本書。|本4冊。|sei3|sei3 bun2 syu1
+a0|numbers|五|numeral|number|五||数詞。物を数えるときは量詞と組み合わせる。|五本書。|本5冊。|ng5|ng5 bun2 syu1
+a0|numbers|六|numeral|number|六||数詞。物を数えるときは量詞と組み合わせる。|六本書。|本6冊。|luk6|luk6 bun2 syu1
+a0|numbers|七|numeral|number|七||数詞。物を数えるときは量詞と組み合わせる。|七本書。|本7冊。|cat1|cat1 bun2 syu1
+a0|numbers|八|numeral|number|八||数詞。物を数えるときは量詞と組み合わせる。|八本書。|本8冊。|baat3|baat3 bun2 syu1
+a0|numbers|九|numeral|number|九||数詞。物を数えるときは量詞と組み合わせる。|九本書。|本9冊。|gau2|gau2 bun2 syu1
+a0|numbers|十|numeral|number|十||数詞。物を数えるときは量詞と組み合わせる。|十本書。|本10冊。|sap6|sap6 bun2 syu1
+a0|time|星期一|noun|weekday|月曜日||曜日名。口語では禮拜一とも言う。|星期一我返工。|月曜日は仕事に行きます。|sing1 kei4 jat1|sing1 kei4 jat1 ngo5 faan1 gung1
+a0|time|星期二|noun|weekday|火曜日||曜日名。口語では禮拜二とも言う。|星期二我返工。|火曜日は仕事に行きます。|sing1 kei4 ji6|sing1 kei4 ji6 ngo5 faan1 gung1
+a0|time|星期三|noun|weekday|水曜日||曜日名。口語では禮拜三とも言う。|星期三我返工。|水曜日は仕事に行きます。|sing1 kei4 saam1|sing1 kei4 saam1 ngo5 faan1 gung1
+a0|time|星期四|noun|weekday|木曜日||曜日名。口語では禮拜四とも言う。|星期四我返工。|木曜日は仕事に行きます。|sing1 kei4 sei3|sing1 kei4 sei3 ngo5 faan1 gung1
+a0|time|星期五|noun|weekday|金曜日||曜日名。口語では禮拜五とも言う。|星期五我返工。|金曜日は仕事に行きます。|sing1 kei4 ng5|sing1 kei4 ng5 ngo5 faan1 gung1
+a0|time|星期六|noun|weekday|土曜日||曜日名。口語では禮拜六とも言う。|星期六我返工。|土曜日は仕事に行きます。|sing1 kei4 luk6|sing1 kei4 luk6 ngo5 faan1 gung1
+a0|time|星期日|noun|weekday|日曜日||曜日名。口語では禮拜日とも言う。|星期日我返工。|日曜日は仕事に行きます。|sing1 kei4 jat6|sing1 kei4 jat6 ngo5 faan1 gung1
+a1|time|點鐘|expression|oclock|〜時||時刻の数の後に置く。|我三點鐘去。|3時に行きます。|dim2 zung1|ngo5 saam1 dim2 zung1 heoi3
+a1|people|爸爸|noun|father|父、お父さん||家族の呼称。|我爸爸返工。|父は仕事に行きます。|baa4 baa1|ngo5 baa4 baa1 faan1 gung1
+a1|people|媽媽|noun|mother|母、お母さん||家族の呼称。|我媽媽喺屋企。|母は家にいます。|maa4 maa1|ngo5 maa4 maa1 hai2 uk1 kei2
+a1|people|哥哥|noun|older-brother|兄||年上の兄を指す。|我有個哥哥。|兄が一人います。|go4 go1|ngo5 jau5 go3 go4 go1
+a1|people|家姐|noun|older-sister|姉||香港口語の姉の呼称。|我家姐買書。|姉が本を買います。|gaa1 ze1|ngo5 gaa1 ze1 maai5 syu1
+a1|body|手|noun|hand|手||洗手で手を洗う。|我洗手。|手を洗います。|sau2|ngo5 sai2 sau2
+a1|body|眼|noun|eye|目||口語で目を指す。|我隻眼好痛。|目がとても痛いです。|ngaan5|ngo5 zek3 ngaan5 hou2 tung3
+a1|body|頭|noun|head|頭||頭痛で頭が痛い。|我個頭好痛。|頭がとても痛いです。|tau4|ngo5 go3 tau4 hou2 tung3
+a1|routine|瞓|verb|sleep|寝る||瞓覺で眠る。|我想瞓覺。|寝たいです。|fan3|ngo5 soeng2 fan3 gaau3
+a1|routine|返工|verb|go-to-work|仕事に行く||職場に行く・勤務するという口語表現。|我聽日返工。|明日仕事に行きます。|faan1 gung1|ngo5 ting1 jat6 faan1 gung1
+a1|routine|洗|verb|wash|洗う||洗手で手を洗う。|我要洗手。|手を洗う必要があります。|sai2|ngo5 jiu3 sai2 sau2
+a1|routine|等|verb|wait|待つ||待つ対象を後ろに置ける。|我等你。|あなたを待ちます。|dang2|ngo5 dang2 nei5
+a1|function|喺|preposition|at|〜に、〜で||場所を示す。係（〜である）とは別の語。|我喺屋企睇書。|家で本を読みます。|hai2|ngo5 hai2 uk1 kei2 tai2 syu1
+a1|function|同|conjunction|and|〜と||名詞句を並べる。人と一緒にする意味にも使う。|我同你去。|あなたと一緒に行きます。|tung4|ngo5 tung4 nei5 heoi3
+a1|function|都|adverb|also|〜も||文脈によって「みな」の意味もある。|我都想去。|私も行きたいです。|dou1|ngo5 dou1 soeng2 heoi3

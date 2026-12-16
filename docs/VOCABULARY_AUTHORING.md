@@ -74,3 +74,7 @@ ID: 言語.原形.語義slug
 ## V6 初級語彙追加バッチ
 
 `vocabulary/batches/v6-01/<language>.txt` は既存原稿のlevelの直後にtopicを追加した形式。採用場面は interaction/questions/numbers/food/shopping/time/people/places/transport。既存見出し語と重複する原稿、未知topic、初級以外のレベルは拒否する。現在のバッチ一覧はbuild.mjsで明示し、今後の追加も新しいIDで管理する。旧原稿は保持し、同じレベル内では既存項目の後に追加。語義IDや旧原稿の内容は変更しない。頻度を未照合のまま新規収録する場合はselection.frequency_statusをnot_checkedとし、独立査読済みとはしない。採用理由は場面カテゴリに基づく編集判断である。
+
+### Batch 02
+
+新規topicはbody、routine、function。追加バッチごとの件数をexpansion-reportに集計する。言語固有の語形（芬語曜日の様格、韓国語の助数詞前の数詞形）も既存の形態論属性で区別する。重複検査は全バッチを横断。語義・音声・頻度の独立照合が未実施なら草稿として維持する。

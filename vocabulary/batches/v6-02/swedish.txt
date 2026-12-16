@@ -1,0 +1,30 @@
+a0|numbers|tre|numeral|number|三||数詞の後に複数名詞。|Tre böcker, tack.|本3冊お願いします。
+a0|numbers|fyra|numeral|number|四||数詞の後に複数名詞。|Fyra böcker, tack.|本4冊お願いします。
+a0|numbers|fem|numeral|number|五||数詞の後に複数名詞。|Fem böcker, tack.|本5冊お願いします。
+a0|numbers|sex|numeral|number|六||数詞の後に複数名詞。|Sex böcker, tack.|本6冊お願いします。
+a0|numbers|sju|numeral|number|七||数詞の後に複数名詞。|Sju böcker, tack.|本7冊お願いします。
+a0|numbers|åtta|numeral|number|八||数詞の後に複数名詞。|Åtta böcker, tack.|本8冊お願いします。
+a0|numbers|nio|numeral|number|九||数詞の後に複数名詞。|Nio böcker, tack.|本9冊お願いします。
+a0|numbers|tio|numeral|number|十||数詞の後に複数名詞。|Tio böcker, tack.|本10冊お願いします。
+a0|time|måndag|noun|weekday|月曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på måndag.|月曜日は働きます。
+a0|time|tisdag|noun|weekday|火曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på tisdag.|火曜日は働きます。
+a0|time|onsdag|noun|weekday|水曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på onsdag.|水曜日は働きます。
+a0|time|torsdag|noun|weekday|木曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på torsdag.|木曜日は働きます。
+a0|time|fredag|noun|weekday|金曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på fredag.|金曜日は働きます。
+a0|time|lördag|noun|weekday|土曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på lördag.|土曜日は働きます。
+a0|time|söndag|noun|weekday|日曜日||en語の曜日名。曜日は通常小文字で書く。på＋曜日でその曜日に。|Jag arbetar på söndag.|日曜日は働きます。
+a1|time|klocka|noun|clock|時計|klockan=定単数;klockor=不定複数|en klocka。時刻にはklockan＋数詞。|Klockan är tre.|3時です。
+a1|people|pappa|noun|father|父、お父さん|pappan=定単数;pappor=不定複数|en pappa。親しい呼称。|Min pappa arbetar.|父は働いています。
+a1|people|mamma|noun|mother|母、お母さん|mamman=定単数;mammor=不定複数|en mamma。親しい呼称。|Min mamma läser.|母は読書しています。
+a1|people|bror|noun|brother|兄、弟|brodern=定単数;bröder=不定複数|en bror。年齢差は語自体では表さない。|Jag har en bror.|兄弟が一人います。
+a1|people|syster|noun|sister|姉、妹|systern=定単数;systrar=不定複数|en syster。|Min syster bor här.|姉（妹）はここに住んでいます。
+a1|body|hand|noun|hand|手|handen=定単数;händer=不定複数|en hand。|Min hand gör ont.|手が痛いです。
+a1|body|öga|noun|eye|目|ögat=定単数;ögon=不定複数|ett öga。|Mitt öga gör ont.|目が痛いです。
+a1|body|huvud|noun|head|頭|huvudet=定単数;huvuden=不定複数|ett huvud。|Jag har ont i huvudet.|頭が痛いです。
+a1|routine|sova|verb|sleep|眠る|sover=現在;sov=過去;sovit=スピーヌム（ha と完了時制を作る形）|不規則動詞。|Jag sover bra.|よく眠ります。
+a1|routine|arbeta|verb|work|働く|arbetar=現在;arbetade=過去;arbetat=スピーヌム（ha と完了時制を作る形）|jobbaも日常的に使う。|Jag arbetar idag.|今日は働きます。
+a1|routine|tvätta|verb|wash|洗う|tvättar=現在;tvättade=過去;tvättat=スピーヌム（ha と完了時制を作る形）|tvätta händernaで手を洗う。|Jag tvättar händerna.|手を洗います。
+a1|routine|vänta|verb|wait|待つ|väntar=現在;väntade=過去;väntat=スピーヌム（ha と完了時制を作る形）|vänta på＋対象。|Jag väntar på bussen.|バスを待ちます。
+a1|function|och|conjunction|and|そして、〜と||等位接続詞。|Jag läser och skriver.|読み書きします。
+a1|function|med|preposition|with|〜と、〜で||同行者や手段を表す。|Jag går med min vän.|友人と行きます。
+a1|function|också|adverb|also|〜も||追加を表す副詞。|Jag kommer också.|私も来ます。

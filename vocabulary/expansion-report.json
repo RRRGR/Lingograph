@@ -1,43 +1,68 @@
 {
   "version": 1,
   "scope": "original editorial beginner vocabulary; frequency and independent review not verified",
-  "added": 125,
+  "added": 275,
   "languages": {
     "cantonese": {
-      "added": 25,
-      "a0": 10,
-      "a1": 15
+      "added": 55,
+      "a0": 25,
+      "a1": 30
     },
     "german": {
-      "added": 25,
-      "a0": 10,
-      "a1": 15
+      "added": 55,
+      "a0": 25,
+      "a1": 30
     },
     "korean": {
-      "added": 25,
-      "a0": 10,
-      "a1": 15
+      "added": 55,
+      "a0": 25,
+      "a1": 30
     },
     "swedish": {
-      "added": 25,
-      "a0": 10,
-      "a1": 15
+      "added": 55,
+      "a0": 25,
+      "a1": 30
     },
     "finnish": {
-      "added": 25,
-      "a0": 10,
-      "a1": 15
+      "added": 55,
+      "a0": 25,
+      "a1": 30
     }
   },
   "topics": {
     "interaction": 40,
     "questions": 17,
-    "numbers": 10,
+    "numbers": 50,
     "food": 13,
     "shopping": 15,
-    "time": 15,
-    "people": 5,
+    "time": 55,
+    "people": 25,
     "places": 5,
-    "transport": 5
+    "transport": 5,
+    "body": 15,
+    "routine": 20,
+    "function": 15
+  },
+  "batches": {
+    "v6-01": {
+      "total": 125,
+      "languages": {
+        "cantonese": 25,
+        "german": 25,
+        "korean": 25,
+        "swedish": 25,
+        "finnish": 25
+      }
+    },
+    "v6-02": {
+      "total": 150,
+      "languages": {
+        "cantonese": 30,
+        "german": 30,
+        "korean": 30,
+        "swedish": 30,
+        "finnish": 30
+      }
+    }
   }
 }
