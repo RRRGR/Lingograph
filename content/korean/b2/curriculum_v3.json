@@ -730,7 +730,56 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "根拠に基づいて意見を述べ、反対意見を認められる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-01-v3-question-01",
+                    "korean-b2-v3-lesson-01-v3-question-02",
+                    "korean-b2-v3-lesson-01-v3-question-03",
+                    "korean-b2-v3-lesson-01-v3-recall-04",
+                    "korean-b2-v3-lesson-01-v3-recall-05",
+                    "korean-b2-v3-lesson-01-v3-recall-06",
+                    "korean-b2-v3-lesson-01-v3-review-03",
+                    "korean-b2-v3-lesson-01-v3-review-07",
+                    "korean-b2-v3-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-01-v4-dictation-1",
+                    "korean-b2-v3-lesson-01-v4-dictation-2",
+                    "korean-b2-v3-lesson-01-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-01-v4-cloze-1",
+                    "korean-b2-v3-lesson-01-v4-cloze-2",
+                    "korean-b2-v3-lesson-01-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1400,7 +1449,55 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "意図しない結果と原因を説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-02-v3-question-01",
+                    "korean-b2-v3-lesson-02-v3-question-02",
+                    "korean-b2-v3-lesson-02-v3-question-03",
+                    "korean-b2-v3-lesson-02-v3-recall-04",
+                    "korean-b2-v3-lesson-02-v3-recall-05",
+                    "korean-b2-v3-lesson-02-v3-recall-06",
+                    "korean-b2-v3-lesson-02-v3-review-01",
+                    "korean-b2-v3-lesson-02-v3-review-03",
+                    "korean-b2-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-02-v4-dictation-1",
+                    "korean-b2-v3-lesson-02-v4-dictation-2",
+                    "korean-b2-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-02-v4-cloze-1",
+                    "korean-b2-v3-lesson-02-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2032,7 +2129,54 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "判断の確実さを調整して報告できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-03-v3-question-01",
+                    "korean-b2-v3-lesson-03-v3-question-02",
+                    "korean-b2-v3-lesson-03-v3-question-03",
+                    "korean-b2-v3-lesson-03-v3-recall-04",
+                    "korean-b2-v3-lesson-03-v3-recall-05",
+                    "korean-b2-v3-lesson-03-v3-recall-06",
+                    "korean-b2-v3-lesson-03-v3-review-01",
+                    "korean-b2-v3-lesson-03-v3-review-07",
+                    "korean-b2-v3-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-03-v4-dictation-1",
+                    "korean-b2-v3-lesson-03-v4-dictation-2",
+                    "korean-b2-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-03-v4-cloze-1"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2732,7 +2876,51 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "依頼、条件、尊敬"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "事情と希望する対応を丁寧な書面で述べられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-04-v3-question-01",
+                    "korean-b2-v3-lesson-04-v3-question-02",
+                    "korean-b2-v3-lesson-04-v3-question-03",
+                    "korean-b2-v3-lesson-04-v3-recall-04",
+                    "korean-b2-v3-lesson-04-v3-recall-05",
+                    "korean-b2-v3-lesson-04-v3-recall-06",
+                    "korean-b2-v3-lesson-04-v3-review-01",
+                    "korean-b2-v3-lesson-04-v3-review-03",
+                    "korean-b2-v3-lesson-04-v3-review-07",
+                    "korean-b2-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-04-v4-dictation-1",
+                    "korean-b2-v3-lesson-04-v4-dictation-2",
+                    "korean-b2-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-04-v4-cloze-1",
+                    "korean-b2-v3-lesson-04-v4-cloze-2",
+                    "korean-b2-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3376,7 +3564,50 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "長所と短所、条件付きの結論を組み立てられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-05-v3-question-01",
+                    "korean-b2-v3-lesson-05-v3-question-02",
+                    "korean-b2-v3-lesson-05-v3-question-03",
+                    "korean-b2-v3-lesson-05-v3-recall-04",
+                    "korean-b2-v3-lesson-05-v3-recall-05",
+                    "korean-b2-v3-lesson-05-v3-recall-06",
+                    "korean-b2-v3-lesson-05-v3-review-01",
+                    "korean-b2-v3-lesson-05-v3-review-03",
+                    "korean-b2-v3-lesson-05-v3-review-07",
+                    "korean-b2-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-05-v4-dictation-1",
+                    "korean-b2-v3-lesson-05-v4-dictation-2",
+                    "korean-b2-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-05-v4-cloze-1",
+                    "korean-b2-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4135,7 +4366,37 @@
                 "before_prep_known_tokens": 4
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "論拠・推測・条件付き評価を理解できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-06-v3-question-01",
+                    "korean-b2-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v3-lesson-06-v3-question-03",
+                    "korean-b2-v3-lesson-06-v3-review-01",
+                    "korean-b2-v3-lesson-06-v3-review-03",
+                    "korean-b2-v3-lesson-06-v3-review-07",
+                    "korean-b2-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -5646,7 +5907,69 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "推測と観察された事実を区別して結論を書く",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-07-v4-question-1",
+                    "korean-b2-v4-lesson-07-v4-question-2",
+                    "korean-b2-v4-lesson-07-v4-question-3",
+                    "korean-b2-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "guided_writing",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-07-v4-question-4"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-07-v4-form-1-2",
+                    "korean-b2-v4-lesson-07-v4-form-1-3",
+                    "korean-b2-v4-lesson-07-v4-form-2-2",
+                    "korean-b2-v4-lesson-07-v4-form-3-2",
+                    "korean-b2-v4-lesson-07-v4-form-4-2",
+                    "korean-b2-v4-lesson-07-v4-form-4-3",
+                    "korean-b2-v4-lesson-07-v4-form-5-2",
+                    "korean-b2-v4-lesson-07-v4-form-6-2",
+                    "korean-b2-v4-lesson-07-v4-form-7-2",
+                    "korean-b2-v4-lesson-07-v4-form-7-3",
+                    "korean-b2-v4-lesson-07-v4-form-9-2",
+                    "korean-b2-v4-lesson-07-v4-form-10-2",
+                    "korean-b2-v4-lesson-07-v4-form-11-2",
+                    "korean-b2-v4-lesson-07-v4-cloze-1",
+                    "korean-b2-v4-lesson-07-v4-cloze-2",
+                    "korean-b2-v4-lesson-07-v4-cloze-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-07-v4-dictation-1",
+                    "korean-b2-v4-lesson-07-v4-dictation-2",
+                    "korean-b2-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "korean.transfer.b2",
+                "prompt_ja": "根拠が不足している研究の結果について、観察と推測を分けて述べる。",
+                "criteria_ja": "観察された事実と推量、結論の留保。",
+                "sample_answer": "자료가 부족해요. 아직 결론을 내리기 어려운 것 같아요."
+              },
+              "pronunciation": []
+            }
           }
         },
         {
@@ -6342,7 +6665,39 @@
               }
             ],
             "grammar_concepts": [],
-            "lexemes": []
+            "lexemes": [],
+            "skill_plan": {
+              "goal_ja": "複数の文章を読み、情報源と根拠不足を区別して意見を書く",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-08-v4-question-1",
+                    "korean-b2-v4-lesson-08-v4-question-2"
+                  ]
+                },
+                {
+                  "skill": "guided_writing",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-08-v4-question-3"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b2-v4-lesson-08-v4-review"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         }
       ]

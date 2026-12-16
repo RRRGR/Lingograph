@@ -419,7 +419,88 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "初声位置のㅇの役割"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "基本字母を組み合わせて短い音節を書ける",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-01-ex-01",
+                    "korean-a0-v2-lesson-01-ex-02",
+                    "korean-a0-v2-lesson-01-ex-03",
+                    "korean-a0-v2-lesson-01-ex-04",
+                    "korean-a0-v2-lesson-01-v3-recall-05"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-01-v4-dictation-1",
+                    "korean-a0-v2-lesson-01-v4-dictation-2",
+                    "korean-a0-v2-lesson-01-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": [
+                {
+                  "id": "korean.pronunciation.stops",
+                  "title_ja": "平音・激音・濃音",
+                  "instruction_ja": "語頭の子音を比較する。息の強さだけでなく声の立ち上がりにも注意する。",
+                  "examples": [
+                    {
+                      "text": "달",
+                      "note_ja": "月"
+                    },
+                    {
+                      "text": "탈",
+                      "note_ja": "仮面"
+                    },
+                    {
+                      "text": "딸",
+                      "note_ja": "娘"
+                    }
+                  ]
+                },
+                {
+                  "id": "korean.pronunciation.batchim",
+                  "title_ja": "パッチム",
+                  "instruction_ja": "音節末の子音に余分な母音を足さない。単独形と母音に続く形を比べる。",
+                  "examples": [
+                    {
+                      "text": "옷",
+                      "note_ja": "服"
+                    },
+                    {
+                      "text": "옷이",
+                      "note_ja": "服が（発音 오시）"
+                    }
+                  ]
+                },
+                {
+                  "id": "korean.pronunciation.nasal",
+                  "title_ja": "鼻音化",
+                  "instruction_ja": "パッチムと後続の鼻音で発音が変わる例を聞く。綴りは変えない。",
+                  "examples": [
+                    {
+                      "text": "국물",
+                      "note_ja": "スープ（発音 궁물）"
+                    },
+                    {
+                      "text": "밥 먹어요",
+                      "note_ja": "ご飯を食べます（밥 먹- は 밤 먹-）"
+                    }
+                  ]
+                }
+              ]
+            }
           }
         },
         {
@@ -878,7 +959,46 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "丁寧な挨拶と感謝を場面に応じて使える",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-02-ex-review-01",
+                    "korean-a0-v2-lesson-02-ex-01",
+                    "korean-a0-v2-lesson-02-ex-02",
+                    "korean-a0-v2-lesson-02-ex-03",
+                    "korean-a0-v2-lesson-02-ex-04"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-02-v4-dictation-1",
+                    "korean-a0-v2-lesson-02-v4-dictation-2",
+                    "korean-a0-v2-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-02-v4-cloze-1",
+                    "korean-a0-v2-lesson-02-v4-cloze-2",
+                    "korean-a0-v2-lesson-02-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1400,7 +1520,47 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "主題助詞を代名詞と結び付ける"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "名前と出身を丁寧に伝えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-03-ex-review-01",
+                    "korean-a0-v2-lesson-03-ex-01",
+                    "korean-a0-v2-lesson-03-ex-02",
+                    "korean-a0-v2-lesson-03-ex-03",
+                    "korean-a0-v2-lesson-03-ex-04",
+                    "korean-a0-v2-lesson-03-v3-recall-06",
+                    "korean-a0-v2-lesson-03-v3-recall-07"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-03-v4-dictation-1",
+                    "korean-a0-v2-lesson-03-v4-dictation-2",
+                    "korean-a0-v2-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-a0-v2-lesson-03-v4-cloze-1",
+                    "korean-a0-v2-lesson-03-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1964,7 +2124,48 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "数詞を使った価格質問"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "固有数詞と漢数詞を区別し、値段を聞ける",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-04-v3-question-01",
+                    "korean-a0-v3-lesson-04-v3-question-02",
+                    "korean-a0-v3-lesson-04-v3-question-03",
+                    "korean-a0-v3-lesson-04-v3-recall-04",
+                    "korean-a0-v3-lesson-04-v3-recall-05",
+                    "korean-a0-v3-lesson-04-v3-review-01",
+                    "korean-a0-v3-lesson-04-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-04-v4-dictation-1",
+                    "korean-a0-v3-lesson-04-v4-dictation-2",
+                    "korean-a0-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-04-v4-cloze-1",
+                    "korean-a0-v3-lesson-04-v4-cloze-2",
+                    "korean-a0-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2487,7 +2688,47 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "身近な物を特定し、所有を尋ねられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-05-v3-question-01",
+                    "korean-a0-v3-lesson-05-v3-question-02",
+                    "korean-a0-v3-lesson-05-v3-question-03",
+                    "korean-a0-v3-lesson-05-v3-recall-04",
+                    "korean-a0-v3-lesson-05-v3-recall-05",
+                    "korean-a0-v3-lesson-05-v3-recall-06",
+                    "korean-a0-v3-lesson-05-v3-review-01",
+                    "korean-a0-v3-lesson-05-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-05-v4-dictation-1",
+                    "korean-a0-v3-lesson-05-v4-dictation-2",
+                    "korean-a0-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-05-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2969,7 +3210,35 @@
                 "before_prep_known_tokens": 3
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "挨拶、名前、個数と値段を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-06-v3-question-01",
+                    "korean-a0-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v3-lesson-06-v3-question-03",
+                    "korean-a0-v3-lesson-06-v3-review-01",
+                    "korean-a0-v3-lesson-06-v3-review-03"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3667,7 +3936,53 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "音節末子音を次の音節と区別して書ける",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-a0-v4-lesson-07-v4-question-1",
+                    "korean-a0-v4-lesson-07-v4-question-2",
+                    "korean-a0-v4-lesson-07-v4-question-3",
+                    "korean-a0-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-a0-v4-lesson-07-v4-form-1-2",
+                    "korean-a0-v4-lesson-07-v4-form-1-3",
+                    "korean-a0-v4-lesson-07-v4-form-2-2",
+                    "korean-a0-v4-lesson-07-v4-form-2-3",
+                    "korean-a0-v4-lesson-07-v4-form-3-2",
+                    "korean-a0-v4-lesson-07-v4-form-3-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-a0-v4-lesson-07-v4-dictation-1",
+                    "korean-a0-v4-lesson-07-v4-dictation-2",
+                    "korean-a0-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "korean.transfer.a0",
+                "prompt_ja": "服・本・ドアの語を見ずに書き、助詞이を付けて読んでみる。",
+                "criteria_ja": "パッチムを落とさず、綴りと連音を区別。",
+                "sample_answer": "옷이, 책이, 문이"
+              },
+              "pronunciation": []
+            }
           }
         }
       ]

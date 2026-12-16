@@ -600,7 +600,48 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "経験を時間順に説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-01-v3-question-01",
+                    "korean-b1-v3-lesson-01-v3-question-02",
+                    "korean-b1-v3-lesson-01-v3-question-03",
+                    "korean-b1-v3-lesson-01-v3-recall-04",
+                    "korean-b1-v3-lesson-01-v3-recall-05",
+                    "korean-b1-v3-lesson-01-v3-recall-06",
+                    "korean-b1-v3-lesson-01-v3-review-03",
+                    "korean-b1-v3-lesson-01-v3-review-07",
+                    "korean-b1-v3-lesson-01-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-01-v3-review-01"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-01-v4-dictation-1",
+                    "korean-b1-v3-lesson-01-v4-dictation-2",
+                    "korean-b1-v3-lesson-01-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1252,7 +1293,55 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "条件に応じた代替案を出せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-02-v3-question-01",
+                    "korean-b1-v3-lesson-02-v3-question-02",
+                    "korean-b1-v3-lesson-02-v3-question-03",
+                    "korean-b1-v3-lesson-02-v3-recall-04",
+                    "korean-b1-v3-lesson-02-v3-recall-05",
+                    "korean-b1-v3-lesson-02-v3-recall-06",
+                    "korean-b1-v3-lesson-02-v3-review-01",
+                    "korean-b1-v3-lesson-02-v3-review-03",
+                    "korean-b1-v3-lesson-02-v3-review-07"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-02-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-02-v4-dictation-1",
+                    "korean-b1-v3-lesson-02-v4-dictation-2",
+                    "korean-b1-v3-lesson-02-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-02-v4-cloze-1",
+                    "korean-b1-v3-lesson-02-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -1853,7 +1942,55 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "間接話法の疑問文"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "他者の発言と質問を間接話法で伝えられる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-03-v3-question-01",
+                    "korean-b1-v3-lesson-03-v3-question-02",
+                    "korean-b1-v3-lesson-03-v3-question-03",
+                    "korean-b1-v3-lesson-03-v3-recall-04",
+                    "korean-b1-v3-lesson-03-v3-recall-05",
+                    "korean-b1-v3-lesson-03-v3-recall-06",
+                    "korean-b1-v3-lesson-03-v3-review-01",
+                    "korean-b1-v3-lesson-03-v3-review-07",
+                    "korean-b1-v3-lesson-03-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-03-v3-review-03"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-03-v4-dictation-1",
+                    "korean-b1-v3-lesson-03-v4-dictation-2",
+                    "korean-b1-v3-lesson-03-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-03-v4-cloze-1",
+                    "korean-b1-v3-lesson-03-v4-cloze-2"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -2435,7 +2572,49 @@
                 "dependency_status": "editorial_draft",
                 "dependency_reason_ja": "連体形を用いた時間節"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "背景を示しながら、相反する状況を話せる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-04-v3-question-01",
+                    "korean-b1-v3-lesson-04-v3-question-02",
+                    "korean-b1-v3-lesson-04-v3-question-03",
+                    "korean-b1-v3-lesson-04-v3-recall-04",
+                    "korean-b1-v3-lesson-04-v3-recall-05",
+                    "korean-b1-v3-lesson-04-v3-recall-06",
+                    "korean-b1-v3-lesson-04-v3-review-01",
+                    "korean-b1-v3-lesson-04-v3-review-03",
+                    "korean-b1-v3-lesson-04-v3-review-07",
+                    "korean-b1-v3-lesson-04-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-04-v4-dictation-1",
+                    "korean-b1-v3-lesson-04-v4-dictation-2",
+                    "korean-b1-v3-lesson-04-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-04-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3096,7 +3275,51 @@
                 "prerequisite_ids": [],
                 "dependency_status": "legacy_cluster"
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "何のために行動するか、決めたことを説明できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-05-v3-question-01",
+                    "korean-b1-v3-lesson-05-v3-question-02",
+                    "korean-b1-v3-lesson-05-v3-question-03",
+                    "korean-b1-v3-lesson-05-v3-recall-04",
+                    "korean-b1-v3-lesson-05-v3-recall-05",
+                    "korean-b1-v3-lesson-05-v3-recall-06",
+                    "korean-b1-v3-lesson-05-v3-review-01",
+                    "korean-b1-v3-lesson-05-v3-review-03",
+                    "korean-b1-v3-lesson-05-v3-review-07",
+                    "korean-b1-v3-lesson-05-v3-review-14"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-05-v4-dictation-1",
+                    "korean-b1-v3-lesson-05-v4-dictation-2",
+                    "korean-b1-v3-lesson-05-v4-dictation-3"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-05-v4-cloze-1",
+                    "korean-b1-v3-lesson-05-v4-cloze-2",
+                    "korean-b1-v3-lesson-05-v4-cloze-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -3771,7 +3994,37 @@
                 "before_prep_known_tokens": 5
               }
             ],
-            "grammar_concepts": []
+            "grammar_concepts": [],
+            "skill_plan": {
+              "goal_ja": "時間順、伝聞、提案を読み取れる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "reading",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-06-v3-question-01",
+                    "korean-b1-v3-lesson-06-v3-question-02"
+                  ]
+                },
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v3-lesson-06-v3-question-03",
+                    "korean-b1-v3-lesson-06-v3-review-01",
+                    "korean-b1-v3-lesson-06-v3-review-03",
+                    "korean-b1-v3-lesson-06-v3-review-07",
+                    "korean-b1-v3-lesson-06-v3-review-14"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": null,
+              "pronunciation": []
+            }
           }
         },
         {
@@ -4525,7 +4778,54 @@
                 ],
                 "lexical_features": {}
               }
-            ]
+            ],
+            "skill_plan": {
+              "goal_ja": "行為を名詞として扱い、時を区別できる",
+              "review_status": "ai_draft",
+              "practice_groups": [
+                {
+                  "skill": "controlled_writing",
+                  "exercise_ids": [
+                    "korean-b1-v4-lesson-07-v4-question-1",
+                    "korean-b1-v4-lesson-07-v4-question-2",
+                    "korean-b1-v4-lesson-07-v4-question-3",
+                    "korean-b1-v4-lesson-07-v4-review"
+                  ]
+                },
+                {
+                  "skill": "language_form",
+                  "exercise_ids": [
+                    "korean-b1-v4-lesson-07-v4-form-1-2",
+                    "korean-b1-v4-lesson-07-v4-form-1-3",
+                    "korean-b1-v4-lesson-07-v4-form-1-4",
+                    "korean-b1-v4-lesson-07-v4-form-2-2",
+                    "korean-b1-v4-lesson-07-v4-form-2-3",
+                    "korean-b1-v4-lesson-07-v4-form-3-2",
+                    "korean-b1-v4-lesson-07-v4-form-3-3"
+                  ]
+                },
+                {
+                  "skill": "dictation",
+                  "exercise_ids": [
+                    "korean-b1-v4-lesson-07-v4-dictation-1",
+                    "korean-b1-v4-lesson-07-v4-dictation-2",
+                    "korean-b1-v4-lesson-07-v4-dictation-3"
+                  ]
+                }
+              ],
+              "unassessed_skills": [
+                "spoken_interaction",
+                "spoken_production",
+                "listening_comprehension"
+              ],
+              "transfer_task": {
+                "id": "korean.transfer.b1",
+                "prompt_ja": "今読んでいる本と明日見る映画を説明し、勉強することについて述べる。",
+                "criteria_ja": "現在・未来の連体形、名詞化。",
+                "sample_answer": "지금 읽는 책이에요. 내일 볼 영화예요. 공부하기가 재미있어요."
+              },
+              "pronunciation": []
+            }
           }
         }
       ]
