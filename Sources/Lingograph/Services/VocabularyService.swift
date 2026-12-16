@@ -4,6 +4,7 @@ import CryptoKit
 public struct CoreWordForm: Codable, Equatable, Sendable, Identifiable {
     public var display: String
     public var features: String
+    public var morphology: FormMorphology? = nil
     public var id: String { display }
 }
 
@@ -39,6 +40,7 @@ public struct CoreWord: Codable, Equatable, Sendable, Identifiable {
     public var reviewStatus: String
     public var origin: String
     public var editorialReview: CoreWordEditorialReview? = nil
+    public var lexicalFeatures: [String: String]? = nil
 }
 
 public struct CorpusRank: Codable, Equatable, Sendable {

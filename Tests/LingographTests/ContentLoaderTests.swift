@@ -106,6 +106,11 @@ final class ContentLoaderTests: XCTestCase {
         XCTAssertTrue(lessons.contains { !($0.learningPlan?.lexemes ?? []).isEmpty })
         XCTAssertTrue(exercises.contains { !($0.grammarIDs ?? []).isEmpty })
         XCTAssertTrue(lessons.flatMap { $0.learningPlan?.grammarConcepts ?? [] }.contains { !$0.prerequisiteIds.isEmpty })
+        let concepts = lessons.flatMap { $0.learningPlan?.grammarConcepts ?? [] }
+        XCTAssertEqual(concepts.filter { $0.dependencyStatus == "editorial_draft" }.count, 109)
+        XCTAssertTrue(concepts.filter { $0.dependencyStatus == "editorial_draft" }.allSatisfy { $0.dependencyReasonJa != nil })
+        let forms = lessons.flatMap { $0.learningPlan?.lexemes ?? [] }.flatMap(\.forms)
+        XCTAssertTrue(forms.contains { $0.morphology?.analyses.contains(where: { $0.grammaticalCase == "partitive" }) == true })
     }
 
     func testRejectsForwardGrammarPrerequisite() throws {

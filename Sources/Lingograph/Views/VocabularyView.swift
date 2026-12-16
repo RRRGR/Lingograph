@@ -234,6 +234,16 @@ struct CoreWordDetail: View {
     let word: CoreWord
     @State private var message = ""
 
+    private func genderLabel(_ value: String) -> String {
+        switch value {
+        case "masculine": "男性 (der)"
+        case "feminine": "女性 (die)"
+        case "common": "共性 (en)"
+        case "neuter": word.language == .german ? "中性 (das)" : "中性 (ett)"
+        default: value
+        }
+    }
+
     var body: some View {
         List {
             Section {
@@ -246,6 +256,10 @@ struct CoreWordDetail: View {
                 Text(word.meaningJa).font(.title2)
                 Text([word.level.displayName, word.partOfSpeech].filter { !$0.isEmpty }.joined(separator: " · "))
                     .font(.caption).foregroundStyle(.secondary)
+                if let gender = word.lexicalFeatures?["gender"] {
+                    Text("文法上の性（編集草稿）：\(genderLabel(gender))")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
                 if let rank = store.vocabularyCatalog.ranks[word.id] {
                     Text("字幕頻度：\(rank.form) · \(rank.rank)位（語形）").font(.caption)
                 } else {

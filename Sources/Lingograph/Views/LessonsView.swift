@@ -528,12 +528,15 @@ public struct LessonDetailView: View {
                             Text(concept.titleJa)
                             Text("関連問題の正答 \(relevant.filter { correct.contains($0.id) }.count)/\(relevant.count)")
                                 .font(.caption).foregroundStyle(.secondary)
-                            if concept.dependencyStatus == "explicit" {
+                            if concept.dependencyStatus == "explicit" || concept.dependencyStatus == "editorial_draft" {
                                 let allConcepts = store.courses.flatMap(\.units).flatMap(\.lessons)
                                     .flatMap { $0.learningPlan?.grammarConcepts ?? [] }
                                 let titles = concept.prerequisiteIds.compactMap { id in allConcepts.first { $0.id == id }?.titleJa }
-                                Text("前提: \(titles.joined(separator: " / "))")
+                                Text("\(concept.dependencyStatus == "editorial_draft" ? "前提候補（編集草稿）" : "前提"): \(titles.joined(separator: " / "))")
                                     .font(.caption).foregroundStyle(.secondary)
+                                if let reason = concept.dependencyReasonJa {
+                                    Text(reason).font(.caption).foregroundStyle(.secondary)
+                                }
                             } else {
                                 Text("前提は旧教材の課単位で管理").font(.caption).foregroundStyle(.secondary)
                             }
