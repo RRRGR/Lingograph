@@ -1,13 +1,13 @@
 a0|numbers|영|numeral|zero|ゼロ||数値としての0。電話番号などでは공も使う。|영 도예요.|0度です。
 a0|numbers|일|numeral|sino-one|一（漢数詞）||日付・金額・分などで使う漢数詞。|일 분만 기다려요.|1分だけ待ちます。
-a0|numbers|이|numeral|sino-two|二（漢数詞）||日付・金額・分などで使う漢数詞。|이 월이에요.|2月です。
+a0|numbers|이|numeral|sino-two|二（漢数詞）||日付・金額・分などで使う漢数詞。|이월이에요.|2月です。
 a0|numbers|삼|numeral|sino-three|三（漢数詞）||日付・金額・分などで使う漢数詞。|삼 분만 기다려요.|3分だけ待ちます。
-a0|numbers|사|numeral|sino-four|四（漢数詞）||日付・金額・分などで使う漢数詞。|사 월에 가요.|4月に行きます。
+a0|numbers|사|numeral|sino-four|四（漢数詞）||日付・金額・分などで使う漢数詞。|사월에 가요.|4月に行きます。
 a0|numbers|오|numeral|sino-five|五（漢数詞）||日付・金額・分などで使う漢数詞。|오 분 걸려요.|5分かかります。
 a0|numbers|육|numeral|sino-six|六（漢数詞）||6月は유월と発音・表記する。|육 층이에요.|6階です。
-a0|numbers|칠|numeral|sino-seven|七（漢数詞）||日付・金額・分などで使う漢数詞。|칠 월에 가요.|7月に行きます。
+a0|numbers|칠|numeral|sino-seven|七（漢数詞）||日付・金額・分などで使う漢数詞。|칠월에 가요.|7月に行きます。
 a0|numbers|팔|numeral|sino-eight|八（漢数詞）||日付・金額・分などで使う漢数詞。|팔 층이에요.|8階です。
-a0|numbers|구|numeral|sino-nine|九（漢数詞）||日付・金額・分などで使う漢数詞。|구 월에 가요.|9月に行きます。
+a0|numbers|구|numeral|sino-nine|九（漢数詞）||日付・金額・分などで使う漢数詞。|구월에 가요.|9月に行きます。
 a0|numbers|십|numeral|sino-ten|十（漢数詞）||10月は시월と発音・表記する。|십 분 걸려요.|10分かかります。
 a0|numbers|백|numeral|hundred|百||100は通常백とする。|백 원이에요.|100ウォンです。
 a0|numbers|천|numeral|thousand|千||1000は通常천とする。|천 원이에요.|1000ウォンです。

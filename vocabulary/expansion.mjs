@@ -11,11 +11,12 @@ const topics = {
  transport:"移動手段を伝える",
  body:"体の部位・体調を伝える",
  routine:"毎日の動作・生活習慣を伝える",
- function:"基本文をつなぐ・関係を表す"
+ function:"基本文をつなぐ・関係を表す",
+ description:"物の性質・値段・状態を表す"
 };
 const gender = {
- german:{Entschuldigung:"feminine",Geld:"neuter",Brot:"neuter",Familie:"feminine",Bahnhof:"masculine",Bus:"masculine",Montag:"masculine",Dienstag:"masculine",Mittwoch:"masculine",Donnerstag:"masculine",Freitag:"masculine",Samstag:"masculine",Sonntag:"masculine",Uhr:"feminine",Vater:"masculine",Mutter:"feminine",Bruder:"masculine",Schwester:"feminine",Hand:"feminine",Auge:"neuter",Kopf:"masculine"},
- swedish:{bröd:"neuter",familj:"common",station:"common",buss:"common",måndag:"common",tisdag:"common",onsdag:"common",torsdag:"common",fredag:"common",lördag:"common",söndag:"common",klocka:"common",pappa:"common",mamma:"common",bror:"common",syster:"common",hand:"common",öga:"neuter",huvud:"neuter"}
+ german:{Entschuldigung:"feminine",Geld:"neuter",Brot:"neuter",Familie:"feminine",Bahnhof:"masculine",Bus:"masculine",Montag:"masculine",Dienstag:"masculine",Mittwoch:"masculine",Donnerstag:"masculine",Freitag:"masculine",Samstag:"masculine",Sonntag:"masculine",Uhr:"feminine",Vater:"masculine",Mutter:"feminine",Bruder:"masculine",Schwester:"feminine",Hand:"feminine",Auge:"neuter",Kopf:"masculine",Januar:"masculine",Februar:"masculine",März:"masculine",April:"masculine",Mai:"masculine",Juni:"masculine",Juli:"masculine",August:"masculine",September:"masculine",Oktober:"masculine",November:"masculine",Dezember:"masculine",Minute:"feminine",Stunde:"feminine",Woche:"feminine",Jahr:"neuter",Reis:"masculine",Ei:"neuter",Milch:"feminine",Tee:"masculine",Kaffee:"masculine",Fleisch:"neuter",Fisch:"masculine",Gemüse:"neuter",Obst:"neuter",Restaurant:"neuter",Supermarkt:"masculine",Krankenhaus:"neuter",Toilette:"feminine",Fahrkarte:"feminine",Zug:"masculine",Flughafen:"masculine"},
+ swedish:{bröd:"neuter",familj:"common",station:"common",buss:"common",måndag:"common",tisdag:"common",onsdag:"common",torsdag:"common",fredag:"common",lördag:"common",söndag:"common",klocka:"common",pappa:"common",mamma:"common",bror:"common",syster:"common",hand:"common",öga:"neuter",huvud:"neuter",minut:"common",timme:"common",vecka:"common",år:"neuter",ris:"neuter",ägg:"neuter",mjölk:"common",te:"neuter",kaffe:"neuter",kött:"neuter",fisk:"common",grönsak:"common",frukt:"common",restaurang:"common",mataffär:"common",sjukhus:"neuter",toalett:"common",biljett:"common",tåg:"neuter",flygplats:"common"}
 };
 const levels=["a0","a1","a2","b1","b2"];
 const nonempty=s=>typeof s==="string"&&s.trim().length>0;

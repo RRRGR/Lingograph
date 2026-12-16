@@ -7,8 +7,8 @@ a0|numbers|十一|numeral|eleven|十一||十＋一で11。|十一本書。|本11
 a0|numbers|十二|numeral|twelve|十二||十＋二で12。|十二本書。|本12冊。|sap6 ji6|sap6 ji6 bun2 syu1
 a0|numbers|二十|numeral|twenty|二十||二＋十で20。|二十蚊。|20ドルです。|ji6 sap6|ji6 sap6 man1
 a0|numbers|三十|numeral|thirty|三十||三＋十で30。|三十蚊。|30ドルです。|saam1 sap6|saam1 sap6 man1
-a0|time|年|noun|year|年||年数には數詞＋年。|我住咗三年。|3年間住みました。|nin4|ngo5 zyu6 zo2 saam1 nin4
-a0|time|月|noun|month|月||月名は數詞＋月。期間には個月も使う。|我五月去。|5月に行きます。|jyut6|ngo5 ng5 jyut6 heoi3
+a0|time|年|noun|year|年||年数には数詞＋年。|我住咗三年。|3年間住みました。|nin4|ngo5 zyu6 zo2 saam1 nin4
+a0|time|月|noun|month|月||月名は数詞＋月。期間には個月も使う。|我五月去。|5月に行きます。|jyut6|ngo5 ng5 jyut6 heoi3
 a0|time|日|noun|day|日||日数・日付に使う。|我等咗三日。|3日待ちました。|jat6|ngo5 dang2 zo2 saam1 jat6
 a0|time|號|noun|date-number|〜日（日付）||日付の数詞の後に置く。|今日五號。|今日は5日です。|hou6|gam1 jat6 ng5 hou6
 a0|time|分鐘|noun|minute|分||時間の長さを表す。|等五分鐘。|5分待ちます。|fan1 zung1|dang2 ng5 fan1 zung1
