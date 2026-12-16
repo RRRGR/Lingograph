@@ -16,6 +16,7 @@
     "editorial_order": 1,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -46,6 +47,7 @@
     "editorial_order": 2,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -76,6 +78,7 @@
     "editorial_order": 3,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -106,6 +109,7 @@
     "editorial_order": 4,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -136,6 +140,7 @@
     "editorial_order": 5,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -166,6 +171,7 @@
     "editorial_order": 6,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -196,6 +202,7 @@
     "editorial_order": 7,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -228,6 +235,7 @@
     "editorial_order": 8,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -258,6 +266,7 @@
     "editorial_order": 9,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -288,6 +297,7 @@
     "editorial_order": 10,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -318,6 +328,7 @@
     "editorial_order": 11,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -350,6 +361,7 @@
     "editorial_order": 12,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -382,6 +394,7 @@
     "editorial_order": 13,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -412,6 +425,7 @@
     "editorial_order": 14,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -442,6 +456,7 @@
     "editorial_order": 15,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -472,6 +487,7 @@
     "editorial_order": 16,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -505,6 +521,7 @@
     "editorial_order": 17,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -535,6 +552,7 @@
     "editorial_order": 18,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -565,6 +583,7 @@
     "editorial_order": 19,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -595,6 +614,7 @@
     "editorial_order": 20,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -625,6 +645,7 @@
     "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -663,6 +684,7 @@
     "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -693,6 +715,7 @@
     "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -731,6 +754,7 @@
     "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -761,6 +785,7 @@
     "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -793,6 +818,7 @@
     "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -823,6 +849,7 @@
     "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -853,6 +880,7 @@
     "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -883,6 +911,7 @@
     "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -913,6 +942,7 @@
     "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -943,6 +973,7 @@
     "editorial_order": 31,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -973,6 +1004,7 @@
     "editorial_order": 32,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1003,6 +1035,7 @@
     "editorial_order": 33,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1033,6 +1066,7 @@
     "editorial_order": 34,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1063,6 +1097,7 @@
     "editorial_order": 35,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1093,6 +1128,7 @@
     "editorial_order": 36,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1123,6 +1159,7 @@
     "editorial_order": 37,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1153,6 +1190,7 @@
     "editorial_order": 38,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1183,6 +1221,7 @@
     "editorial_order": 39,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1213,6 +1252,7 @@
     "editorial_order": 40,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1243,6 +1283,7 @@
     "editorial_order": 41,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1273,6 +1314,7 @@
     "editorial_order": 42,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1303,6 +1345,7 @@
     "editorial_order": 43,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1333,6 +1376,7 @@
     "editorial_order": 44,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1363,6 +1407,7 @@
     "editorial_order": 45,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1393,6 +1438,7 @@
     "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1428,6 +1474,7 @@
     "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1458,6 +1505,7 @@
     "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1488,6 +1536,7 @@
     "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1520,6 +1569,7 @@
     "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1544,11 +1594,29 @@
     "forms": [
       {
         "display": "mich",
-        "features": "対格"
+        "features": "対格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "mir",
-        "features": "与格"
+        "features": "与格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "dative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "主語の ich は文中小文字。",
@@ -1559,6 +1627,7 @@
     "editorial_order": 1,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1583,11 +1652,29 @@
     "forms": [
       {
         "display": "dich",
-        "features": "対格"
+        "features": "対格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "dir",
-        "features": "与格"
+        "features": "与格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "dative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "親しい相手や互いにduを使うことにした相手に。初対面ではSieを使う場面も多い。",
@@ -1598,6 +1685,7 @@
     "editorial_order": 2,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1624,27 +1712,96 @@
     "forms": [
       {
         "display": "bin",
-        "features": "ich"
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bist",
-        "features": "du"
+        "features": "du",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ist",
-        "features": "er/sie/es"
+        "features": "er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "sind",
-        "features": "wir/Sie"
+        "features": "wir/Sie",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "plural",
+              "tense": "present"
+            },
+            {
+              "politeness": "formal",
+              "agreement_person": 3,
+              "agreement_number": "plural",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "war",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gewesen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "sein + 名詞・形容詞・場所。完了形の助動詞としても使う。",
@@ -1655,6 +1812,7 @@
     "editorial_order": 3,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1681,19 +1839,60 @@
     "forms": [
       {
         "display": "habe",
-        "features": "ich"
+        "features": "ich",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "hat",
-        "features": "er/sie/es"
+        "features": "er/sie/es",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "hatte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gehabt",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "haben + 対格。",
@@ -1704,6 +1903,7 @@
     "editorial_order": 4,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1734,6 +1934,7 @@
     "editorial_order": 5,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1764,6 +1965,7 @@
     "editorial_order": 6,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1794,6 +1996,7 @@
     "editorial_order": 7,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1824,6 +2027,7 @@
     "editorial_order": 8,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1854,6 +2058,7 @@
     "editorial_order": 9,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1878,15 +2083,45 @@
     "forms": [
       {
         "display": "kommt",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kam",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gekommen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "aus + 地域で出身を表せる。移動動詞としての完了形はseinを使う。",
@@ -1897,6 +2132,7 @@
     "editorial_order": 10,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1923,15 +2159,45 @@
     "forms": [
       {
         "display": "geht",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ging",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gegangen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "zu Fuß gehen は徒歩で行く。完了形は通常seinを使う。",
@@ -1942,6 +2208,7 @@
     "editorial_order": 11,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -1968,15 +2235,45 @@
     "forms": [
       {
         "display": "macht",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "machte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gemacht",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Hausaufgaben machen。",
@@ -1987,6 +2284,7 @@
     "editorial_order": 12,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2011,15 +2309,45 @@
     "forms": [
       {
         "display": "wohnt",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "wohnte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gewohnt",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "wohnen in + 与格。",
@@ -2030,6 +2358,7 @@
     "editorial_order": 13,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2054,15 +2383,45 @@
     "forms": [
       {
         "display": "braucht",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "brauchte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gebraucht",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "brauchen + 対格。",
@@ -2073,6 +2432,7 @@
     "editorial_order": 14,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2097,15 +2457,49 @@
     "forms": [
       {
         "display": "kann",
-        "features": "単数1・3人称"
+        "features": "単数1・3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            },
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kannst",
-        "features": "du"
+        "features": "du",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "konnte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "助動詞＋原形。",
@@ -2116,6 +2510,7 @@
     "editorial_order": 15,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2140,15 +2535,49 @@
     "forms": [
       {
         "display": "muss",
-        "features": "単数1・3人称"
+        "features": "単数1・3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            },
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "musst",
-        "features": "du"
+        "features": "du",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "musste",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "nicht müssen は必要がない。",
@@ -2159,6 +2588,7 @@
     "editorial_order": 16,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2183,7 +2613,16 @@
     "forms": [
       {
         "display": "Zeiten",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Zeit。Zeit habenでは通常無冠詞。Zeitenは時代・時期などの複数。",
@@ -2194,6 +2633,9 @@
     "editorial_order": 17,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2220,7 +2662,16 @@
     "forms": [
       {
         "display": "Bücher",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "das Buch; ein Buch lesen。",
@@ -2231,6 +2682,9 @@
     "editorial_order": 18,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2261,6 +2715,9 @@
     "editorial_order": 19,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2291,6 +2748,7 @@
     "editorial_order": 20,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2315,11 +2773,35 @@
     "forms": [
       {
         "display": "erzählt",
-        "features": "現在3人称 / 過去分詞"
+        "features": "現在3人称 / 過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "erzählte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "jemandem etwas erzählen。",
@@ -2330,6 +2812,7 @@
     "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2354,15 +2837,45 @@
     "forms": [
       {
         "display": "versteht",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "verstand",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "verstanden",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "nicht verstehen。",
@@ -2373,6 +2886,7 @@
     "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2397,15 +2911,45 @@
     "forms": [
       {
         "display": "vergisst",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vergaß",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vergessen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "etwas vergessen。",
@@ -2416,6 +2960,7 @@
     "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2440,7 +2985,16 @@
     "forms": [
       {
         "display": "Termine",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "der Termin; einen Termin vereinbaren。",
@@ -2451,6 +3005,9 @@
     "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2477,7 +3034,16 @@
     "forms": [
       {
         "display": "Erfahrungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Erfahrung; Erfahrung sammeln。",
@@ -2488,6 +3054,9 @@
     "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2512,7 +3081,16 @@
     "forms": [
       {
         "display": "wichtiger",
-        "features": "比較級"
+        "features": "比較級",
+        "morphology": {
+          "analyses": [
+            {
+              "degree": "comparative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "wichtig für + 対格。",
@@ -2523,6 +3101,7 @@
     "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2553,6 +3132,7 @@
     "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2583,6 +3163,7 @@
     "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2613,6 +3194,7 @@
     "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2643,6 +3225,7 @@
     "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2670,15 +3253,45 @@
     "forms": [
       {
         "display": "entscheidet",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "entschied",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "entschieden",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "sich für etwas entscheiden。",
@@ -2689,6 +3302,7 @@
     "editorial_order": 31,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2713,7 +3327,16 @@
     "forms": [
       {
         "display": "Entscheidungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Entscheidung; eine Entscheidung treffen。",
@@ -2724,6 +3347,9 @@
     "editorial_order": 32,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2748,11 +3374,35 @@
     "forms": [
       {
         "display": "erreicht",
-        "features": "現在3人称 / 過去分詞"
+        "features": "現在3人称 / 過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "erreichte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "ein Ziel erreichen。",
@@ -2763,6 +3413,7 @@
     "editorial_order": 33,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2787,7 +3438,16 @@
     "forms": [
       {
         "display": "Vorschläge",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "der Vorschlag; einen Vorschlag machen。",
@@ -2798,6 +3458,9 @@
     "editorial_order": 34,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2822,7 +3485,16 @@
     "forms": [
       {
         "display": "Meinungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Meinung; meiner Meinung nach。",
@@ -2833,6 +3505,9 @@
     "editorial_order": 35,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2857,15 +3532,45 @@
     "forms": [
       {
         "display": "vergleicht",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "verglich",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "verglichen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "A mit B vergleichen。",
@@ -2876,6 +3581,7 @@
     "editorial_order": 36,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2906,6 +3612,7 @@
     "editorial_order": 37,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2930,15 +3637,45 @@
     "forms": [
       {
         "display": "hängt ab",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "hing ab",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "abgehangen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "von + 与格 abhängen（分離動詞）。この意味の完了形は hat abgehangen。abgehängtとなる別の意味と区別する。",
@@ -2949,6 +3686,7 @@
     "editorial_order": 38,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -2980,15 +3718,45 @@
     "forms": [
       {
         "display": "vermeidet",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vermied",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vermieden",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Fehler vermeiden。",
@@ -2999,6 +3767,7 @@
     "editorial_order": 39,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3029,6 +3798,7 @@
     "editorial_order": 40,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3053,7 +3823,16 @@
     "forms": [
       {
         "display": "Voraussetzungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Voraussetzung; unter der Voraussetzung, dass ...。",
@@ -3064,6 +3843,9 @@
     "editorial_order": 41,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3088,7 +3870,16 @@
     "forms": [
       {
         "display": "Auswirkungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Auswirkung; Auswirkungen auf + 対格。",
@@ -3099,6 +3890,9 @@
     "editorial_order": 42,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3123,11 +3917,35 @@
     "forms": [
       {
         "display": "berücksichtigt",
-        "features": "現在3人称 / 過去分詞"
+        "features": "現在3人称 / 過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "berücksichtigte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Kosten berücksichtigen。",
@@ -3138,6 +3956,7 @@
     "editorial_order": 43,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3162,15 +3981,45 @@
     "forms": [
       {
         "display": "weist nach",
-        "features": "現在3人称"
+        "features": "現在3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "wies nach",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "nachgewiesen",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "einen Zusammenhang nachweisen。",
@@ -3181,6 +4030,7 @@
     "editorial_order": 44,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3205,7 +4055,16 @@
     "forms": [
       {
         "display": "Umfänge",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "der Umfang; in großem Umfang。",
@@ -3216,6 +4075,9 @@
     "editorial_order": 45,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3246,6 +4108,7 @@
     "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3270,11 +4133,35 @@
     "forms": [
       {
         "display": "gewährleistet",
-        "features": "現在3人称 / 過去分詞"
+        "features": "現在3人称 / 過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gewährleistete",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Sicherheit gewährleisten。",
@@ -3285,6 +4172,7 @@
     "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3309,7 +4197,16 @@
     "forms": [
       {
         "display": "Schlussfolgerungen",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "die Schlussfolgerung; eine Schlussfolgerung ziehen。",
@@ -3320,6 +4217,9 @@
     "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "feminine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3344,11 +4244,35 @@
     "forms": [
       {
         "display": "überzeugt",
-        "features": "現在3人称 / 過去分詞"
+        "features": "現在3人称 / 過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular",
+              "tense": "present"
+            },
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "überzeugte",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "jemanden von etwas überzeugen。",
@@ -3359,6 +4283,7 @@
     "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3383,7 +4308,16 @@
     "forms": [
       {
         "display": "Zusammenhänge",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "der Zusammenhang; im Zusammenhang mit。",
@@ -3394,6 +4328,9 @@
     "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "masculine"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3418,15 +4355,42 @@
     "forms": [
       {
         "display": "제가",
-        "features": "主格"
+        "features": "主格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "nominative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "저는",
-        "features": "主題"
+        "features": "主題",
+        "morphology": {
+          "analyses": [
+            {
+              "discourse_role": "topic"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "저를",
-        "features": "目的格"
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "改まった場面・丁寧な自己紹介に使う。",
@@ -3437,6 +4401,7 @@
     "editorial_order": 1,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3464,15 +4429,42 @@
     "forms": [
       {
         "display": "내가",
-        "features": "主格"
+        "features": "主格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "nominative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "나는",
-        "features": "主題"
+        "features": "主題",
+        "morphology": {
+          "analyses": [
+            {
+              "discourse_role": "topic"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "나를",
-        "features": "目的格"
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "同年代の親しい相手などに使用。話し相手との関係に注意。",
@@ -3483,6 +4475,7 @@
     "editorial_order": 2,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3509,15 +4502,44 @@
     "forms": [
       {
         "display": "이에요",
-        "features": "子音後丁寧"
+        "features": "子音後丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "preceding_sound": "consonant"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "예요",
-        "features": "母音後丁寧"
+        "features": "母音後丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo",
+              "preceding_sound": "vowel"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "입니다",
-        "features": "正式"
+        "features": "正式",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "hapsyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "名詞に付く。이에요/예요は해요体、입니다は改まった하십시오体。",
@@ -3528,6 +4550,7 @@
     "editorial_order": 3,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3554,11 +4577,29 @@
     "forms": [
       {
         "display": "있어요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "있었어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "存在・所有を表す。辞書では滞在など動作の用法と状態の用法を区別する。",
@@ -3569,6 +4610,7 @@
     "editorial_order": 4,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3600,11 +4642,29 @@
     "forms": [
       {
         "display": "없어요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "없었어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "있다 の反対。",
@@ -3615,6 +4675,7 @@
     "editorial_order": 5,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3645,6 +4706,7 @@
     "editorial_order": 6,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3675,6 +4737,7 @@
     "editorial_order": 7,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3705,6 +4768,7 @@
     "editorial_order": 8,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3731,11 +4795,30 @@
     "forms": [
       {
         "display": "무엇",
-        "features": "非縮約形"
+        "features": "非縮約形",
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "uncontracted"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "뭘",
-        "features": "目的格縮約"
+        "features": "目的格縮約",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "accusative",
+              "form_role": "contracted"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "뭐예요? で何ですか。",
@@ -3746,6 +4829,7 @@
     "editorial_order": 9,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3770,15 +4854,43 @@
     "forms": [
       {
         "display": "와요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "왔어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "올",
-        "features": "未来連体形"
+        "features": "未来連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "prospective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "場所＋에。",
@@ -3789,6 +4901,7 @@
     "editorial_order": 10,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3813,15 +4926,43 @@
     "forms": [
       {
         "display": "가요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "갔어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "갈",
-        "features": "未来連体形"
+        "features": "未来連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "prospective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "학교에 가다。",
@@ -3832,6 +4973,7 @@
     "editorial_order": 11,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3856,15 +4998,43 @@
     "forms": [
       {
         "display": "해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "하는",
-        "features": "現在連体形"
+        "features": "現在連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "공부하다 など多数の複合動詞。",
@@ -3875,6 +5045,7 @@
     "editorial_order": 12,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3899,15 +5070,43 @@
     "forms": [
       {
         "display": "살아요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "살았어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "사는",
-        "features": "現在連体形"
+        "features": "現在連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "場所＋에 살다。",
@@ -3918,6 +5117,7 @@
     "editorial_order": 13,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3942,11 +5142,29 @@
     "forms": [
       {
         "display": "필요해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "필요한",
-        "features": "連体形"
+        "features": "連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "必要な物＋이/가 필요하다。",
@@ -3957,6 +5175,7 @@
     "editorial_order": 14,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -3981,15 +5200,43 @@
     "forms": [
       {
         "display": "먹어요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "먹었어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "먹는",
-        "features": "現在連体形"
+        "features": "現在連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "밥을 먹다。",
@@ -4000,6 +5247,7 @@
     "editorial_order": 15,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4024,15 +5272,43 @@
     "forms": [
       {
         "display": "마셔요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "마셨어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "마시는",
-        "features": "現在連体形"
+        "features": "現在連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "물을 마시다。",
@@ -4043,6 +5319,7 @@
     "editorial_order": 16,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4073,6 +5350,7 @@
     "editorial_order": 17,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4103,6 +5381,7 @@
     "editorial_order": 18,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4133,6 +5412,7 @@
     "editorial_order": 19,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4163,6 +5443,7 @@
     "editorial_order": 20,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4187,11 +5468,29 @@
     "forms": [
       {
         "display": "이야기해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "이야기했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "～에 대해 이야기하다。",
@@ -4202,6 +5501,7 @@
     "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4226,11 +5526,29 @@
     "forms": [
       {
         "display": "이해해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "이해했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "내용을 이해하다。",
@@ -4241,6 +5559,7 @@
     "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4265,15 +5584,43 @@
     "forms": [
       {
         "display": "잊어요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "잊었어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "잊은",
-        "features": "過去連体形"
+        "features": "過去連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal",
+              "relative_time": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "잊지 않다（忘れない）。",
@@ -4284,6 +5631,7 @@
     "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4308,11 +5656,29 @@
     "forms": [
       {
         "display": "예약해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "예약했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "호텔을 예약하다。",
@@ -4323,6 +5689,7 @@
     "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4353,6 +5720,7 @@
     "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4377,11 +5745,29 @@
     "forms": [
       {
         "display": "중요해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "중요한",
-        "features": "連体形"
+        "features": "連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "중요한 일。",
@@ -4392,6 +5778,7 @@
     "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4424,6 +5811,7 @@
     "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4454,6 +5842,7 @@
     "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4484,6 +5873,7 @@
     "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4514,6 +5904,7 @@
     "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4538,11 +5929,29 @@
     "forms": [
       {
         "display": "결정해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "결정했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "결정하다 / -기로 하다。",
@@ -4553,6 +5962,7 @@
     "editorial_order": 31,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4583,6 +5993,7 @@
     "editorial_order": 32,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4607,11 +6018,29 @@
     "forms": [
       {
         "display": "달성해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "달성했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "목표를 달성하다。",
@@ -4622,6 +6051,7 @@
     "editorial_order": 33,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4652,6 +6082,7 @@
     "editorial_order": 34,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4682,6 +6113,7 @@
     "editorial_order": 35,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4706,11 +6138,29 @@
     "forms": [
       {
         "display": "비교해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "비교했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "A와 B를 비교하다。",
@@ -4721,6 +6171,7 @@
     "editorial_order": 36,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4751,6 +6202,7 @@
     "editorial_order": 37,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4783,7 +6235,16 @@
     "forms": [
       {
         "display": "달려 있어요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "～에 달려 있다。",
@@ -4794,6 +6255,7 @@
     "editorial_order": 38,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4818,11 +6280,29 @@
     "forms": [
       {
         "display": "피해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "피했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "실수를 피하다。",
@@ -4833,6 +6313,7 @@
     "editorial_order": 39,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4857,11 +6338,29 @@
     "forms": [
       {
         "display": "가능해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "가능한",
-        "features": "連体形"
+        "features": "連体形",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "adnominal"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "가능하면（可能なら）。가능한 시간は都合のつく時間。",
@@ -4872,6 +6371,7 @@
     "editorial_order": 40,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4904,6 +6404,7 @@
     "editorial_order": 41,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4934,6 +6435,7 @@
     "editorial_order": 42,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4958,11 +6460,29 @@
     "forms": [
       {
         "display": "고려해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "고려해야",
-        "features": "義務構文 -아/어야 하다 の接続形"
+        "features": "義務構文 -아/어야 하다 の接続形",
+        "morphology": {
+          "analyses": [
+            {
+              "construction": "obligation_connective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "비용을 고려하다。",
@@ -4973,6 +6493,7 @@
     "editorial_order": 43,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -4997,11 +6518,29 @@
     "forms": [
       {
         "display": "입증해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "입증했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "사실을 입증하다。",
@@ -5012,6 +6551,7 @@
     "editorial_order": 44,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5042,6 +6582,7 @@
     "editorial_order": 45,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5072,6 +6613,7 @@
     "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5096,11 +6638,29 @@
     "forms": [
       {
         "display": "확보해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "확보했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "안전 / 자료를 확보하다。",
@@ -5111,6 +6671,7 @@
     "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5141,6 +6702,7 @@
     "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5165,11 +6727,29 @@
     "forms": [
       {
         "display": "설득해요",
-        "features": "丁寧"
+        "features": "丁寧",
+        "morphology": {
+          "analyses": [
+            {
+              "speech_level": "haeyo"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "설득했어요",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "사람을 설득하다。",
@@ -5180,6 +6760,7 @@
     "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5210,6 +6791,7 @@
     "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5234,7 +6816,16 @@
     "forms": [
       {
         "display": "mig",
-        "features": "目的格"
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "objective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "主語は jag。",
@@ -5245,6 +6836,7 @@
     "editorial_order": 1,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5269,7 +6861,16 @@
     "forms": [
       {
         "display": "dig",
-        "features": "目的格"
+        "features": "目的格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "objective"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "一般に du で話しかける。",
@@ -5280,6 +6881,7 @@
     "editorial_order": 2,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5304,15 +6906,42 @@
     "forms": [
       {
         "display": "är",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "var",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "varit",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "人称で変化しない。",
@@ -5323,6 +6952,7 @@
     "editorial_order": 3,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5347,15 +6977,42 @@
     "forms": [
       {
         "display": "har",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "hade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "haft",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "har + 名詞。",
@@ -5366,6 +7023,7 @@
     "editorial_order": 4,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5396,6 +7054,7 @@
     "editorial_order": 5,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5426,6 +7085,7 @@
     "editorial_order": 6,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5456,6 +7116,7 @@
     "editorial_order": 7,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5486,6 +7147,7 @@
     "editorial_order": 8,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5516,6 +7178,7 @@
     "editorial_order": 9,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5540,15 +7203,42 @@
     "forms": [
       {
         "display": "kommer",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kom",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kommit",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "komma från は出身。",
@@ -5559,6 +7249,7 @@
     "editorial_order": 10,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5583,15 +7274,42 @@
     "forms": [
       {
         "display": "går",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gick",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gått",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "乗り物では åka がよく使われる。",
@@ -5602,6 +7320,7 @@
     "editorial_order": 11,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5626,15 +7345,42 @@
     "forms": [
       {
         "display": "gör",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gjorde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "gjort",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Vad gör du? は何をしていますか。",
@@ -5645,6 +7391,7 @@
     "editorial_order": 12,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5669,15 +7416,42 @@
     "forms": [
       {
         "display": "bor",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bodde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bott",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "bo i + 場所。",
@@ -5688,6 +7462,7 @@
     "editorial_order": 13,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5712,15 +7487,42 @@
     "forms": [
       {
         "display": "behöver",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "behövde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "behövt",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "behöver + 名詞・不定詞。",
@@ -5731,6 +7533,7 @@
     "editorial_order": 14,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5755,15 +7558,42 @@
     "forms": [
       {
         "display": "kan",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kunde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kunnat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "kan + 動詞原形。",
@@ -5774,6 +7604,7 @@
     "editorial_order": 15,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5804,6 +7635,7 @@
     "editorial_order": 16,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5828,11 +7660,29 @@
     "forms": [
       {
         "display": "tiden",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tider",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en tid（時期・時刻・予約枠など）。ha tidのtidは通常無冠詞で、時間の余裕を表す。",
@@ -5843,6 +7693,9 @@
     "editorial_order": 17,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5869,11 +7722,29 @@
     "forms": [
       {
         "display": "boken",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "böcker",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en bok; läsa en bok。",
@@ -5884,6 +7755,9 @@
     "editorial_order": 18,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5908,7 +7782,16 @@
     "forms": [
       {
         "display": "vattnet",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "ett語。物質としての水は通常不可算・無冠詞。",
@@ -5919,6 +7802,9 @@
     "editorial_order": 19,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5945,7 +7831,16 @@
     "forms": [
       {
         "display": "i dag",
-        "features": "別表記"
+        "features": "別表記",
+        "morphology": {
+          "analyses": [
+            {
+              "form_role": "orthographic_variant"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "i dag とも書く。",
@@ -5956,6 +7851,7 @@
     "editorial_order": 20,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -5980,15 +7876,42 @@
     "forms": [
       {
         "display": "berättar",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "berättade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "berättat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "berätta om något。",
@@ -5999,6 +7922,7 @@
     "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6023,15 +7947,42 @@
     "forms": [
       {
         "display": "förstår",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "förstod",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "förstått",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "förstå frågan。",
@@ -6042,6 +7993,7 @@
     "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6066,15 +8018,42 @@
     "forms": [
       {
         "display": "glömmer",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "glömde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "glömt",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "glömma att + 原形。",
@@ -6085,6 +8064,7 @@
     "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6109,15 +8089,42 @@
     "forms": [
       {
         "display": "bokar",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bokade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bokat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "boka en tid。",
@@ -6128,6 +8135,7 @@
     "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6152,11 +8160,29 @@
     "forms": [
       {
         "display": "erfarenheten",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "erfarenheter",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en erfarenhet; ha erfarenhet av。",
@@ -6167,6 +8193,9 @@
     "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6191,11 +8220,33 @@
     "forms": [
       {
         "display": "viktigt",
-        "features": "ett語"
+        "features": "ett語",
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "viktiga",
-        "features": "複数・定形"
+        "features": "複数・定形",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            },
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "viktig för。",
@@ -6206,6 +8257,7 @@
     "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6236,6 +8288,7 @@
     "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6266,6 +8319,7 @@
     "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6296,6 +8350,7 @@
     "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6326,6 +8381,7 @@
     "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6359,15 +8415,42 @@
     "forms": [
       {
         "display": "bestämmer",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bestämde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "bestämt",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "bestämma sig för。",
@@ -6378,6 +8461,7 @@
     "editorial_order": 31,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6402,11 +8486,30 @@
     "forms": [
       {
         "display": "beslutet",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "besluten",
-        "features": "定複数"
+        "features": "定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "ett beslut。複数不定形もbeslut。fatta ett beslut（決定を下す）。",
@@ -6417,6 +8520,9 @@
     "editorial_order": 32,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6443,15 +8549,42 @@
     "forms": [
       {
         "display": "uppnår",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "uppnådde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "uppnått",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "uppnå ett mål。",
@@ -6462,6 +8595,7 @@
     "editorial_order": 33,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6486,11 +8620,30 @@
     "forms": [
       {
         "display": "förslaget",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "förslagen",
-        "features": "定複数"
+        "features": "定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "ett förslag。複数不定形もförslag。lägga fram ett förslag（提案する）。",
@@ -6501,6 +8654,9 @@
     "editorial_order": 34,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6527,11 +8683,29 @@
     "forms": [
       {
         "display": "åsikten",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "åsikter",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en åsikt; ha en åsikt om。",
@@ -6542,6 +8716,9 @@
     "editorial_order": 35,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6566,15 +8743,42 @@
     "forms": [
       {
         "display": "jämför",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "jämförde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "jämfört",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "jämföra A med B。",
@@ -6585,6 +8789,7 @@
     "editorial_order": 36,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6615,6 +8820,7 @@
     "editorial_order": 37,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6641,11 +8847,29 @@
     "forms": [
       {
         "display": "beror på",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "berodde på",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "bero på + 名詞。原因・依存先を表す。",
@@ -6656,6 +8880,7 @@
     "editorial_order": 38,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6682,15 +8907,42 @@
     "forms": [
       {
         "display": "undviker",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "undvek",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "undvikit",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "undvika misstag。",
@@ -6701,6 +8953,7 @@
     "editorial_order": 39,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6725,11 +8978,33 @@
     "forms": [
       {
         "display": "möjligt",
-        "features": "ett語"
+        "features": "ett語",
+        "morphology": {
+          "analyses": [
+            {
+              "gender": "neuter",
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "möjliga",
-        "features": "複数・定形"
+        "features": "複数・定形",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            },
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "om möjligt は可能なら。",
@@ -6740,6 +9015,7 @@
     "editorial_order": 40,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6764,11 +9040,29 @@
     "forms": [
       {
         "display": "förutsättningen",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "förutsättningar",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en förutsättning; under förutsättning att。",
@@ -6779,6 +9073,9 @@
     "editorial_order": 41,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6803,11 +9100,29 @@
     "forms": [
       {
         "display": "konsekvensen",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "konsekvenser",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en konsekvens; få konsekvenser。",
@@ -6818,6 +9133,9 @@
     "editorial_order": 42,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6842,15 +9160,42 @@
     "forms": [
       {
         "display": "beaktar",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "beaktade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "beaktat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "beakta riskerna。",
@@ -6861,6 +9206,7 @@
     "editorial_order": 43,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6885,15 +9231,42 @@
     "forms": [
       {
         "display": "påvisar",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "påvisade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "påvisat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "påvisa ett samband。",
@@ -6904,6 +9277,7 @@
     "editorial_order": 44,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6928,7 +9302,16 @@
     "forms": [
       {
         "display": "omfattningen",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en omfattning; i stor omfattning。",
@@ -6939,6 +9322,9 @@
     "editorial_order": 45,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6969,6 +9355,7 @@
     "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -6993,15 +9380,42 @@
     "forms": [
       {
         "display": "säkerställer",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "säkerställde",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "säkerställt",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "säkerställa kvaliteten。",
@@ -7012,6 +9426,7 @@
     "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7036,11 +9451,29 @@
     "forms": [
       {
         "display": "slutsatsen",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "slutsatser",
-        "features": "複数"
+        "features": "複数",
+        "morphology": {
+          "analyses": [
+            {
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "en slutsats; dra en slutsats。",
@@ -7051,6 +9484,9 @@
     "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "common"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7075,15 +9511,42 @@
     "forms": [
       {
         "display": "övertygar",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "övertygade",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "övertygat",
-        "features": "スピーヌム（ha と完了時制を作る形）"
+        "features": "スピーヌム（ha と完了時制を作る形）",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "supine"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "övertyga någon om något。",
@@ -7094,6 +9557,7 @@
     "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7118,11 +9582,30 @@
     "forms": [
       {
         "display": "sambandet",
-        "features": "定形"
+        "features": "定形",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "sambanden",
-        "features": "定複数"
+        "features": "定複数",
+        "morphology": {
+          "analyses": [
+            {
+              "definiteness": "definite",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "ett samband; samband mellan。",
@@ -7133,6 +9616,9 @@
     "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {
+      "gender": "neuter"
+    },
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7157,15 +9643,42 @@
     "forms": [
       {
         "display": "minun",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "minua",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "minulla",
-        "features": "外格"
+        "features": "外格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "adessive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "動詞の人称語尾から分かる場合は省略可能。",
@@ -7176,6 +9689,7 @@
     "editorial_order": 1,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7200,15 +9714,42 @@
     "forms": [
       {
         "display": "sinun",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "sinua",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "sinulla",
-        "features": "外格"
+        "features": "外格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "adessive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "親しい相手や一般的な会話で使用。",
@@ -7219,6 +9760,7 @@
     "editorial_order": 2,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7243,23 +9785,72 @@
     "forms": [
       {
         "display": "olen",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "olet",
-        "features": "2人称単数"
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "on",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "oli",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ollut",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "存在・属性を表す。",
@@ -7270,6 +9861,7 @@
     "editorial_order": 3,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7294,15 +9886,45 @@
     "forms": [
       {
         "display": "en",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "et",
-        "features": "2人称単数"
+        "features": "2人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 2,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "emme",
-        "features": "1人称複数"
+        "features": "1人称複数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "否定動詞＋主動詞の否定形。",
@@ -7313,6 +9935,7 @@
     "editorial_order": 4,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7343,6 +9966,7 @@
     "editorial_order": 5,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7373,6 +9997,7 @@
     "editorial_order": 6,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7403,6 +10028,7 @@
     "editorial_order": 7,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7433,6 +10059,7 @@
     "editorial_order": 8,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7457,19 +10084,59 @@
     "forms": [
       {
         "display": "tulen",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tulee",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tuli",
-        "features": "過去3人称"
+        "features": "過去3人称",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past",
+              "person": 3
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tullut",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "場所から来る場合は出格など。",
@@ -7480,6 +10147,7 @@
     "editorial_order": 9,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7506,15 +10174,42 @@
     "forms": [
       {
         "display": "mitä",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "missä",
-        "features": "内格"
+        "features": "内格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "inessive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "mistä",
-        "features": "出格"
+        "features": "出格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "elative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "物を尋ねる疑問詞。missäは場所、mistäは出所を尋ねる。",
@@ -7525,6 +10220,7 @@
     "editorial_order": 10,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7551,19 +10247,58 @@
     "forms": [
       {
         "display": "menen",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "menee",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "meni",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "mennyt",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "mennä kouluun（学校へ行く）。",
@@ -7574,6 +10309,7 @@
     "editorial_order": 11,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7598,19 +10334,58 @@
     "forms": [
       {
         "display": "teen",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tekee",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "teki",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tehnyt",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "tehdä työtä（仕事をする）。",
@@ -7621,6 +10396,7 @@
     "editorial_order": 12,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7645,19 +10421,58 @@
     "forms": [
       {
         "display": "asun",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "asuu",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "asui",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "asunut",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "asua + 場所の内格など。",
@@ -7668,6 +10483,7 @@
     "editorial_order": 13,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7692,19 +10508,59 @@
     "forms": [
       {
         "display": "tarvitsen",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tarvitsee",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tarvitsin",
-        "features": "過去1人称"
+        "features": "過去1人称",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past",
+              "person": 1
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tarvinnut",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "動詞タイプ5。tarvita apua。",
@@ -7715,6 +10571,7 @@
     "editorial_order": 14,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7739,15 +10596,44 @@
     "forms": [
       {
         "display": "voin",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "voi",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "voisi",
-        "features": "条件法"
+        "features": "条件法",
+        "morphology": {
+          "analyses": [
+            {
+              "mood": "conditional"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "voida + 不定詞。",
@@ -7758,6 +10644,7 @@
     "editorial_order": 15,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7782,11 +10669,29 @@
     "forms": [
       {
         "display": "täytyy",
-        "features": "現在"
+        "features": "現在",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "present"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "täytyi",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "属格の人＋täytyy＋不定詞。",
@@ -7797,6 +10702,7 @@
     "editorial_order": 16,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7821,15 +10727,43 @@
     "forms": [
       {
         "display": "ajan",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "aikaa",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "aikoja",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Minulla on aikaa.（時間がある）。",
@@ -7840,6 +10774,7 @@
     "editorial_order": 17,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7864,19 +10799,57 @@
     "forms": [
       {
         "display": "kirjan",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kirjaa",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kirjat",
-        "features": "複数主格"
+        "features": "複数主格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "nominative",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kirjoja",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "lukea kirjaa（本を読んでいる）。",
@@ -7887,6 +10860,7 @@
     "editorial_order": 18,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7911,15 +10885,42 @@
     "forms": [
       {
         "display": "veden",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vettä",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vedessä",
-        "features": "内格"
+        "features": "内格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "inessive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "juoda vettä。",
@@ -7930,6 +10931,7 @@
     "editorial_order": 19,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7960,6 +10962,7 @@
     "editorial_order": 20,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -7984,15 +10987,44 @@
     "forms": [
       {
         "display": "kerron",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kertoo",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kertoi",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "kertoa jostakin（～について話す）。",
@@ -8003,6 +11035,7 @@
     "editorial_order": 21,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8027,15 +11060,44 @@
     "forms": [
       {
         "display": "ymmärrän",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ymmärtää",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ymmärsi",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "目的語の格は文脈で変わる。",
@@ -8046,6 +11108,7 @@
     "editorial_order": 22,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8070,19 +11133,58 @@
     "forms": [
       {
         "display": "unohdan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "unohtaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "unohti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "unohtanut",
-        "features": "過去分詞"
+        "features": "過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "例文では全体目的語として属格形avaimenを使う。否定では部分格avainta。",
@@ -8093,6 +11195,7 @@
     "editorial_order": 23,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8124,15 +11227,44 @@
     "forms": [
       {
         "display": "varaan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "varaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "varasi",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "Haluan varata ajan. の ajan は全体目的語の属格形。",
@@ -8143,6 +11275,7 @@
     "editorial_order": 24,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8174,15 +11307,43 @@
     "forms": [
       {
         "display": "kokemuksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kokemusta",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "kokemuksia",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "kokemusta jostakin。",
@@ -8193,6 +11354,7 @@
     "editorial_order": 25,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8217,15 +11379,42 @@
     "forms": [
       {
         "display": "tärkeää",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tärkeän",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "tärkeämpi",
-        "features": "比較級"
+        "features": "比較級",
+        "morphology": {
+          "analyses": [
+            {
+              "degree": "comparative"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "名詞と格・数を一致させる。",
@@ -8236,6 +11425,7 @@
     "editorial_order": 26,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8266,6 +11456,7 @@
     "editorial_order": 27,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8296,6 +11487,7 @@
     "editorial_order": 28,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8326,6 +11518,7 @@
     "editorial_order": 29,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8350,11 +11543,29 @@
     "forms": [
       {
         "display": "parempaa",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "paremman",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "hyvä の比較級。副詞 hyvin の比較級 paremmin は別の語形系列。",
@@ -8365,6 +11576,7 @@
     "editorial_order": 30,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8389,15 +11601,44 @@
     "forms": [
       {
         "display": "päätän",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "päättää",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "päätti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "päättää tehdä jotakin。",
@@ -8408,6 +11649,7 @@
     "editorial_order": 31,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8432,11 +11674,30 @@
     "forms": [
       {
         "display": "päätöksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "päätöksiä",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "tehdä päätös。",
@@ -8447,6 +11708,7 @@
     "editorial_order": 32,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8471,15 +11733,44 @@
     "forms": [
       {
         "display": "saavutan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "saavuttaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "saavutti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "目標を達成する：saavuttaa tavoite（辞書的な表記）。文中の目的語は文脈に応じて格が変わる。",
@@ -8490,6 +11781,7 @@
     "editorial_order": 33,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8516,11 +11808,30 @@
     "forms": [
       {
         "display": "ehdotuksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "ehdotuksia",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "tehdä ehdotus。",
@@ -8531,6 +11842,7 @@
     "editorial_order": 34,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8555,11 +11867,29 @@
     "forms": [
       {
         "display": "mielipiteen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "mielipidettä",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "mielipide jostakin。",
@@ -8570,6 +11900,7 @@
     "editorial_order": 35,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8594,15 +11925,44 @@
     "forms": [
       {
         "display": "vertaan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vertaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vertasi",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "verrata A:ta B:hen。",
@@ -8613,6 +11973,7 @@
     "editorial_order": 36,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8643,6 +12004,7 @@
     "editorial_order": 37,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8667,11 +12029,30 @@
     "forms": [
       {
         "display": "riippuu",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "riippui",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "riippua + 出格。",
@@ -8682,6 +12063,7 @@
     "editorial_order": 38,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8706,15 +12088,44 @@
     "forms": [
       {
         "display": "vältän",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "välttää",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vältti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "välttää virheitä。",
@@ -8725,6 +12136,7 @@
     "editorial_order": 39,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8749,11 +12161,29 @@
     "forms": [
       {
         "display": "mahdollista",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "mahdollisen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "On mahdollista, että ...。",
@@ -8764,6 +12194,7 @@
     "editorial_order": 40,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8788,11 +12219,30 @@
     "forms": [
       {
         "display": "edellytyksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "edellytyksiä",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "edellytys jollekin。",
@@ -8803,6 +12253,7 @@
     "editorial_order": 41,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8827,11 +12278,30 @@
     "forms": [
       {
         "display": "vaikutuksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vaikutuksia",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "vaikutus johonkin。",
@@ -8842,6 +12312,7 @@
     "editorial_order": 42,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8866,15 +12337,46 @@
     "forms": [
       {
         "display": "huomioin",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "huomioi",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "huomioitu",
-        "features": "受動過去分詞"
+        "features": "受動過去分詞",
+        "morphology": {
+          "analyses": [
+            {
+              "voice": "passive",
+              "verb_form": "participle",
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "費用・条件などを考慮する。",
@@ -8885,6 +12387,7 @@
     "editorial_order": 43,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8909,15 +12412,44 @@
     "forms": [
       {
         "display": "osoitan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "osoittaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "osoitti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "osoittaa, että ...。",
@@ -8928,6 +12460,7 @@
     "editorial_order": 44,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8952,11 +12485,29 @@
     "forms": [
       {
         "display": "laajuuden",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "laajuutta",
-        "features": "部分格"
+        "features": "部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "tutkimuksen laajuus。",
@@ -8967,6 +12518,7 @@
     "editorial_order": 45,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -8997,6 +12549,7 @@
     "editorial_order": 46,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -9024,15 +12577,44 @@
     "forms": [
       {
         "display": "varmistan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "varmistaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "varmisti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "varmistaa turvallisuus。",
@@ -9043,6 +12625,7 @@
     "editorial_order": 47,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -9067,11 +12650,30 @@
     "forms": [
       {
         "display": "johtopäätöksen",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "johtopäätöksiä",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "tehdä johtopäätös。",
@@ -9082,6 +12684,7 @@
     "editorial_order": 48,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -9106,15 +12709,44 @@
     "forms": [
       {
         "display": "vakuutan",
-        "features": "1人称単数"
+        "features": "1人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 1,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vakuuttaa",
-        "features": "3人称単数"
+        "features": "3人称単数",
+        "morphology": {
+          "analyses": [
+            {
+              "person": 3,
+              "number": "singular"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "vakuutti",
-        "features": "過去"
+        "features": "過去",
+        "morphology": {
+          "analyses": [
+            {
+              "tense": "past"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "vakuuttaa joku jostakin。",
@@ -9125,6 +12757,7 @@
     "editorial_order": 49,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
@@ -9149,11 +12782,30 @@
     "forms": [
       {
         "display": "yhteyden",
-        "features": "属格"
+        "features": "属格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "genitive"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       },
       {
         "display": "yhteyksiä",
-        "features": "複数部分格"
+        "features": "複数部分格",
+        "morphology": {
+          "analyses": [
+            {
+              "case": "partitive",
+              "number": "plural"
+            }
+          ],
+          "unmapped_labels": [],
+          "status": "mapped"
+        }
       }
     ],
     "usage_ja": "yhteys A:n ja B:n välillä（AとBの関連）。",
@@ -9164,6 +12816,7 @@
     "editorial_order": 50,
     "review_status": "ai_draft",
     "origin": "original",
+    "lexical_features": {},
     "editorial_review": {
       "status": "ai_editorial_screening",
       "date": "2026-12-16",
